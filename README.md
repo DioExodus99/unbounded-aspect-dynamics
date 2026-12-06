@@ -1,6 +1,6 @@
 # Unbounded Aspect Dynamics (UAD)
 
-**Open research archive and reproducibility workspace — version 0.1 (December 2026)**
+**Public research documentation and reproducibility workspace — staged release, version 0.1 (December 2026)**
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
@@ -52,17 +52,20 @@ A candidate feature is rejected or narrowed if it fails strong conventional mode
 - COGITATE: preregistered adversarial comparisons of consciousness theories. We cite the study as an independent reference, **not** evidence validating UAD.
 - Previous study reports cite published neuroscience; those sources are distinct from our synthetic experiments and have not all been independently reanalyzed.
 
-## Repository layout
+## Repository contents — verified public release
+
+This is a **staged release**. The following are currently published and publicly readable:
 
 | Location | Contents |
 |---|---|
-| [`protocols/`](protocols/) | Frozen pilot analysis protocol and data-access notes |
-| [`notes/`](notes/) | Original editable phase reports, methodologies and negative results |
-| [`reports/`](reports/) | Original PDF reports, retained for provenance |
-| [`studies/`](studies/) | Extracted code, CSV, JSON and documentation grouped by original ZIP package; **no compatibility guarantee across phases** |
-| [`historical_packages/`](historical_packages/) | Preserved original research ZIPs without rewriting prior claims |
-| [`provenance/`](provenance/) | SHA-256 checksums, recovered-phase index and provenance limitations |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How researchers can provide falsifications, replication and data contributions |
+| [`notes/`](notes/) | 26 original Markdown research notes and phase reports, including Phase 40/41 audit documentation |
+| [`reproducibility/`](reproducibility/) | Python scripts from Phases 30–39; most are synthetic experiments and independent checks |
+| [`PHASE_INDEX.md`](PHASE_INDEX.md) | Index of recovered historical phase materials |
+| [`REVIEWER_BRIEF.md`](REVIEWER_BRIEF.md) | Concise review questions for independent scientists |
+| [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md) | Evidence levels and known limitations |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to submit corrections or critical reviews |
+
+**Not yet uploaded to GitHub:** The complete collection of 42 historical ZIP packages, 18 PDF reports, and associated CSV/JSON outputs is preserved in a separate local master archive, but is *not available through this GitHub repository yet*. Please do not interpret references to these original packages as links to uploaded data. The repository contains **no actual human EEG waveforms**.
 
 ## Open technical questions for independent reviewers
 
