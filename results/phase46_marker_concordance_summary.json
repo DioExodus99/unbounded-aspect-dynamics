@@ -1,0 +1,91 @@
+{
+  "phase": 46,
+  "status": "post_hoc_raw_marker_concordance_qc",
+  "source_dataset": "OpenNeuro ds006171/NEMAR on006171",
+  "scope": "nocue development sub01-24 only",
+  "primary_phase46_results_unchanged": true,
+  "source_files": [
+    "results/phase46_marker_agreement_batch01_12.json",
+    "results/phase46_marker_agreement_batch13_24.json"
+  ],
+  "counts": {
+    "subjective_labeled_with_one_raw_marker": 7536,
+    "agree": 7536,
+    "disagree": 0,
+    "labeled_without_raw_marker": 0,
+    "labeled_both_raw_markers": 0,
+    "missing_field_with_one_raw_marker": 2051,
+    "missing_field_without_raw_marker": 8,
+    "missing_field_both_raw_markers": 0
+  },
+  "concordance_rate_labeled": 1,
+  "source_fields_agree_without_independent_blinding": true,
+  "missing_field_can_be_backfilled_in_primary": false,
+  "heldout_data_accessed": false,
+  "subgroups_with_missing_fields": [
+    {
+      "subject": "sub-08",
+      "raw_marker_present": 222,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        178
+      ]
+    },
+    {
+      "subject": "sub-13",
+      "raw_marker_present": 127,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        273
+      ]
+    },
+    {
+      "subject": "sub-14",
+      "raw_marker_present": 242,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        158
+      ]
+    },
+    {
+      "subject": "sub-15",
+      "raw_marker_present": 282,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        118
+      ]
+    },
+    {
+      "subject": "sub-16",
+      "raw_marker_present": 363,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        37
+      ]
+    },
+    {
+      "subject": "sub-18",
+      "raw_marker_present": 238,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        162
+      ]
+    },
+    {
+      "subject": "sub-20",
+      "raw_marker_present": 345,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        55
+      ]
+    },
+    {
+      "subject": "sub-24",
+      "raw_marker_present": 232,
+      "without_raw_marker": 1,
+      "ids_without_marker": [
+        168
+      ]
+    }
+  ]
+}
