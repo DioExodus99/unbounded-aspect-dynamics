@@ -79,11 +79,12 @@ A post hoc source check found **7,536/7,536 matching subjective-response fields 
 
 ## Phase 46: real behavioral response reconstruction
 
-Using public event files from the OpenNeuro **ds006171** dataset, we audited **25,190 stimulus-present trials across 70 task recordings** for development participants 01–24. Initially, **3,629 stimulus rows had no visible/unseen label** in their summary field. Crucially, a second, independent response-event field gave **3,610 recoverable labels** using trial-number-matched codes 124 (seen) and 125 (unseen). All **21,561 existing labels agreed with their recorded response event**, leaving only **19 unresolved**.
+Using public event files from the OpenNeuro **ds006171** dataset, we audited **25,190 stimulus-present trials across 70 task recordings** for development participants 01–24. Initially, **3,629 stimulus rows had no visible/unseen label** in their summary field. Crucially, a separate response-event field gave **3,610 candidate recoverable labels** using trial-number-matched codes 124 (seen) and 125 (unseen). All **21,561 existing labels agreed with their recorded response event**, leaving **19 without a unique matching marker**. These two fields come from the same underlying recording, so this is an internal consistency check, not independent replication. The candidate labels are **not added to the locked Phase 46 primary analysis** until author-confirmed alignment.
 
 **Correction to initial audit:** The 3,629 initially blank stimulus-row entries must not be described as 3,629 absent human responses; most have intact response-event markers. This is **behavioral event-file quality control**, not analysis of the underlying EEG waveforms or any proof of the origin of consciousness. The 25–36 held-out group remains uninspected.
 
-- [Phase 46 full corrected research report](notes/PHASE_46_EVENT_LABEL_RECOVERY_AND_SDT_READINESS.md)
+- [Original Phase 46 frozen event-integrity report](notes/PHASE_46_REAL_EEG_EVENT_INTEGRITY.md)
+- [Phase 46 post-hoc candidate label-recovery addendum](notes/PHASE_46_EVENT_LABEL_RECOVERY_AND_SDT_READINESS.md)
 - [Validated recovery summary](results/phase46_response_recovery_summary.json)
 - [Reproducible Python event-label reconstruction script](reproducibility/phase46_recover_event_labels.py)
 - [Earlier missingness audit retained for provenance](results/phase46_development_summary.json)
