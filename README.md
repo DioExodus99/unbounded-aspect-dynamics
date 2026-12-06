@@ -52,6 +52,16 @@ Evaluate generalization on participants held out during model design, calibratio
 
 A candidate feature is rejected or narrowed if it fails strong conventional models and preregistered controls. Details in [`notes/PHASE_40_PROTOCOL.md`](notes/PHASE_40_PROTOCOL.md), [`notes/PHASE_41_RESEARCH_REPORT.md`](notes/PHASE_41_RESEARCH_REPORT.md) and [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md).
 
+## Phase 45: neural phase versus causal mechanism
+
+**New causal-identifiability checks:** Two exactly constructed models predict the **same** phase-proxy/perceptual-report observations (including 80% Bayes-optimal classification accuracy), while predicting **different outcomes under hypothetical phase interventions**. A second model demonstrates that randomized stimulation which changes phase and alpha power together cannot identify a uniquely phase-mediated effect. A third test shows that **noncausal preprocessing can turn a completely uninformative prestimulus signal into a false 100%-accurate predictor**.
+
+- [Phase 45 report, counterexamples, and prereviewed analysis design](notes/PHASE_45_CAUSAL_PHASE_IDENTIFIABILITY.md)
+- [Phase 45 executable exact causal tests](reproducibility/phase45_causal_phase_identifiability.py)
+- [Phase 45 generated toy-model results](results/phase45_identifiability_results.json)
+
+**Data access progress:** Public metadata for near-threshold visual detection dataset [ds006171](https://nemar.org/dataset/on006171) were inspected; actual EEG waveforms and individual trial outcomes were **not** analyzed. Its published 2024 paper reported an alpha-phase null under the studied conditions, making any UAD secondary analysis **exploratory**, not a newly blind preregistered test. No biological mechanism of phenomenal experience has been identified.
+
 ## Phase 44: phasing and the mechanism question
 
 **Neural phase** is a plausible, measurable contributor to neural excitability and perceptual reporting, but **synchrony is not equivalent to consciousness**. Mathematical counterexamples show that perfectly phase-locked sensors can merely share a common source. Existing anesthesia studies also show that unconsciousness can coexist with increased connectivity in some frequencies and regions.
