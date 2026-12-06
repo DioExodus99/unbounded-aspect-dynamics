@@ -69,3 +69,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 61 | [Response order and dream reports](notes/PHASE_61_RESPONSE_ORDER.md), [reproducer](reproducibility/phase61_response_order.py), [cohort](results/phase61_included_runs.tsv), [results](results/phase61_response_order.json) |
 | 62 | [Duration of the evoked scalp response](notes/PHASE_62_RESPONSE_DURATION.md) |
 | 63 | [Repeatability across alternating pulses](notes/PHASE_63_REPEATABILITY.md) |
+| 64 | [Pulse polarity control](notes/PHASE_64_POLARITY_CONTROL.md) |

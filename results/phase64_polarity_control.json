@@ -1,0 +1,8 @@
+{
+  "observed_equal_person_max_ms": 20.833333333333336,
+  "repeats": 1999,
+  "null_median_ms": 7.5,
+  "null_95th_percentile_ms": 22.958333333333293,
+  "at_least_observed": 156,
+  "one_sided_reference_fraction": 0.0785
+}
