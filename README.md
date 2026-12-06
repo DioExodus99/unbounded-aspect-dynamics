@@ -37,11 +37,11 @@ For a time interval `[t₀,t₁]`, UAD uses a *structured, multi-aspect notation
 | Exact algebraic toy constructions, counterexamples, and synthetic-model checks | Completed in various historical phases; inspect per-phase assumptions |
 | Synthetic stress tests (directionality, leakage, controls, causality, mathematical sufficiency) | Completed in various phases, often finding important limitations |
 | Human experiment **event-log metadata** audit | Completed for 22 accessible development records of EEG dataset `ds005273` (Phase 41) |
-| Human participant EEG **waveform** work by UAD | One development recording passed waveform feasibility and event-timing QC. Neural prediction remains pending. |
+| Human participant EEG **waveform** work by UAD | The no-cue development analysis covers 24 recordings. Fixed 10 Hz phase did not improve out-of-participant prediction beyond the power and task baseline. |
 | Molecular–neural causal intervention experiment or new human experiment | **Not performed** |
 | Independently validated consciousness theory or novel mathematics | **Not established** |
 
-The Phase 41 metadata audit found 8,294 stimulus-present trials labeled reported-seen or reported-unseen across 22 accessible development event records, with 739 experimental trials lacking one of the response labels accepted by the original authors' preprocessing script. These are *quality-control observations*, not neural results. There is currently no observed UAD-vs-baseline EEG prediction score.
+The Phase 41 metadata audit found 8,294 stimulus-present trials labeled reported-seen or reported-unseen across 22 accessible development event records, with 739 experimental trials lacking one of the response labels accepted by the original authors' preprocessing script. These are *quality-control observations*, not neural results. Phase 48 reports EEG phase-vs-power prediction scores. UAD-specific features remain untested against a full-history baseline.
 
 ## Critical test
 
@@ -103,7 +103,7 @@ Phase 47 used behavioral event records. Researchers are invited to challenge the
 
 ## Phase 48: first raw EEG waveform pilot
 
-The [development waveform feasibility audit](notes/PHASE_48_WAVEFORM_FEASIBILITY.md) opened the raw ds006171 sub-01 no-cue recording, verified 1,249 of 1,253 event rows, and extracted prestimulus coefficients on 399 trials. Neural prediction and sensitivity modeling are pending.
+The [development waveform feasibility audit](notes/PHASE_48_WAVEFORM_FEASIBILITY.md) opened the raw ds006171 sub-01 no-cue recording, verified 1,249 of 1,253 event rows, and extracted prestimulus coefficients on 399 trials. The subsequent [24-participant development analysis](notes/PHASE_48_DEVELOPMENT_ALPHA.md) found no predictive improvement from adding the fixed 10 Hz phase measure. The final holdout remains untouched.
 
 ## Phase 46: real behavioral response reconstruction
 

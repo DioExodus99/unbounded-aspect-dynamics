@@ -1,0 +1,1360 @@
+{
+  "subjects": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+  ],
+  "present_trials": 5859,
+  "catch_trials": 665,
+  "hits": 2787,
+  "false_alarms": 45,
+  "mean_participant_log_loss": {
+    "power": 0.6493836795527762,
+    "report_phase": 0.6496696310349117,
+    "sensitivity_phase": 0.6498525781900558
+  },
+  "comparisons": {
+    "report_phase_gain": {
+      "mean_gain_nats_per_trial": -0.00028595148213524563,
+      "descriptive_95_percent_interval": [
+        -0.0005470050265665594,
+        -3.536789179928531e-05
+      ],
+      "participants_improved": 11
+    },
+    "sensitivity_phase_gain": {
+      "mean_gain_nats_per_trial": -0.00018294715514421503,
+      "descriptive_95_percent_interval": [
+        -0.0004826323612931118,
+        0.00011267302572405912
+      ],
+      "participants_improved": 10
+    },
+    "total_phase_gain": {
+      "mean_gain_nats_per_trial": -0.0004688986372794607,
+      "descriptive_95_percent_interval": [
+        -0.0009529349901264114,
+        3.3323938908186956e-06
+      ],
+      "participants_improved": 9
+    }
+  },
+  "pooled_phase_terms_sin_cos": {
+    "catch_latent_response_tendency": [
+      -0.018137746651715417,
+      0.15167942643579446
+    ],
+    "present_minus_catch_sensitivity": [
+      0.005582730785676215,
+      -0.16548582714038146
+    ]
+  },
+  "participant_log_loss": {
+    "01": {
+      "power": 0.6394689556574964,
+      "report_phase": 0.6411479312651885,
+      "sensitivity_phase": 0.6416640241384424
+    },
+    "02": {
+      "power": 0.6335910078736068,
+      "report_phase": 0.6334065254931004,
+      "sensitivity_phase": 0.633294512619649
+    },
+    "03": {
+      "power": 0.6517401539073395,
+      "report_phase": 0.6530238536339946,
+      "sensitivity_phase": 0.6537262131444975
+    },
+    "04": {
+      "power": 0.6357425135152684,
+      "report_phase": 0.6357288769699064,
+      "sensitivity_phase": 0.6358417359106882
+    },
+    "05": {
+      "power": 0.6693643564764292,
+      "report_phase": 0.670272737162377,
+      "sensitivity_phase": 0.6704087592485418
+    },
+    "06": {
+      "power": 0.6392081230493154,
+      "report_phase": 0.638927666710171,
+      "sensitivity_phase": 0.6386320053818162
+    },
+    "07": {
+      "power": 0.6297500286949381,
+      "report_phase": 0.6303189009202327,
+      "sensitivity_phase": 0.6305177453422145
+    },
+    "08": {
+      "power": 0.6296098874301056,
+      "report_phase": 0.6296821004965509,
+      "sensitivity_phase": 0.6303931155005176
+    },
+    "09": {
+      "power": 0.6767781710115474,
+      "report_phase": 0.676447548641937,
+      "sensitivity_phase": 0.6778519037104185
+    },
+    "10": {
+      "power": 0.6715532563758942,
+      "report_phase": 0.6719062305062318,
+      "sensitivity_phase": 0.672287075171434
+    },
+    "11": {
+      "power": 0.6365577859734589,
+      "report_phase": 0.6364477973172364,
+      "sensitivity_phase": 0.6370881075769673
+    },
+    "12": {
+      "power": 0.6590608551640232,
+      "report_phase": 0.6588423372012717,
+      "sensitivity_phase": 0.6588145915678701
+    },
+    "13": {
+      "power": 0.6273527949082489,
+      "report_phase": 0.6271125824164082,
+      "sensitivity_phase": 0.6268513709517142
+    },
+    "14": {
+      "power": 0.6308966217285054,
+      "report_phase": 0.6306341982199597,
+      "sensitivity_phase": 0.6296948010644182
+    },
+    "15": {
+      "power": 0.6305766668508687,
+      "report_phase": 0.6315311453043292,
+      "sensitivity_phase": 0.6325000262193561
+    },
+    "16": {
+      "power": 0.6058654382923111,
+      "report_phase": 0.6067151658162071,
+      "sensitivity_phase": 0.6075533200319956
+    },
+    "17": {
+      "power": 0.6358912513051412,
+      "report_phase": 0.6363605804934196,
+      "sensitivity_phase": 0.6358954205830283
+    },
+    "18": {
+      "power": 0.7346561728914149,
+      "report_phase": 0.7344287252082281,
+      "sensitivity_phase": 0.7335706641715215
+    },
+    "19": {
+      "power": 0.6769745268142295,
+      "report_phase": 0.6770427486713247,
+      "sensitivity_phase": 0.6755867460880984
+    },
+    "20": {
+      "power": 0.6584357458279236,
+      "report_phase": 0.6575379343908204,
+      "sensitivity_phase": 0.6572462579081012
+    },
+    "21": {
+      "power": 0.6986106035852288,
+      "report_phase": 0.6997736434339178,
+      "sensitivity_phase": 0.7017187250511391
+    },
+    "22": {
+      "power": 0.638472942372914,
+      "report_phase": 0.6385895840803397,
+      "sensitivity_phase": 0.6389841145303051
+    },
+    "23": {
+      "power": 0.6348955397390328,
+      "report_phase": 0.6348278790369504,
+      "sensitivity_phase": 0.6347838981471213
+    },
+    "24": {
+      "power": 0.6401549098213896,
+      "report_phase": 0.6413644514477741,
+      "sensitivity_phase": 0.6415567425014826
+    }
+  },
+  "recording_qc": {
+    "01": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "dea9b9f41d4da61d5fad3c755126ef4464d7f6600b90ae39ab2c6771ead106e2",
+      "bdf_bytes": 444174592,
+      "events_sha256": "93131443627fbcbdc803f51b667219e1f833b544a49c5953e0b0e9d0c0c6ee07",
+      "sampling_hz": 1024.0,
+      "samples": 1028096,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        39.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 399,
+      "counts": {
+        "catch_artifact_excluded": 1,
+        "catch_label_matches": 40,
+        "catch_onset_verified": 40,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 40,
+        "catch_verified_original_outcomes": 40,
+        "event_rows": 1253,
+        "event_status_edges_matched": 1249,
+        "event_status_edges_unmatched": 4,
+        "present_artifact_excluded": 3,
+        "present_label_matches": 358,
+        "present_onset_unverified": 1,
+        "present_onset_verified": 359,
+        "present_targets": 360,
+        "present_unique_matched_response": 358,
+        "present_verified_original_outcomes": 358,
+        "sample_numeric_rows": 1179,
+        "sample_onset_delta_0_rows": 1219,
+        "sample_onset_delta_1_rows": 30,
+        "sample_onset_delta_over_one_rows": 4,
+        "sample_unicode_rows": 74
+      }
+    },
+    "02": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "25c0f372fa26e3f4719a73af485638930d3581eef259fd660e01ad81ca979eb9",
+      "bdf_bytes": 1398001920,
+      "events_sha256": "905e33f8f611f785882420286d6e92795d92ef05fb3adc4b93017cefab05af98",
+      "sampling_hz": 1024.0,
+      "samples": 1713152,
+      "channels_total": 272,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        73
+      ],
+      "finite_prestimulus_coefficients": 253,
+      "counts": {
+        "catch_label_matches": 21,
+        "catch_onset_unverified": 17,
+        "catch_onset_verified": 23,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 21,
+        "catch_verified_original_outcomes": 21,
+        "event_rows": 1255,
+        "event_status_edges_matched": 850,
+        "event_status_edges_unmatched": 405,
+        "present_label_matches": 206,
+        "present_onset_unverified": 130,
+        "present_onset_verified": 230,
+        "present_targets": 360,
+        "present_unique_matched_response": 206,
+        "present_verified_original_outcomes": 206,
+        "sample_numeric_rows": 1255,
+        "sample_onset_delta_0_rows": 733,
+        "sample_onset_delta_1_rows": 117,
+        "sample_onset_delta_over_one_rows": 405
+      }
+    },
+    "03": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "00ff16e872f9263ee0200bd132760308d3f3f53574fa1fa10d1fbc109cadc51a",
+      "bdf_bytes": 570691840,
+      "events_sha256": "fb5563806675aa69cd6237588a9938a0ed0ae8426f8d6dfea473aee90165612f",
+      "sampling_hz": 1024.0,
+      "samples": 1320960,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        58
+      ],
+      "finite_prestimulus_coefficients": 332,
+      "counts": {
+        "catch_artifact_excluded": 1,
+        "catch_label_matches": 33,
+        "catch_onset_unverified": 4,
+        "catch_onset_verified": 36,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 33,
+        "catch_verified_original_outcomes": 33,
+        "event_rows": 1254,
+        "event_status_edges_matched": 1062,
+        "event_status_edges_unmatched": 192,
+        "present_artifact_excluded": 30,
+        "present_label_matches": 273,
+        "present_onset_unverified": 61,
+        "present_onset_verified": 297,
+        "present_targets": 358,
+        "present_unique_matched_response": 273,
+        "present_verified_original_outcomes": 272,
+        "sample_numeric_rows": 1192,
+        "sample_onset_delta_0_rows": 963,
+        "sample_onset_delta_1_rows": 99,
+        "sample_onset_delta_over_one_rows": 192,
+        "sample_unicode_rows": 62
+      }
+    },
+    "04": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "e12322e0ab2f95e223b662a102de5a63ebea4ebac8d79907b69743c917593f02",
+      "bdf_bytes": 941773056,
+      "events_sha256": "6ab69745635831f175e8a043b1308b7ae9527c1b56455b04ecbf34a61b37fbb9",
+      "sampling_hz": 1024.0,
+      "samples": 1154048,
+      "channels_total": 272,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        39.0,
+        56
+      ],
+      "finite_prestimulus_coefficients": 355,
+      "counts": {
+        "catch_label_matches": 36,
+        "catch_onset_unverified": 4,
+        "catch_onset_verified": 36,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 36,
+        "catch_verified_original_outcomes": 36,
+        "event_rows": 1252,
+        "event_status_edges_matched": 1138,
+        "event_status_edges_unmatched": 114,
+        "present_label_matches": 317,
+        "present_onset_unverified": 41,
+        "present_onset_verified": 319,
+        "present_targets": 360,
+        "present_unique_matched_response": 317,
+        "present_verified_original_outcomes": 317,
+        "sample_numeric_rows": 1183,
+        "sample_onset_delta_0_rows": 1091,
+        "sample_onset_delta_1_rows": 47,
+        "sample_onset_delta_over_one_rows": 114,
+        "sample_unicode_rows": 69
+      }
+    },
+    "05": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "656d91390c1f2cd07c7f15ac81c065abcfc1f0cc598d547fc264865ae570babc",
+      "bdf_bytes": 961827072,
+      "events_sha256": "3053f555147d3c032ac97d2b3849d94a7a33a3805137d041ea84c304af059f49",
+      "sampling_hz": 1024.0,
+      "samples": 1178624,
+      "channels_total": 272,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        39.0,
+        56
+      ],
+      "finite_prestimulus_coefficients": 345,
+      "counts": {
+        "catch_artifact_excluded": 1,
+        "catch_label_matches": 36,
+        "catch_onset_unverified": 4,
+        "catch_onset_verified": 36,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 36,
+        "catch_verified_original_outcomes": 36,
+        "event_rows": 1261,
+        "event_status_edges_matched": 1136,
+        "event_status_edges_unmatched": 125,
+        "present_artifact_excluded": 6,
+        "present_label_matches": 307,
+        "present_onset_unverified": 51,
+        "present_onset_verified": 309,
+        "present_targets": 360,
+        "present_unique_matched_response": 307,
+        "present_verified_original_outcomes": 307,
+        "sample_numeric_rows": 1190,
+        "sample_onset_delta_0_rows": 1075,
+        "sample_onset_delta_1_rows": 61,
+        "sample_onset_delta_over_one_rows": 125,
+        "sample_unicode_rows": 71
+      }
+    },
+    "06": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "1d27a1bf7252c84336009b992cd8cc9107d2721134fabbe5b615c79a0aee22a7",
+      "bdf_bytes": 493719808,
+      "events_sha256": "a8c30c69e806149d1029880bb205c278eed66e29e7c3e1cdfad536b06ca3d834",
+      "sampling_hz": 1024.0,
+      "samples": 1142784,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        39.0,
+        65
+      ],
+      "finite_prestimulus_coefficients": 366,
+      "counts": {
+        "catch_label_matches": 37,
+        "catch_onset_unverified": 1,
+        "catch_onset_verified": 39,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 37,
+        "catch_verified_original_outcomes": 37,
+        "event_rows": 1255,
+        "event_status_edges_matched": 1158,
+        "event_status_edges_unmatched": 97,
+        "present_label_matches": 321,
+        "present_onset_unverified": 33,
+        "present_onset_verified": 327,
+        "present_targets": 360,
+        "present_unique_matched_response": 321,
+        "present_verified_original_outcomes": 321,
+        "sample_numeric_rows": 1183,
+        "sample_onset_delta_0_rows": 1103,
+        "sample_onset_delta_1_rows": 55,
+        "sample_onset_delta_over_one_rows": 97,
+        "sample_unicode_rows": 72
+      }
+    },
+    "07": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "6f7ad5e180d147a864d6ae13a0fb099b0d8c9dc1fcfdb9b5b6724bfb70fdad3c",
+      "bdf_bytes": 587059456,
+      "events_sha256": "67487b6956027d5b825a46a5bf521129ed00e25c047bdc811e1f36d5a3a06274",
+      "sampling_hz": 1024.0,
+      "samples": 1358848,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 307,
+      "counts": {
+        "catch_label_matches": 30,
+        "catch_onset_unverified": 10,
+        "catch_onset_verified": 30,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 30,
+        "catch_verified_original_outcomes": 30,
+        "event_rows": 1261,
+        "event_status_edges_matched": 1023,
+        "event_status_edges_unmatched": 238,
+        "present_label_matches": 273,
+        "present_onset_unverified": 83,
+        "present_onset_verified": 277,
+        "present_targets": 360,
+        "present_unique_matched_response": 273,
+        "present_verified_original_outcomes": 273,
+        "sample_numeric_rows": 1216,
+        "sample_onset_delta_0_rows": 955,
+        "sample_onset_delta_1_rows": 68,
+        "sample_onset_delta_over_one_rows": 238,
+        "sample_unicode_rows": 45
+      }
+    },
+    "08": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "578aea84ae3da7286a9869aa759d75d9f0fad2dc26213db771c97960bcfbaa4f",
+      "bdf_bytes": 574673152,
+      "events_sha256": "ff5b85469d5ff9a07270940b33be994ed91919f93192d7f9a77635b0827cdc71",
+      "sampling_hz": 1024.0,
+      "samples": 1330176,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        73
+      ],
+      "finite_prestimulus_coefficients": 322,
+      "counts": {
+        "catch_artifact_excluded": 5,
+        "catch_label_matches": 18,
+        "catch_onset_unverified": 8,
+        "catch_onset_verified": 32,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 31,
+        "catch_verified_original_outcomes": 18,
+        "event_rows": 1252,
+        "event_status_edges_matched": 1052,
+        "event_status_edges_unmatched": 200,
+        "present_artifact_excluded": 40,
+        "present_label_matches": 158,
+        "present_onset_unverified": 70,
+        "present_onset_verified": 290,
+        "present_targets": 360,
+        "present_unique_matched_response": 273,
+        "present_verified_original_outcomes": 158,
+        "sample_numeric_rows": 1188,
+        "sample_onset_delta_0_rows": 950,
+        "sample_onset_delta_1_rows": 102,
+        "sample_onset_delta_over_one_rows": 200,
+        "sample_unicode_rows": 64
+      }
+    },
+    "09": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "67983cdabeef0713fb34c82efbc590df6e4a45d3cb0090dc6872fc666ae81c54",
+      "bdf_bytes": 633950464,
+      "events_sha256": "fcea5a55d233fc165ecd5cde15597b64ad79f49b2a6455f6fe5cbba8c9e173ff",
+      "sampling_hz": 1024.0,
+      "samples": 1467392,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 298,
+      "counts": {
+        "catch_label_matches": 32,
+        "catch_onset_unverified": 7,
+        "catch_onset_verified": 33,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 32,
+        "catch_verified_original_outcomes": 32,
+        "event_rows": 1255,
+        "event_status_edges_matched": 998,
+        "event_status_edges_unmatched": 257,
+        "present_label_matches": 252,
+        "present_onset_unverified": 95,
+        "present_onset_verified": 265,
+        "present_targets": 360,
+        "present_unique_matched_response": 252,
+        "present_verified_original_outcomes": 252,
+        "sample_numeric_rows": 1201,
+        "sample_onset_delta_0_rows": 903,
+        "sample_onset_delta_1_rows": 95,
+        "sample_onset_delta_over_one_rows": 257,
+        "sample_unicode_rows": 54
+      }
+    },
+    "10": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "84f459e983faad80cabf068275ff60b3d7f95f553157358cc3c2ee7dee3a21a5",
+      "bdf_bytes": 514068736,
+      "events_sha256": "211bb7adc3f83b165a1a55fdf42a0d90431880db9ae455620721ffbf7f0282c7",
+      "sampling_hz": 1024.0,
+      "samples": 1189888,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        40,
+        41.0,
+        75
+      ],
+      "finite_prestimulus_coefficients": 351,
+      "counts": {
+        "catch_label_matches": 34,
+        "catch_onset_unverified": 5,
+        "catch_onset_verified": 35,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 34,
+        "catch_verified_original_outcomes": 34,
+        "event_rows": 1255,
+        "event_status_edges_matched": 1113,
+        "event_status_edges_unmatched": 142,
+        "present_label_matches": 306,
+        "present_onset_unverified": 44,
+        "present_onset_verified": 316,
+        "present_targets": 360,
+        "present_unique_matched_response": 306,
+        "present_verified_original_outcomes": 306,
+        "sample_numeric_rows": 1183,
+        "sample_onset_delta_0_rows": 1061,
+        "sample_onset_delta_1_rows": 52,
+        "sample_onset_delta_over_one_rows": 142,
+        "sample_unicode_rows": 72
+      }
+    },
+    "11": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "9aa010b5614c9beac2dbe857c37e28baadf94091603f09d716dce735ec50c788",
+      "bdf_bytes": 503009536,
+      "events_sha256": "5c7e6aff2b244a8e1eebe6bc406e229abd15df7d3c70b8dc8ea303f038ce1981",
+      "sampling_hz": 1024.0,
+      "samples": 1164288,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        73
+      ],
+      "finite_prestimulus_coefficients": 362,
+      "counts": {
+        "catch_label_matches": 38,
+        "catch_onset_unverified": 2,
+        "catch_onset_verified": 38,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 38,
+        "catch_verified_original_outcomes": 38,
+        "event_rows": 1254,
+        "event_status_edges_matched": 1156,
+        "event_status_edges_unmatched": 98,
+        "present_label_matches": 320,
+        "present_onset_unverified": 36,
+        "present_onset_verified": 324,
+        "present_targets": 360,
+        "present_unique_matched_response": 320,
+        "present_verified_original_outcomes": 320,
+        "sample_numeric_rows": 1183,
+        "sample_onset_delta_0_rows": 1110,
+        "sample_onset_delta_1_rows": 46,
+        "sample_onset_delta_over_one_rows": 98,
+        "sample_unicode_rows": 71
+      }
+    },
+    "12": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "d2c18b831b7029152b525eb1cb33b5d81aee8c9ad80fcc27b91d7fd3bc852230",
+      "bdf_bytes": 466735360,
+      "events_sha256": "b11dab15a8936099f9d5bed9cac0c8f02fe67b38491fa353d6ea4c2e41f23224",
+      "sampling_hz": 1024.0,
+      "samples": 1080320,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        41,
+        41.0,
+        75
+      ],
+      "finite_prestimulus_coefficients": 386,
+      "counts": {
+        "catch_label_matches": 39,
+        "catch_onset_unverified": 1,
+        "catch_onset_verified": 39,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 39,
+        "catch_verified_original_outcomes": 39,
+        "event_rows": 1255,
+        "event_status_edges_matched": 1211,
+        "event_status_edges_unmatched": 44,
+        "present_label_matches": 343,
+        "present_onset_unverified": 13,
+        "present_onset_verified": 347,
+        "present_targets": 360,
+        "present_unique_matched_response": 343,
+        "present_verified_original_outcomes": 343,
+        "sample_numeric_rows": 1174,
+        "sample_onset_delta_0_rows": 1176,
+        "sample_onset_delta_1_rows": 35,
+        "sample_onset_delta_over_one_rows": 44,
+        "sample_unicode_rows": 81
+      }
+    },
+    "13": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "332fc37cb7e2a5d7cb32b27d62d4a0ac67ff183773ff5343f9739107b4d34f56",
+      "bdf_bytes": 571134208,
+      "events_sha256": "3ecf310e511225209dde9579d4871f9401af78649310c2b6df71728b161115b2",
+      "sampling_hz": 1024.0,
+      "samples": 1321984,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        41
+      ],
+      "finite_prestimulus_coefficients": 316,
+      "counts": {
+        "catch_label_matches": 24,
+        "catch_onset_unverified": 12,
+        "catch_onset_verified": 28,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 27,
+        "catch_verified_original_outcomes": 24,
+        "event_rows": 1258,
+        "event_status_edges_matched": 1035,
+        "event_status_edges_unmatched": 223,
+        "present_artifact_excluded": 8,
+        "present_label_matches": 247,
+        "present_onset_unverified": 72,
+        "present_onset_verified": 288,
+        "present_targets": 360,
+        "present_unique_matched_response": 276,
+        "present_verified_original_outcomes": 247,
+        "sample_numeric_rows": 1191,
+        "sample_onset_delta_0_rows": 958,
+        "sample_onset_delta_1_rows": 77,
+        "sample_onset_delta_over_one_rows": 223,
+        "sample_unicode_rows": 67
+      }
+    },
+    "14": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "f9739940d4ac27ee7619cd3547df39152377ab53b8da4e05306617c7d958b28f",
+      "bdf_bytes": 487526656,
+      "events_sha256": "5be77f818f9f775aa17a8a61cdaa3178a9218d05c3cd6492519df5b8a36954da",
+      "sampling_hz": 1024.0,
+      "samples": 1128448,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 372,
+      "counts": {
+        "catch_label_matches": 20,
+        "catch_onset_unverified": 1,
+        "catch_onset_verified": 39,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 37,
+        "catch_verified_original_outcomes": 20,
+        "event_rows": 1257,
+        "event_status_edges_matched": 1184,
+        "event_status_edges_unmatched": 73,
+        "present_label_matches": 135,
+        "present_onset_unverified": 27,
+        "present_onset_verified": 333,
+        "present_targets": 360,
+        "present_unique_matched_response": 328,
+        "present_verified_original_outcomes": 135,
+        "sample_numeric_rows": 1186,
+        "sample_onset_delta_0_rows": 1139,
+        "sample_onset_delta_1_rows": 45,
+        "sample_onset_delta_over_one_rows": 73,
+        "sample_unicode_rows": 71
+      }
+    },
+    "15": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "2d4f75ffd253b4f8df56b2335f901d9b43ff0a2f2b05a169012471f8e5b98015",
+      "bdf_bytes": 558747904,
+      "events_sha256": "0043df9cc02aa5d8db5b27e639715a99b5871290c9fd7b324dc033ec1c1d48da",
+      "sampling_hz": 1024.0,
+      "samples": 1293312,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 377,
+      "counts": {
+        "catch_label_matches": 12,
+        "catch_onset_unverified": 3,
+        "catch_onset_verified": 37,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 37,
+        "catch_verified_original_outcomes": 12,
+        "event_rows": 1253,
+        "event_status_edges_matched": 1191,
+        "event_status_edges_unmatched": 62,
+        "present_label_matches": 104,
+        "present_onset_unverified": 20,
+        "present_onset_verified": 340,
+        "present_targets": 360,
+        "present_unique_matched_response": 336,
+        "present_verified_original_outcomes": 104,
+        "sample_numeric_rows": 1183,
+        "sample_onset_delta_0_rows": 1147,
+        "sample_onset_delta_1_rows": 44,
+        "sample_onset_delta_over_one_rows": 62,
+        "sample_unicode_rows": 70
+      }
+    },
+    "16": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "1cc5703942cbe24bb96359d9d7ca1c215c223527d4012b66ac1c8f9ec39d0027",
+      "bdf_bytes": 464081152,
+      "events_sha256": "3e2dd26411ce6f3f677028c8625e9a3429ce4cdea718a121c280d8fb838467d2",
+      "sampling_hz": 1024.0,
+      "samples": 1074176,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 382,
+      "counts": {
+        "catch_label_matches": 4,
+        "catch_onset_unverified": 3,
+        "catch_onset_verified": 37,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 36,
+        "catch_verified_original_outcomes": 4,
+        "event_rows": 1255,
+        "event_status_edges_matched": 1207,
+        "event_status_edges_unmatched": 48,
+        "present_label_matches": 29,
+        "present_onset_unverified": 15,
+        "present_onset_verified": 345,
+        "present_targets": 360,
+        "present_unique_matched_response": 342,
+        "present_verified_original_outcomes": 29,
+        "sample_numeric_rows": 1180,
+        "sample_onset_delta_0_rows": 1179,
+        "sample_onset_delta_1_rows": 28,
+        "sample_onset_delta_over_one_rows": 48,
+        "sample_unicode_rows": 75
+      }
+    },
+    "17": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "03d25a8892526b734136f9c08a9b1d900510c63010d1c0fc815ca9f44d201662",
+      "bdf_bytes": 508317952,
+      "events_sha256": "f17afe74498b7baa092fec8c22f7baf88ccdccea1fc40f88057f9ae235cf7902",
+      "sampling_hz": 1024.0,
+      "samples": 1176576,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 357,
+      "counts": {
+        "catch_label_matches": 38,
+        "catch_onset_unverified": 1,
+        "catch_onset_verified": 39,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 38,
+        "catch_verified_original_outcomes": 38,
+        "event_rows": 1259,
+        "event_status_edges_matched": 1137,
+        "event_status_edges_unmatched": 122,
+        "present_artifact_excluded": 2,
+        "present_label_matches": 313,
+        "present_onset_unverified": 42,
+        "present_onset_verified": 318,
+        "present_targets": 360,
+        "present_unique_matched_response": 313,
+        "present_verified_original_outcomes": 313,
+        "sample_numeric_rows": 1189,
+        "sample_onset_delta_0_rows": 1080,
+        "sample_onset_delta_1_rows": 57,
+        "sample_onset_delta_over_one_rows": 122,
+        "sample_unicode_rows": 70
+      }
+    },
+    "18": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "5fb1ed6783b60ac9048c3de2709c59eb1b38b03d3ea62514a58d54c7f2b6a582",
+      "bdf_bytes": 513184000,
+      "events_sha256": "81e2d283b3777d56954346361bb182b20203fa8d84537984c65726e36275a5d1",
+      "sampling_hz": 1024.0,
+      "samples": 1187840,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        65
+      ],
+      "finite_prestimulus_coefficients": 352,
+      "counts": {
+        "catch_label_matches": 13,
+        "catch_onset_unverified": 7,
+        "catch_onset_verified": 33,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 33,
+        "catch_verified_original_outcomes": 13,
+        "event_rows": 1249,
+        "event_status_edges_matched": 1122,
+        "event_status_edges_unmatched": 127,
+        "present_artifact_excluded": 2,
+        "present_label_matches": 148,
+        "present_onset_unverified": 41,
+        "present_onset_verified": 319,
+        "present_targets": 360,
+        "present_unique_matched_response": 315,
+        "present_verified_original_outcomes": 148,
+        "sample_numeric_rows": 1191,
+        "sample_onset_delta_0_rows": 1072,
+        "sample_onset_delta_1_rows": 50,
+        "sample_onset_delta_over_one_rows": 127,
+        "sample_unicode_rows": 58
+      }
+    },
+    "19": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "9a03b5de3218f7a107681164ff901c9c751baa29f0c4b3381414f7c946388b40",
+      "bdf_bytes": 489738496,
+      "events_sha256": "59fd1b26157e8b050cae937485f2338e98f151f4b5236874466dd28f2298c724",
+      "sampling_hz": 1024.0,
+      "samples": 1133568,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 363,
+      "counts": {
+        "catch_label_matches": 38,
+        "catch_onset_unverified": 1,
+        "catch_onset_verified": 38,
+        "catch_targets": 39,
+        "catch_unique_matched_response": 38,
+        "catch_verified_original_outcomes": 38,
+        "event_rows": 1237,
+        "event_status_edges_matched": 1143,
+        "event_status_edges_unmatched": 94,
+        "present_artifact_excluded": 2,
+        "present_label_matches": 324,
+        "present_onset_unverified": 33,
+        "present_onset_verified": 325,
+        "present_targets": 358,
+        "present_unique_matched_response": 324,
+        "present_verified_original_outcomes": 324,
+        "sample_numeric_rows": 1161,
+        "sample_onset_delta_0_rows": 1102,
+        "sample_onset_delta_1_rows": 41,
+        "sample_onset_delta_over_one_rows": 94,
+        "sample_unicode_rows": 76
+      }
+    },
+    "20": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "2e69fc865807736bd3fc25ad65037dead5390ccb5ce1eecee0bf9e533010570a",
+      "bdf_bytes": 471601408,
+      "events_sha256": "1d6709b8bfc516dcc75aa9f94b61e52d3068640a59ef4a1bcd963393fe2426db",
+      "sampling_hz": 1024.0,
+      "samples": 1091584,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        65
+      ],
+      "finite_prestimulus_coefficients": 382,
+      "counts": {
+        "catch_label_matches": 3,
+        "catch_onset_unverified": 2,
+        "catch_onset_verified": 38,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 38,
+        "catch_verified_original_outcomes": 3,
+        "event_rows": 1258,
+        "event_status_edges_matched": 1209,
+        "event_status_edges_unmatched": 49,
+        "present_label_matches": 50,
+        "present_onset_unverified": 16,
+        "present_onset_verified": 344,
+        "present_targets": 360,
+        "present_unique_matched_response": 342,
+        "present_verified_original_outcomes": 50,
+        "sample_numeric_rows": 1182,
+        "sample_onset_delta_0_rows": 1173,
+        "sample_onset_delta_1_rows": 36,
+        "sample_onset_delta_over_one_rows": 49,
+        "sample_unicode_rows": 76
+      }
+    },
+    "21": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "c725b564820b989208d8fac7e2c27e07576d20aeecd1592cd4fb968b5d3b54cc",
+      "bdf_bytes": 473370880,
+      "events_sha256": "d3a40a51c06fdbc5a1163aaa8f71a7c163a8ceac48dd05899ecf4f62de3fec8a",
+      "sampling_hz": 1024.0,
+      "samples": 1095680,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        57
+      ],
+      "finite_prestimulus_coefficients": 377,
+      "counts": {
+        "catch_label_matches": 36,
+        "catch_onset_unverified": 4,
+        "catch_onset_verified": 36,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 36,
+        "catch_verified_original_outcomes": 36,
+        "event_rows": 1258,
+        "event_status_edges_matched": 1196,
+        "event_status_edges_unmatched": 62,
+        "present_artifact_excluded": 1,
+        "present_label_matches": 340,
+        "present_onset_unverified": 19,
+        "present_onset_verified": 341,
+        "present_targets": 360,
+        "present_unique_matched_response": 340,
+        "present_verified_original_outcomes": 340,
+        "sample_numeric_rows": 1219,
+        "sample_onset_delta_0_rows": 1162,
+        "sample_onset_delta_1_rows": 34,
+        "sample_onset_delta_over_one_rows": 62,
+        "sample_unicode_rows": 39
+      }
+    },
+    "22": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "1d1221b0b69a3b70283ccd8b0d80df105ce0dec102ae4d083304e3d117925658",
+      "bdf_bytes": 477352192,
+      "events_sha256": "3a8f7963680ef9d3a77ce7972c5c8488a527ea10e1bec58f4319c87c397a5bb3",
+      "sampling_hz": 1024.0,
+      "samples": 1104896,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        40,
+        40.0,
+        58
+      ],
+      "finite_prestimulus_coefficients": 377,
+      "counts": {
+        "catch_label_matches": 39,
+        "catch_onset_unverified": 1,
+        "catch_onset_verified": 39,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 39,
+        "catch_verified_original_outcomes": 39,
+        "event_rows": 1260,
+        "event_status_edges_matched": 1197,
+        "event_status_edges_unmatched": 63,
+        "present_label_matches": 336,
+        "present_onset_unverified": 22,
+        "present_onset_verified": 338,
+        "present_targets": 360,
+        "present_unique_matched_response": 336,
+        "present_verified_original_outcomes": 336,
+        "sample_numeric_rows": 1188,
+        "sample_onset_delta_0_rows": 1163,
+        "sample_onset_delta_1_rows": 34,
+        "sample_onset_delta_over_one_rows": 63,
+        "sample_unicode_rows": 72
+      }
+    },
+    "23": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "334926467402d3c3ae22f6f7ded11a68cec51edb0f92c2dd82a8b064e13391a4",
+      "bdf_bytes": 526455040,
+      "events_sha256": "60767dea6e9c7ddf99ccc6e9b79dc51a316898526bf159c729cd79dc6044f1c9",
+      "sampling_hz": 1024.0,
+      "samples": 1218560,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        40,
+        40.0,
+        58
+      ],
+      "finite_prestimulus_coefficients": 381,
+      "counts": {
+        "catch_label_matches": 38,
+        "catch_onset_unverified": 2,
+        "catch_onset_verified": 38,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 38,
+        "catch_verified_original_outcomes": 38,
+        "event_rows": 1262,
+        "event_status_edges_matched": 1207,
+        "event_status_edges_unmatched": 55,
+        "present_label_matches": 342,
+        "present_onset_unverified": 17,
+        "present_onset_verified": 343,
+        "present_targets": 360,
+        "present_unique_matched_response": 342,
+        "present_verified_original_outcomes": 342,
+        "sample_numeric_rows": 1195,
+        "sample_onset_delta_0_rows": 1167,
+        "sample_onset_delta_1_rows": 40,
+        "sample_onset_delta_over_one_rows": 55,
+        "sample_unicode_rows": 67
+      }
+    },
+    "24": {
+      "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
+      "status": "waveform feasibility and timing QC only",
+      "bdf_sha256": "31b48e6b1086836c18d692999c1ca9dcf9f57c0ad9caabebd7133b425febf386",
+      "bdf_bytes": 471159040,
+      "events_sha256": "2accb7e7c34f7c9df823c9fde86724dd6ec51fc8f25b73da4968ab4c213724e7",
+      "sampling_hz": 1024.0,
+      "samples": 1090560,
+      "channels_total": 144,
+      "posterior_channels": [
+        "A23",
+        "A22",
+        "A24",
+        "A15",
+        "A28",
+        "A16",
+        "A29",
+        "A21"
+      ],
+      "photodiode_lag_samples_min_median_max": [
+        39,
+        40.0,
+        64
+      ],
+      "finite_prestimulus_coefficients": 380,
+      "counts": {
+        "catch_label_matches": 14,
+        "catch_onset_unverified": 3,
+        "catch_onset_verified": 37,
+        "catch_targets": 40,
+        "catch_unique_matched_response": 37,
+        "catch_verified_original_outcomes": 14,
+        "event_rows": 1258,
+        "event_status_edges_matched": 1203,
+        "event_status_edges_unmatched": 55,
+        "present_label_matches": 152,
+        "present_onset_unverified": 17,
+        "present_onset_verified": 343,
+        "present_targets": 360,
+        "present_unique_matched_response": 341,
+        "present_verified_original_outcomes": 152,
+        "sample_numeric_rows": 1183,
+        "sample_onset_delta_0_rows": 1173,
+        "sample_onset_delta_1_rows": 30,
+        "sample_onset_delta_over_one_rows": 55,
+        "sample_unicode_rows": 75
+      }
+    }
+  }
+}

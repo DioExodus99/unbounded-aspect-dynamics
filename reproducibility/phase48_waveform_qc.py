@@ -16,7 +16,7 @@ CATCH = {31, 32}
 RESPONSE = {124: 1, 125: 0}
 
 
-def audit(bdf_path, events_path):
+def audit(bdf_path, events_path, *, collect_features=False):
     raw = mne.io.read_raw_bdf(bdf_path, preload=False, verbose="ERROR")
     fs = raw.info["sfreq"]
     if fs != 1024 or raw.first_samp != 0:
@@ -62,7 +62,7 @@ def audit(bdf_path, events_path):
             and status[index] == code and status[index - 1] != code
         )
         counts["event_status_edges_matched" if matched else "event_status_edges_unmatched"] += 1
-        by_trial[row["trial_number"]].append((index, code, row["subjective_r"], matched))
+        by_trial[row["trial_number"]].append((index, code, row["subjective_r"], matched, row["gabor_contrast"]))
 
     # Define the engineering check using the standard BioSemi cap geometry only.
     montage = mne.channels.make_standard_montage("biosemi128")
@@ -71,22 +71,26 @@ def audit(bdf_path, events_path):
     start_offset, stop_offset = round(0.8 * fs), round(0.1 * fs)
     time = np.arange(-start_offset, -stop_offset) / fs
     kernel = np.hanning(len(time)) * np.exp(-2j * np.pi * 10 * (time - time[-1]))
+    power_kernels = np.hanning(len(time)) * np.exp(
+        -2j * np.pi * np.arange(8, 14)[:, None] * (time - time[-1])
+    )
+    features = []
     lags = []
     feature_count = 0
     for trial in by_trial.values():
         targets = [entry for entry in trial if entry[1] in PRESENT | CATCH]
         if len(targets) != 1:
             continue
-        target, code, label, target_match = targets[0]
+        target, code, label, target_match, contrast = targets[0]
         kind = "present" if code in PRESENT else "catch"
         counts[f"{kind}_targets"] += 1
-        photos = [index for index, value, _, matched in trial
+        photos = [index for index, value, _, matched, _ in trial
                   if value == 128 and matched and 0 < index - target <= round(0.1 * fs)]
         if not target_match or len(photos) != 1:
             counts[f"{kind}_onset_unverified"] += 1
             continue
         onset = photos[0]
-        responses = [(index, value) for index, value, _, matched in trial
+        responses = [(index, value) for index, value, _, matched, _ in trial
                      if value in RESPONSE and matched and index > onset]
         counts[f"{kind}_onset_verified"] += 1
         lags.append(onset - target)
@@ -101,11 +105,31 @@ def audit(bdf_path, events_path):
                               stop=onset - stop_offset)
         centered = signal.mean(axis=0)
         coefficient = (centered - centered.mean()) @ kernel
-        feature_count += int(np.isfinite(coefficient) and abs(coefficient) > 0)
+        finite_phase = np.isfinite(coefficient) and abs(coefficient) > 0
+        feature_count += int(finite_phase)
+        if not collect_features or not finite_phase:
+            continue
+        if len(responses) != 1 or label not in {"0", "1"} or RESPONSE[responses[0][1]] != int(label):
+            continue
+        counts[f"{kind}_verified_original_outcomes"] += 1
+        if np.any(np.ptp(signal, axis=1) > 200e-6):
+            counts[f"{kind}_artifact_excluded"] += 1
+            continue
+        strength = float(contrast) if kind == "present" else 0.0
+        if not np.isfinite(strength):
+            counts[f"{kind}_contrast_excluded"] += 1
+            continue
+        power = np.mean(np.abs(power_kernels @ (centered - centered.mean())) ** 2)
+        if not np.isfinite(power) or power <= 0:
+            counts[f"{kind}_power_excluded"] += 1
+            continue
+        phase = np.angle(coefficient)
+        features.append([int(label), int(kind == "present"), strength, onset / fs,
+                         float(np.log(power)), float(np.sin(phase)), float(np.cos(phase))])
 
     with bdf_path.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
-    return {
+    report = {
         "dataset": "OpenNeuro ds006171 v1.0.0, sub-01 no-cue",
         "status": "waveform feasibility and timing QC only",
         "bdf_sha256": digest,
@@ -119,6 +143,7 @@ def audit(bdf_path, events_path):
         "finite_prestimulus_coefficients": feature_count,
         "counts": dict(sorted(counts.items())),
     }
+    return (report, features) if collect_features else report
 
 
 if __name__ == "__main__":
