@@ -62,6 +62,8 @@ The complete-case seen fraction is **47.96%**, but its purely logical missing-da
 - [Phase 46 standard-library Python audit](reproducibility/phase46_event_qc.py)
 - [70-file QC summary and source hashes](results/phase46_development_qc_summary.json)
 - [Missing-label sensitivity bounds](results/phase46_missingness_sensitivity.json)
+- [Four-file BIDS sample-index format check](results/phase46_sample_index_spotcheck.json)
+- [Single-recording EEG download and alignment plan](notes/PHASE_46_WAVEFORM_ACCESS_PLAN.md)
 
 **Status:** New public metadata analysis, **not** a new neural/subjective consciousness observation or a refutation of the authors' reported alpha-phase null.
 
