@@ -18,6 +18,14 @@ In the example, the cluster makes 12 particles during the peak interval and 10 d
 
 The same decline would occur with 15 particles broken down internally and zero released. Even knowing production and size exactly fixes only the combined loss. Counts outside the cluster, linked to a source, would be needed to attribute losses to release. The model assumes no autonomous reproduction by the released parts.
 
+## What is converted when a muscle moves?
+
+Joe proposed tracking conversion when an active system's stores decline. The count balance measures the number of intact units. If one breaks down inside the cluster, its pieces can remain there. The count decreases by one, while the energy transferred as work or heat is a separate measurement in joules. A fall in the count alone cannot establish what powered a movement.
+
+In human movement research, an electrode can record voltage differences from active muscle, as in electromyography, or deliver a pulse from a stimulator to excite a motor nerve. For voluntary movement the motor neuron supplies the initiating signal. Electrical excitation of the muscle fiber triggers calcium release. Myosin uses ATP to pull on actin and generate force, and ATP-dependent pumps help reset the system. Metabolism replenishes ATP. The recording electrodes in the dream experiment measured the electrical changes associated with eye rotation. [NINDS on electromyography](https://www.ninds.nih.gov/health-information/disorders/neurological-diagnostic-tests-procedures) · [NICE on functional electrical stimulation](https://www.nice.org.uk/guidance/htg178) · [Skeletal muscle energetics](https://www.ncbi.nlm.nih.gov/books/NBK537139/) · [Dream-tracking experiment](https://doi.org/10.1038/s41467-018-05547-0)
+
+Lifting a bag increases its gravitational potential energy. Holding it motionless at the same height still costs the active muscles ATP and produces heat, even though the mechanical work on the stationary bag is zero. Both actions involve electrical signaling. The energy budget depends on the task. To attribute a movement's energy to the proposed cluster would require identifying its physical store, measuring its change in joules, and accounting for other energy inputs and outputs over the same interval. [Energetics of contraction](https://pubmed.ncbi.nlm.nih.gov/25880520/)
+
 ## What if the cluster is always doing something?
 
 Joe added that the cluster could be in constant action. Interpret this as some part of the cluster carrying out a specified process throughout each phase. Different particles can take turns, and the rate can change. For a concrete calculation, use material turnover as the candidate activity. Model the earlier flows as continuous rates over one hour per phase. Fractions of a particle in the rate model describe aggregate flow.
