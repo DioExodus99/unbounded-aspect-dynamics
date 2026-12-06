@@ -1,0 +1,78 @@
+{
+  "illustrative_count_history": [
+    {
+      "phase": "growth",
+      "start": 100,
+      "added": 6,
+      "remade": 8,
+      "degraded": 8,
+      "released": 1,
+      "end": 105,
+      "possible_release_counts_from_size_and_production": [
+        0,
+        9
+      ]
+    },
+    {
+      "phase": "peak plateau",
+      "start": 105,
+      "added": 2,
+      "remade": 10,
+      "degraded": 9,
+      "released": 3,
+      "end": 105,
+      "possible_release_counts_from_size_and_production": [
+        0,
+        12
+      ]
+    },
+    {
+      "phase": "decline",
+      "start": 105,
+      "added": 2,
+      "remade": 8,
+      "degraded": 11,
+      "released": 4,
+      "end": 100,
+      "possible_release_counts_from_size_and_production": [
+        0,
+        15
+      ]
+    }
+  ],
+  "maintained_sites": 20,
+  "steps": 10,
+  "replacement_probability_per_site_per_step": 0.2,
+  "retention_models": [
+    {
+      "copy_probability_given_replacement": 1.0,
+      "original_material_survival": 0.1073741824,
+      "site_agrees_with_initial_state": 1.0,
+      "all_sites_agree_independent": 1.0,
+      "dual_encoded_material_and_state": [
+        0.1073741824,
+        2.0
+      ]
+    },
+    {
+      "copy_probability_given_replacement": 0.99,
+      "original_material_survival": 0.1073741824,
+      "site_agrees_with_initial_state": 0.9803561867514051,
+      "all_sites_agree_independent": 0.672477685374135,
+      "dual_encoded_material_and_state": [
+        0.1073741824,
+        1.9729524507812206
+      ]
+    },
+    {
+      "copy_probability_given_replacement": 0.5,
+      "original_material_survival": 0.1073741824,
+      "site_agrees_with_initial_state": 0.5536870912,
+      "all_sites_agree_independent": 7.333106081391702e-06,
+      "dual_encoded_material_and_state": [
+        0.1073741824,
+        1.4678322406528461
+      ]
+    }
+  ]
+}

@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 58 cluster turnover and memory
+
+The [turnover model](notes/PHASE_58_CLUSTER_TURNOVER.md) calculates how a cluster can keep producing material as its size declines, and when replacement preserves a stored pattern.
+
 ## Phase 57 electrodes, energy and memory
 
 The [electrode and memory analysis](notes/PHASE_57_ELECTRODES_ENERGY_AND_MEMORY.md) examines what a sensor reads, how a physical store can gain and lose energy, and which details of a remembered image can be recovered.
