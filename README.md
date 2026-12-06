@@ -52,6 +52,18 @@ Evaluate generalization on participants held out during model design, calibratio
 
 A candidate feature is rejected or narrowed if it fails strong conventional models and preregistered controls. Details in [`notes/PHASE_40_PROTOCOL.md`](notes/PHASE_40_PROTOCOL.md), [`notes/PHASE_41_RESEARCH_REPORT.md`](notes/PHASE_41_RESEARCH_REPORT.md) and [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md).
 
+## Phase 44: phasing and the mechanism question
+
+**Neural phase** is a plausible, measurable contributor to neural excitability and perceptual reporting, but **synchrony is not equivalent to consciousness**. Mathematical counterexamples show that perfectly phase-locked sensors can merely share a common source. Existing anesthesia studies also show that unconsciousness can coexist with increased connectivity in some frequencies and regions.
+
+**Quantum tunneling** is a separate microscopic phenomenon; it does not establish human passage through solid matter or a mind-driven modification of physics. The phase extension is **exploratory** and does not change the frozen Phase 40–41 EEG confirmation plan.
+
+- [Phase 44 research report](notes/PHASE_44_PHASING_AND_CONSCIOUSNESS.md)
+- [Phase 44 reproducible mathematical counterexamples](reproducibility/phase44_phasing_counterexamples.py)
+- [Phase 44 numerical output](results/phase44_phasing_counterexamples.json)
+
+**Not yet performed:** real EEG waveform testing of the new phase features, causal interventions showing awareness-dependent phase effects, or any test of direct phenomenal experience.
+
 ## Phase 43: testing a controlled gravity-source prediction
 
 A theoretical **1,000 kg movable spherical source** was compared at two positions, 1 m and 3 m from a pair of detector sites separated by 0.1 m. Standard physics predicts a **1.11128 microGal modulation** in the two-point radial acceleration difference, and a much smaller gravitational clock-rate difference (\(6.75\times10^{-26}\) fractional rate in the near configuration).
