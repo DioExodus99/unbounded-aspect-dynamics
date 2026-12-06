@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 61 response order and dream reports
+
+The [scalp EEG pilot](notes/PHASE_61_RESPONSE_ORDER.md) tests whether response order adds information beyond the number and identity of responding areas. Only one of 13 recordings yielded an order, leaving the matched-spread question open.
+
 ## Phase 60 distributed network hypothesis
 
 The [network analysis](notes/PHASE_60_DISTRIBUTED_NETWORK.md) compares evidence from adults with one functioning cerebral hemisphere and from cortical responses in three states of unresponsiveness.

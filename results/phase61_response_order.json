@@ -1,0 +1,212 @@
+{
+  "sensor_group_order": [
+    "front_left",
+    "front_right",
+    "central_left",
+    "central_right",
+    "back_left",
+    "back_right"
+  ],
+  "runs": [
+    {
+      "participant": "sub-1055",
+      "run": "2",
+      "experience": "0",
+      "seconds_last_pulse_to_final_rest": "82.129",
+      "pulse_window_sha256": "493b58d58ba75ff50b66a2ac144dba13b4bc9ec8be3afc996452f0966802822e",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        200,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1057",
+      "run": "2",
+      "experience": "0",
+      "seconds_last_pulse_to_final_rest": "50.138",
+      "pulse_window_sha256": "40d9ccbe5d4d0e2f047ae9598713798c6fbcffd07ab51cb87c844105eba8face",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1016",
+      "run": "2",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "98.548",
+      "pulse_window_sha256": "e3c7975618cb84b6eb8d480d72ac7e0ac8c8411911a360e3bfe50121305ba414",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1057",
+      "run": "3",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "68.14",
+      "pulse_window_sha256": "dfa4684622c43fa410a812a9b44e019df3d6384800557fa4926344969b179d92",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1060",
+      "run": "2",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "176.627",
+      "pulse_window_sha256": "53f4c3d55bd64f35bb87bd75b0e9d375382ac195aaf91594fcfcb5f042020cbc",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        160,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1061",
+      "run": "1",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "89.515",
+      "pulse_window_sha256": "f2e1552fcea1527ea1e4d8caeef5f7a9666071cc5aa69374d50df6d44221a6d7",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1064",
+      "run": "1",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "150.156",
+      "pulse_window_sha256": "e502d02b847e45be5a7226f145136be27c6b92c8033371f8bb183077287f8738",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1064",
+      "run": "2",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "290.522",
+      "pulse_window_sha256": "9dba82b12aa2e133ece60dc5b841dbe971ab908b5c151d2a7ef29dfec283185f",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1067",
+      "run": "1",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "156.137",
+      "pulse_window_sha256": "c79362e207f91c72d596dd221bfbbb50ea8db7b6de852d53186ee9fcebec4d0b",
+      "first_onset_ms": [
+        200,
+        220,
+        null,
+        null,
+        null,
+        180
+      ]
+    },
+    {
+      "participant": "sub-1067",
+      "run": "3",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "124.481",
+      "pulse_window_sha256": "74a5b0671b1460269c668eab0b6f5a7b999d0218591ead27abc66843c99792db",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        80,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1074",
+      "run": "1",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "63.901",
+      "pulse_window_sha256": "111145c9659525a0056863479134b2b9fa518d97491299b722d7510f969ac017",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1074",
+      "run": "2",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "108.456",
+      "pulse_window_sha256": "edd53f5c004acfbb1e7675c081ea391ae0d7310d90dd08c0e70918f9c5f4030e",
+      "first_onset_ms": [
+        null,
+        null,
+        null,
+        null,
+        60,
+        null
+      ]
+    },
+    {
+      "participant": "sub-1074",
+      "run": "3",
+      "experience": "1",
+      "seconds_last_pulse_to_final_rest": "187.078",
+      "pulse_window_sha256": "1b0b16e96958d5c2bc0838801f490a8c0bd91a0718b871dd5fb562631f45e374",
+      "first_onset_ms": [
+        null,
+        null,
+        60,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "participant_mean_brier": {
+    "spread": 0.1897367754710917,
+    "spread_and_sites": 0.19544845012807222,
+    "spread_sites_and_order": 0.19576352639890396
+  }
+}
