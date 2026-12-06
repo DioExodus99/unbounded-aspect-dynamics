@@ -2,6 +2,8 @@
 
 Archive labels reflect recovered files, not independent evidence of completeness or peer review.
 
+**Release note:** historical `historical_packages/` ZIPs and `reports/` PDFs are *inventory references*, not presently accessible in this public repository. Links to uploaded Markdown reports and Python scripts are live.
+
 | Phase | Recovered references |
 |---:|---|
 | 1 | [unbounded_aspect_phase1_complete.zip](historical_packages/unbounded_aspect_phase1_complete.zip) |
@@ -45,3 +47,6 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 39 | [Phase39_Full_Perspective_Research.zip](historical_packages/Phase39_Full_Perspective_Research.zip), [PHASE_39_FULL_PERSPECTIVE_REPORT.md](notes/PHASE_39_FULL_PERSPECTIVE_REPORT.md) |
 | 40 | [Phase40_Research_Package.zip](historical_packages/Phase40_Research_Package.zip), [PHASE_40_RESEARCH_REPORT.md](notes/PHASE_40_RESEARCH_REPORT.md), [PHASE_40_PROTOCOL.md](notes/PHASE_40_PROTOCOL.md) |
 | 41 | [Phase41_Research_Package.zip](historical_packages/Phase41_Research_Package.zip), [PHASE_41_DATA_ACCESS.md](notes/PHASE_41_DATA_ACCESS.md), [PHASE_41_RESEARCH_REPORT.md](notes/PHASE_41_RESEARCH_REPORT.md) |
+| 42 | [PHASE_42_REALITY_WARPING_COMPATIBILITY.md](notes/PHASE_42_REALITY_WARPING_COMPATIBILITY.md), [phase42_relativity_bridge.py](reproducibility/phase42_relativity_bridge.py) |
+| 43 | [PHASE_43_CONTROLLED_GRAVITY_FEASIBILITY.md](notes/PHASE_43_CONTROLLED_GRAVITY_FEASIBILITY.md), [phase43_lab_gravity_feasibility.py](reproducibility/phase43_lab_gravity_feasibility.py) |
+| 44 | [PHASE_44_PHASING_AND_CONSCIOUSNESS.md](notes/PHASE_44_PHASING_AND_CONSCIOUSNESS.md), [phase44_phasing_counterexamples.py](reproducibility/phase44_phasing_counterexamples.py) |
