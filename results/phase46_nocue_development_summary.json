@@ -1,0 +1,185 @@
+{
+  "phase": 46,
+  "audit": "exploratory published behavioral event logs of OpenNeuro ds006171 NEMAR on006171",
+  "task": "nocue",
+  "development_subjects": "sub-01 through sub-24",
+  "heldout_subjects": "sub-25 through sub-36 not inspected",
+  "source_results": [
+    "results/phase46_nocue_dev_batch01_08.json",
+    "results/phase46_nocue_dev_batch09_16.json",
+    "results/phase46_nocue_dev_batch17_24.json"
+  ],
+  "original_study_previous_conclusion": "Melcon et al 2024 found alpha-amplitude but not alpha-phase effects",
+  "waveform_or_alpha_phase_measured": false,
+  "causal_claim": false,
+  "source_git_blob_shas": [
+    {
+      "subject": "sub-01",
+      "sha": "7d579cb1b3523721855863c856f9de84ae7ebc19"
+    },
+    {
+      "subject": "sub-02",
+      "sha": "f55d45ba1528bdd8c924452558a24a24fcffd6a4"
+    },
+    {
+      "subject": "sub-03",
+      "sha": "ea54023a8c4f486daa1a4d39e0fb6cb6c2ef3b77"
+    },
+    {
+      "subject": "sub-04",
+      "sha": "540e0d1b4e8583d686eeb18b6108792393c18d98"
+    },
+    {
+      "subject": "sub-05",
+      "sha": "ae3f03ec1035271664263eaa2cad58e7b387917e"
+    },
+    {
+      "subject": "sub-06",
+      "sha": "5e92ed6abba6cb5d7a0b497fb92cddf24eb8e36c"
+    },
+    {
+      "subject": "sub-07",
+      "sha": "eb01d8dfab86f43b6a877d43df9f264ef8fec1f8"
+    },
+    {
+      "subject": "sub-08",
+      "sha": "c269a2d74ca0817ae51d4b189a5b455c5bc87334"
+    },
+    {
+      "subject": "sub-09",
+      "sha": "0b9382adcb78ad69fb40a04ef2eec18c50164a3e"
+    },
+    {
+      "subject": "sub-10",
+      "sha": "b053807bb54401ea7ca0c0e0bd6bd63f717020d2"
+    },
+    {
+      "subject": "sub-11",
+      "sha": "94a5f5cd6a64dc64981fdb8d85ff0fa07af1970b"
+    },
+    {
+      "subject": "sub-12",
+      "sha": "c60f0b30e65dbc778f54c3d57f785ee22846ec91"
+    },
+    {
+      "subject": "sub-13",
+      "sha": "782453b69c28cdd57909607ddebcf67f7a8ddff7"
+    },
+    {
+      "subject": "sub-14",
+      "sha": "865eaa86644e0390954070d9921068901fe05412"
+    },
+    {
+      "subject": "sub-15",
+      "sha": "554f983e1dd6117143e4156e6f74755a8a52b0ba"
+    },
+    {
+      "subject": "sub-16",
+      "sha": "8977ca0438fc1c3d1fe5df12c7bdeb6d496aae22"
+    },
+    {
+      "subject": "sub-17",
+      "sha": "c94b3c83202e7055ebc5e1eaa0227b2d6b2e4592"
+    },
+    {
+      "subject": "sub-18",
+      "sha": "64117910706263d4628444ae4cbcb45b89c9f6b2"
+    },
+    {
+      "subject": "sub-19",
+      "sha": "a0292876731b65a2750a7e89410235647f85d343"
+    },
+    {
+      "subject": "sub-20",
+      "sha": "b96a33a5c688b5461ad30ece3da7aa408f218bd2"
+    },
+    {
+      "subject": "sub-21",
+      "sha": "e5a6cceadadda5d0ce8d21238495236bfac25252"
+    },
+    {
+      "subject": "sub-22",
+      "sha": "d30358a10f2ad0ebaa205db1974ce76cde687aa6"
+    },
+    {
+      "subject": "sub-23",
+      "sha": "afcb3b83d49807fa0828e244a4b57cdd2ed6d592"
+    },
+    {
+      "subject": "sub-24",
+      "sha": "0c2d1c56ac37ea5554963f1258b5d59fcd446c96"
+    }
+  ],
+  "summary": {
+    "parsed_subjects": 24,
+    "missing_subjects": 0,
+    "event_rows": 30126,
+    "numbered_trials": 9615,
+    "eligible_present": 6788,
+    "seen": 3217,
+    "unseen": 3571,
+    "eligible_catch": 748,
+    "catch_false_alarms": 52,
+    "catch_correct_rejections": 696,
+    "present_reported_seen_rate": 0.47392457277548616,
+    "catch_false_alarm_rate": 0.06951871657754011,
+    "unclassified_trials": 20,
+    "ambiguous_stimulus_trials": 0,
+    "missing_subjective_labels": 2059,
+    "conflicting_subjective_labels": 0,
+    "missing_contrast_among_classified_labeled_present": 0,
+    "conflicting_contrast": 0,
+    "nearly_complete_360_present_and_40_catch_subjects": 16,
+    "subjects_with_100_or_more_missing_labels": [
+      {
+        "subject": "sub-08",
+        "missing_labels": 223
+      },
+      {
+        "subject": "sub-13",
+        "missing_labels": 128
+      },
+      {
+        "subject": "sub-14",
+        "missing_labels": 243
+      },
+      {
+        "subject": "sub-15",
+        "missing_labels": 283
+      },
+      {
+        "subject": "sub-16",
+        "missing_labels": 364
+      },
+      {
+        "subject": "sub-18",
+        "missing_labels": 239
+      },
+      {
+        "subject": "sub-20",
+        "missing_labels": 346
+      },
+      {
+        "subject": "sub-24",
+        "missing_labels": 233
+      }
+    ],
+    "median_participant_second_minus_first_seen_rate": 0.0027777777777777957,
+    "first_vs_second_diff_range": [
+      -0.07777777777777778,
+      0.1826513213981245
+    ],
+    "number_of_valid_contrast_strata": 48,
+    "positive_strata": 43,
+    "negative_strata": 3,
+    "zero_strata": 2,
+    "median_high_minus_low_seen_rate": 0.14444444444444443,
+    "mean_high_minus_low_seen_rate": 0.13393233042725008
+  },
+  "notes": [
+    "All inferential language excluded by frozen protocol: these are descriptive associations in a published, previously analyzed dataset.",
+    "The current event-log field subjective_r is missing in many coded trials; reasons remain unknown and may involve source-file differences or task mechanics, not participant nonresponse.",
+    "No attention-cue comparison: noninformative task uses undocumented composite event codes; paused pending source codebook.",
+    "No outcome/EEG files from sub-25 through sub-36 have been read."
+  ]
+}
