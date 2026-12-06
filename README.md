@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 51 behavioral result
+
+On 4,320 change trials, 24 participants pressed only the replacement pedal 49.4% of the time and both pedals 39.4% of the time. The [action-revision report](notes/PHASE_51_ACTION_REVISION.md) compares this instructed switch with published evidence on choosing a detour to the same destination.
+
 ## Phase 50 development result
 
 A person-specific 10 Hz phase model learned from early trials did not improve average prediction on later visual reports across 24 participants. The [report on the individual-core hypothesis](notes/PHASE_50_INDIVIDUAL_CORE.md) explains how the identity comparison differs from evidence about a private point of view.

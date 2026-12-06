@@ -1,0 +1,75 @@
+{
+  "source": "https://osf.io/4an3y/",
+  "sha256": "01e3686183e66faf64f3f5a9d609a448d3d60832ede3fef0ab809a45451e58f8",
+  "participants": 24,
+  "trial_counts": {
+    "change_trials": 4320,
+    "replacement_only": 2133,
+    "original_only": 427,
+    "both_pedals": 1701,
+    "no_pedal": 59,
+    "change_in_latency_window": 2102,
+    "replacement_nonpositive_signal_rt": 8,
+    "go_trials": 8640,
+    "go_coded_correct": 8109,
+    "go_in_latency_window": 8067
+  },
+  "across_participants": {
+    "replacement_only_fraction": {
+      "participant_mean": 0.4937500000000001,
+      "descriptive_95pct_interval": [
+        0.4796296296296297,
+        0.506712962962963
+      ]
+    },
+    "original_only_fraction": {
+      "participant_mean": 0.09884259259259259,
+      "descriptive_95pct_interval": [
+        0.04976851851851852,
+        0.1553240740740741
+      ]
+    },
+    "both_pedals_fraction": {
+      "participant_mean": 0.39375,
+      "descriptive_95pct_interval": [
+        0.3282407407407408,
+        0.45069444444444445
+      ]
+    },
+    "no_pedal_fraction": {
+      "participant_mean": 0.013657407407407408,
+      "descriptive_95pct_interval": [
+        0.006712962962962962,
+        0.021527777777777774
+      ]
+    },
+    "change_in_latency_window_fraction": {
+      "participant_mean": 0.4865740740740741,
+      "descriptive_95pct_interval": [
+        0.4715277777777778,
+        0.5004687499999999
+      ]
+    },
+    "go_accuracy": {
+      "participant_mean": 0.9385416666666666,
+      "descriptive_95pct_interval": [
+        0.9233796296296296,
+        0.9517361111111112
+      ]
+    },
+    "change_median_ms": {
+      "participant_mean": 509.2268079519272,
+      "descriptive_95pct_interval": [
+        486.9715389112631,
+        533.5259107251962
+      ]
+    },
+    "go_median_ms": {
+      "participant_mean": 521.1645712455114,
+      "descriptive_95pct_interval": [
+        498.4179036070903,
+        544.09624983867
+      ]
+    }
+  }
+}
