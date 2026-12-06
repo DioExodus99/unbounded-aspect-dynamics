@@ -1,0 +1,107 @@
+{
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941356/",
+  "experiment": 2,
+  "retained_participants": 88,
+  "published_switch_proportions": {
+    "transition": "0.4659",
+    "control": "0.0795"
+  },
+  "switch_counts": {
+    "transition": 41,
+    "control": 7
+  },
+  "paired_rate_difference_exact": "17/44",
+  "paired_rate_difference_percentage_points": 38.63636363636363,
+  "sample_count_bounds_from_margins": {
+    "transition_only": [
+      34,
+      41
+    ],
+    "control_only": [
+      0,
+      7
+    ]
+  },
+  "feasible_tables_from_margins": [
+    {
+      "switched_both": 0,
+      "transition_only": 41,
+      "control_only": 7,
+      "stayed_both": 40,
+      "dne_encoded": [
+        41,
+        128
+      ]
+    },
+    {
+      "switched_both": 1,
+      "transition_only": 40,
+      "control_only": 6,
+      "stayed_both": 41,
+      "dne_encoded": [
+        40,
+        64
+      ]
+    },
+    {
+      "switched_both": 2,
+      "transition_only": 39,
+      "control_only": 5,
+      "stayed_both": 42,
+      "dne_encoded": [
+        39,
+        32
+      ]
+    },
+    {
+      "switched_both": 3,
+      "transition_only": 38,
+      "control_only": 4,
+      "stayed_both": 43,
+      "dne_encoded": [
+        38,
+        16
+      ]
+    },
+    {
+      "switched_both": 4,
+      "transition_only": 37,
+      "control_only": 3,
+      "stayed_both": 44,
+      "dne_encoded": [
+        37,
+        8
+      ]
+    },
+    {
+      "switched_both": 5,
+      "transition_only": 36,
+      "control_only": 2,
+      "stayed_both": 45,
+      "dne_encoded": [
+        36,
+        4
+      ]
+    },
+    {
+      "switched_both": 6,
+      "transition_only": 35,
+      "control_only": 1,
+      "stayed_both": 46,
+      "dne_encoded": [
+        35,
+        2
+      ]
+    },
+    {
+      "switched_both": 7,
+      "transition_only": 34,
+      "control_only": 0,
+      "stayed_both": 47,
+      "dne_encoded": [
+        34,
+        1
+      ]
+    }
+  ]
+}

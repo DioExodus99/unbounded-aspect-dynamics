@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 53 route-choice result
+
+In a published 88-person experiment, at least 34 people changed their first choice when a different route became best and kept their familiar choice in control. The [paired-choice analysis](notes/PHASE_53_ROUTE_CHOICE.md) shows exactly what can be recovered from the two published totals.
+
 ## Phase 52 trial-history result
 
 After a change cue, the next correct ordinary response was 63 ms slower on average across 24 participants. The [trial-history analysis](notes/PHASE_52_TRIAL_HISTORY.md) estimates carryover through three trials and explains which conclusions would require a delayed learning test.
