@@ -1,0 +1,334 @@
+{
+  "phase": 46,
+  "scope": "development subjects 01-04 only; no heldout outcomes",
+  "date": "2026-12-06",
+  "dataset": "ds006171",
+  "source_repo": "nemarDatasets/on006171",
+  "selection_rule": "finite gabor_contrast identifies present-stimulus row; known subjective_r values 0/1; candidate catch types 31/32 or 98/99 (latter require codebook verification)",
+  "records": [
+    {
+      "subject": "01",
+      "task": "nocue",
+      "status": "read",
+      "sha": "7d579cb1b3523721855863c856f9de84ae7ebc19",
+      "rows": 1253,
+      "present": 360,
+      "labeled": 360,
+      "seen": 188,
+      "unseen": 172,
+      "missing_labels": 0,
+      "seen_rate": 0.5222222222222223,
+      "contrast_seen_mean": 0.02772942819148936,
+      "contrast_unseen_mean": 0.02705608488372093,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 0,
+      "present_codes": {
+        "11": 90,
+        "12": 90,
+        "21": 90,
+        "22": 90
+      },
+      "candidate_catch_codes": {
+        "31": 20,
+        "32": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 75
+    },
+    {
+      "subject": "01",
+      "task": "noninformative",
+      "status": "read",
+      "sha": "b79c1fcd7ebd6798b427a0e2359d20e00c034f2a",
+      "rows": 2055,
+      "present": 360,
+      "labeled": 360,
+      "seen": 185,
+      "unseen": 175,
+      "missing_labels": 0,
+      "seen_rate": 0.5138888888888888,
+      "contrast_seen_mean": 0.02466861135135137,
+      "contrast_unseen_mean": 0.025052052571428573,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 1,
+      "present_codes": {
+        "101": 45,
+        "102": 45,
+        "103": 45,
+        "104": 45,
+        "111": 45,
+        "112": 45,
+        "113": 45,
+        "114": 45
+      },
+      "candidate_catch_codes": {
+        "98": 20,
+        "99": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 89
+    },
+    {
+      "subject": "01",
+      "task": "informative",
+      "status": "not_accessible",
+      "detail": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"messa"
+    },
+    {
+      "subject": "02",
+      "task": "nocue",
+      "status": "read",
+      "sha": "f55d45ba1528bdd8c924452558a24a24fcffd6a4",
+      "rows": 1255,
+      "present": 360,
+      "labeled": 360,
+      "seen": 135,
+      "unseen": 225,
+      "missing_labels": 0,
+      "seen_rate": 0.375,
+      "contrast_seen_mean": 0.046259476296296294,
+      "contrast_unseen_mean": 0.04758909644444443,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 0,
+      "present_codes": {
+        "11": 90,
+        "12": 90,
+        "21": 90,
+        "22": 90
+      },
+      "candidate_catch_codes": {
+        "31": 20,
+        "32": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 0
+    },
+    {
+      "subject": "02",
+      "task": "noninformative",
+      "status": "not_accessible",
+      "detail": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"messa"
+    },
+    {
+      "subject": "02",
+      "task": "informative",
+      "status": "read",
+      "sha": "dc2a7893e4210240886f267c6159d5fc490ce920",
+      "rows": 2053,
+      "present": 360,
+      "labeled": 360,
+      "seen": 131,
+      "unseen": 229,
+      "missing_labels": 0,
+      "seen_rate": 0.3638888888888889,
+      "contrast_seen_mean": 0.08097382824427482,
+      "contrast_unseen_mean": 0.07463785851528386,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 0,
+      "present_codes": {
+        "11": 90,
+        "12": 90,
+        "21": 90,
+        "22": 90
+      },
+      "candidate_catch_codes": {
+        "31": 20,
+        "32": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 77
+    },
+    {
+      "subject": "03",
+      "task": "nocue",
+      "status": "read",
+      "sha": "ea54023a8c4f486daa1a4d39e0fb6cb6c2ef3b77",
+      "rows": 1254,
+      "present": 358,
+      "labeled": 358,
+      "seen": 186,
+      "unseen": 172,
+      "missing_labels": 0,
+      "seen_rate": 0.5195530726256983,
+      "contrast_seen_mean": 0.028804196236559134,
+      "contrast_unseen_mean": 0.02735589593023255,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 4,
+      "present_codes": {
+        "11": 90,
+        "12": 88,
+        "21": 90,
+        "22": 90
+      },
+      "candidate_catch_codes": {
+        "31": 20,
+        "32": 20
+      },
+      "unique_present_trial_numbers": 358,
+      "non_numeric_sample_rows": 63
+    },
+    {
+      "subject": "03",
+      "task": "noninformative",
+      "status": "read",
+      "sha": "18052bf7e6e8db5b3ce54275c99cf5bc836cc033",
+      "rows": 2044,
+      "present": 360,
+      "labeled": 6,
+      "seen": 3,
+      "unseen": 3,
+      "missing_labels": 354,
+      "seen_rate": 0.5,
+      "contrast_seen_mean": 0.023257366666666668,
+      "contrast_unseen_mean": 0.0236019,
+      "candidate_catch": 40,
+      "catch_labeled": 1,
+      "catch_report_seen": 0,
+      "present_codes": {
+        "101": 45,
+        "102": 45,
+        "103": 45,
+        "104": 45,
+        "111": 45,
+        "112": 45,
+        "113": 45,
+        "114": 45
+      },
+      "candidate_catch_codes": {
+        "98": 20,
+        "99": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 81
+    },
+    {
+      "subject": "03",
+      "task": "informative",
+      "status": "read",
+      "sha": "5db737802440663ccbe2d9397f20dcdd393dfee9",
+      "rows": 2059,
+      "present": 360,
+      "labeled": 360,
+      "seen": 178,
+      "unseen": 182,
+      "missing_labels": 0,
+      "seen_rate": 0.49444444444444446,
+      "contrast_seen_mean": 0.01910991516853934,
+      "contrast_unseen_mean": 0.017784139010989002,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 5,
+      "present_codes": {
+        "11": 90,
+        "12": 90,
+        "21": 90,
+        "22": 90
+      },
+      "candidate_catch_codes": {
+        "31": 20,
+        "32": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 82
+    },
+    {
+      "subject": "04",
+      "task": "nocue",
+      "status": "read",
+      "sha": "540e0d1b4e8583d686eeb18b6108792393c18d98",
+      "rows": 1252,
+      "present": 360,
+      "labeled": 360,
+      "seen": 150,
+      "unseen": 210,
+      "missing_labels": 0,
+      "seen_rate": 0.4166666666666667,
+      "contrast_seen_mean": 0.04524734266666667,
+      "contrast_unseen_mean": 0.04387157142857146,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 1,
+      "present_codes": {
+        "11": 90,
+        "12": 90,
+        "21": 90,
+        "22": 90
+      },
+      "candidate_catch_codes": {
+        "31": 20,
+        "32": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 69
+    },
+    {
+      "subject": "04",
+      "task": "noninformative",
+      "status": "read",
+      "sha": "97d3d1ca439e8542fb1662f5624f0fb7ccbf2d1d",
+      "rows": 2055,
+      "present": 360,
+      "labeled": 360,
+      "seen": 165,
+      "unseen": 195,
+      "missing_labels": 0,
+      "seen_rate": 0.4583333333333333,
+      "contrast_seen_mean": 0.04494212727272728,
+      "contrast_unseen_mean": 0.04449181743589744,
+      "candidate_catch": 40,
+      "catch_labeled": 40,
+      "catch_report_seen": 3,
+      "present_codes": {
+        "101": 45,
+        "102": 45,
+        "103": 45,
+        "104": 45,
+        "111": 45,
+        "112": 45,
+        "113": 45,
+        "114": 45
+      },
+      "candidate_catch_codes": {
+        "98": 20,
+        "99": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 83
+    },
+    {
+      "subject": "04",
+      "task": "informative",
+      "status": "read",
+      "sha": "17ccdb89e923688dd691d9942473f0416ea962ad",
+      "rows": 2056,
+      "present": 360,
+      "labeled": 109,
+      "seen": 63,
+      "unseen": 46,
+      "missing_labels": 251,
+      "seen_rate": 0.5779816513761468,
+      "contrast_seen_mean": 0.023064785714285704,
+      "contrast_unseen_mean": 0.021226541304347826,
+      "candidate_catch": 40,
+      "catch_labeled": 10,
+      "catch_report_seen": 0,
+      "present_codes": {
+        "11": 90,
+        "12": 90,
+        "21": 90,
+        "22": 90
+      },
+      "candidate_catch_codes": {
+        "31": 20,
+        "32": 20
+      },
+      "unique_present_trial_numbers": 360,
+      "non_numeric_sample_rows": 77
+    }
+  ]
+}
