@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 57 electrodes, energy and memory
+
+The [electrode and memory analysis](notes/PHASE_57_ELECTRODES_ENERGY_AND_MEMORY.md) examines what a sensor reads, how a physical store can gain and lose energy, and which details of a remembered image can be recovered.
+
 ## Phase 56 temporal limits of continuity evidence
 
 A dreamer could trace an infinity sign with their gaze. The [continuity analysis](notes/PHASE_56_CONTINUITY_LIMITS.md) shows how observation timing limits the length of a missed pause and what it would take to bound total time without experience.

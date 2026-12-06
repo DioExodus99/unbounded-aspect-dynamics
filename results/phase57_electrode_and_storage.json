@@ -1,0 +1,80 @@
+{
+  "optical_study_doi": "10.1038/s43856-024-00572-1",
+  "source_sha256": "8b47678f489e3d735457aa18b8fa05b97a244643bec68e5dde12b34b83a5bde4",
+  "closed_eye_gaze_offsets": {
+    "x": {
+      "n": 40,
+      "mean_deg": 13.992386026925,
+      "median_deg": 8.625216626
+    },
+    "y": {
+      "n": 40,
+      "mean_deg": 8.886365627825,
+      "median_deg": 7.359178427
+    }
+  },
+  "synthetic_figure_eight_readout": {
+    "readout_only": {
+      "baseline_max_coordinate_error": 0.0,
+      "movement_change": 0.0,
+      "record_change": 1.0,
+      "dual_encoded_changes": [
+        0.0,
+        2.0
+      ]
+    },
+    "feedback": {
+      "baseline_max_coordinate_error": 0.0,
+      "movement_change": 1.0,
+      "record_change": 2.0,
+      "dual_encoded_changes": [
+        1.0,
+        4.0
+      ]
+    }
+  },
+  "ideal_precharged_capacitor_bank": {
+    "series": {
+      "voltage_V": 10.0,
+      "capacitance_uF": 0.01,
+      "stored_energy_uJ": 0.5
+    },
+    "parallel": {
+      "voltage_V": 0.1,
+      "capacitance_uF": 100.0,
+      "stored_energy_uJ": 0.5
+    }
+  },
+  "four_equal_energy_patterns": {
+    "unit_capacitances_uF": 1,
+    "charged_unit_voltage_V": 1,
+    "energy_per_pattern_uJ": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "best_energy_only_accuracy": 0.25,
+    "ideal_pattern_accuracy": 1.0
+  },
+  "illustrative_store_with_ten_minute_energy_half_life": [
+    {
+      "end_min": 10,
+      "input_uJ_in_interval": 0.34657359027997264,
+      "loss_uJ_in_interval": 0.09657359027997264,
+      "stored_uJ": 0.25
+    },
+    {
+      "end_min": 20,
+      "input_uJ_in_interval": 0.34657359027997264,
+      "loss_uJ_in_interval": 0.2215735902799727,
+      "stored_uJ": 0.375
+    },
+    {
+      "end_min": 30,
+      "input_uJ_in_interval": 0,
+      "loss_uJ_in_interval": 0.1875,
+      "stored_uJ": 0.1875
+    }
+  ]
+}
