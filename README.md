@@ -56,7 +56,7 @@ A candidate feature is rejected or narrowed if it fails strong conventional mode
 
 **New causal-identifiability checks:** Two exactly constructed models predict the **same** phase-proxy/perceptual-report observations (including 80% Bayes-optimal classification accuracy), while predicting **different outcomes under hypothetical phase interventions**. A second model demonstrates that randomized stimulation which changes phase and alpha power together cannot identify a uniquely phase-mediated effect. A third test shows that **noncausal preprocessing can turn a completely uninformative prestimulus signal into a false 100%-accurate predictor**.
 
-- [Phase 45 report, counterexamples, and prereviewed analysis design](notes/PHASE_45_CAUSAL_PHASE_IDENTIFIABILITY.md)
+- [Phase 45 report, counterexamples, and exploratory analysis design](notes/PHASE_45_CAUSAL_PHASE_IDENTIFIABILITY.md)
 - [Phase 45 executable exact causal tests](reproducibility/phase45_causal_phase_identifiability.py)
 - [Phase 45 generated toy-model results](results/phase45_identifiability_results.json)
 
@@ -103,8 +103,8 @@ This is a **staged release**. The following are currently published and publicly
 
 | Location | Contents |
 |---|---|
-| [`notes/`](notes/) | 26 original Markdown research notes and phase reports, including Phase 40/41 audit documentation |
-| [`reproducibility/`](reproducibility/) | Python scripts from Phases 30–39; most are synthetic experiments and independent checks |
+| [`notes/`](notes/) | original and newly added Markdown research notes, including Phases 40–45 |
+| [`reproducibility/`](reproducibility/) | Python experiments and independent checks from Phases 30–45; Phase 45 contains exact synthetic causal counterexamples |
 | [`PHASE_INDEX.md`](PHASE_INDEX.md) | Index of recovered historical phase materials |
 | [`REVIEWER_BRIEF.md`](REVIEWER_BRIEF.md) | Concise review questions for independent scientists |
 | [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md) | Evidence levels and known limitations |
