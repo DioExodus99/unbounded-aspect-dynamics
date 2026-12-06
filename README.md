@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 62–71, network timing and dream reports
+
+The [ten-phase synthesis](notes/PHASE_71_NETWORK_EVIDENCE.md) brings together pulse-response reliability under sedation, a dream-report audit, and an independent laboratory test of a home-trained recall model. The [phase index](PHASE_INDEX.md) links to each report and its reproducible calculations.
+
 ## Phase 61 response order and dream reports
 
 The [scalp EEG pilot](notes/PHASE_61_RESPONSE_ORDER.md) tests whether response order adds information beyond the number and identity of responding areas. Only one of 13 recordings yielded an order, leaving the matched-spread question open.

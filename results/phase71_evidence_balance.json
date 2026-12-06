@@ -1,0 +1,26 @@
+{
+  "timing_brier_gain_home_lab": [
+    -0.00449897160748669,
+    -0.009096571888675492
+  ],
+  "design": [
+    {
+      "assumed_fraction_better": 0.65,
+      "independent_non_tied_people": 90,
+      "upper_rejection_count": 55,
+      "power": 0.8122880847231103
+    },
+    {
+      "assumed_fraction_better": 0.7,
+      "independent_non_tied_people": 49,
+      "upper_rejection_count": 32,
+      "power": 0.8100023611626855
+    },
+    {
+      "assumed_fraction_better": 0.75,
+      "independent_non_tied_people": 30,
+      "upper_rejection_count": 21,
+      "power": 0.8034069187820485
+    }
+  ]
+}
