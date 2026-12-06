@@ -79,6 +79,10 @@ The two task-wide d-prime/criterion estimates are not direct tests of Pilipenko 
 
 A positive predictive effect alone cannot identify a phase-specific causal mechanism; a phase-dependent d-prime effect is a sensory/perceptual process correlate, not direct access to the unresolved UAD phenomenal variable.
 
+## Calculation correction log
+
+An initial calculation write used an incorrect field name for candidate-catch response counts, producing unusable null summary values and zero eligible paired participants. It was immediately replaced **before drawing or reporting scientific interpretations**. The corrected program explicitly checks the response-count schema, requires a minimum eligible paired cohort, and validates probit values; the Git commit history preserves both versions. The published current result JSON contains 23 paired participants and finite values. This is a software-error correction, not a finding about the biology.
+
 ## Software, verification and source artifacts
 
 - [Descriptive participant-level SDT output, including trial counts and bootstrap](../results/phase47_sdt_behavioral_sensitivity.json)
