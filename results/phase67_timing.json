@@ -1,0 +1,40 @@
+{
+  "delay_by_report": {
+    "0": {
+      "min": 50.138,
+      "median": 66.1335,
+      "max": 82.129
+    },
+    "1": {
+      "min": 63.901,
+      "median": 124.481,
+      "max": 290.522
+    }
+  },
+  "shared_range_s": [
+    63.901,
+    82.129
+  ],
+  "in_shared_range_by_report": [
+    1,
+    2
+  ],
+  "within_person_contrasts": [
+    [
+      {
+        "report": 0,
+        "delay_s": 50.138,
+        "max_duration_ms": 0
+      },
+      {
+        "report": 1,
+        "delay_s": 68.14,
+        "max_duration_ms": 0
+      }
+    ]
+  ],
+  "brier": {
+    "delay": 0.18805589085863583,
+    "delay_spread_duration": 0.18870268283814232
+  }
+}

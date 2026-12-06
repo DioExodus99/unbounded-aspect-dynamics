@@ -72,3 +72,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 64 | [Pulse polarity control](notes/PHASE_64_POLARITY_CONTROL.md) |
 | 65 | [Sensitivity to the detection threshold](notes/PHASE_65_DETECTION_THRESHOLD.md) |
 | 66 | [Predicting reports with response duration](notes/PHASE_66_DURATION_PREDICTION.md) |
+| 67 | [Timing and within-person comparison](notes/PHASE_67_TIMING.md) |
