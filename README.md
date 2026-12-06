@@ -77,6 +77,26 @@ A post hoc source check found **7,536/7,536 matching subjective-response fields 
 - [No-cue contrast/QC result summary](results/phase46_nocue_development_summary.json)
 - [Post hoc concordance summary](results/phase46_marker_concordance_summary.json)
 
+## Phase 47: distinguishing sensory discrimination from decision bias
+
+A new **exploratory analysis of real public behavioral event records** (not EEG waveforms) compared the **no-cue and informative-cue** visual-detection tasks in **23 eligible development participants**. Using the provisional response-event crosswalk and documented target-absent codes, participant-mean standard signal detection quantities were:
+
+| Metric | No cue | Informative cue |
+|---|---:|---:|
+| Detection hit rate | 47.21% | 49.08% |
+| False-alarm rate | 7.30% | 8.37% |
+| Sensitivity, d-prime | 1.429 | 1.438 |
+| Criterion, c | 0.785 | 0.742 |
+
+The descriptive paired d-prime contrast was +0.0085, with a participant-bootstrap interval **[−0.1834, +0.2166]**. No convincing task difference or neural-phase effect should be inferred from these non-confirmatory behavioral summaries. **Adaptive contrast, task design and order, missing tasks, and candidate label reconstruction prevent a causal interpretation.** The locked Phase 46 primary data-selection rules remain intact.
+
+- [Phase 47 research report and scientific caveats](notes/PHASE_47_SIGNAL_DETECTION_AND_NEURAL_MECHANISMS.md)
+- [Phase 47 exploratory analysis specification](notes/PHASE_47_SDT_ANALYSIS_PLAN.md)
+- [Phase 47 participant-level numeric output](results/phase47_sdt_behavioral_sensitivity.json)
+- [Phase 47 reproducibility script](reproducibility/phase47_behavioral_sdt.py)
+
+**No raw human EEG waveforms or subjective experience mechanisms have been measured.** Researchers are invited to challenge the event alignment and methods before interpreting the output.
+
 ## Phase 46: real behavioral response reconstruction
 
 Using public event files from the OpenNeuro **ds006171** dataset, we audited **25,190 stimulus-present trials across 70 task recordings** for development participants 01–24. Initially, **3,629 stimulus rows had no visible/unseen label** in their summary field. Crucially, a separate response-event field gave **3,610 candidate recoverable labels** using trial-number-matched codes 124 (seen) and 125 (unseen). All **21,561 existing labels agreed with their recorded response event**, leaving **19 without a unique matching marker**. These two fields come from the same underlying recording, so this is an internal consistency check, not independent replication. The candidate labels are **not added to the locked Phase 46 primary analysis** until author-confirmed alignment.
