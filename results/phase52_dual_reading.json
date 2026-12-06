@@ -1,0 +1,43 @@
+{
+  "participant_count": 24,
+  "input_sha256": "01e3686183e66faf64f3f5a9d609a448d3d60832ede3fef0ab809a45451e58f8",
+  "unit_scales": [
+    "1 ms",
+    "1 percentage point"
+  ],
+  "lag_results": [
+    {
+      "lag_trials": 1,
+      "encoded_pair": [
+        62.96586279447049,
+        0.34994106296953875
+      ],
+      "decoded_pair_ms_pp": [
+        62.96586279447049,
+        -1.5148161308908594
+      ]
+    },
+    {
+      "lag_trials": 2,
+      "encoded_pair": [
+        13.37720795411409,
+        0.6170026694667055
+      ],
+      "decoded_pair_ms_pp": [
+        13.37720795411409,
+        -0.6966513636681853
+      ]
+    },
+    {
+      "lag_trials": 3,
+      "encoded_pair": [
+        14.15200663900188,
+        0.8475595384807749
+      ],
+      "decoded_pair_ms_pp": [
+        14.15200663900188,
+        -0.2386133781381761
+      ]
+    }
+  ]
+}

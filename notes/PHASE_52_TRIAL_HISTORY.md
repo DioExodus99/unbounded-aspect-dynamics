@@ -49,3 +49,5 @@ python reproducibility/phase52_trial_history.py SCM1_Task.zip
 ```
 
 Requires Python 3.11 or later, NumPy and SciPy. No raw participant files are included.
+
+[Dual Numerical Equivalency addendum: joint timing and accuracy calculation](PHASE_52_DUAL_NUMERICAL_EQUIVALENCY.md)
