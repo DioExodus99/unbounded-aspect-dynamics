@@ -29,6 +29,7 @@
 - Among 25,190 stimulus-present trials, **3,629 lack derived 0/1 visibility labels**; 3,610 have exactly one same-trial raw 124/125 response trigger candidate requiring author/codebook reconciliation.
 - Complete-case reported-seen proportion **47.96%**; extreme missing-outcome bounds **41.05%–55.45%**, which are **not** statistical confidence intervals.
 - The BIDS event codebook lists generic Gabor codes whereas noninformative-cue event files use additional target/catch codes. This discrepancy requires clarification before cross-condition comparisons.
+- **Four-file sample-index spot-check:** 309 of 6,608 optional `sample` entries are nonnumeric in the public TSV representations. This may be a metadata export/rendering issue; it does **not** establish raw EEG waveform corruption. Cross-check photodiode timestamps and source BDF before extracting phase.
 - **No participant EEG waveform data have been analyzed** in Phase 46, and the dataset authors' published alpha-phase null remains the existing empirical benchmark.
 - [Research report](notes/PHASE_46_REAL_EEG_EVENT_INTEGRITY.md) and [data QC summary](results/phase46_development_qc_summary.json) provide source attribution.
 
