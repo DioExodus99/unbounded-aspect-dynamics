@@ -1,0 +1,24 @@
+# Phase 59 — Could the pineal gland house an indispensable core?
+
+Joe Lewis proposed that the continuously active cluster modeled in Phase 58 might persist in the pineal gland and that the brain might send physical electrodes to initiate signals elsewhere in the body. This retrospective evidence check asks what each claim predicts. A core that must remain intact in the gland for any conscious experience predicts loss of the ability to give first-person reports after removal. A gland that helps coordinate biological timing could affect sleep or alertness while leaving that ability available. [Phase 54 core hypotheses](PHASE_54_CORE_OR_PROCESS.md) · [Phase 58 turnover model](PHASE_58_CLUSTER_TURNOVER.md)
+
+## What changed after pineal removal?
+
+Slawik and colleagues followed eight patients undergoing pinealectomy for a pineal tumour. Patients completed questionnaires before surgery and again an average of about eight months later. Most had a marked fall in measurable evening melatonin. The study used two different thresholds: 3 pg/mL to mark the onset of the evening rise under dim light, and 0.09 pg/mL as the assay's lower detection limit. Two patients had detectable postoperative levels that remained below the onset threshold. [Study methods, Figure 1 and Table 1](https://doi.org/10.1177/0748730415616678)
+
+| Prospective cohort measure | Before surgery | After surgery |
+|---|---:|---:|
+| Reached the evening melatonin onset threshold in the sampling window | 5 of 6 measured | 0 of 7 measured |
+| Patients contributing paired sleep questionnaire results | 8 | 8 |
+
+There were five patients with hormone samples on both occasions. The sixth person sampled before surgery was below threshold and provided no postoperative sample. The two without a preoperative sample were below threshold afterward. Thus all five complete pairs changed from above threshold to below. Across the eight enrolled patients, the available measurements permit **five to seven** such transitions: each of the two unknown baseline values could add one, and the known below-threshold baseline cannot. This bound concerns the sampled evenings in this cohort. A value below threshold does not establish zero hormone in the body. [Original results](https://journals.sagepub.com/doi/10.1177/0748730415616678)
+
+After recovery, patients still described their own sleep and daytime sleepiness. This weighs against the strict claim that an intact pineal gland is required for reportable experience. The study did not establish whether the same first-person perspective persisted continuously through surgery, examine a microscopic cluster, or test a specific motor command. The sample is small; the ability to report does not mean that every aspect of sleep, cognition or movement remained unchanged. [Original prospective study](https://pubmed.ncbi.nlm.nih.gov/26647380/)
+
+A second study of 17 people after surgery or radiotherapy for pineal tumours found a 24-hour sleep/wake rhythm in every participant despite confirmed absence of detectable circulating melatonin. Daytime complaints were common. This was a mixed-treatment cohort and cannot establish complete anatomical removal in each person. It shows why loss of a hormonal timing signal and loss of the whole sleep/wake cycle should be evaluated separately. [Gobetti et al.](https://doi.org/10.1111/jsr.70171)
+
+## Which signal travels to a muscle?
+
+The pineal gland receives timing information from the brain's circadian system and secretes melatonin, which helps align physiology with the light–dark cycle. For a voluntary hand movement, descending brain signals engage spinal motor neurons. A change in membrane voltage propagates along an existing nerve fiber. At the muscle, the motor nerve ending releases acetylcholine, which opens ion channels and initiates an electrical response in the muscle fiber. An electrode can record or stimulate that pathway. The observations support signal propagation and local chemical release; they provide no evidence that the brain transports a newly made electrode to the hand for each command. [NINDS on the pineal gland](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep) · [NICHD on neural signaling](https://www.nichd.nih.gov/health/topics/neuro/conditioninfo/Pages/parts.aspx) · [Neuromuscular transmission](https://www.ncbi.nlm.nih.gov/books/NBK11013/)
+
+The anatomical location makes this candidate testable. The endocrine role is supported. The indispensable-core version is challenged by preserved self-report after gland removal. A claim that the gland modulates the quality or timing of experience is a different prediction. To go beyond the known melatonin pathway, it would need a specified signal and an outcome distinguishable from changes in circadian timing, sleep and alertness.

@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 59 pineal gland hypothesis
+
+The [pineal evidence check](notes/PHASE_59_PINEAL_HYPOTHESIS.md) compares the change in evening melatonin after gland removal with patients' continued ability to report their experiences, and examines how a motor command reaches a muscle.
+
 ## Phase 58 cluster turnover and memory
 
 The [turnover model](notes/PHASE_58_CLUSTER_TURNOVER.md) calculates how a cluster can keep producing material as its size declines, how continuous and intermittent turnover can give the same size trace, and when replacements preserve a pattern.
