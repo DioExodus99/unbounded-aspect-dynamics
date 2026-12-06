@@ -45,6 +45,14 @@
 - **No EEG waveforms have been analyzed** and no causal role of alpha phase or physical mechanism of phenomenal consciousness has been demonstrated. Test subjects 25–36 remain untouched.
 - [Full Phase 46 report](notes/PHASE_46_EVENT_LABEL_RECOVERY_AND_SDT_READINESS.md) and [auditable corrected output](results/phase46_response_recovery_summary.json).
 
+## Phase 47 — behavioral sensitivity and criterion are not neural phase
+
+- Public ds006171 **development** behavioral records (participants 01–24) underwent a separate **post-hoc signal-detection sensitivity analysis** under the provisional 124/125 response-trigger crosswalk. The original Phase 46 frozen primary sample is unchanged.
+- **23 paired participants**, with both no-cue and informative-cue tasks, had sufficient documented catch (31/32) and stimulus-present reports for standard loglinear signal-detection estimates.
+- Participant-mean **d-prime 1.429 vs 1.438**, and **criterion 0.785 vs 0.742** for no-cue and informative tasks, respectively. Mean paired d-prime difference **+0.0085**, descriptive 95% participant-bootstrap interval **[−0.1834, +0.2166]**; criterion difference **−0.0430**, interval **[−0.1257, +0.0414]**. These are **non-confirmatory descriptive metrics**, with adaptive stimulus contrast, task confounds and response-marker codebook uncertainty.
+- **No raw EEG waveforms, neural phase, neural causal interventions, or phenomenal experience measures** were analyzed. This cannot establish an attention effect or consciousness mechanism.
+- [Phase 47 report](notes/PHASE_47_SIGNAL_DETECTION_AND_NEURAL_MECHANISMS.md) and [underlying result JSON](results/phase47_sdt_behavioral_sensitivity.json).
+
 ## Unresolved
 - Whether consciousness is best understood as a process, property, relation or another kind of phenomenon.
 - Whether any proposed UAD feature is necessary, sufficient or specific to conscious perception.
