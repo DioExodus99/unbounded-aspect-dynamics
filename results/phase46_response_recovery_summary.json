@@ -1,0 +1,100 @@
+{
+  "phase": 46,
+  "date": "2026-12-06",
+  "dataset": "ds006171",
+  "scope": "public event records from development subjects 01–24 only, heldout 25–36 untouched",
+  "status": "behavioral_response_label_reconstruction_from_recorded_triggers_not_eeg_waveforms",
+  "method": "join stimulus rows with 124=seen,125=unseen event marker rows by identical trial_number; require exactly one marker; retain missing if none or ambiguous; verify concordance on originally present labels",
+  "raw_records_available": 70,
+  "attempted": 72,
+  "missing_files": [
+    {
+      "subject": "01",
+      "task": "informative",
+      "status": "not_accessible"
+    },
+    {
+      "subject": "02",
+      "task": "noninformative",
+      "status": "not_accessible"
+    }
+  ],
+  "totals": {
+    "stimulus_present": 25190,
+    "original_labels": 21561,
+    "original_labels_confirmed_by_raw_trigger": 21561,
+    "original_labels_disagree_with_trigger": 0,
+    "original_labels_without_unique_trigger": 0,
+    "missing_in_subjective_field": 3629,
+    "labels_recovered": 3610,
+    "unresolved_stimulus_trials": 19,
+    "reconstructed_seen": 12073,
+    "reconstructed_unseen": 13098,
+    "candidate_catch_rows": 2799,
+    "candidate_catch_recoded": 405,
+    "candidate_catch_unresolved": 3,
+    "duplicate_response_markers_by_trial": 0
+  },
+  "task_summary": {
+    "nocue": {
+      "files": 24,
+      "present": 8636,
+      "initially_labeled": 6788,
+      "recovered": 1840,
+      "unresolved": 8,
+      "reconstructed_seen": 4091,
+      "reconstructed_unseen": 4537,
+      "seen_fraction": 0.4741539174779787,
+      "catch_candidates": 959,
+      "catch_recovered": 211,
+      "catch_unresolved": 0,
+      "catch_raw_match": 748,
+      "catch_raw_mismatch": 0
+    },
+    "noninformative": {
+      "files": 23,
+      "present": 8278,
+      "initially_labeled": 7134,
+      "recovered": 1137,
+      "unresolved": 7,
+      "reconstructed_seen": 3922,
+      "reconstructed_unseen": 4349,
+      "seen_fraction": 0.4741869181477451,
+      "catch_candidates": 920,
+      "catch_recovered": 123,
+      "catch_unresolved": 2,
+      "catch_raw_match": 795,
+      "catch_raw_mismatch": 0
+    },
+    "informative": {
+      "files": 23,
+      "present": 8276,
+      "initially_labeled": 7639,
+      "recovered": 633,
+      "unresolved": 4,
+      "reconstructed_seen": 4060,
+      "reconstructed_unseen": 4212,
+      "seen_fraction": 0.49081237911025144,
+      "catch_candidates": 920,
+      "catch_recovered": 71,
+      "catch_unresolved": 1,
+      "catch_raw_match": 848,
+      "catch_raw_mismatch": 0
+    }
+  },
+  "source_json_shas": {
+    "01_04": "be37fc7e2d3cd14b97291f14e5aceb62cbca15c9",
+    "05_08": "9aacec1c3a57135b7f5c77f554fa7256c636c5a3",
+    "09_12": "30fe3c8fe75cd37e394bb61099df2a628490989c",
+    "13_16": "cd63e97fd030a2194829965e674b87c5006f1fc8",
+    "17_20": "d351838fc4d1920e0147fa1cf45706a1c64d649e",
+    "21_24": "9d11275382f0689994b17aa05351ee6fce81de0d"
+  },
+  "interpretation": [
+    "The apparent missingness in stimulus-row subjective_r is predominantly a table annotation or data alignment issue, not necessarily absent participant answers",
+    "All previously provided labels concordant with independent 124/125 response triggers when unique",
+    "Candidate catch code 98 and 99 used in noninformative task is strongly suggested by event organization but is not described in inspected sidecar and requires codebook confirmation",
+    "No raw EEG waveforms inspected; no phase, power, or neural consciousness results; these are behavioral metadata",
+    "Preserve original source TSVs and record reconstruction separately, never overwrite or invent response triggers"
+  ]
+}
