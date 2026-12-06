@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 55 experience across sleep and waking
+
+A lucid dreamer answered a question during sleep and recalled it on waking. The [continuity analysis](notes/PHASE_55_DREAM_CONTINUITY.md) uses the recorded exchanges and a four-cue calculation to distinguish evidence of memory across an interval from evidence of uninterrupted experience.
+
 ## Phase 54 core or process
 
 A man with documented loss of both insulae could still describe what he felt. The [core-or-process analysis](notes/PHASE_54_CORE_OR_PROCESS.md) tests which anatomical claim this rules out and identifies the observation that would distinguish a fixed core from activity sustained by different tissue.
