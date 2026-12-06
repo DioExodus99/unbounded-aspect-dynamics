@@ -82,6 +82,24 @@ Thus **the logical missing-data uncertainty spans 41.05%–55.45%** without an a
 
 The ranges overlap substantially. This does **not** imply missingness is random, that any condition effect is absent, or that either the raw marker candidates or the missing derived fields are wrong. It demonstrates why analyses must specify missing-data and response-validation rules in advance.
 
+## Additional spot-check: the BIDS sample-index field
+
+After the aggregate audit, we inspected the **literal sample-column representations** in four specific *development* event TSV files. The BIDS task-events specification describes the optional `sample` column as an **integer** sample index. In the publicly served TSV text, some entries instead appear as Unicode glyphs or other nonnumeric strings.
+
+| Development event file | Nonnumeric sample values | Total event rows |
+|---|---:|---:|
+| sub-01 / nocue | **75** | 1,253 |
+| sub-03 / noninformative | **81** | 2,044 |
+| sub-04 / informative | **77** | 2,056 |
+| sub-16 / nocue | **76** | 1,255 |
+
+That's **309 nonnumeric representations among 6,608 inspected event rows** across these four files. The inspection is a *four-file spot-check*, not a full 70-file estimate. Example displayed tokens include `ጪ`, `ᒃ`, `ⴀ`, and `᜜`.
+
+**Interpretation caution:** this establishes only that the public `sample` text cannot uniformly be parsed as an integer in those files. It could reflect the metadata export/rendering path, not an error in the underlying experiment or continuous BDF recordings. The separate `onset`-seconds column remains numeric in inspected examples, but its precision and alignment to BDF samples, response markers, and code-128 photodiode edges need independent validation. Do **not** silently cast, interpolate, or substitute timestamps and then interpret alpha *phase*, which is highly time-sensitive.
+
+- [Four-file raw-TSV spot-check and source blob hashes](../results/phase46_sample_index_spotcheck.json)
+- [BIDS v1.8.0 task events specification](https://bids-specification.readthedocs.io/en/v1.8.0/04-modality-specific-files/05-task-events.html)
+
 ## What this changes in our next test
 
 1. **Stop before neural phase fitting:** ask dataset authors for task-specific trigger codebook, any known issues with the derived 'subjective_r' column, and precise photo/response synchronization.
