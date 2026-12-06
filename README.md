@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 60 distributed network hypothesis
+
+The [network analysis](notes/PHASE_60_DISTRIBUTED_NETWORK.md) compares evidence from adults with one functioning cerebral hemisphere and from cortical responses in three states of unresponsiveness.
+
 ## Phase 59 pineal gland hypothesis
 
 The [pineal evidence check](notes/PHASE_59_PINEAL_HYPOTHESIS.md) compares the change in evening melatonin after gland removal with patients' continued ability to report their experiences, and examines how a motor command reaches a muscle.

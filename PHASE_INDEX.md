@@ -65,3 +65,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 57 | [Electrodes, energy and memory](notes/PHASE_57_ELECTRODES_ENERGY_AND_MEMORY.md), [plan](notes/PHASE_57_ELECTRODE_PLAN.md), [reproducer](reproducibility/phase57_electrode_and_storage.py), [results](results/phase57_electrode_and_storage.json) |
 | 58 | [Cluster growth, turnover and pattern retention](notes/PHASE_58_CLUSTER_TURNOVER.md), [plan](notes/PHASE_58_TURNOVER_PLAN.md), [reproducer](reproducibility/phase58_turnover.py), [results](results/phase58_turnover.json) |
 | 59 | [Pineal gland, post-surgical self-report and motor signaling](notes/PHASE_59_PINEAL_HYPOTHESIS.md) |
+| 60 | [The distributed network hypothesis](notes/PHASE_60_DISTRIBUTED_NETWORK.md) |
