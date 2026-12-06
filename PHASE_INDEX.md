@@ -1,0 +1,47 @@
+# Research phase index
+
+Archive labels reflect recovered files, not independent evidence of completeness or peer review.
+
+| Phase | Recovered references |
+|---:|---|
+| 1 | [unbounded_aspect_phase1_complete.zip](historical_packages/unbounded_aspect_phase1_complete.zip) |
+| 2 | [Unbounded_Aspect_Dynamics_Phase_2.zip](historical_packages/Unbounded_Aspect_Dynamics_Phase_2.zip), [Collective_Perspective_Phase_2.pdf](reports/Collective_Perspective_Phase_2.pdf) |
+| 3 | [Collective_Unification_Phase_3.zip](historical_packages/Collective_Unification_Phase_3.zip), [PHASE_3_REPORT.md](notes/PHASE_3_REPORT.md) |
+| 4 | [Collective_Emergence_Phase_4_Complete.zip](historical_packages/Collective_Emergence_Phase_4_Complete.zip), [Collective_Emergence_Phase_4.pdf](reports/Collective_Emergence_Phase_4.pdf) |
+| 5 | [UAD_Phase_5_Complete_Research.zip](historical_packages/UAD_Phase_5_Complete_Research.zip), [UAD_Phase_5_Sensory_Worlds_and_Collective_Learning.pdf](reports/UAD_Phase_5_Sensory_Worlds_and_Collective_Learning.pdf) |
+| 6 | [UAD_Phase_6_Complete_Research.zip](historical_packages/UAD_Phase_6_Complete_Research.zip), [UAD_Phase_6_Research_Report.pdf](reports/UAD_Phase_6_Research_Report.pdf) |
+| 7 | [UAD_Phase_7_Complete_Research.zip](historical_packages/UAD_Phase_7_Complete_Research.zip), [UAD_Phase_7_Research_Report.pdf](reports/UAD_Phase_7_Research_Report.pdf) |
+| 8 | [UAD_Phase_8_Chemical_Aspects.zip](historical_packages/UAD_Phase_8_Chemical_Aspects.zip), [PHASE_8_REPORT.md](notes/PHASE_8_REPORT.md) |
+| 9 | [UAD_Phase_9_Complete_Research.zip](historical_packages/UAD_Phase_9_Complete_Research.zip), [UAD_Phase_9_Research_Report.pdf](reports/UAD_Phase_9_Research_Report.pdf) |
+| 10 | No original package located |
+| 11 | No original package located |
+| 12 | [UAD_Phase_12_Complete_Research.zip](historical_packages/UAD_Phase_12_Complete_Research.zip), [UAD_Phase_12_Research_Report.pdf](reports/UAD_Phase_12_Research_Report.pdf) |
+| 13 | [UAD_Phase_13_Complete_Research.zip](historical_packages/UAD_Phase_13_Complete_Research.zip), [UAD_Phase_13_Research_Report.pdf](reports/UAD_Phase_13_Research_Report.pdf) |
+| 14 | [UAD_Phase_14_Complete_Research.zip](historical_packages/UAD_Phase_14_Complete_Research.zip), [PHASE_14_REPORT.md](notes/PHASE_14_REPORT.md) |
+| 15 | [UAD_Phase_15_Research_Package.zip](historical_packages/UAD_Phase_15_Research_Package.zip), [PHASE_15_RESEARCH_NOTE.md](notes/PHASE_15_RESEARCH_NOTE.md) |
+| 16 | No original package located |
+| 17 | No original package located |
+| 18 | [UAD_Phase18_Unified_Experience_Research.zip](historical_packages/UAD_Phase18_Unified_Experience_Research.zip), [PHASE_18_RESEARCH_NOTE.md](notes/PHASE_18_RESEARCH_NOTE.md) |
+| 19 | No original package located |
+| 20 | [UAD_Phase_20_Self_Observation_Complete.zip](historical_packages/UAD_Phase_20_Self_Observation_Complete.zip), [PHASE_20_RESEARCH_NOTE.md](notes/PHASE_20_RESEARCH_NOTE.md) |
+| 21 | [UAD_Phase_21_Research_Package.zip](historical_packages/UAD_Phase_21_Research_Package.zip), [PHASE_21_RESEARCH_NOTE.md](notes/PHASE_21_RESEARCH_NOTE.md) |
+| 22 | [UAD_Phase_22_Complete_Research.zip](historical_packages/UAD_Phase_22_Complete_Research.zip), [UAD_Phase_22_Research_Report.pdf](reports/UAD_Phase_22_Research_Report.pdf) |
+| 23 | [UAD_Phase_23_Molecular_Process_Research.zip](historical_packages/UAD_Phase_23_Molecular_Process_Research.zip), [PHASE_23_RESEARCH_NOTE.md](notes/PHASE_23_RESEARCH_NOTE.md) |
+| 24 | [UAD_Phase_24_Complete_Research.zip](historical_packages/UAD_Phase_24_Complete_Research.zip), [UAD_Phase_24_Research_Report.pdf](reports/UAD_Phase_24_Research_Report.pdf) |
+| 25 | [UAD_Phase_25_Complete_Research.zip](historical_packages/UAD_Phase_25_Complete_Research.zip), [UAD_Phase_25_Research_Report.pdf](reports/UAD_Phase_25_Research_Report.pdf) |
+| 26 | [UAD_Phase_26_Complete_Research.zip](historical_packages/UAD_Phase_26_Complete_Research.zip), [UAD_Phase_26_Research_Report.pdf](reports/UAD_Phase_26_Research_Report.pdf) |
+| 27 | [UAD_Phase_27_Complete_Research.zip](historical_packages/UAD_Phase_27_Complete_Research.zip), [UAD_Phase_27_Research_Report.pdf](reports/UAD_Phase_27_Research_Report.pdf) |
+| 28 | [UAD_Phase_28_Complete_Research.zip](historical_packages/UAD_Phase_28_Complete_Research.zip), [UAD_Phase_28_Research_Report.pdf](reports/UAD_Phase_28_Research_Report.pdf) |
+| 29 | No original package located |
+| 30 | [Phase_30_Research_Note.md](notes/Phase_30_Research_Note.md) |
+| 31 | [Phase31_Research_Package.zip](historical_packages/Phase31_Research_Package.zip), [PHASE_31_RESEARCH_REPORT.md](notes/PHASE_31_RESEARCH_REPORT.md) |
+| 32 | [Phase32_Research_Package.zip](historical_packages/Phase32_Research_Package.zip), [PHASE_32_RESEARCH_REPORT.md](notes/PHASE_32_RESEARCH_REPORT.md) |
+| 33 | [Phase33_Research_Package.zip](historical_packages/Phase33_Research_Package.zip), [PHASE_33_RESEARCH_REPORT.md](notes/PHASE_33_RESEARCH_REPORT.md) |
+| 34 | [Phase34_Research_Package.zip](historical_packages/Phase34_Research_Package.zip), [PHASE_34_RESEARCH_REPORT.md](notes/PHASE_34_RESEARCH_REPORT.md) |
+| 35 | [Phase35_Research_Package.zip](historical_packages/Phase35_Research_Package.zip), [PHASE_35_RESEARCH_REPORT.md](notes/PHASE_35_RESEARCH_REPORT.md) |
+| 36 | [Phase36_Research_Package.zip](historical_packages/Phase36_Research_Package.zip), [PHASE_36_RESEARCH_REPORT.md](notes/PHASE_36_RESEARCH_REPORT.md) |
+| 37 | [Phase37_Research_Package.zip](historical_packages/Phase37_Research_Package.zip), [PHASE_37_RESEARCH_REPORT.md](notes/PHASE_37_RESEARCH_REPORT.md) |
+| 38 | [Phase38_Research_Package.zip](historical_packages/Phase38_Research_Package.zip), [PHASE_38_RESEARCH_REPORT.md](notes/PHASE_38_RESEARCH_REPORT.md) |
+| 39 | [Phase39_Full_Perspective_Research.zip](historical_packages/Phase39_Full_Perspective_Research.zip), [PHASE_39_FULL_PERSPECTIVE_REPORT.md](notes/PHASE_39_FULL_PERSPECTIVE_REPORT.md) |
+| 40 | [Phase40_Research_Package.zip](historical_packages/Phase40_Research_Package.zip), [PHASE_40_RESEARCH_REPORT.md](notes/PHASE_40_RESEARCH_REPORT.md), [PHASE_40_PROTOCOL.md](notes/PHASE_40_PROTOCOL.md) |
+| 41 | [Phase41_Research_Package.zip](historical_packages/Phase41_Research_Package.zip), [PHASE_41_DATA_ACCESS.md](notes/PHASE_41_DATA_ACCESS.md), [PHASE_41_RESEARCH_REPORT.md](notes/PHASE_41_RESEARCH_REPORT.md) |
