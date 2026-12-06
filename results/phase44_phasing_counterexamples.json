@@ -1,0 +1,19 @@
+{
+  "status": "analytical_toy_checks_only",
+  "human_eeg_evaluated": false,
+  "consciousness_mechanism_established": false,
+  "synchronized_four_phase_order": 1,
+  "balanced_four_phase_order": 7.204529898187539e-17,
+  "common_source_exact_zero_lag_plv": 1,
+  "common_source_exact_zero_lag_toy_wpli": null,
+  "fixed_nonzero_lag_plv": 0.9999999999999989,
+  "fixed_nonzero_lag_toy_wpli": 1,
+  "balanced_lag_plv": 6.257942644873035e-17,
+  "balanced_lag_toy_wpli": 1.1102230246251565e-16,
+  "electron_1nm_1eV_wkb_attenuation_exponent": 10.246334452601815,
+  "electron_1nm_1eV_wkb_exp_only": 0.00003548734327205117,
+  "artificial_1kg_10cm_1J_exponent": 2.682062121470662e+33,
+  "artificial_1kg_10cm_1J_log10_exp_only": -1.1648047794764374e+33,
+  "macroscopic_barrier_model_physically_appropriate": false,
+  "interpretation": "Perfect synchrony can arise from identical common input without demonstrated direct interaction or awareness. WKB's one-body barrier model must not be treated as a human-walking-through-walls model."
+}
