@@ -1,0 +1,47 @@
+[
+  {
+    "votes_of_32": 20,
+    "ordered_no_reported_experience": 2,
+    "ordered_reported_experience": 8,
+    "ordered_spreads_with_both_labels": [
+      3,
+      4
+    ]
+  },
+  {
+    "votes_of_32": 21,
+    "ordered_no_reported_experience": 0,
+    "ordered_reported_experience": 3,
+    "ordered_spreads_with_both_labels": []
+  },
+  {
+    "votes_of_32": 22,
+    "ordered_no_reported_experience": 0,
+    "ordered_reported_experience": 2,
+    "ordered_spreads_with_both_labels": []
+  },
+  {
+    "votes_of_32": 23,
+    "ordered_no_reported_experience": 0,
+    "ordered_reported_experience": 1,
+    "ordered_spreads_with_both_labels": []
+  },
+  {
+    "votes_of_32": 24,
+    "ordered_no_reported_experience": 0,
+    "ordered_reported_experience": 0,
+    "ordered_spreads_with_both_labels": []
+  },
+  {
+    "votes_of_32": 25,
+    "ordered_no_reported_experience": 0,
+    "ordered_reported_experience": 0,
+    "ordered_spreads_with_both_labels": []
+  },
+  {
+    "votes_of_32": 26,
+    "ordered_no_reported_experience": 0,
+    "ordered_reported_experience": 0,
+    "ordered_spreads_with_both_labels": []
+  }
+]

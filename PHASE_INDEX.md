@@ -70,3 +70,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 62 | [Duration of the evoked scalp response](notes/PHASE_62_RESPONSE_DURATION.md) |
 | 63 | [Repeatability across alternating pulses](notes/PHASE_63_REPEATABILITY.md) |
 | 64 | [Pulse polarity control](notes/PHASE_64_POLARITY_CONTROL.md) |
+| 65 | [Sensitivity to the detection threshold](notes/PHASE_65_DETECTION_THRESHOLD.md) |
