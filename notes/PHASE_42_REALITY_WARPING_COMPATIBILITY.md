@@ -86,7 +86,7 @@ Then test whether \(g'\) yields independently measurable differences in proper t
 Where a quantum model is physically justified, use a quantum state \(\rho\) and validated state evolution \(\mathcal C\), with ordinary outcome probabilities:
 
 \[
-\rho'=\mathcal C(\rho),\qquad P(a)=\operatorname{Tr}(M_a\rho).
+\rho'=\mathcal C(\rho),\qquad P(a)=\operatorname{Tr}(M_a\rho').
 \]
 
 An intervention can change preparation, field coupling, measurement basis or detector interactions through ordinary physical processes. This is not evidence that a person's awareness can arbitrarily change external Born-rule outcome statistics. Phase 39 explicitly avoids human-consciousness-collapse claims.
