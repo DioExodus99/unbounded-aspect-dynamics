@@ -2,7 +2,7 @@
 
 **Date:** December 6, 2026  
 **Project:** Unbounded Aspect Dynamics (UAD)  
-**Research status:** Completed public **behavioral event-metadata** audit and deterministic cross-validation of behavioral labels; **no raw EEG waveform, neural-phase estimate, causal consciousness intervention, or phenomenal-experience observation**.
+**Research status:** **Post-hoc sensitivity addendum** to the already published [Phase 46 frozen event-integrity audit](PHASE_46_REAL_EEG_EVENT_INTEGRITY.md) and [no-cue predeclared protocol](PHASE_46_PREDECLARED_EVENT_AUDIT.md). This addendum validates candidate response-marker crosswalks across all available development tasks but **does not overwrite or change the original locked primary sample**. No raw EEG waveform, neural-phase estimate, causal intervention, or phenomenal-experience observation.
 
 ## Main finding: a missing column is not the same as a missing response
 
@@ -10,7 +10,7 @@ The event metadata in OpenNeuro ds006171 (NEMAR on006171) contain (i) a 'subject
 
 An initial direct scan of stimulus rows in the 24-person development group found many blank 'subjective_r' entries. We inspected the *same public event files* and recovered the missing values by matching the separate event marker to a unique 'trial_number' within the same participant and task.
 
-**Recovered from original response triggers, not imputed by a neural model:**
+**Candidate recovery from the original response triggers; no neural-model imputation. The codebook and trial-time alignment await author confirmation:**
 
 | Measurement | Count |
 |---|---:|
@@ -24,9 +24,9 @@ An initial direct scan of stimulus rows in the 24-person development group found
 | Empty stimulus-row labels | 3,629 |
 | Empty labels resolved from exactly one unique raw 124/125 marker | **3,610** |
 | Unresolved labels with no uniquely valid 124/125 marker | **19** |
-| Total stimulus-present trials with a validated observed/reconstructed label | **25,171** |
+| Stimulus-present trials with an existing label or unique candidate response marker | **25,171** |
 
-This recovered approximately **99.48% of initially blank labels**. About **99.92% of the 25,190 stimulus-present rows** now have a behavioral response label under the documented event-code mapping.
+This identifies **candidate response markers for 99.48% of initially blank stimulus-row labels**. Under the documented 124/125 code mapping, 99.92% of the 25,190 rows would have a response annotation. However, because those two fields originate from the same underlying recording, this cross-check is **internal source concordance, not independent validation**. Candidate recovered labels must remain separate from the predeclared Phase 46 primary analysis until event-timing and author-codebook questions are resolved.
 
 Importantly, these are **not inferred statements of a person's private subjective experience**; they are the recorded answers to a visibility question. Even complete agreement across event fields does not establish a validated neural consciousness marker.
 
@@ -39,7 +39,7 @@ Importantly, these are **not inferred statements of a person's private subjectiv
 | Informative (100% cue validity) | 23 | 8,276 | 7,639 | 633 | 4 | 4,060 | 4,212 |
 | **Total** | **70** | **25,190** | **21,561** | **3,610** | **19** | **12,073** | **13,098** |
 
-The unadjusted seen fraction among reconstructable responses is approximately **47.42%** (no cue), **47.42%** (noninformative cue), and **49.08%** (informative cue). These fractions are descriptive only. Stimulus contrasts were adjusted during the original experiment, participants differ, availability differs by condition, and the three tasks are not a valid randomized causal contrast in this secondary audit. Do not call a 1.7-percentage-point difference an attention or consciousness effect.
+In this explicitly post-hoc candidate-reconstruction sensitivity analysis, the unadjusted seen fraction among reconstructable responses is approximately **47.42%** (no cue), **47.42%** (noninformative cue), and **49.08%** (informative cue). These fractions are descriptive only. Stimulus contrasts were adjusted during the original experiment, participants differ, availability differs by condition, and the three tasks are not a valid randomized causal contrast in this secondary audit. Do not call a 1.7-percentage-point difference an attention or consciousness effect.
 
 The missing task files were participant **01 informative** and participant **02 noninformative**. They were not substituted with test-group recordings.
 
@@ -49,7 +49,7 @@ Before reconstructing raw response events, 16 accessible files had missing label
 
 A response-marker cross-check showed that **124/125 triggers continue after the apparent label truncation**. For example, in participant 03 noninformative-cue data, only the first 6 of 360 stimulus rows have a populated label, but **353 of the 354 subsequent blank labels are reconstructable** from unique response markers. Similarly, the no-cue task for participant 16 has just 31 prepopulated labels but **328 of the 329 blank labels are reconstructable**.
 
-This is **consistent with partial annotation propagation or a table-generation alignment problem**, not necessarily with participants failing to answer. Its exact origin remains undetermined. The original TSVs should remain unchanged; downstream analyses should retain flags for reconstructed versus originally recorded-at-stimulus values. This report supersedes any casual description of all 3,629 blanks as entirely missing human responses.
+This is **consistent with partial annotation propagation or a table-generation alignment problem**, not necessarily with participants failing to answer. Its exact origin remains undetermined. The original TSVs should remain unchanged; downstream analyses should retain flags for reconstructed versus originally recorded-at-stimulus values. This addendum corrects the *interpretation* of the 3,629 blank fields as not necessarily missing human responses; it **does not retroactively replace** the frozen complete-case primary analysis.
 
 ### Additional field-format issue
 
