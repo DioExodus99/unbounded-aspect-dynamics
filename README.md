@@ -52,6 +52,19 @@ Evaluate generalization on participants held out during model design, calibratio
 
 A candidate feature is rejected or narrowed if it fails strong conventional models and preregistered controls. Details in [`notes/PHASE_40_PROTOCOL.md`](notes/PHASE_40_PROTOCOL.md), [`notes/PHASE_41_RESEARCH_REPORT.md`](notes/PHASE_41_RESEARCH_REPORT.md) and [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md).
 
+## Phase 46: integrity audit of real human experiment event records
+
+An exploratory review of the **first 24 development participants** in public EEG study ds006171 accessed **70 recording event TSVs** and identified **25,190 stimulus-present trials**, including **3,629 with missing derived seen/unseen labels**. **3,610** of those missing-label trials have a single same-trial raw seen/unseen response marker that may permit recovery **only after validating the experiment's codebook**. No human EEG waveforms were analyzed, and subjects 25–36 remain uninspected.
+
+The complete-case seen fraction is **47.96%**, but its purely logical missing-data bounds are **41.05% to 55.45%**, emphasizing why a trial-label integrity check matters before testing neural-phase hypotheses. We have requested clarification from the original research group.
+
+- [Phase 46 empirical QC report](notes/PHASE_46_REAL_EEG_EVENT_INTEGRITY.md)
+- [Phase 46 standard-library Python audit](reproducibility/phase46_event_qc.py)
+- [70-file QC summary and source hashes](results/phase46_development_qc_summary.json)
+- [Missing-label sensitivity bounds](results/phase46_missingness_sensitivity.json)
+
+**Status:** New public metadata analysis, **not** a new neural/subjective consciousness observation or a refutation of the authors' reported alpha-phase null.
+
 ## Phase 45: neural phase versus causal mechanism
 
 **New causal-identifiability checks:** Two exactly constructed models predict the **same** phase-proxy/perceptual-report observations (including 80% Bayes-optimal classification accuracy), while predicting **different outcomes under hypothetical phase interventions**. A second model demonstrates that randomized stimulation which changes phase and alpha power together cannot identify a uniquely phase-mediated effect. A third test shows that **noncausal preprocessing can turn a completely uninformative prestimulus signal into a false 100%-accurate predictor**.
