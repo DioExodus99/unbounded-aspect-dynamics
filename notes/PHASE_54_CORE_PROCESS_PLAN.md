@@ -1,0 +1,9 @@
+# Phase 54 — Which observation would distinguish a fixed core from an ongoing process?
+
+Joe Lewis’s question concerns the physical basis of having an experience and the persistence of the person who has it. This analysis addresses the first question with a named anatomical candidate and states separately what the evidence can say about continuity of the subject. This is a retrospective analysis. The clinical findings were known when the plan was written.
+
+Compare two minimal rules for the presence of an experience. The first requires both a particular physical structure and a specified ongoing process. The second requires the same process and permits other tissue to sustain it. Calculate all four binary combinations. Use the project's dual numerical convention to encode the two model predictions, then decode them and identify precisely where they differ. Treat experience as latent and a person's report as evidence. Distinguish a missing report from evidence of absence.
+
+Use both insulae as the first named anatomical candidate because a published case documents bilateral loss and gives the person's own descriptions of feelings. Compare that case with a separate clinical stimulation study reporting both a count of pain-eliciting stimulations and a count of people. Preserve both denominators. Use an anatomically different brainstem study to check whether the conclusion extends to a candidate involved in arousal. Attribute all human observations to the original authors. An unmeasured process stays unknown in each clinical record.
+
+Specify what observation could favor each rule, how to recognize failure to separate the two, and what additional assumption would be needed to say anything about continuity of a private point of view. No physiological data will be inferred from the equations.
