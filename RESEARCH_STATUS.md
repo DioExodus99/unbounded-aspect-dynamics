@@ -23,6 +23,15 @@
 - **Public dataset metadata newly checked:** OpenNeuro ds006171 / NEMAR on006171, whose published 2024 paper reported alpha-power effects but no alpha-phase detection effect in its studied tasks. Thirty-six participant directories, task and event definitions, photodiode correction, contrast and channel metadata have been inspected; **no participant-level EEG signals or trial outcomes were analyzed**. A secondary analysis would be exploratory, not an untouched confirmation.
 - **External review:** [Phase 45 independent technical question](https://github.com/DioExodus99/unbounded-aspect-dynamics/issues/3).
 
+## Phase 46 — real event-data QC, not neural modeling
+
+- Inspected only ds006171 subjects 01–24, **70 available** task event records. Subjects 25–36 remain reserved and unexamined.
+- Among 25,190 stimulus-present trials, **3,629 lack derived 0/1 visibility labels**; 3,610 have exactly one same-trial raw 124/125 response trigger candidate requiring author/codebook reconciliation.
+- Complete-case reported-seen proportion **47.96%**; extreme missing-outcome bounds **41.05%–55.45%**, which are **not** statistical confidence intervals.
+- The BIDS event codebook lists generic Gabor codes whereas noninformative-cue event files use additional target/catch codes. This discrepancy requires clarification before cross-condition comparisons.
+- **No participant EEG waveform data have been analyzed** in Phase 46, and the dataset authors' published alpha-phase null remains the existing empirical benchmark.
+- [Research report](notes/PHASE_46_REAL_EEG_EVENT_INTEGRITY.md) and [data QC summary](results/phase46_development_qc_summary.json) provide source attribution.
+
 ## Unresolved
 - Whether consciousness is best understood as a process, property, relation or another kind of phenomenon.
 - Whether any proposed UAD feature is necessary, sufficient or specific to conscious perception.
