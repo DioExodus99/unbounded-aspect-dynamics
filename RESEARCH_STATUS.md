@@ -33,6 +33,10 @@
 - **No participant EEG waveform data have been analyzed** in Phase 46, and the dataset authors' published alpha-phase null remains the existing empirical benchmark.
 - [Research report](notes/PHASE_46_REAL_EEG_EVENT_INTEGRITY.md) and [data QC summary](results/phase46_development_qc_summary.json) provide source attribution.
 
+- **Additional no-cue contrast audit:** 48 participant × visual-field strata, 43 higher-contrast halves with higher seen-report frequency; median descriptive difference +14.44 percentage points. This is not a randomized contrast effect or measurement of phase.
+- **Post hoc no-cue raw response check:** explicit subjective fields matched same-trial 124/125 markers for all 7,536 jointly coded trials. Of 2,059 missing derived fields, 2,051 still had one raw response marker; 8 had none, each at the start of a longer missing-field run. No missing labels were imputed or primary outcomes altered. [No-cue research supplement](notes/PHASE_46_REAL_BEHAVIORAL_AUDIT.md); [cross-audit reconciliation](notes/PHASE_46_CROSS_AUDIT_RECONCILIATION.md).
+- **Convergence:** independent event-counting approaches agree on the 6,788 no-cue present labeled trials; both analyze the same source dataset, so this is not independent human experimental replication. The original published phase-null result remains unchallenged by EEG data here.
+
 ## Unresolved
 - Whether consciousness is best understood as a process, property, relation or another kind of phenomenon.
 - Whether any proposed UAD feature is necessary, sufficient or specific to conscious perception.
