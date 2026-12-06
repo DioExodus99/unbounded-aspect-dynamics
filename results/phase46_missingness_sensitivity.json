@@ -1,0 +1,51 @@
+{
+  "scope": "sensitivity bounds from public event metadata; first 24 development subjects only; not a physiological result",
+  "overall": {
+    "observed_labeled_seen_fraction": 0.47956959324706644,
+    "lower_bound_all_missing_unseen": 0.4104803493449782,
+    "upper_bound_all_missing_seen": 0.5545454545454546,
+    "possible_range_percentage_points": 14.406510520047638,
+    "unclassified_fraction": 0.14406510520047638,
+    "unlabeled_n": 3629,
+    "known_seen_n": 10340,
+    "known_unseen_n": 11221,
+    "total_present": 25190
+  },
+  "by_task": {
+    "nocue": {
+      "observed_labeled_seen_fraction": 0.47392457277548616,
+      "lower_bound_all_missing_unseen": 0.3725104214914312,
+      "upper_bound_all_missing_seen": 0.5864983788791107,
+      "possible_range_percentage_points": 21.39879573876795,
+      "unclassified_fraction": 0.21398795738767948,
+      "unlabeled_n": 1848,
+      "known_seen_n": 3217,
+      "known_unseen_n": 3571,
+      "total_present": 8636
+    },
+    "noninformative": {
+      "observed_labeled_seen_fraction": 0.47196523689374825,
+      "lower_bound_all_missing_unseen": 0.40674075863735204,
+      "upper_bound_all_missing_seen": 0.5449383909156801,
+      "possible_range_percentage_points": 13.819763227832805,
+      "unclassified_fraction": 0.1381976322783281,
+      "unlabeled_n": 1144,
+      "known_seen_n": 3367,
+      "known_unseen_n": 3767,
+      "total_present": 8278
+    },
+    "informative": {
+      "observed_labeled_seen_fraction": 0.4916873936379107,
+      "lower_bound_all_missing_unseen": 0.45384243595940066,
+      "upper_bound_all_missing_seen": 0.5308119864668922,
+      "possible_range_percentage_points": 7.696955050749155,
+      "unclassified_fraction": 0.07696955050749155,
+      "unlabeled_n": 637,
+      "known_seen_n": 3756,
+      "known_unseen_n": 3883,
+      "total_present": 8276
+    }
+  },
+  "disclaimer": "Worst-case bounds are mathematical missing-label sensitivity intervals, not frequentist confidence intervals. Do not use raw response markers to fill BIDS derived labels without codebook reconciliation.",
+  "repo_source": "results/phase46_development_qc_summary.json"
+}
