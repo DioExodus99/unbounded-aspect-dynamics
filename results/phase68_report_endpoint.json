@@ -1,0 +1,14 @@
+{
+  "recordings": 261,
+  "people": 36,
+  "report_counts": {
+    "2": 110,
+    "0": 101,
+    "1": 50
+  },
+  "share_any_experience": 0.6130268199233716,
+  "share_recalled_content": 0.421455938697318,
+  "within_person_any_versus_none": 36,
+  "within_person_content_versus_none": 36,
+  "within_person_all_three": 23
+}
