@@ -77,6 +77,19 @@ A post hoc source check found **7,536/7,536 matching subjective-response fields 
 - [No-cue contrast/QC result summary](results/phase46_nocue_development_summary.json)
 - [Post hoc concordance summary](results/phase46_marker_concordance_summary.json)
 
+## Phase 46: real behavioral response reconstruction
+
+Using public event files from the OpenNeuro **ds006171** dataset, we audited **25,190 stimulus-present trials across 70 task recordings** for development participants 01–24. Initially, **3,629 stimulus rows had no visible/unseen label** in their summary field. Crucially, a second, independent response-event field gave **3,610 recoverable labels** using trial-number-matched codes 124 (seen) and 125 (unseen). All **21,561 existing labels agreed with their recorded response event**, leaving only **19 unresolved**.
+
+**Correction to initial audit:** The 3,629 initially blank stimulus-row entries must not be described as 3,629 absent human responses; most have intact response-event markers. This is **behavioral event-file quality control**, not analysis of the underlying EEG waveforms or any proof of the origin of consciousness. The 25–36 held-out group remains uninspected.
+
+- [Phase 46 full corrected research report](notes/PHASE_46_EVENT_LABEL_RECOVERY_AND_SDT_READINESS.md)
+- [Validated recovery summary](results/phase46_response_recovery_summary.json)
+- [Reproducible Python event-label reconstruction script](reproducibility/phase46_recover_event_labels.py)
+- [Earlier missingness audit retained for provenance](results/phase46_development_summary.json)
+
+Cue/catch code definitions, photodiode corrections, and unusual `sample` column encoding need further independent confirmation before a real neural-phase analysis.
+
 ## Phase 45: neural phase versus causal mechanism
 
 **New causal-identifiability checks:** Two exactly constructed models predict the **same** phase-proxy/perceptual-report observations (including 80% Bayes-optimal classification accuracy), while predicting **different outcomes under hypothetical phase interventions**. A second model demonstrates that randomized stimulation which changes phase and alpha power together cannot identify a uniquely phase-mediated effect. A third test shows that **noncausal preprocessing can turn a completely uninformative prestimulus signal into a false 100%-accurate predictor**.
