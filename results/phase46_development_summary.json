@@ -1,0 +1,268 @@
+{
+  "phase": 46,
+  "date": "2026-12-06",
+  "dataset": "ds006171",
+  "analysis_type": "public_behavioral_event_TSV_development_QA_only",
+  "split": "development participants 01-24; heldout 25-36 never read",
+  "files_attempted": 72,
+  "files_read": 70,
+  "files_inaccessible": [
+    {
+      "subject": "01",
+      "task": "informative",
+      "status": "not_accessible",
+      "detail": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"messa"
+    },
+    {
+      "subject": "02",
+      "task": "noninformative",
+      "status": "not_accessible",
+      "detail": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"messa"
+    }
+  ],
+  "subjects_read": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+  ],
+  "totals": {
+    "stimulus_present": 25190,
+    "labeled": 21561,
+    "seen": 10340,
+    "unseen": 11221,
+    "missing_labels": 3629,
+    "candidate_catches": 2799,
+    "labeled_candidate_catches": 2391,
+    "candidate_catches_reported_seen": 193,
+    "non_numeric_sample_rows": 5410
+  },
+  "task_summary": {
+    "nocue": {
+      "files": 24,
+      "present": 8636,
+      "labeled": 6788,
+      "missing_labels": 1848,
+      "seen": 3217,
+      "unseen": 3571,
+      "labeled_seen_rate": 0.47392457277548616,
+      "lower_seen_rate": 0.3725104214914312,
+      "upper_seen_rate": 0.5864983788791107,
+      "candidate_catch": 959,
+      "labeled_candidate_catch": 748,
+      "candidate_catch_seen": 52,
+      "catch_codes": [
+        "31",
+        "32"
+      ]
+    },
+    "noninformative": {
+      "files": 23,
+      "present": 8278,
+      "labeled": 7134,
+      "missing_labels": 1144,
+      "seen": 3367,
+      "unseen": 3767,
+      "labeled_seen_rate": 0.47196523689374825,
+      "lower_seen_rate": 0.40674075863735204,
+      "upper_seen_rate": 0.5449383909156801,
+      "candidate_catch": 920,
+      "labeled_candidate_catch": 795,
+      "candidate_catch_seen": 66,
+      "catch_codes": [
+        "98",
+        "99"
+      ]
+    },
+    "informative": {
+      "files": 23,
+      "present": 8276,
+      "labeled": 7639,
+      "missing_labels": 637,
+      "seen": 3756,
+      "unseen": 3883,
+      "labeled_seen_rate": 0.4916873936379107,
+      "lower_seen_rate": 0.45384243595940066,
+      "upper_seen_rate": 0.5308119864668922,
+      "candidate_catch": 920,
+      "labeled_candidate_catch": 848,
+      "candidate_catch_seen": 75,
+      "catch_codes": [
+        "31",
+        "32"
+      ]
+    }
+  },
+  "recordings_with_missing_present_labels": [
+    {
+      "s": "03",
+      "task": "noninformative",
+      "n": 360,
+      "missing": 354,
+      "pct": 98.3
+    },
+    {
+      "s": "04",
+      "task": "informative",
+      "n": 360,
+      "missing": 251,
+      "pct": 69.7
+    },
+    {
+      "s": "07",
+      "task": "informative",
+      "n": 360,
+      "missing": 145,
+      "pct": 40.3
+    },
+    {
+      "s": "08",
+      "task": "nocue",
+      "n": 360,
+      "missing": 201,
+      "pct": 55.8
+    },
+    {
+      "s": "10",
+      "task": "informative",
+      "n": 360,
+      "missing": 35,
+      "pct": 9.7
+    },
+    {
+      "s": "11",
+      "task": "noninformative",
+      "n": 360,
+      "missing": 218,
+      "pct": 60.6
+    },
+    {
+      "s": "11",
+      "task": "informative",
+      "n": 360,
+      "missing": 206,
+      "pct": 57.2
+    },
+    {
+      "s": "13",
+      "task": "nocue",
+      "n": 360,
+      "missing": 112,
+      "pct": 31.1
+    },
+    {
+      "s": "14",
+      "task": "nocue",
+      "n": 360,
+      "missing": 223,
+      "pct": 61.9
+    },
+    {
+      "s": "15",
+      "task": "nocue",
+      "n": 360,
+      "missing": 255,
+      "pct": 70.8
+    },
+    {
+      "s": "15",
+      "task": "noninformative",
+      "n": 360,
+      "missing": 246,
+      "pct": 68.3
+    },
+    {
+      "s": "16",
+      "task": "nocue",
+      "n": 360,
+      "missing": 329,
+      "pct": 91.4
+    },
+    {
+      "s": "16",
+      "task": "noninformative",
+      "n": 360,
+      "missing": 326,
+      "pct": 90.6
+    },
+    {
+      "s": "18",
+      "task": "nocue",
+      "n": 360,
+      "missing": 212,
+      "pct": 58.9
+    },
+    {
+      "s": "20",
+      "task": "nocue",
+      "n": 360,
+      "missing": 309,
+      "pct": 85.8
+    },
+    {
+      "s": "24",
+      "task": "nocue",
+      "n": 360,
+      "missing": 207,
+      "pct": 57.5
+    }
+  ],
+  "recordings_with_any_missing": 16,
+  "recordings_with_20pct_missing": 15,
+  "recordings_with_full_labels": 54,
+  "recordings_with_300plus_labels": 55,
+  "subjects_all_three_tasks_300plus": [
+    "05",
+    "06",
+    "09",
+    "10",
+    "12",
+    "17",
+    "19",
+    "21",
+    "22",
+    "23"
+  ],
+  "exploratory_contrast_mean_difference": {
+    "n": 55,
+    "mean": 0.0010131560624792725,
+    "positive_count": 50,
+    "min": -0.0013296201481481362,
+    "max": 0.006335969728990962
+  },
+  "source_sha_per_batch": {
+    "01_04": "7fad4652a01eed7378dcfa342a0f444f6c392a01",
+    "05_08": "8f80a48dca2994aaf227951d35c4361338cbe5ba",
+    "09_12": "1a56e15c36b0ed13336555fbb6e2b10d585f4623",
+    "13_16": "4cb155a2570f8f69ee3668b3b0821c398fa5888a",
+    "17_20": "607ab48ae66ba156d109c739b0aae0a2003629a5",
+    "21_24": "1fde374f24f4471680a68c6022e9e2de9eacf11a"
+  },
+  "limitations": [
+    "Catch codes 98/99 in noninformative cue condition are inferred from structure; confirm with authors",
+    "No EEG waveform values accessed",
+    "Only available development event files; missing values may be MNAR and selection changes comparisons",
+    "sample column includes nonnumeric unicode strings; use onset and verify photodiode timing rather than numerical sample field",
+    "No heldout 25-36 participant data accessed"
+  ]
+}
