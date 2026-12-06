@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 50 development result
+
+A person-specific 10 Hz phase model learned from early trials did not improve average prediction on later visual reports across 24 participants. The [report on the individual-core hypothesis](notes/PHASE_50_INDIVIDUAL_CORE.md) explains how the identity comparison differs from evidence about a private point of view.
+
 ## Phase 49 development result
 
 A second timing check added 28 trials across 24 participants. The 10 Hz phase-by-target term again gave no average predictive gain. [Report and reproducible results](notes/PHASE_49_TIMING_SENSITIVITY.md).

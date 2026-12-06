@@ -1,0 +1,309 @@
+{
+  "development_eeg": {
+    "participants": 24,
+    "calibration_trials": 3270,
+    "evaluation_trials": 3282,
+    "evaluation_catch_trials": 347,
+    "evaluation_false_alarms": 25,
+    "mean_participant_log_loss": {
+      "baseline": 0.6437269785905487,
+      "personal_shared_phase": 0.6450698586949003,
+      "personal_full_phase": 0.6462677908849381,
+      "other_person_phase": 0.6478921547051429
+    },
+    "comparisons": {
+      "personal_phase_gain": {
+        "mean_gain_nats_per_trial": -0.002540812294389382,
+        "descriptive_95pct_interval": [
+          -0.007007637408862153,
+          0.0015332001435241925
+        ],
+        "people_improved": 11
+      },
+      "personal_sensitivity_interaction_gain": {
+        "mean_gain_nats_per_trial": -0.00119793219003785,
+        "descriptive_95pct_interval": [
+          -0.0027709689068807887,
+          -5.21899050927354e-05
+        ],
+        "people_improved": 10
+      },
+      "own_over_other_person_gain": {
+        "mean_gain_nats_per_trial": 0.0016243638202047596,
+        "descriptive_95pct_interval": [
+          -0.002820442359403853,
+          0.0057657746157134945
+        ],
+        "people_improved": 16
+      }
+    },
+    "participant_scores": {
+      "01": {
+        "calibration_trials": 198,
+        "evaluation_trials": 198,
+        "evaluation_catch_trials": 15,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.679145749551825,
+        "personal_shared_phase": 0.6718471283823095,
+        "personal_full_phase": 0.6711640826642852,
+        "other_person_phase": 0.6845796778541455
+      },
+      "02": {
+        "calibration_trials": 113,
+        "evaluation_trials": 114,
+        "evaluation_catch_trials": 9,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6468994646478858,
+        "personal_shared_phase": 0.6440862125023376,
+        "personal_full_phase": 0.6438033068404261,
+        "other_person_phase": 0.6510881599221549
+      },
+      "03": {
+        "calibration_trials": 138,
+        "evaluation_trials": 138,
+        "evaluation_catch_trials": 16,
+        "evaluation_false_alarms": 2,
+        "baseline": 0.6556348985799068,
+        "personal_shared_phase": 0.6682606890406909,
+        "personal_full_phase": 0.6688514763698735,
+        "other_person_phase": 0.6601379628568934
+      },
+      "04": {
+        "calibration_trials": 177,
+        "evaluation_trials": 177,
+        "evaluation_catch_trials": 22,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6180974970631713,
+        "personal_shared_phase": 0.6236481466310358,
+        "personal_full_phase": 0.6237526732929154,
+        "other_person_phase": 0.6222630931561745
+      },
+      "05": {
+        "calibration_trials": 168,
+        "evaluation_trials": 169,
+        "evaluation_catch_trials": 18,
+        "evaluation_false_alarms": 2,
+        "baseline": 0.6675307003114973,
+        "personal_shared_phase": 0.6639823686675996,
+        "personal_full_phase": 0.663909288730195,
+        "other_person_phase": 0.6725184337233908
+      },
+      "06": {
+        "calibration_trials": 179,
+        "evaluation_trials": 180,
+        "evaluation_catch_trials": 17,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6441427835727584,
+        "personal_shared_phase": 0.6557741386040264,
+        "personal_full_phase": 0.6588173808733437,
+        "other_person_phase": 0.647609752314381
+      },
+      "07": {
+        "calibration_trials": 152,
+        "evaluation_trials": 152,
+        "evaluation_catch_trials": 15,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6453995639919093,
+        "personal_shared_phase": 0.6420897654634264,
+        "personal_full_phase": 0.6417399224272118,
+        "other_person_phase": 0.6503850980562687
+      },
+      "08": {
+        "calibration_trials": 66,
+        "evaluation_trials": 66,
+        "evaluation_catch_trials": 6,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6440885161877011,
+        "personal_shared_phase": 0.6589578793482989,
+        "personal_full_phase": 0.6644444585935163,
+        "other_person_phase": 0.6476489629167113
+      },
+      "09": {
+        "calibration_trials": 143,
+        "evaluation_trials": 143,
+        "evaluation_catch_trials": 20,
+        "evaluation_false_alarms": 3,
+        "baseline": 0.6680396468400956,
+        "personal_shared_phase": 0.6706328671573518,
+        "personal_full_phase": 0.6743642758461534,
+        "other_person_phase": 0.6711137365368799
+      },
+      "10": {
+        "calibration_trials": 170,
+        "evaluation_trials": 171,
+        "evaluation_catch_trials": 18,
+        "evaluation_false_alarms": 5,
+        "baseline": 0.6792782553670829,
+        "personal_shared_phase": 0.682558501922704,
+        "personal_full_phase": 0.6828695611029293,
+        "other_person_phase": 0.6832269400630604
+      },
+      "11": {
+        "calibration_trials": 179,
+        "evaluation_trials": 180,
+        "evaluation_catch_trials": 18,
+        "evaluation_false_alarms": 1,
+        "baseline": 0.6681000229067552,
+        "personal_shared_phase": 0.6691152148904291,
+        "personal_full_phase": 0.6692520365424872,
+        "other_person_phase": 0.6723301680028786
+      },
+      "12": {
+        "calibration_trials": 191,
+        "evaluation_trials": 192,
+        "evaluation_catch_trials": 23,
+        "evaluation_false_alarms": 3,
+        "baseline": 0.6561825539560716,
+        "personal_shared_phase": 0.6570362041399808,
+        "personal_full_phase": 0.6580042609545712,
+        "other_person_phase": 0.6597391571447482
+      },
+      "13": {
+        "calibration_trials": 132,
+        "evaluation_trials": 132,
+        "evaluation_catch_trials": 13,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6254182219510281,
+        "personal_shared_phase": 0.6287761638465402,
+        "personal_full_phase": 0.6292647965535741,
+        "other_person_phase": 0.6291178365777561
+      },
+      "14": {
+        "calibration_trials": 78,
+        "evaluation_trials": 79,
+        "evaluation_catch_trials": 12,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.618423319564681,
+        "personal_shared_phase": 0.6127101155787061,
+        "personal_full_phase": 0.6144711367643432,
+        "other_person_phase": 0.6210915072408241
+      },
+      "15": {
+        "calibration_trials": 58,
+        "evaluation_trials": 59,
+        "evaluation_catch_trials": 4,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6533297011090141,
+        "personal_shared_phase": 0.6378510598320375,
+        "personal_full_phase": 0.6358341163496113,
+        "other_person_phase": 0.6582695411959552
+      },
+      "16": {
+        "calibration_trials": 18,
+        "evaluation_trials": 18,
+        "evaluation_catch_trials": 4,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.5385416257324597,
+        "personal_shared_phase": 0.560729499013619,
+        "personal_full_phase": 0.5772051148382114,
+        "other_person_phase": 0.5434580083100018
+      },
+      "17": {
+        "calibration_trials": 175,
+        "evaluation_trials": 175,
+        "evaluation_catch_trials": 21,
+        "evaluation_false_alarms": 2,
+        "baseline": 0.6510314277269492,
+        "personal_shared_phase": 0.6516885319758953,
+        "personal_full_phase": 0.651748581490485,
+        "other_person_phase": 0.6553413796260178
+      },
+      "18": {
+        "calibration_trials": 79,
+        "evaluation_trials": 80,
+        "evaluation_catch_trials": 5,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.5691742336319013,
+        "personal_shared_phase": 0.5671756021557114,
+        "personal_full_phase": 0.5669972639715601,
+        "other_person_phase": 0.5725663061662215
+      },
+      "19": {
+        "calibration_trials": 180,
+        "evaluation_trials": 181,
+        "evaluation_catch_trials": 16,
+        "evaluation_false_alarms": 3,
+        "baseline": 0.6883120532230015,
+        "personal_shared_phase": 0.6883023646093628,
+        "personal_full_phase": 0.6876888903859493,
+        "other_person_phase": 0.6925493058353599
+      },
+      "20": {
+        "calibration_trials": 27,
+        "evaluation_trials": 27,
+        "evaluation_catch_trials": 3,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6199836064010688,
+        "personal_shared_phase": 0.6164570890331134,
+        "personal_full_phase": 0.6152092382672579,
+        "other_person_phase": 0.6234939488035365
+      },
+      "21": {
+        "calibration_trials": 188,
+        "evaluation_trials": 188,
+        "evaluation_catch_trials": 20,
+        "evaluation_false_alarms": 2,
+        "baseline": 0.681721321179552,
+        "personal_shared_phase": 0.6805599655825334,
+        "personal_full_phase": 0.6804706298264587,
+        "other_person_phase": 0.6862314953973369
+      },
+      "22": {
+        "calibration_trials": 188,
+        "evaluation_trials": 188,
+        "evaluation_catch_trials": 24,
+        "evaluation_false_alarms": 1,
+        "baseline": 0.6496782802544134,
+        "personal_shared_phase": 0.6537081789836834,
+        "personal_full_phase": 0.654716947301677,
+        "other_person_phase": 0.6539562475019404
+      },
+      "23": {
+        "calibration_trials": 190,
+        "evaluation_trials": 191,
+        "evaluation_catch_trials": 21,
+        "evaluation_false_alarms": 1,
+        "baseline": 0.636625920704292,
+        "personal_shared_phase": 0.6388162508044121,
+        "personal_full_phase": 0.6400418027150412,
+        "other_person_phase": 0.6403734420400911
+      },
+      "24": {
+        "calibration_trials": 83,
+        "evaluation_trials": 84,
+        "evaluation_catch_trials": 7,
+        "evaluation_false_alarms": 0,
+        "baseline": 0.6446681217181479,
+        "personal_shared_phase": 0.6369126705118009,
+        "personal_full_phase": 0.6358057385364375,
+        "other_person_phase": 0.6503215516807008
+      }
+    }
+  },
+  "synthetic_positive_control": {
+    "personal_phase_gain": {
+      "mean_gain_nats_per_trial": 0.15497091666731588,
+      "descriptive_95pct_interval": [
+        0.14117376098434595,
+        0.16928383689786655
+      ],
+      "people_improved": 24
+    },
+    "personal_sensitivity_interaction_gain": {
+      "mean_gain_nats_per_trial": 0.00302853637655291,
+      "descriptive_95pct_interval": [
+        0.0007372763528333727,
+        0.00533374738299301
+      ],
+      "people_improved": 18
+    },
+    "own_over_other_person_gain": {
+      "mean_gain_nats_per_trial": 0.3034958548464557,
+      "descriptive_95pct_interval": [
+        0.2888922573251895,
+        0.3184787459612311
+      ],
+      "people_improved": 24
+    }
+  }
+}
