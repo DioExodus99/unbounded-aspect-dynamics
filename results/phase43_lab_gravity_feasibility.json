@@ -1,0 +1,26 @@
+{
+  "model": "standard_gr_newtonian_weak_field_no_UAD_correction",
+  "experiment_performed": false,
+  "source_mass_kg": "1000",
+  "near_source_radii_m": [
+    "1.0",
+    "1.1"
+  ],
+  "far_source_radii_m": [
+    "3.0",
+    "3.1"
+  ],
+  "near_differential_acceleration_m_s2": 1.1583495867768594e-8,
+  "far_differential_acceleration_m_s2": 4.707275985663083e-10,
+  "source_modulated_differential_acceleration_m_s2": 1.1112768269202286e-8,
+  "near_differential_acceleration_microgal": 1.1583495867768594,
+  "source_modulated_differential_acceleration_microgal": 1.1112768269202287,
+  "near_clock_fractional_frequency_shift": 6.751054790107878e-26,
+  "far_clock_fractional_frequency_shift": 7.985118568944802e-27,
+  "modulated_clock_fractional_frequency_shift": 5.952542933213397e-26,
+  "near_clock_difference_zeptoseconds_per_coordinate_day": 5.832911338653206,
+  "near_exact_schwarzschild_rate_difference": 6.751054790107878e-26,
+  "far_exact_schwarzschild_rate_difference": 7.985118568944802e-27,
+  "clock_2022_JILA_uncertainty_comparison_only": 112575.00103740909,
+  "reported_novel_effect": false
+}
