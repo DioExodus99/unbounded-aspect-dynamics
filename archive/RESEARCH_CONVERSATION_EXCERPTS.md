@@ -1,6 +1,6 @@
 # UAD research conversation excerpts
 
-These excerpts reproduce the research discussion supplied by Joe Lewis in a pasted transcript. The supplied text covers Phases 39–47 and the transition to Phase 48. Conversation history before the excerpt was unavailable for this release.
+These excerpts reproduce the research discussion supplied by Joe Lewis in a pasted transcript. The supplied text covers Phases 39–47 and the transition to Phase 48. The [archive coverage index](README.md) lists additional recovered discussion.
 
 Source line numbers refer to the supplied transcript. Sections were selected to show the scientific reasoning, including failed tests and changes in interpretation. Personal correspondence and outreach details were omitted. Text within each selected range is preserved, including mathematical copy-and-paste artifacts and the original speaker’s wording.
 
@@ -278,6 +278,94 @@ Code
 
 phase39_results.json
 Code
+```
+
+## Phase 39 · Proposal for a physical test
+
+Source lines 268–273 and 307–380
+
+```text
+can we potentailly get other professors to do it for us or we gonna do something similar to a physical test
+Absolutely. 😂🔥 And I think we should do both.
+
+We can approach university professors to independently evaluate our UAD consciousness hypothesis, while also preparing a physical experiment that could test it.
+
+The advantage of working with professors is that they may already have the EEG equipment, research experience, participant data, and institutional approvals needed to investigate our ideas properly.
+[Outreach details omitted.]
+2. What physical experiment would we conduct?
+I would start with a noninvasive visual perception experiment under an approved research protocol.
+
+Proposed experiment: Temporal Organization and Conscious Perception
+Visual stimulus presented under controlled conditions
+Reported seen
+
+Participant reports awareness
+
+Reported unseen
+
+Participant reports no awareness
+
+Record EEG activity and behavioral responses
+Compare competing mathematical models
+
+Present state vs temporal history vs proposed UAD features
+
+Conceptual experiment. Differences in reports do not automatically establish differences in phenomenal experience. Sensory accuracy, attention, memory and reporting bias require controls.
+The crucial question would be:
+
+Δ
+=
+L
+b
+a
+s
+e
+l
+i
+n
+e
+−
+L
+U
+A
+D
+Δ=L 
+baseline
+​
+ −L 
+UAD
+​
+ 
+​
+ 
+Here, 
+L
+L measures prediction error on held-out participants.
+
+If 
+Δ
+Δ is reliably positive, our UAD features provide additional predictive value over the specified baseline. We would still need interventions and replication to determine whether those features are causally relevant to consciousness.
+
+3. How I would organize our research
+Stage 1 — Independent analysis of existing data
+
+Begin with the NEMAR seen/unseen EEG dataset containing recordings from 33 participants. The dataset allows individual-subject downloads rather than requiring the entire collection. 
+
+NEMAR
+
+We can test our existing equations before anyone needs to collect new measurements.
+
+Stage 2 — Independent academic review
+
+Send a short research proposal, selected equations, negative results, and reproducible code to potential collaborators.
+
+Request a critical assessment or joint pilot study, not automatic endorsement.
+
+Stage 3 — Physical validation
+
+If a laboratory agrees, design a preregistered EEG experiment with suitable masking and reporting controls. Human-participant research would require appropriate institutional ethics review and approval before testing. 
+
+University of Rochester
 ```
 
 ## Phases 40–41 · EEG plans and event-data audits

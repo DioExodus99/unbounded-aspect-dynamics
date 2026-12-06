@@ -12,7 +12,7 @@ See [20 suggested GitHub repository Topics](TOPICS.md). These classifications de
 
 ## Research conversation archive
 
-[Read the research discussion for Phases 39–47](archive/RESEARCH_CONVERSATION_EXCERPTS.md), including the original questions, changes in interpretation, and why the project moved to raw EEG in Phase 48.
+[Browse the research conversation archive](archive/README.md) for the recovered Phases 13–28 transcript, Phases 39–47 excerpts, Phase 48 exchanges and remaining gaps.
 
 ## Research question
 
