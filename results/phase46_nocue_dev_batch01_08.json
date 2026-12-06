@@ -1,0 +1,488 @@
+{
+  "phase": 46,
+  "batch": "01-08",
+  "source_dataset": "on006171",
+  "task": "nocue",
+  "results": [
+    {
+      "qc": {
+        "subject": "sub-01",
+        "source_git_blob_sha": "7d579cb1b3523721855863c856f9de84ae7ebc19",
+        "status": "parsed",
+        "event_rows": 1253,
+        "numbered_trials": 401,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 1,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 0,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 360,
+        "eligible_catch": 40,
+        "present_seen": 188,
+        "present_unseen": 172,
+        "catch_seen": 0,
+        "catch_unseen": 40,
+        "event_code_counts": {
+          "11": 90,
+          "12": 90,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 21,
+          "122": 27,
+          "124": 188,
+          "125": 212,
+          "128": 405
+        },
+        "seen_rate": 0.5222222222222223,
+        "catch_false_alarm_rate": 0,
+        "second_minus_first_seen_rate": -0.07777777777777778
+      },
+      "strata": [
+        {
+          "subject": "sub-01",
+          "hemifield": "left",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.03025995,
+          "seen_rate_low": 0.4444444444444444,
+          "seen_rate_high": 0.5333333333333333,
+          "high_minus_low": 0.0888888888888889
+        },
+        {
+          "subject": "sub-01",
+          "hemifield": "right",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.0224063,
+          "seen_rate_low": 0.5111111111111111,
+          "seen_rate_high": 0.6,
+          "high_minus_low": 0.0888888888888889
+        }
+      ]
+    },
+    {
+      "qc": {
+        "subject": "sub-02",
+        "source_git_blob_sha": "f55d45ba1528bdd8c924452558a24a24fcffd6a4",
+        "status": "parsed",
+        "event_rows": 1255,
+        "numbered_trials": 401,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 1,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 0,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 360,
+        "eligible_catch": 40,
+        "present_seen": 135,
+        "present_unseen": 225,
+        "catch_seen": 0,
+        "catch_unseen": 40,
+        "event_code_counts": {
+          "11": 90,
+          "12": 90,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 25,
+          "122": 24,
+          "124": 135,
+          "125": 265,
+          "128": 406
+        },
+        "seen_rate": 0.375,
+        "catch_false_alarm_rate": 0,
+        "second_minus_first_seen_rate": -0.03888888888888886
+      },
+      "strata": [
+        {
+          "subject": "sub-02",
+          "hemifield": "left",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.04891,
+          "seen_rate_low": 0.35555555555555557,
+          "seen_rate_high": 0.3888888888888889,
+          "high_minus_low": 0.033333333333333326
+        },
+        {
+          "subject": "sub-02",
+          "hemifield": "right",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.044281650000000006,
+          "seen_rate_low": 0.4111111111111111,
+          "seen_rate_high": 0.34444444444444444,
+          "high_minus_low": -0.06666666666666665
+        }
+      ]
+    },
+    {
+      "qc": {
+        "subject": "sub-03",
+        "source_git_blob_sha": "ea54023a8c4f486daa1a4d39e0fb6cb6c2ef3b77",
+        "status": "parsed",
+        "event_rows": 1254,
+        "numbered_trials": 398,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 0,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 0,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 358,
+        "eligible_catch": 40,
+        "present_seen": 186,
+        "present_unseen": 172,
+        "catch_seen": 4,
+        "catch_unseen": 36,
+        "event_code_counts": {
+          "11": 90,
+          "12": 88,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 24,
+          "122": 32,
+          "124": 190,
+          "125": 208,
+          "128": 402
+        },
+        "seen_rate": 0.5195530726256983,
+        "catch_false_alarm_rate": 0.1,
+        "second_minus_first_seen_rate": 0.011173184357541888
+      },
+      "strata": [
+        {
+          "subject": "sub-03",
+          "hemifield": "left",
+          "n_low": 89,
+          "n_high": 89,
+          "median_contrast": 0.026725150000000003,
+          "seen_rate_low": 0.47191011235955055,
+          "seen_rate_high": 0.5617977528089888,
+          "high_minus_low": 0.08988764044943826
+        },
+        {
+          "subject": "sub-03",
+          "hemifield": "right",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.0286241,
+          "seen_rate_low": 0.4111111111111111,
+          "seen_rate_high": 0.6333333333333333,
+          "high_minus_low": 0.2222222222222222
+        }
+      ]
+    },
+    {
+      "qc": {
+        "subject": "sub-04",
+        "source_git_blob_sha": "540e0d1b4e8583d686eeb18b6108792393c18d98",
+        "status": "parsed",
+        "event_rows": 1252,
+        "numbered_trials": 401,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 1,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 0,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 360,
+        "eligible_catch": 40,
+        "present_seen": 150,
+        "present_unseen": 210,
+        "catch_seen": 1,
+        "catch_unseen": 39,
+        "event_code_counts": {
+          "11": 90,
+          "12": 90,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 31,
+          "122": 16,
+          "124": 151,
+          "125": 249,
+          "128": 405
+        },
+        "seen_rate": 0.4166666666666667,
+        "catch_false_alarm_rate": 0.025,
+        "second_minus_first_seen_rate": 0
+      },
+      "strata": [
+        {
+          "subject": "sub-04",
+          "hemifield": "left",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.0467147,
+          "seen_rate_low": 0.4,
+          "seen_rate_high": 0.5111111111111111,
+          "high_minus_low": 0.11111111111111105
+        },
+        {
+          "subject": "sub-04",
+          "hemifield": "right",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.042220350000000004,
+          "seen_rate_low": 0.36666666666666664,
+          "seen_rate_high": 0.3888888888888889,
+          "high_minus_low": 0.022222222222222254
+        }
+      ]
+    },
+    {
+      "qc": {
+        "subject": "sub-05",
+        "source_git_blob_sha": "ae3f03ec1035271664263eaa2cad58e7b387917e",
+        "status": "parsed",
+        "event_rows": 1261,
+        "numbered_trials": 401,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 1,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 0,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 360,
+        "eligible_catch": 40,
+        "present_seen": 171,
+        "present_unseen": 189,
+        "catch_seen": 5,
+        "catch_unseen": 35,
+        "event_code_counts": {
+          "11": 90,
+          "12": 90,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 21,
+          "122": 35,
+          "124": 176,
+          "125": 224,
+          "128": 405
+        },
+        "seen_rate": 0.475,
+        "catch_false_alarm_rate": 0.125,
+        "second_minus_first_seen_rate": -0.04999999999999999
+      },
+      "strata": [
+        {
+          "subject": "sub-05",
+          "hemifield": "left",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.02444445,
+          "seen_rate_low": 0.43333333333333335,
+          "seen_rate_high": 0.5666666666666667,
+          "high_minus_low": 0.1333333333333333
+        },
+        {
+          "subject": "sub-05",
+          "hemifield": "right",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.0249451,
+          "seen_rate_low": 0.34444444444444444,
+          "seen_rate_high": 0.5555555555555556,
+          "high_minus_low": 0.21111111111111114
+        }
+      ]
+    },
+    {
+      "qc": {
+        "subject": "sub-06",
+        "source_git_blob_sha": "5e92ed6abba6cb5d7a0b497fb92cddf24eb8e36c",
+        "status": "parsed",
+        "event_rows": 1255,
+        "numbered_trials": 401,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 1,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 0,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 360,
+        "eligible_catch": 40,
+        "present_seen": 176,
+        "present_unseen": 184,
+        "catch_seen": 1,
+        "catch_unseen": 39,
+        "event_code_counts": {
+          "11": 90,
+          "12": 90,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 23,
+          "122": 27,
+          "124": 177,
+          "125": 223,
+          "128": 405
+        },
+        "seen_rate": 0.4888888888888889,
+        "catch_false_alarm_rate": 0.025,
+        "second_minus_first_seen_rate": 0.0444444444444444
+      },
+      "strata": [
+        {
+          "subject": "sub-06",
+          "hemifield": "left",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.024962150000000002,
+          "seen_rate_low": 0.3888888888888889,
+          "seen_rate_high": 0.6111111111111112,
+          "high_minus_low": 0.22222222222222227
+        },
+        {
+          "subject": "sub-06",
+          "hemifield": "right",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.025245950000000003,
+          "seen_rate_low": 0.37777777777777777,
+          "seen_rate_high": 0.5777777777777777,
+          "high_minus_low": 0.19999999999999996
+        }
+      ]
+    },
+    {
+      "qc": {
+        "subject": "sub-07",
+        "source_git_blob_sha": "eb01d8dfab86f43b6a877d43df9f264ef8fec1f8",
+        "status": "parsed",
+        "event_rows": 1261,
+        "numbered_trials": 401,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 1,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 0,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 360,
+        "eligible_catch": 40,
+        "present_seen": 161,
+        "present_unseen": 199,
+        "catch_seen": 0,
+        "catch_unseen": 40,
+        "event_code_counts": {
+          "11": 90,
+          "12": 90,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 26,
+          "122": 30,
+          "124": 161,
+          "125": 239,
+          "128": 405
+        },
+        "seen_rate": 0.44722222222222224,
+        "catch_false_alarm_rate": 0,
+        "second_minus_first_seen_rate": 0.02777777777777779
+      },
+      "strata": [
+        {
+          "subject": "sub-07",
+          "hemifield": "left",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.0474252,
+          "seen_rate_low": 0.4111111111111111,
+          "seen_rate_high": 0.5333333333333333,
+          "high_minus_low": 0.12222222222222223
+        },
+        {
+          "subject": "sub-07",
+          "hemifield": "right",
+          "n_low": 90,
+          "n_high": 90,
+          "median_contrast": 0.03792835,
+          "seen_rate_low": 0.3888888888888889,
+          "seen_rate_high": 0.45555555555555555,
+          "high_minus_low": 0.06666666666666665
+        }
+      ]
+    },
+    {
+      "qc": {
+        "subject": "sub-08",
+        "source_git_blob_sha": "c269a2d74ca0817ae51d4b189a5b455c5bc87334",
+        "status": "parsed",
+        "event_rows": 1252,
+        "numbered_trials": 401,
+        "unassigned_event_rows": 0,
+        "unclassified_trials": 1,
+        "ambiguous_stimulus_trials": 0,
+        "label_missing": 223,
+        "label_conflict": 0,
+        "contrast_missing": 0,
+        "contrast_conflict": 0,
+        "eligible_present": 159,
+        "eligible_catch": 18,
+        "present_seen": 78,
+        "present_unseen": 81,
+        "catch_seen": 0,
+        "catch_unseen": 18,
+        "event_code_counts": {
+          "11": 90,
+          "12": 90,
+          "21": 90,
+          "22": 90,
+          "31": 20,
+          "32": 20,
+          "121": 23,
+          "122": 25,
+          "124": 182,
+          "125": 217,
+          "128": 405
+        },
+        "seen_rate": 0.49056603773584906,
+        "catch_false_alarm_rate": 0,
+        "second_minus_first_seen_rate": -0.05648734177215187
+      },
+      "strata": [
+        {
+          "subject": "sub-08",
+          "hemifield": "left",
+          "n_low": 40,
+          "n_high": 40,
+          "median_contrast": 0.0297374,
+          "seen_rate_low": 0.425,
+          "seen_rate_high": 0.575,
+          "high_minus_low": 0.14999999999999997
+        },
+        {
+          "subject": "sub-08",
+          "hemifield": "right",
+          "n_low": 39,
+          "n_high": 39,
+          "median_contrast": 0.0351755,
+          "seen_rate_low": 0.358974358974359,
+          "seen_rate_high": 0.5897435897435898,
+          "high_minus_low": 0.23076923076923078
+        }
+      ]
+    }
+  ]
+}
