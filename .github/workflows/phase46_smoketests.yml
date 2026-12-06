@@ -1,0 +1,28 @@
+name: Phase 46 reproducibility smoke tests
+on:
+  push:
+    paths:
+      - "reproducibility/phase46_audit_nocue.py"
+      - ".github/workflows/phase46_smoketests.yml"
+  pull_request:
+    paths:
+      - "reproducibility/phase46_audit_nocue.py"
+      - ".github/workflows/phase46_smoketests.yml"
+  workflow_dispatch:
+
+jobs:
+  phase46-self-tests:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out research code
+        uses: actions/checkout@v4
+      - name: Use Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile reproducibility source
+        run: python -m py_compile reproducibility/phase46_audit_nocue.py
+      - name: Run deterministic parser fixtures
+        run: python reproducibility/phase46_audit_nocue.py --self-test
