@@ -8,3 +8,5 @@ Joe Lewis proposed that a core could be tied to matter and that the physical str
 4. State what outcome in a sensor-substitution comparison would count for an effect beyond readout. Distinguish physical influence, reported experience and the rule needed to explain who has a particular experience if the underlying property is present throughout matter.
 
 [Dream experiment](https://doi.org/10.1038/s41467-018-05547-0) · [Closed-eye optical comparison](https://doi.org/10.1038/s43856-024-00572-1)
+
+Joe added a question about whether a cluster of electrodes could supply a person's energy. Extend the physical analysis with a lossless model of 100 identical precharged capacitors. Calculate voltage and stored energy when connected in series and in parallel with matched polarity. Relate the source of charge separation in that illustration to the different mechanism that maintains ion gradients in a living cell.
