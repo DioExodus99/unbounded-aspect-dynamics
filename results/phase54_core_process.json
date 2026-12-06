@@ -1,0 +1,83 @@
+{
+  "model_truth_table": [
+    {
+      "core_available": 0,
+      "process_active": 0,
+      "core_and_process_predict_experience": 0,
+      "process_alone_predicts_experience": 0,
+      "dual_encoded_model_predictions": [
+        0,
+        1
+      ]
+    },
+    {
+      "core_available": 0,
+      "process_active": 1,
+      "core_and_process_predict_experience": 0,
+      "process_alone_predicts_experience": 1,
+      "dual_encoded_model_predictions": [
+        0,
+        2
+      ]
+    },
+    {
+      "core_available": 1,
+      "process_active": 0,
+      "core_and_process_predict_experience": 0,
+      "process_alone_predicts_experience": 0,
+      "dual_encoded_model_predictions": [
+        0,
+        1
+      ]
+    },
+    {
+      "core_available": 1,
+      "process_active": 1,
+      "core_and_process_predict_experience": 1,
+      "process_alone_predicts_experience": 1,
+      "dual_encoded_model_predictions": [
+        1,
+        2
+      ]
+    }
+  ],
+  "which_process_states_fit_reported_feeling_after_bilateral_insula_loss": {
+    "core_and_process_predict_experience": [],
+    "process_alone_predicts_experience": [
+      1
+    ]
+  },
+  "sources_and_descriptive_counts": {
+    "pain_reports_after_insular_stimulation": {
+      "doi": "10.1016/j.pain.2009.07.014",
+      "stimulations_eliciting_pain": {
+        "count": 49,
+        "total": 472,
+        "percent": 10.38135593220339
+      },
+      "participants_reporting_evoked_pain": {
+        "count": 38,
+        "total": 142,
+        "percent": 26.760563380281692
+      }
+    },
+    "feeling_reports_after_bilateral_insula_loss": {
+      "doi": "10.1093/cercor/bhs077",
+      "cases_examined_here": 1,
+      "process_assay_in_this_case": null
+    },
+    "pontine_target_overlap_by_selected_lesion_group": {
+      "doi": "10.1212/WNL.0000000000003404",
+      "coma_lesions": {
+        "count": 10,
+        "total": 12,
+        "percent": 83.33333333333333
+      },
+      "noncoma_lesions_including_peripheral_overlap": {
+        "count": 1,
+        "total": 24,
+        "percent": 4.166666666666667
+      }
+    }
+  }
+}
