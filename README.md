@@ -52,6 +52,13 @@ Evaluate generalization on participants held out during model design, calibratio
 
 A candidate feature is rejected or narrowed if it fails strong conventional models and preregistered controls. Details in [`notes/PHASE_40_PROTOCOL.md`](notes/PHASE_40_PROTOCOL.md), [`notes/PHASE_41_RESEARCH_REPORT.md`](notes/PHASE_41_RESEARCH_REPORT.md) and [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md).
 
+## Phase 42: testing compatibility with established physics
+
+An optional spacetime-geometry and stress-energy block can be added to UAD as a **bookkeeping extension**, provided the physical variables satisfy standard general relativity. A reproducible Schwarzschild clock calculation recovers the established gravitational redshift with **no UAD-specific correction**. This does **not** establish controllable spacetime warping or consciousness changing external physical outcomes.
+
+- [Phase 42 physical-consistency report](notes/PHASE_42_REALITY_WARPING_COMPATIBILITY.md)
+- [Phase 42 Python sanity check](reproducibility/phase42_relativity_bridge.py)
+
 ## Data and independent research
 
 - EEG dataset: *Neural representation of consciously seen and unseen information*, OpenNeuro `ds005273`; [NEMAR mirror](https://nemar.org/dataset/on005273), DOI `10.82901/nemar.on005273`; originally released under CC0. **Raw participant EEG waveforms are not included here.**
