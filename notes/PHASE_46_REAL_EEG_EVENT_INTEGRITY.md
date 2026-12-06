@@ -62,7 +62,7 @@ For example:
 - **sub-16/nocue**: 329/360 derived values missing; 328 candidates.
 - **sub-16/noninformative**: 326/360 missing; 323 candidates.
 - **sub-04/informative**: 251/360 missing; 250 candidates.
-- Fifteen additional development recordings with smaller or larger missing-label counts are documented in the machine-readable audit.
+- Twelve additional development recordings with missing-label counts are documented in the machine-readable audit.
 
 ## Missing-label sensitivity: not a confidence interval
 
