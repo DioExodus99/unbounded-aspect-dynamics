@@ -52,6 +52,16 @@ Evaluate generalization on participants held out during model design, calibratio
 
 A candidate feature is rejected or narrowed if it fails strong conventional models and preregistered controls. Details in [`notes/PHASE_40_PROTOCOL.md`](notes/PHASE_40_PROTOCOL.md), [`notes/PHASE_41_RESEARCH_REPORT.md`](notes/PHASE_41_RESEARCH_REPORT.md) and [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md).
 
+## Phase 43: testing a controlled gravity-source prediction
+
+A theoretical **1,000 kg movable spherical source** was compared at two positions, 1 m and 3 m from a pair of detector sites separated by 0.1 m. Standard physics predicts a **1.11128 microGal modulation** in the two-point radial acceleration difference, and a much smaller gravitational clock-rate difference (\(6.75\times10^{-26}\) fractional rate in the near configuration).
+
+- [Read Phase 43 feasibility and falsification protocol](notes/PHASE_43_CONTROLLED_GRAVITY_FEASIBILITY.md)
+- [Run Phase 43 Python source](reproducibility/phase43_lab_gravity_feasibility.py)
+- [Inspect numeric result record](results/phase43_lab_gravity_feasibility.json)
+
+**These are calculations, not lab measurements or a UAD-specific gravitational effect.** This extension currently offers a way to record and analyze known physics, not a new mechanism for changing spacetime or evidence of consciousness controlling matter.
+
 ## Phase 42: testing compatibility with established physics
 
 An optional spacetime-geometry and stress-energy block can be added to UAD as a **bookkeeping extension**, provided the physical variables satisfy standard general relativity. A reproducible Schwarzschild clock calculation recovers the established gravitational redshift with **no UAD-specific correction**. This does **not** establish controllable spacetime warping or consciousness changing external physical outcomes.
