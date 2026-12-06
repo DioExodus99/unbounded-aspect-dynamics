@@ -1,0 +1,59 @@
+{
+  "status": "spot-check of four development subject×task public event TSVs only; no EEG electrical signals read",
+  "dataset": "ds006171 / NEMAR on006171",
+  "field": "sample",
+  "normative_reference": "BIDS v1.8.0 optional `sample` column is an integer onset sample index; sample parsing should be validated",
+  "files": [
+    {
+      "path": "sub-01/eeg/sub-01_task-nocue_events.tsv",
+      "source_git_blob_sha": "7d579cb1b3523721855863c856f9de84ae7ebc19",
+      "rows": 1253,
+      "numeric": 1178,
+      "non_numeric": 75,
+      "examples": [
+        "ጪ",
+        "က",
+        "᭖"
+      ]
+    },
+    {
+      "path": "sub-03/eeg/sub-03_task-noninformative_events.tsv",
+      "source_git_blob_sha": "18052bf7e6e8db5b3ce54275c99cf5bc836cc033",
+      "rows": 2044,
+      "numeric": 1963,
+      "non_numeric": 81,
+      "examples": [
+        "ᒃ",
+        "ᦥ",
+        "᧟"
+      ]
+    },
+    {
+      "path": "sub-04/eeg/sub-04_task-informative_events.tsv",
+      "source_git_blob_sha": "17ccdb89e923688dd691d9942473f0416ea962ad",
+      "rows": 2056,
+      "numeric": 1979,
+      "non_numeric": 77,
+      "examples": [
+        "➳",
+        "ⴀ",
+        "ⵂ"
+      ]
+    },
+    {
+      "path": "sub-16/eeg/sub-16_task-nocue_events.tsv",
+      "source_git_blob_sha": "8977ca0438fc1c3d1fe5df12c7bdeb6d496aae22",
+      "rows": 1255,
+      "numeric": 1179,
+      "non_numeric": 76,
+      "examples": [
+        "᜜",
+        "᮶",
+        "ᯯ"
+      ]
+    }
+  ],
+  "interpretation": "Some sample entries appear as nonnumeric Unicode strings in the public TSV view. Do not coerce or assume sample onsets are usable. The field's presentation/export may be responsible; this check says nothing about the continuous EEG BDF signal integrity. Onset seconds and photodiode event 128 require independent raw-signal timing validation.",
+  "heldout_subjects": "25-36 remain unexamined",
+  "source": "https://github.com/nemarDatasets/on006171"
+}
