@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 52 trial-history result
+
+After a change cue, the next correct ordinary response was 63 ms slower on average across 24 participants. The [trial-history analysis](notes/PHASE_52_TRIAL_HISTORY.md) estimates carryover through three trials and explains which conclusions would require a delayed learning test.
+
 ## Phase 51 behavioral result
 
 On 4,320 change trials, 24 participants pressed only the replacement pedal 49.4% of the time and both pedals 39.4% of the time. The [action-revision report](notes/PHASE_51_ACTION_REVISION.md) compares this instructed switch with published evidence on choosing a detour to the same destination.
