@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 49 development result
+
+A second timing check added 28 trials across 24 participants. The 10 Hz phase-by-target term again gave no average predictive gain. [Report and reproducible results](notes/PHASE_49_TIMING_SENSITIVITY.md).
+
 ## Research conversation archive
 
 [Browse the research conversation archive](archive/README.md) for the recovered Phases 13–28 transcript, Phases 39–47 excerpts, Phase 48 exchanges and remaining gaps.

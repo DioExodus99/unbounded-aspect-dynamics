@@ -16,7 +16,7 @@ CATCH = {31, 32}
 RESPONSE = {124: 1, 125: 0}
 
 
-def audit(bdf_path, events_path, *, collect_features=False):
+def audit(bdf_path, events_path, *, collect_features=False, timing_review=None):
     raw = mne.io.read_raw_bdf(bdf_path, preload=False, verbose="ERROR")
     fs = raw.info["sfreq"]
     if fs != 1024 or raw.first_samp != 0:
@@ -39,7 +39,7 @@ def audit(bdf_path, events_path, *, collect_features=False):
         rows = list(csv.DictReader(stream, delimiter="\t"))
 
     counts = Counter()
-    by_trial = defaultdict(list)
+    matches = []
     for row in rows:
         rounded_onset = round(float(row["onset"]) * fs)
         code = int(row["value"])
@@ -62,7 +62,13 @@ def audit(bdf_path, events_path, *, collect_features=False):
             and status[index] == code and status[index - 1] != code
         )
         counts["event_status_edges_matched" if matched else "event_status_edges_unmatched"] += 1
-        by_trial[row["trial_number"]].append((index, code, row["subjective_r"], matched, row["gabor_contrast"]))
+        matches.append((index, matched))
+    if timing_review is not None:
+        matches = timing_review(rows, matches, status, fs, counts)
+    by_trial = defaultdict(list)
+    for row, (index, matched) in zip(rows, matches, strict=True):
+        by_trial[row["trial_number"]].append((index, int(row["value"]), row["subjective_r"],
+                                             matched, row["gabor_contrast"]))
 
     # Define the engineering check using the standard BioSemi cap geometry only.
     montage = mne.channels.make_standard_montage("biosemi128")
