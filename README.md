@@ -67,6 +67,16 @@ The complete-case seen fraction is **47.96%**, but its purely logical missing-da
 
 **Status:** New public metadata analysis, **not** a new neural/subjective consciousness observation or a refutation of the authors' reported alpha-phase null.
 
+**Focused no-cue supplement:** A separate development-only audit confirms the broad study's **6,788 labeled stimulus-present trials**, and finds a descriptive **+14.44 percentage-point median higher-minus-lower contrast seen-rate difference** across 48 participant/visual-field strata (43 positive, 3 negative, 2 ties). This is a stimulus-strength/reporting association, **not** evidence of causal neural phase or phenomenal consciousness.
+
+A post hoc source check found **7,536/7,536 matching subjective-response fields and raw response markers**; **2,051 of 2,059 apparently missing fields** nonetheless have a raw 124/125 marker. Each of eight affected subjects has one initial marker gap, after which later explicit fields remain blank. These labels were **not** backfilled; author confirmation is pending.
+
+- [Focused real behavioral audit](notes/PHASE_46_REAL_BEHAVIORAL_AUDIT.md)
+- [Cross-audit reconciliation](notes/PHASE_46_CROSS_AUDIT_RECONCILIATION.md)
+- [No-cue source and tests](reproducibility/phase46_audit_nocue.py)
+- [No-cue contrast/QC result summary](results/phase46_nocue_development_summary.json)
+- [Post hoc concordance summary](results/phase46_marker_concordance_summary.json)
+
 ## Phase 45: neural phase versus causal mechanism
 
 **New causal-identifiability checks:** Two exactly constructed models predict the **same** phase-proxy/perceptual-report observations (including 80% Bayes-optimal classification accuracy), while predicting **different outcomes under hypothetical phase interventions**. A second model demonstrates that randomized stimulation which changes phase and alpha power together cannot identify a uniquely phase-mediated effect. A third test shows that **noncausal preprocessing can turn a completely uninformative prestimulus signal into a false 100%-accurate predictor**.
