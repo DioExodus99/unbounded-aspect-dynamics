@@ -1,0 +1,256 @@
+{
+  "excluded": {
+    "other_stage": 30,
+    "unreadable_source_zip_entry": 3
+  },
+  "subjects": 32,
+  "label_counts": {
+    "1": 18,
+    "0": 14
+  },
+  "scores": {
+    "training_rate": {
+      "brier": 0.2504717777777778,
+      "auc": 0.5
+    },
+    "mean_alpha": {
+      "brier": 0.2468142000140449,
+      "auc": 0.5793650793650793
+    },
+    "mean_alpha_and_timing": {
+      "brier": 0.2559107719027204,
+      "auc": 0.4841269841269842
+    }
+  },
+  "brier_gain_from_timing": -0.009096571888675475,
+  "paired_bootstrap_95_percent_interval": [
+    -0.023897795023391843,
+    0.004923816603153824
+  ],
+  "features": [
+    {
+      "subject": "21",
+      "case": "CM01",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.2918313518079025,
+      "lag_one_correlation": 0.06370468014784914
+    },
+    {
+      "subject": "22",
+      "case": "CA02",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4879840223575047,
+      "lag_one_correlation": -0.1363288084184319
+    },
+    {
+      "subject": "23",
+      "case": "DM03",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.0026873468102002,
+      "lag_one_correlation": 0.26142677031328865
+    },
+    {
+      "subject": "26",
+      "case": "GP06",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4962346102631605,
+      "lag_one_correlation": -0.3982562462285569
+    },
+    {
+      "subject": "27",
+      "case": "MF07",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.8393878836513453,
+      "lag_one_correlation": -0.1416152552449067
+    },
+    {
+      "subject": "28",
+      "case": "PL08",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.444789962797958,
+      "lag_one_correlation": -0.10505608575396919
+    },
+    {
+      "subject": "29",
+      "case": "PM09",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.6399931697720296,
+      "lag_one_correlation": 0.02058000702806608
+    },
+    {
+      "subject": "30",
+      "case": "RF01",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.7906034805932043,
+      "lag_one_correlation": -0.08623810691878483
+    },
+    {
+      "subject": "31",
+      "case": "SA01",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.7270726652072534,
+      "lag_one_correlation": 0.058403769047999536
+    },
+    {
+      "subject": "32",
+      "case": "VM12",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.22765684294617,
+      "lag_one_correlation": 0.19186977525839288
+    },
+    {
+      "subject": "33",
+      "case": "BF01",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4483910914251488,
+      "lag_one_correlation": 0.0831305759847935
+    },
+    {
+      "subject": "34",
+      "case": "CE02",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.5360755485088127,
+      "lag_one_correlation": 0.08418424556961164
+    },
+    {
+      "subject": "35",
+      "case": "CS03",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.620444608076301,
+      "lag_one_correlation": 0.021447033739767134
+    },
+    {
+      "subject": "36",
+      "case": "GA04",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3608257768246856,
+      "lag_one_correlation": 0.16946109689867314
+    },
+    {
+      "subject": "37",
+      "case": "GF51",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.748593930538634,
+      "lag_one_correlation": 0.052341462443319005
+    },
+    {
+      "subject": "38",
+      "case": "MS06",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.0539152103212457,
+      "lag_one_correlation": -0.0590117304516547
+    },
+    {
+      "subject": "39",
+      "case": "RL07",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.369027828818146,
+      "lag_one_correlation": -0.23053229100636652
+    },
+    {
+      "subject": "40",
+      "case": "RM08",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.6732002226751914,
+      "lag_one_correlation": 0.20450865157517126
+    },
+    {
+      "subject": "51",
+      "case": "CF01",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.7775856526757332,
+      "lag_one_correlation": 0.24089767950361737
+    },
+    {
+      "subject": "53",
+      "case": "GV03",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.1982231794982963,
+      "lag_one_correlation": 0.08191944618686367
+    },
+    {
+      "subject": "54",
+      "case": "MS04",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.4985490797121475,
+      "lag_one_correlation": 0.011656485122262231
+    },
+    {
+      "subject": "55",
+      "case": "MN05",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.4523642801090533,
+      "lag_one_correlation": -0.18103253828902796
+    },
+    {
+      "subject": "56",
+      "case": "PS06",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.5130925770737875,
+      "lag_one_correlation": -0.22896440168622456
+    },
+    {
+      "subject": "57",
+      "case": "VE07",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.4998327004862695,
+      "lag_one_correlation": -0.429334289137425
+    },
+    {
+      "subject": "58",
+      "case": "BA01",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.3342651313956426,
+      "lag_one_correlation": -0.08352589041205556
+    },
+    {
+      "subject": "59",
+      "case": "CE21",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.7908467903654823,
+      "lag_one_correlation": -0.1816665092100447
+    },
+    {
+      "subject": "60",
+      "case": "CS31",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.1617505903878944,
+      "lag_one_correlation": -0.06054885049822628
+    },
+    {
+      "subject": "61",
+      "case": "LL04",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.2814284734492623,
+      "lag_one_correlation": 0.06906321171077427
+    },
+    {
+      "subject": "62",
+      "case": "LS05",
+      "label": 0,
+      "mean_log_alpha_fraction": -0.9533198330122628,
+      "lag_one_correlation": -0.2931639448625502
+    },
+    {
+      "subject": "63",
+      "case": "PD06",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.0652132366604978,
+      "lag_one_correlation": 0.2587004744877301
+    },
+    {
+      "subject": "64",
+      "case": "PF71",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.7232754445893457,
+      "lag_one_correlation": 0.013720395747163943
+    },
+    {
+      "subject": "65",
+      "case": "SL08",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.486607656855378,
+      "lag_one_correlation": 0.18928859083899477
+    }
+  ]
+}
