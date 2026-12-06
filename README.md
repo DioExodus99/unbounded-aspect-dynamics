@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 56 temporal limits of continuity evidence
+
+A dreamer could trace an infinity sign with their gaze. The [continuity analysis](notes/PHASE_56_CONTINUITY_LIMITS.md) shows how observation timing limits the length of a missed pause and what it would take to bound total time without experience.
+
 ## Phase 55 experience across sleep and waking
 
 A lucid dreamer answered a question during sleep and recalled it on waking. The [continuity analysis](notes/PHASE_55_DREAM_CONTINUITY.md) uses the recorded exchanges and a four-cue calculation to distinguish evidence of memory across an interval from evidence of uninterrupted experience.

@@ -1,0 +1,241 @@
+{
+  "finite_examples": [
+    {
+      "observation_times_s": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "max_pauses": 1,
+      "longest_upper_s": 1,
+      "total_upper_s": 1,
+      "dual_direct_fractions": [
+        "1/10",
+        "1/10"
+      ],
+      "dual_encoded": [
+        0.1,
+        1.0717734625362931
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "max_pauses": 2,
+      "longest_upper_s": 1,
+      "total_upper_s": 2,
+      "dual_direct_fractions": [
+        "1/10",
+        "1/5"
+      ],
+      "dual_encoded": [
+        0.1,
+        1.148698354997035
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "max_pauses": 10,
+      "longest_upper_s": 1,
+      "total_upper_s": 10,
+      "dual_direct_fractions": [
+        "1/10",
+        "1"
+      ],
+      "dual_encoded": [
+        0.1,
+        2.0
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "max_pauses": 1,
+      "longest_upper_s": 2,
+      "total_upper_s": 2,
+      "dual_direct_fractions": [
+        "1/5",
+        "1/5"
+      ],
+      "dual_encoded": [
+        0.2,
+        1.148698354997035
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "max_pauses": 2,
+      "longest_upper_s": 2,
+      "total_upper_s": 4,
+      "dual_direct_fractions": [
+        "1/5",
+        "2/5"
+      ],
+      "dual_encoded": [
+        0.2,
+        1.3195079107728942
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "max_pauses": 5,
+      "longest_upper_s": 2,
+      "total_upper_s": 10,
+      "dual_direct_fractions": [
+        "1/5",
+        "1"
+      ],
+      "dual_encoded": [
+        0.2,
+        2.0
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        1,
+        2,
+        6,
+        9,
+        10
+      ],
+      "max_pauses": 1,
+      "longest_upper_s": 4,
+      "total_upper_s": 4,
+      "dual_direct_fractions": [
+        "2/5",
+        "2/5"
+      ],
+      "dual_encoded": [
+        0.4,
+        1.3195079107728942
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        1,
+        2,
+        6,
+        9,
+        10
+      ],
+      "max_pauses": 2,
+      "longest_upper_s": 4,
+      "total_upper_s": 7,
+      "dual_direct_fractions": [
+        "2/5",
+        "7/10"
+      ],
+      "dual_encoded": [
+        0.4,
+        1.624504792712471
+      ]
+    },
+    {
+      "observation_times_s": [
+        0,
+        1,
+        2,
+        6,
+        9,
+        10
+      ],
+      "max_pauses": 5,
+      "longest_upper_s": 4,
+      "total_upper_s": 10,
+      "dual_direct_fractions": [
+        "2/5",
+        "1"
+      ],
+      "dual_encoded": [
+        0.4,
+        2.0
+      ]
+    }
+  ],
+  "verified_schedules_on_seven_unit_intervals": 64,
+  "ideal_random_probes": [
+    {
+      "target_fraction": "1/20",
+      "minimum_n_for_strict_upper_bound": 59,
+      "upper_fraction_after_all_positive": 0.049507609888226944
+    },
+    {
+      "target_fraction": "1/100",
+      "minimum_n_for_strict_upper_bound": 299,
+      "upper_fraction_after_all_positive": 0.00996914679289927
+    }
+  ],
+  "synthetic_25_point_median_on_binary_pulses": [
+    {
+      "width_samples": 12,
+      "width_ms_at_250_hz": 48,
+      "zero_outputs": 0
+    },
+    {
+      "width_samples": 13,
+      "width_ms_at_250_hz": 52,
+      "zero_outputs": 13
+    }
+  ],
+  "published_circle_pursuit_ratio_means_percent": {
+    "dreaming": "87.02",
+    "waking_perception": "90.03",
+    "waking_imagination": "64.76"
+  },
+  "dream_minus_waking_imagination_percentage_points": 22.26,
+  "study_doi": "10.1038/s41467-018-05547-0",
+  "supplement_sha256": "332c255e26bcafb496c2fe04e1a0e16a328fbbf038a76c99204051834033799b"
+}
