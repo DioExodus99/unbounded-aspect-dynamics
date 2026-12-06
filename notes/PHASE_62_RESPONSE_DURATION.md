@@ -1,0 +1,9 @@
+# Phase 62 — How long did the scalp response last?
+
+Joe Lewis proposed that experience could depend on what a person's neural network does over time. I measured how long a consistent voltage response lasted after a magnetic pulse, using the same 416 pulse windows from eight people as Phase 61. In the eleven recordings followed by a report of experience, five had a longest detected interval of 40 ms and six had no detection. Of the two no-experience recordings, one had a 60 ms interval and the other had no detection. The longest observed interval thus preceded a no-experience report. The sample provides little leverage for estimating a duration difference between people.
+
+Each interval is the longest uninterrupted stretch at one of six scalp areas. A 20 ms bin qualifies when at least 23 of 32 pulses produce the same voltage sign relative to baseline. Two adjacent bins with the same sign are required. The recording summary takes the maximum across areas, inside the 60–260 ms observation window. Zero encodes a missed detection. The pulse windows were individually checked against the Phase 61 digests. Extracting them through the shared reader also reproduced all Phase 61 results unchanged.
+
+The 190 ms and 159 ms values reported in natural sleep were durations of alpha phase-locking. The present voltage-sign duration under sedation measures a different feature. These numbers cannot be pooled. [Natural sleep study](https://doi.org/10.1038/srep30932) · [Sedation data](https://doi.org/10.18112/openneuro.ds005620.v1.0.0) · [Cohort and preprocessing](PHASE_61_RESPONSE_ORDER.md)
+
+[Run-level measurements](../results/phase62_duration.json) · [Reproduction code](../reproducibility/phase62_duration.py). Run the script from the repository root with the OpenNeuro dataset directory as its argument. The pulse analyses in Phases 63–67 use the same recordings.

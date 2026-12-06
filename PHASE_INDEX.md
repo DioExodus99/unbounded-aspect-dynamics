@@ -67,3 +67,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 59 | [Pineal gland, post-surgical self-report and motor signaling](notes/PHASE_59_PINEAL_HYPOTHESIS.md) |
 | 60 | [The distributed network hypothesis](notes/PHASE_60_DISTRIBUTED_NETWORK.md) |
 | 61 | [Response order and dream reports](notes/PHASE_61_RESPONSE_ORDER.md), [reproducer](reproducibility/phase61_response_order.py), [cohort](results/phase61_included_runs.tsv), [results](results/phase61_response_order.json) |
+| 62 | [Duration of the evoked scalp response](notes/PHASE_62_RESPONSE_DURATION.md) |

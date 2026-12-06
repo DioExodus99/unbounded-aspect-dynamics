@@ -1,0 +1,184 @@
+[
+  {
+    "participant": "sub-1055",
+    "run": "2",
+    "experience": 0,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      60,
+      0
+    ],
+    "max_duration_ms": 60
+  },
+  {
+    "participant": "sub-1057",
+    "run": "2",
+    "experience": 0,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 0
+  },
+  {
+    "participant": "sub-1016",
+    "run": "2",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 0
+  },
+  {
+    "participant": "sub-1057",
+    "run": "3",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 0
+  },
+  {
+    "participant": "sub-1060",
+    "run": "2",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      40,
+      0
+    ],
+    "max_duration_ms": 40
+  },
+  {
+    "participant": "sub-1061",
+    "run": "1",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 0
+  },
+  {
+    "participant": "sub-1064",
+    "run": "1",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 0
+  },
+  {
+    "participant": "sub-1064",
+    "run": "2",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 0
+  },
+  {
+    "participant": "sub-1067",
+    "run": "1",
+    "experience": 1,
+    "site_duration_ms": [
+      40,
+      40,
+      0,
+      0,
+      0,
+      40
+    ],
+    "max_duration_ms": 40
+  },
+  {
+    "participant": "sub-1067",
+    "run": "3",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      40,
+      0
+    ],
+    "max_duration_ms": 40
+  },
+  {
+    "participant": "sub-1074",
+    "run": "1",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 0
+  },
+  {
+    "participant": "sub-1074",
+    "run": "2",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      0,
+      0,
+      40,
+      0
+    ],
+    "max_duration_ms": 40
+  },
+  {
+    "participant": "sub-1074",
+    "run": "3",
+    "experience": 1,
+    "site_duration_ms": [
+      0,
+      0,
+      40,
+      0,
+      0,
+      0
+    ],
+    "max_duration_ms": 40
+  }
+]

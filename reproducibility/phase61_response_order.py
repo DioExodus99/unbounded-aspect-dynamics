@@ -29,7 +29,7 @@ def table(path):
         return list(csv.DictReader(stream, delimiter="\t"))
 
 
-def summarize_run(bids, row, cache):
+def load_run_epochs(bids, row, cache):
     person, run = row["participant"], row["run"]
     prefix = f"{person}_task-sed_acq-tms_run-{run}"
     directory = bids / person / "eeg"
@@ -82,14 +82,18 @@ def summarize_run(bids, row, cache):
         if not np.isfinite(response).all():
             raise ValueError(f"{prefix}: nonfinite signal")
         epochs.append(response)
-    epochs = np.array(epochs)
+    return np.array(epochs), digest.hexdigest()
+
+
+def summarize_run(bids, row, cache):
+    epochs, checksum = load_run_epochs(bids, row, cache)
     # At least 23/32 consistent signs in two consecutive bins of the same polarity.
     positive = (epochs > 0).sum(axis=0) >= 23
     negative = (epochs < 0).sum(axis=0) >= 23
     sustained = (positive[:-1] & positive[1:]) | (negative[:-1] & negative[1:])
     onsets = [int(60 + 20 * np.flatnonzero(group)[0]) if group.any() else None
               for group in sustained.T]
-    return {**row, "pulse_window_sha256": digest.hexdigest(), "first_onset_ms": onsets}
+    return {**row, "pulse_window_sha256": checksum, "first_onset_ms": onsets}
 
 
 def score(rows):
