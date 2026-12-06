@@ -4,6 +4,12 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+## Research fields and discoverability
+
+**Consciousness science · cognitive and computational neuroscience · EEG and brain-signal analysis · temporal neural dynamics · mathematical modeling · dynamical systems · causal inference · philosophy of mind · open science · reproducible research.**
+
+See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
+
 ## Research question
 
 Can the **temporal and causal organization** of neural and molecular activity explain measurable evidence of conscious perception beyond instantaneous neural-state measurements, adequate conventional history-based models, attention, memory, stimulus strength, and response biases?
