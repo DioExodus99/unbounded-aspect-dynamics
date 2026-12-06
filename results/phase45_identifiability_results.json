@@ -1,0 +1,90 @@
+{
+  "acausal_pre_event_feature_seen": 0.4,
+  "acausal_pre_event_feature_unseen": -0.4,
+  "actual_neural_intervention": false,
+  "analysis_date": "2026-12-06",
+  "causal_pre_event_feature_both_labels": 0,
+  "common_cause_model_do_phase0_report_probability": 0.5,
+  "common_cause_model_do_phase1_report_probability": 0.5,
+  "direct_model_do_phase0_report_probability": 0.2,
+  "direct_model_do_phase1_report_probability": 0.8,
+  "interpretation": "Identical observed predictions do not identify whether EEG phase causes a report; simultaneously altered phase/power mediators are not isolated; noncausal filtering can leak post-event labels into apparently pre-event features. None of this demonstrates a neural mechanism of consciousness.",
+  "observational_Bayes_accuracy": 0.8,
+  "observational_joint_both_models": [
+    {
+      "condition": [
+        0,
+        0
+      ],
+      "probability": 0.4
+    },
+    {
+      "condition": [
+        0,
+        1
+      ],
+      "probability": 0.1
+    },
+    {
+      "condition": [
+        1,
+        0
+      ],
+      "probability": 0.1
+    },
+    {
+      "condition": [
+        1,
+        1
+      ],
+      "probability": 0.4
+    }
+  ],
+  "phenomenal_consciousness_measured": false,
+  "randomized_stimulation_intention_to_treat_difference": 0.6,
+  "randomized_stimulation_joint_both_mediators": [
+    {
+      "condition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "probability": 0.4
+    },
+    {
+      "condition": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "probability": 0.1
+    },
+    {
+      "condition": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "probability": 0.1
+    },
+    {
+      "condition": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "probability": 0.4
+    }
+  ],
+  "raw_human_eeg_tested": false,
+  "selective_do_phase_difference_phase_mediated": 0.6,
+  "selective_do_phase_difference_power_mediated": 0,
+  "self_tests_passed": true,
+  "status": "exact_synthetic_causal_counterexamples_only",
+  "toy_acausal_feature_accuracy": 1,
+  "toy_causal_feature_accuracy": 0.5
+}
