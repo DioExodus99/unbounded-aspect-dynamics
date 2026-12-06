@@ -74,3 +74,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 66 | [Predicting reports with response duration](notes/PHASE_66_DURATION_PREDICTION.md) |
 | 67 | [Timing and within-person comparison](notes/PHASE_67_TIMING.md) |
 | 68 | [Experience reports and recalled content](notes/PHASE_68_EXPERIENCE_AND_RECALL.md) |
+| 69 | [Timing of alpha activity and recall at home](notes/PHASE_69_N2_SLEEP_TIMING.md) |

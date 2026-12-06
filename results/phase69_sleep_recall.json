@@ -1,0 +1,501 @@
+{
+  "excluded": {
+    "Fp1_O1_marked_bad": 31,
+    "file_artifact_fraction_over_20_percent": 9,
+    "other_stage": 72,
+    "intermediate_or_unknown_report": 11
+  },
+  "subjects": 25,
+  "label_counts": {
+    "0": 23,
+    "1": 44
+  },
+  "scores": {
+    "training_rate": {
+      "brier": 0.24837461419753087,
+      "mean_within_person_auc": 0.5,
+      "people_with_both_labels": 7
+    },
+    "mean_alpha": {
+      "brier": 0.26454448329658564,
+      "mean_within_person_auc": 0.41666666666666663,
+      "people_with_both_labels": 7
+    },
+    "mean_alpha_and_timing": {
+      "brier": 0.26904345490407233,
+      "mean_within_person_auc": 0.45238095238095244,
+      "people_with_both_labels": 7
+    }
+  },
+  "features": [
+    {
+      "subject": "DL005",
+      "case": "DL005-03",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.2061620263682526,
+      "lag_one_correlation": 0.11473184994143262
+    },
+    {
+      "subject": "DL005",
+      "case": "DL005-13",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.3770577274579827,
+      "lag_one_correlation": -0.005740920445731863
+    },
+    {
+      "subject": "DL006",
+      "case": "DL006-05",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.1997430738480932,
+      "lag_one_correlation": 0.405860166928877
+    },
+    {
+      "subject": "DL014",
+      "case": "DL014-03",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.6096417583309193,
+      "lag_one_correlation": 0.12676417409684657
+    },
+    {
+      "subject": "DL014",
+      "case": "DL014-08",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.7362796867028443,
+      "lag_one_correlation": 0.12707501342222932
+    },
+    {
+      "subject": "DL016",
+      "case": "DL016-04",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4556261098075471,
+      "lag_one_correlation": 0.23788067526662687
+    },
+    {
+      "subject": "DL017",
+      "case": "DL017-09",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.8218531171111445,
+      "lag_one_correlation": 0.12074346118142079
+    },
+    {
+      "subject": "DL019",
+      "case": "DL019-02",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.0668601463593748,
+      "lag_one_correlation": 0.2749722590156038
+    },
+    {
+      "subject": "DL019",
+      "case": "DL019-04",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.3312185079152348,
+      "lag_one_correlation": 0.14254306591843222
+    },
+    {
+      "subject": "DL019",
+      "case": "DL019-06",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.3563586626590338,
+      "lag_one_correlation": 0.28806998675921863
+    },
+    {
+      "subject": "DL019",
+      "case": "DL019-08",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.7990365843709533,
+      "lag_one_correlation": -0.031195881189258586
+    },
+    {
+      "subject": "DL019",
+      "case": "DL019-10",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.2951242297515337,
+      "lag_one_correlation": 0.44834216152756756
+    },
+    {
+      "subject": "DL021",
+      "case": "DL021-15",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.777076376335023,
+      "lag_one_correlation": -0.24746592676703547
+    },
+    {
+      "subject": "DL024",
+      "case": "DL024-05",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3152734210945702,
+      "lag_one_correlation": -0.0572371568805509
+    },
+    {
+      "subject": "DL024",
+      "case": "DL024-07",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.2611694534810904,
+      "lag_one_correlation": 0.2905417694942561
+    },
+    {
+      "subject": "DL024",
+      "case": "DL024-09",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3397014524073623,
+      "lag_one_correlation": -0.2425272483514881
+    },
+    {
+      "subject": "DL024",
+      "case": "DL024-10",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.4881275254764434,
+      "lag_one_correlation": -0.42826572605955876
+    },
+    {
+      "subject": "DL024",
+      "case": "DL024-11",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3191154358953894,
+      "lag_one_correlation": 0.010831029856667148
+    },
+    {
+      "subject": "DL024",
+      "case": "DL024-15",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4689253285590311,
+      "lag_one_correlation": 0.07618621961779655
+    },
+    {
+      "subject": "DL027",
+      "case": "DL027-09",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.621287085594482,
+      "lag_one_correlation": 0.353010054613405
+    },
+    {
+      "subject": "DL027",
+      "case": "DL027-10",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3651578594938036,
+      "lag_one_correlation": 0.046821029594166
+    },
+    {
+      "subject": "DL027",
+      "case": "DL027-11",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.651698785514879,
+      "lag_one_correlation": -0.09524959315017363
+    },
+    {
+      "subject": "DL027",
+      "case": "DL027-14",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.5951815347654124,
+      "lag_one_correlation": 0.3344329650211104
+    },
+    {
+      "subject": "DL030",
+      "case": "DL030-02",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.268739168175817,
+      "lag_one_correlation": 0.013649384065005491
+    },
+    {
+      "subject": "DL030",
+      "case": "DL030-03",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.1525980150684076,
+      "lag_one_correlation": -0.19538864881596413
+    },
+    {
+      "subject": "DL030",
+      "case": "DL030-04",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3918881665029932,
+      "lag_one_correlation": 0.14562875065355507
+    },
+    {
+      "subject": "DL030",
+      "case": "DL030-07",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3541880371782091,
+      "lag_one_correlation": 0.2122443137654897
+    },
+    {
+      "subject": "DL030",
+      "case": "DL030-10",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4823809766346472,
+      "lag_one_correlation": -0.07499522642828027
+    },
+    {
+      "subject": "DL034",
+      "case": "DL034-01",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.6629838200334424,
+      "lag_one_correlation": -0.12153024530458871
+    },
+    {
+      "subject": "DL034",
+      "case": "DL034-04",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.5829789280163729,
+      "lag_one_correlation": 0.20440187146608899
+    },
+    {
+      "subject": "DL034",
+      "case": "DL034-08",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3190706172026057,
+      "lag_one_correlation": 0.2093130553523682
+    },
+    {
+      "subject": "DL034",
+      "case": "DL034-10",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.5878465956538432,
+      "lag_one_correlation": -0.04120161042379377
+    },
+    {
+      "subject": "DL034",
+      "case": "DL034-11",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.6962293551188095,
+      "lag_one_correlation": -0.24668060886533713
+    },
+    {
+      "subject": "DL042",
+      "case": "DL042-03",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.3440793731733562,
+      "lag_one_correlation": 0.18937879004178465
+    },
+    {
+      "subject": "DL048",
+      "case": "DL048-03",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.337950630011399,
+      "lag_one_correlation": 0.11412901144751446
+    },
+    {
+      "subject": "DL049",
+      "case": "DL049-07",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.555173028820557,
+      "lag_one_correlation": 0.08696642152536019
+    },
+    {
+      "subject": "DL050",
+      "case": "DL050-08",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4371597258547368,
+      "lag_one_correlation": -0.2876470396031031
+    },
+    {
+      "subject": "DL050",
+      "case": "DL050-13",
+      "label": 0,
+      "mean_log_alpha_fraction": -0.9020058084844483,
+      "lag_one_correlation": 0.13930297974263006
+    },
+    {
+      "subject": "DL055",
+      "case": "DL055-01",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.207142814627486,
+      "lag_one_correlation": -0.052654364784108516
+    },
+    {
+      "subject": "DL055",
+      "case": "DL055-06",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.2943960852417737,
+      "lag_one_correlation": -0.27644651491332767
+    },
+    {
+      "subject": "DL059",
+      "case": "DL059-09",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.657843001838109,
+      "lag_one_correlation": -0.00056489024893101
+    },
+    {
+      "subject": "DL062",
+      "case": "DL062-01",
+      "label": 1,
+      "mean_log_alpha_fraction": -0.9137392067290613,
+      "lag_one_correlation": -0.004264847374181661
+    },
+    {
+      "subject": "DL062",
+      "case": "DL062-06",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.6281694375250995,
+      "lag_one_correlation": -0.15082585473872986
+    },
+    {
+      "subject": "DL062",
+      "case": "DL062-07",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.515481644674082,
+      "lag_one_correlation": 0.07758917757787483
+    },
+    {
+      "subject": "DL062",
+      "case": "DL062-09",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.7302661561520785,
+      "lag_one_correlation": 0.30094184169684135
+    },
+    {
+      "subject": "DL070",
+      "case": "DL070-02",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4187676130370455,
+      "lag_one_correlation": 0.046604331960473366
+    },
+    {
+      "subject": "DL070",
+      "case": "DL070-03",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.316499412904533,
+      "lag_one_correlation": -0.020866420641653206
+    },
+    {
+      "subject": "DL070",
+      "case": "DL070-04",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.467652709120134,
+      "lag_one_correlation": 0.04365314145683476
+    },
+    {
+      "subject": "DL070",
+      "case": "DL070-05",
+      "label": 1,
+      "mean_log_alpha_fraction": -0.968312241050139,
+      "lag_one_correlation": 0.3894574927545049
+    },
+    {
+      "subject": "DL070",
+      "case": "DL070-09",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4438856160041915,
+      "lag_one_correlation": 0.02991783689402948
+    },
+    {
+      "subject": "DL070",
+      "case": "DL070-11",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.0354554290461946,
+      "lag_one_correlation": 0.2696455645982367
+    },
+    {
+      "subject": "DL073",
+      "case": "DL073-04",
+      "label": 0,
+      "mean_log_alpha_fraction": -0.9672581225402481,
+      "lag_one_correlation": 0.12904832242955877
+    },
+    {
+      "subject": "DL073",
+      "case": "DL073-13",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4326694617457925,
+      "lag_one_correlation": 0.03500931983084594
+    },
+    {
+      "subject": "DL073",
+      "case": "DL073-15",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.450314050571366,
+      "lag_one_correlation": 0.09068111924575041
+    },
+    {
+      "subject": "DL078",
+      "case": "DL078-02",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.0674481291798796,
+      "lag_one_correlation": -0.14016626722890496
+    },
+    {
+      "subject": "DL078",
+      "case": "DL078-04",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4087222217226931,
+      "lag_one_correlation": -0.12038747730494169
+    },
+    {
+      "subject": "DL078",
+      "case": "DL078-07",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.4610541422283638,
+      "lag_one_correlation": 0.1765720659339723
+    },
+    {
+      "subject": "DL079",
+      "case": "DL079-01",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.2038538792594875,
+      "lag_one_correlation": 0.23017164152439287
+    },
+    {
+      "subject": "DL079",
+      "case": "DL079-02",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.6618640578075465,
+      "lag_one_correlation": 0.3986886094629557
+    },
+    {
+      "subject": "DL079",
+      "case": "DL079-05",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.4715819850292757,
+      "lag_one_correlation": -0.20193582765659104
+    },
+    {
+      "subject": "DL079",
+      "case": "DL079-09",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.4746715338423968,
+      "lag_one_correlation": 0.20635878618839226
+    },
+    {
+      "subject": "DL080",
+      "case": "DL080-07",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.6619909705058293,
+      "lag_one_correlation": -0.09151395087422262
+    },
+    {
+      "subject": "DL080",
+      "case": "DL080-09",
+      "label": 0,
+      "mean_log_alpha_fraction": -1.7069620234716676,
+      "lag_one_correlation": 0.2111277337991056
+    },
+    {
+      "subject": "DL086",
+      "case": "DL086-10",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.0912523752793128,
+      "lag_one_correlation": 0.44522157065060125
+    },
+    {
+      "subject": "DL086",
+      "case": "DL086-13",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.3661679576523846,
+      "lag_one_correlation": 0.028534081083712456
+    },
+    {
+      "subject": "DL086",
+      "case": "DL086-14",
+      "label": 1,
+      "mean_log_alpha_fraction": -1.5678684926692845,
+      "lag_one_correlation": -0.21539534957129075
+    },
+    {
+      "subject": "DL100",
+      "case": "DL100-13",
+      "label": 0,
+      "mean_log_alpha_fraction": -2.128751176485379,
+      "lag_one_correlation": -0.1309003563759678
+    }
+  ]
+}
