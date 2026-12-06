@@ -37,6 +37,14 @@
 - **Post hoc no-cue raw response check:** explicit subjective fields matched same-trial 124/125 markers for all 7,536 jointly coded trials. Of 2,059 missing derived fields, 2,051 still had one raw response marker; 8 had none, each at the start of a longer missing-field run. No missing labels were imputed or primary outcomes altered. [No-cue research supplement](notes/PHASE_46_REAL_BEHAVIORAL_AUDIT.md); [cross-audit reconciliation](notes/PHASE_46_CROSS_AUDIT_RECONCILIATION.md).
 - **Convergence:** independent event-counting approaches agree on the 6,788 no-cue present labeled trials; both analyze the same source dataset, so this is not independent human experimental replication. The original published phase-null result remains unchallenged by EEG data here.
 
+## Phase 46 — corrected public behavioral event audit
+
+- On OpenNeuro ds006171, **70 available task event tables** from development participants 01–24 contain **25,190 stimulus-present trial records**.
+- Although **3,629** stimulus rows initially lacked 'subjective_r', response triggers **124/125** matching the same trial number recover **3,610** of them, leaving **19 genuinely unresolved under the specified reconstruction rule**. All **21,561** prepopulated labels matched the uniquely identified response marker. The initial missingness counts must not be mistaken for missing human responses.
+- The separate event 'sample' field has mixed/non-numeric representations. Noninformative cue event codes and photodiode timing must be author-confirmed before waveform processing.
+- **No EEG waveforms have been analyzed** and no causal role of alpha phase or physical mechanism of phenomenal consciousness has been demonstrated. Test subjects 25–36 remain untouched.
+- [Full Phase 46 report](notes/PHASE_46_EVENT_LABEL_RECOVERY_AND_SDT_READINESS.md) and [auditable corrected output](results/phase46_response_recovery_summary.json).
+
 ## Unresolved
 - Whether consciousness is best understood as a process, property, relation or another kind of phenomenon.
 - Whether any proposed UAD feature is necessary, sufficient or specific to conscious perception.
