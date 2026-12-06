@@ -1,0 +1,190 @@
+{
+  "phase": 46,
+  "scope": "nocue development only, post hoc cross-field diagnostic",
+  "batch": "13_24",
+  "not_a_primary_result": true,
+  "subjects": [
+    {
+      "subject": "sub-13",
+      "source_git_blob_sha": "782453b69c28cdd57909607ddebcf67f7a8ddff7",
+      "subjective_labeled_with_one_raw_marker": 272,
+      "agree": 272,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 127,
+      "missing_field_without_raw_marker": 1,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": [
+        273
+      ]
+    },
+    {
+      "subject": "sub-14",
+      "source_git_blob_sha": "865eaa86644e0390954070d9921068901fe05412",
+      "subjective_labeled_with_one_raw_marker": 157,
+      "agree": 157,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 242,
+      "missing_field_without_raw_marker": 1,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": [
+        158
+      ]
+    },
+    {
+      "subject": "sub-15",
+      "source_git_blob_sha": "554f983e1dd6117143e4156e6f74755a8a52b0ba",
+      "subjective_labeled_with_one_raw_marker": 117,
+      "agree": 117,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 282,
+      "missing_field_without_raw_marker": 1,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": [
+        118
+      ]
+    },
+    {
+      "subject": "sub-16",
+      "source_git_blob_sha": "8977ca0438fc1c3d1fe5df12c7bdeb6d496aae22",
+      "subjective_labeled_with_one_raw_marker": 36,
+      "agree": 36,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 363,
+      "missing_field_without_raw_marker": 1,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": [
+        37
+      ]
+    },
+    {
+      "subject": "sub-17",
+      "source_git_blob_sha": "c94b3c83202e7055ebc5e1eaa0227b2d6b2e4592",
+      "subjective_labeled_with_one_raw_marker": 400,
+      "agree": 400,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 0,
+      "missing_field_without_raw_marker": 0,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": []
+    },
+    {
+      "subject": "sub-18",
+      "source_git_blob_sha": "64117910706263d4628444ae4cbcb45b89c9f6b2",
+      "subjective_labeled_with_one_raw_marker": 161,
+      "agree": 161,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 238,
+      "missing_field_without_raw_marker": 1,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": [
+        162
+      ]
+    },
+    {
+      "subject": "sub-19",
+      "source_git_blob_sha": "a0292876731b65a2750a7e89410235647f85d343",
+      "subjective_labeled_with_one_raw_marker": 397,
+      "agree": 397,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 0,
+      "missing_field_without_raw_marker": 0,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": []
+    },
+    {
+      "subject": "sub-20",
+      "source_git_blob_sha": "b96a33a5c688b5461ad30ece3da7aa408f218bd2",
+      "subjective_labeled_with_one_raw_marker": 54,
+      "agree": 54,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 345,
+      "missing_field_without_raw_marker": 1,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": [
+        55
+      ]
+    },
+    {
+      "subject": "sub-21",
+      "source_git_blob_sha": "e5a6cceadadda5d0ce8d21238495236bfac25252",
+      "subjective_labeled_with_one_raw_marker": 400,
+      "agree": 400,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 0,
+      "missing_field_without_raw_marker": 0,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": []
+    },
+    {
+      "subject": "sub-22",
+      "source_git_blob_sha": "d30358a10f2ad0ebaa205db1974ce76cde687aa6",
+      "subjective_labeled_with_one_raw_marker": 400,
+      "agree": 400,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 0,
+      "missing_field_without_raw_marker": 0,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": []
+    },
+    {
+      "subject": "sub-23",
+      "source_git_blob_sha": "afcb3b83d49807fa0828e244a4b57cdd2ed6d592",
+      "subjective_labeled_with_one_raw_marker": 400,
+      "agree": 400,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 0,
+      "missing_field_without_raw_marker": 0,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": []
+    },
+    {
+      "subject": "sub-24",
+      "source_git_blob_sha": "0c2d1c56ac37ea5554963f1258b5d59fcd446c96",
+      "subjective_labeled_with_one_raw_marker": 167,
+      "agree": 167,
+      "disagree": 0,
+      "labeled_without_raw_marker": 0,
+      "labeled_both_raw_markers": 0,
+      "missing_field_with_one_raw_marker": 232,
+      "missing_field_without_raw_marker": 1,
+      "missing_field_both_raw_markers": 0,
+      "mismatch_trial_ids": [],
+      "unlabeled_no_marker_trial_ids": [
+        168
+      ]
+    }
+  ]
+}
