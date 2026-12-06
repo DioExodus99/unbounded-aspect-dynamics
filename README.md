@@ -12,7 +12,7 @@ See [20 suggested GitHub repository Topics](TOPICS.md). These classifications de
 
 ## Phase 58 cluster turnover and memory
 
-The [turnover model](notes/PHASE_58_CLUSTER_TURNOVER.md) calculates how a cluster can keep producing material as its size declines, and when replacement preserves a stored pattern.
+The [turnover model](notes/PHASE_58_CLUSTER_TURNOVER.md) calculates how a cluster can keep producing material as its size declines, how continuous and intermittent turnover can give the same size trace, and when replacements preserve a pattern.
 
 ## Phase 57 electrodes, energy and memory
 

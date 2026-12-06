@@ -23,6 +23,32 @@ def count_history():
     return history
 
 
+def activity_profiles(history):
+    """Treat each count interval as one hour of piecewise-constant material flow."""
+    profiles = {}
+    for name, multipliers in (("continuous", (1, 1)), ("pulsed", (2, 0))):
+        phases = []
+        for row in history:
+            production = row["added"] + row["remade"]
+            loss = row["degraded"] + row["released"]
+            size = Fraction(row["start"])
+            frames = []
+            for multiplier in multipliers:
+                produced_per_hour = multiplier * production
+                lost_per_hour = multiplier * loss
+                size += Fraction(produced_per_hour - lost_per_hour, 2)
+                frames.append({"production_per_hour": produced_per_hour,
+                               "loss_per_hour": lost_per_hour,
+                               "end_size_in_continuous_flow_model": float(size)})
+            if size != row["end"]:
+                raise ArithmeticError("Activity profile changed the interval balance")
+            phases.append({"phase": row["phase"], "half_hour_segments": frames,
+                           "active_fraction": sum(f["production_per_hour"] + f["loss_per_hour"] > 0
+                                                  for f in frames) / len(frames)})
+        profiles[name] = phases
+    return profiles
+
+
 def retention(replace, copy, steps, sites):
     original = (1 - replace) ** steps
     flip = replace * (1 - copy)
@@ -51,8 +77,10 @@ def retention(replace, copy, steps, sites):
 if __name__ == "__main__":
     replace = Fraction(1, 5)
     steps, sites = 10, 20
+    history = count_history()
     result = {
-        "illustrative_count_history": count_history(),
+        "illustrative_count_history": history,
+        "illustrative_turnover_activity": activity_profiles(history),
         "maintained_sites": sites,
         "steps": steps,
         "replacement_probability_per_site_per_step": float(replace),

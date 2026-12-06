@@ -18,6 +18,21 @@ In the example, the cluster makes 12 particles during the peak interval and 10 d
 
 The same decline would occur with 15 particles broken down internally and zero released. Even knowing production and size exactly fixes only the combined loss. Counts outside the cluster, linked to a source, would be needed to attribute losses to release. The model assumes no autonomous reproduction by the released parts.
 
+## What if the cluster is always doing something?
+
+Joe added that the cluster could be in constant action. Interpret this as some part of the cluster carrying out a specified process throughout each phase. Different particles can take turns, and the rate can change. For a concrete calculation, use material turnover as the candidate activity. Model the earlier flows as continuous rates over one hour per phase. Fractions of a particle in the rate model describe aggregate flow.
+
+During growth, peak and decline, the continuous version makes 14, 12 and 10 particles per hour and loses 9, 12 and 15 per hour, respectively. There is activity in all three phases. For comparison, carry out the same amount of production and loss at twice those rates for the first half of each hour and pause both for the second half. The two histories have the same hourly endpoints. At the plateau they have the **same size at every instant**, including during the pause:
+
+| Peak interval starting at 105 | Production and loss per hour, first half | Production and loss per hour, second half | Size throughout | Fraction of hour with turnover |
+|---|---|---|---:|---:|
+| Continuous turnover | 12 made, 12 lost | 12 made, 12 lost | 105 | 100% |
+| Turnover in a burst | 24 made, 24 lost | 0 made, 0 lost | 105 | 50% |
+
+A perfect size record, even with an exact total of particles made and lost during the hour, cannot separate these two histories at the plateau. Time-resolved evidence of exchange could. These are stipulated rates. Real particles change in discrete events, so a biological test must say what counts as ongoing action, how long a pause would matter, and how reliably it could be detected. If the proposed activity is internal electrical signaling, that process needs its own measure: material turnover might pause while signaling continues.
+
+This gives the original thing-or-action question a concrete candidate. A core could be a persistent organization maintained by the activity of changing parts. The count example shows that this arrangement is possible. To claim that this particular activity is necessary for experience would require a separate observation of experience and a test during a verified interruption of that activity. [Temporal sampling limits](PHASE_56_CONTINUITY_LIMITS.md)
+
 ## What can remain after the original material is gone?
 
 Suppose a site holds a binary state such as left or right. It has probability $r$ of getting a new particle in a step. At replacement, the new particle takes its predecessor's current state with probability $c$. Otherwise it takes the opposite state. Unreplaced particles retain their state. Copying here is an assumption that some local mechanism passes information across replacement.

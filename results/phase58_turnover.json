@@ -40,6 +40,108 @@
       ]
     }
   ],
+  "illustrative_turnover_activity": {
+    "continuous": [
+      {
+        "phase": "growth",
+        "half_hour_segments": [
+          {
+            "production_per_hour": 14,
+            "loss_per_hour": 9,
+            "end_size_in_continuous_flow_model": 102.5
+          },
+          {
+            "production_per_hour": 14,
+            "loss_per_hour": 9,
+            "end_size_in_continuous_flow_model": 105.0
+          }
+        ],
+        "active_fraction": 1.0
+      },
+      {
+        "phase": "peak plateau",
+        "half_hour_segments": [
+          {
+            "production_per_hour": 12,
+            "loss_per_hour": 12,
+            "end_size_in_continuous_flow_model": 105.0
+          },
+          {
+            "production_per_hour": 12,
+            "loss_per_hour": 12,
+            "end_size_in_continuous_flow_model": 105.0
+          }
+        ],
+        "active_fraction": 1.0
+      },
+      {
+        "phase": "decline",
+        "half_hour_segments": [
+          {
+            "production_per_hour": 10,
+            "loss_per_hour": 15,
+            "end_size_in_continuous_flow_model": 102.5
+          },
+          {
+            "production_per_hour": 10,
+            "loss_per_hour": 15,
+            "end_size_in_continuous_flow_model": 100.0
+          }
+        ],
+        "active_fraction": 1.0
+      }
+    ],
+    "pulsed": [
+      {
+        "phase": "growth",
+        "half_hour_segments": [
+          {
+            "production_per_hour": 28,
+            "loss_per_hour": 18,
+            "end_size_in_continuous_flow_model": 105.0
+          },
+          {
+            "production_per_hour": 0,
+            "loss_per_hour": 0,
+            "end_size_in_continuous_flow_model": 105.0
+          }
+        ],
+        "active_fraction": 0.5
+      },
+      {
+        "phase": "peak plateau",
+        "half_hour_segments": [
+          {
+            "production_per_hour": 24,
+            "loss_per_hour": 24,
+            "end_size_in_continuous_flow_model": 105.0
+          },
+          {
+            "production_per_hour": 0,
+            "loss_per_hour": 0,
+            "end_size_in_continuous_flow_model": 105.0
+          }
+        ],
+        "active_fraction": 0.5
+      },
+      {
+        "phase": "decline",
+        "half_hour_segments": [
+          {
+            "production_per_hour": 20,
+            "loss_per_hour": 30,
+            "end_size_in_continuous_flow_model": 100.0
+          },
+          {
+            "production_per_hour": 0,
+            "loss_per_hour": 0,
+            "end_size_in_continuous_flow_model": 100.0
+          }
+        ],
+        "active_fraction": 0.5
+      }
+    ]
+  },
   "maintained_sites": 20,
   "steps": 10,
   "replacement_probability_per_site_per_step": 0.2,
