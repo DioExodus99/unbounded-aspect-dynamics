@@ -44,7 +44,7 @@ Use real existing EEG and predeclared participant-level splits to compare:
 
 Evaluate generalization on participants held out during model design, calibration and threshold selection, using the **same information access** and comparable model complexity. Differences in reports can be affected by attention, confidence, motor behavior or memory. Neural correlations or computational information measures do **not** establish subjective consciousness or physical causation.
 
-A candidate feature is rejected or narrowed if it fails strong conventional models and preregistered controls. Details in [`protocols/PHASE_40_PROTOCOL.md`](protocols/PHASE_40_PROTOCOL.md), [`notes/PHASE_41_RESEARCH_REPORT.md`](notes/PHASE_41_RESEARCH_REPORT.md) and [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md).
+A candidate feature is rejected or narrowed if it fails strong conventional models and preregistered controls. Details in [`notes/PHASE_40_PROTOCOL.md`](notes/PHASE_40_PROTOCOL.md), [`notes/PHASE_41_RESEARCH_REPORT.md`](notes/PHASE_41_RESEARCH_REPORT.md) and [`RESEARCH_STATUS.md`](RESEARCH_STATUS.md).
 
 ## Data and independent research
 
