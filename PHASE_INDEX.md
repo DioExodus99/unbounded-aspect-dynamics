@@ -50,3 +50,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 42 | [PHASE_42_REALITY_WARPING_COMPATIBILITY.md](notes/PHASE_42_REALITY_WARPING_COMPATIBILITY.md), [phase42_relativity_bridge.py](reproducibility/phase42_relativity_bridge.py) |
 | 43 | [PHASE_43_CONTROLLED_GRAVITY_FEASIBILITY.md](notes/PHASE_43_CONTROLLED_GRAVITY_FEASIBILITY.md), [phase43_lab_gravity_feasibility.py](reproducibility/phase43_lab_gravity_feasibility.py) |
 | 44 | [PHASE_44_PHASING_AND_CONSCIOUSNESS.md](notes/PHASE_44_PHASING_AND_CONSCIOUSNESS.md), [phase44_phasing_counterexamples.py](reproducibility/phase44_phasing_counterexamples.py) |
+| 45 | [PHASE_45_CAUSAL_PHASE_IDENTIFIABILITY.md](notes/PHASE_45_CAUSAL_PHASE_IDENTIFIABILITY.md), [phase45_causal_phase_identifiability.py](reproducibility/phase45_causal_phase_identifiability.py), [phase45_identifiability_results.json](results/phase45_identifiability_results.json) |
