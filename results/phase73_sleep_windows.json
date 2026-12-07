@@ -1,0 +1,46 @@
+{
+  "healthy": {
+    "counts": {
+      "0": {
+        "opportunities": 1847,
+        "responses": 38
+      },
+      "1": {
+        "opportunities": 1741,
+        "responses": 85
+      }
+    },
+    "on": 0.04858775916649956,
+    "off": 0.03265037114532205,
+    "paired_gain": {
+      "people": 21,
+      "mean": 0.015937388021177498,
+      "bootstrap95": [
+        -0.01207185509520805,
+        0.03944874171111833
+      ]
+    }
+  },
+  "narcolepsy": {
+    "counts": {
+      "0": {
+        "opportunities": 2247,
+        "responses": 50
+      },
+      "1": {
+        "opportunities": 2166,
+        "responses": 439
+      }
+    },
+    "on": 0.17722933380103353,
+    "off": 0.01932243973172664,
+    "paired_gain": {
+      "people": 26,
+      "mean": 0.15790689406930694,
+      "bootstrap95": [
+        0.11011258228386653,
+        0.2103516210387096
+      ]
+    }
+  }
+}
