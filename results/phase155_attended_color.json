@@ -1,0 +1,19 @@
+{
+  "Object matched the attended color, noticing": {
+    "n": 495,
+    "estimate": 0.7131313131313132,
+    "interval": [
+      0.6717650189973058,
+      0.7512150606833666
+    ]
+  },
+  "Object differed in color, noticing": {
+    "n": 482,
+    "estimate": 0.13278008298755187,
+    "interval": [
+      0.10537031477802819,
+      0.16599693152639203
+    ]
+  },
+  "Match-minus-mismatch noticing fraction": 0.5803512301437613
+}
