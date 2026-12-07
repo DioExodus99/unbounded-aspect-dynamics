@@ -1,0 +1,18 @@
+{
+  "Sedation minus eyes closed, C3 slow fraction": {
+    "n": 20,
+    "estimate": 0.22090081501366665,
+    "interval": [
+      0.14997605884277915,
+      0.2951735435155833
+    ]
+  },
+  "Sedation minus eyes closed, F3 slow fraction": {
+    "n": 20,
+    "estimate": 0.16400978509633332,
+    "interval": [
+      0.06790147996783333,
+      0.25473686365580006
+    ]
+  }
+}
