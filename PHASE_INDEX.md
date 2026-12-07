@@ -201,3 +201,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 193 | [Does breaking trial pairing remove the apparent interaction?](notes/PHASE_193_PAIR_SHUFFLE.md) |
 | 194 | [Is an apparent interaction tied specifically to occipital and frontal sites?](notes/PHASE_194_CENTRAL_CONTROL.md) |
 | 195 | [Does the result hold within N2 without a stage contrast?](notes/PHASE_195_N2_ONLY_SYNERGY.md) |
+| 196 | [Does a signal interaction distinguish kinds of experience among affirmative reports?](notes/PHASE_196_IMAGERY_SYNERGY.md) |

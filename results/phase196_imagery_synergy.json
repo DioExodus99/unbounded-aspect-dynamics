@@ -1,0 +1,12 @@
+{
+  "Coded positive-content reports": 214,
+  "Hypnagogic": 54,
+  "Interaction gain for hypnagogia vs other content": {
+    "n": 62,
+    "estimate": -0.0007903609102325603,
+    "interval": [
+      -0.004545359905732159,
+      0.0026677217734673952
+    ]
+  }
+}
