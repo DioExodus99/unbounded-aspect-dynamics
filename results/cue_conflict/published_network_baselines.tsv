@@ -1,0 +1,4 @@
+network	images	shape	texture	other	timeout
+alexnet	100	23	34	43	0
+googlenet	100	21	34	45	0
+vgg	100	7	53	40	0

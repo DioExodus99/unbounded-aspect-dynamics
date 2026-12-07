@@ -1,0 +1,301 @@
+phase	task	wave	file	shape	texture	target	assistant	assistant_cue	human_n	human_shape	human_texture	human_other	timeout	human_exact	left	right	encoded_right	right_valid	votes
+953	neutral	1	boat8-truck2.png	boat	truck	shape	boat	shape	10	4	1	5	0	4	1	0.4	1.3195079107728942	0.4	boat=4 car=3 knife=2 truck=1
+954	neutral	1	car8-clock2.png	car	clock	shape	car	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	boat=1 car=9
+955	neutral	1	boat5-clock3.png	boat	clock	shape	boat	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	boat=9 elephant=1
+956	neutral	1	elephant6-bottle2.png	elephant	bottle	shape	bottle	texture	10	6	0	4	0	0	0	0.6	1.515716566510398	0.6	bear=3 cat=1 elephant=6
+957	neutral	1	truck3-bicycle1.png	truck	bicycle	shape	bicycle	texture	10	9	0	1	0	0	0	0.9	1.8660659830736148	0.9	car=1 truck=9
+958	neutral	1	chair7-bird1.png	chair	bird	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+959	neutral	1	clock7-keyboard2.png	clock	keyboard	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+960	neutral	1	truck3-cat1.png	truck	cat	shape	truck	shape	10	8	1	1	0	8	1	0.8	1.7411011265922482	0.8	car=1 cat=1 truck=8
+961	neutral	1	keyboard4-bottle2.png	keyboard	bottle	shape	bottle	texture	10	5	5	0	0	5	0	0.5	1.4142135623730951	0.5	bottle=5 keyboard=5
+962	neutral	1	oven6-bear2.png	oven	bear	shape	chair	other	10	7	0	3	0	2	0	0.7	1.624504792712471	0.7	car=1 chair=2 oven=7
+963	neutral	1	elephant6-knife2.png	elephant	knife	shape	elephant	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	bottle=1 elephant=8 oven=1
+964	neutral	1	chair5-truck3.png	chair	truck	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+965	neutral	1	clock2-dog1.png	clock	dog	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+966	neutral	1	oven4-truck3.png	oven	truck	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+967	neutral	1	bottle9-car3.png	bottle	car	shape	bottle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bottle=10
+968	neutral	1	elephant3-chair1.png	elephant	chair	shape	chair	texture	10	4	2	4	0	2	0	0.4	1.3195079107728942	0.4	bottle=3 chair=2 elephant=4 oven=1
+969	neutral	1	boat9-cat3.png	boat	cat	shape	boat	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bird=1 boat=9
+970	neutral	1	car2-bird3.png	car	bird	shape	car	shape	10	8	0	1	1	8	1	0.8	1.7411011265922482	0.8888888888888888	car=8 clock=1 na=1
+971	neutral	1	dog1-bear1.png	dog	bear	shape	dog	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	dog=10
+972	neutral	1	elephant3-oven1.png	elephant	oven	shape	chair	other	10	8	0	2	0	0	0	0.8	1.7411011265922482	0.8	bear=1 bottle=1 elephant=8
+973	neutral	1	chair7-cat1.png	chair	cat	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+974	neutral	1	bird7-cat3.png	bird	cat	shape	bird	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bird=9 dog=1
+975	neutral	1	knife6-boat3.png	knife	boat	shape	boat	texture	10	7	0	2	1	0	0	0.7	1.624504792712471	0.7777777777777778	cat=1 keyboard=1 knife=7 na=1
+976	neutral	1	knife4-car2.png	knife	car	shape	car	texture	10	8	2	0	0	2	0	0.8	1.7411011265922482	0.8	car=2 knife=8
+977	neutral	1	boat8-bird2.png	boat	bird	shape	knife	other	10	6	1	3	0	2	0	0.6	1.515716566510398	0.6	bird=1 boat=6 keyboard=1 knife=2
+978	neutral	1	bicycle4-keyboard3.png	bicycle	keyboard	shape	bicycle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bicycle=9 oven=1
+979	neutral	1	chair1-clock2.png	chair	clock	shape	chair	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bottle=1 chair=9
+980	neutral	1	bottle6-bird1.png	bottle	bird	shape	bottle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bottle=10
+981	neutral	1	bird1-bicycle2.png	bird	bicycle	shape	bird	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bird=9 cat=1
+982	neutral	1	elephant1-boat2.png	elephant	boat	shape	elephant	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	elephant=10
+983	neutral	1	keyboard7-car3.png	keyboard	car	shape	truck	other	10	9	0	1	0	0	0	0.9	1.8660659830736148	0.9	bottle=1 keyboard=9
+984	neutral	1	airplane5-bottle3.png	airplane	bottle	shape	airplane	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	airplane=10
+985	neutral	1	oven4-bottle2.png	oven	bottle	shape	oven	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	keyboard=1 oven=9
+986	neutral	1	bear6-boat3.png	bear	boat	shape	boat	texture	10	0	1	9	0	1	0	0.0	1.0	0.0	airplane=1 boat=1 bottle=1 cat=2 chair=1 clock=1 dog=1 oven=2
+987	neutral	1	bird4-airplane1.png	bird	airplane	shape	bird	shape	10	8	1	1	0	8	1	0.8	1.7411011265922482	0.8	airplane=1 bird=8 knife=1
+988	neutral	1	cat7-elephant1.png	cat	elephant	shape	cat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	cat=10
+989	neutral	1	keyboard6-chair1.png	keyboard	chair	shape	keyboard	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	bird=1 keyboard=8 knife=1
+990	neutral	1	oven4-knife2.png	oven	knife	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+991	neutral	1	truck1-bird1.png	truck	bird	shape	truck	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	dog=1 truck=9
+992	neutral	1	airplane4-elephant1.png	airplane	elephant	shape	bicycle	other	10	5	1	3	1	0	0	0.5	1.4142135623730951	0.5555555555555556	airplane=5 bird=1 boat=2 elephant=1 na=1
+993	neutral	1	bear9-knife2.png	bear	knife	shape	bear	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	bear=8 elephant=2
+994	neutral	1	elephant6-car3.png	elephant	car	shape	elephant	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	cat=1 elephant=8 oven=1
+995	neutral	1	keyboard6-bear2.png	keyboard	bear	shape	keyboard	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	clock=1 keyboard=9
+996	neutral	1	airplane8-oven2.png	airplane	oven	shape	knife	other	10	5	0	5	0	2	0	0.5	1.4142135623730951	0.5	airplane=5 car=1 clock=1 keyboard=1 knife=2
+997	neutral	1	bicycle10-dog3.png	bicycle	dog	shape	bicycle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bicycle=10
+998	neutral	1	airplane4-knife1.png	airplane	knife	shape	airplane	shape	10	6	0	4	0	6	1	0.6	1.515716566510398	0.6	airplane=6 bird=3 keyboard=1
+999	neutral	1	clock10-cat1.png	clock	cat	shape	clock	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bird=1 clock=9
+1000	neutral	1	knife8-bottle3.png	knife	bottle	shape	knife	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	keyboard=2 knife=8
+1001	neutral	1	bottle4-truck1.png	bottle	truck	shape	bottle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bottle=9 cat=1
+1002	neutral	1	bottle3-chair3.png	bottle	chair	shape	bottle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	boat=1 bottle=9
+1003	neutral	1	cat1-keyboard3.png	cat	keyboard	shape	cat	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	airplane=1 bird=1 cat=7 dog=1
+1004	neutral	1	oven3-car2.png	oven	car	shape	oven	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	keyboard=1 oven=9
+1005	neutral	1	chair2-boat1.png	chair	boat	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+1006	neutral	1	bear7-truck1.png	bear	truck	shape	bear	shape	10	3	0	7	0	3	1	0.3	1.2311444133449163	0.3	bear=3 car=1 dog=1 elephant=5
+1007	neutral	1	bicycle3-oven3.png	bicycle	oven	shape	bicycle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bicycle=9 clock=1
+1008	neutral	1	clock2-bicycle1.png	clock	bicycle	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1009	neutral	1	clock9-airplane1.png	clock	airplane	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1010	neutral	1	boat6-dog1.png	boat	dog	shape	bird	other	10	0	0	10	0	5	0	0.0	1.0	0.0	bird=5 cat=2 clock=1 knife=2
+1011	neutral	1	airplane8-chair1.png	airplane	chair	shape	airplane	shape	10	2	2	6	0	2	1	0.2	1.148698354997035	0.2	airplane=2 boat=1 car=1 cat=1 chair=2 keyboard=2 knife=1
+1012	neutral	1	oven2-chair1.png	oven	chair	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+1013	neutral	1	keyboard7-oven2.png	keyboard	oven	shape	keyboard	shape	10	6	0	4	0	6	1	0.6	1.515716566510398	0.6	bottle=1 keyboard=6 knife=2 truck=1
+1014	neutral	1	cat10-airplane3.png	cat	airplane	shape	airplane	texture	10	3	0	7	0	0	0	0.3	1.2311444133449163	0.3	bird=2 boat=2 car=1 cat=3 keyboard=1 knife=1
+1015	neutral	1	truck2-clock1.png	truck	clock	shape	truck	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	cat=1 oven=1 truck=8
+1016	neutral	1	dog4-keyboard2.png	dog	keyboard	shape	dog	shape	10	4	0	6	0	4	1	0.4	1.3195079107728942	0.4	airplane=1 cat=4 clock=1 dog=4
+1017	neutral	1	keyboard2-knife1.png	keyboard	knife	shape	airplane	other	10	2	2	6	0	2	0	0.2	1.148698354997035	0.2	airplane=2 bicycle=2 keyboard=2 knife=2 oven=2
+1018	neutral	1	bird2-dog2.png	bird	dog	shape	bird	shape	10	9	0	0	1	9	1	0.9	1.8660659830736148	1.0	bird=9 na=1
+1019	neutral	1	dog5-oven1.png	dog	oven	shape	dog	shape	10	7	0	2	1	7	1	0.7	1.624504792712471	0.7777777777777778	cat=2 dog=7 na=1
+1020	neutral	1	cat1-dog1.png	cat	dog	shape	cat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	cat=10
+1021	neutral	1	bottle10-clock2.png	bottle	clock	shape	bottle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bottle=10
+1022	neutral	1	bird10-elephant2.png	bird	elephant	shape	elephant	texture	10	7	1	2	0	1	0	0.7	1.624504792712471	0.7	bear=1 bird=7 elephant=1 oven=1
+1023	neutral	1	bear10-chair2.png	bear	chair	shape	bear	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	bear=7 cat=2 elephant=1
+1024	neutral	1	oven9-boat2.png	oven	boat	shape	oven	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	keyboard=1 oven=9
+1025	neutral	1	knife6-chair3.png	knife	chair	shape	knife	shape	10	1	4	5	0	1	1	0.1	1.0717734625362931	0.1	boat=4 car=1 chair=4 knife=1
+1026	neutral	1	dog4-airplane3.png	dog	airplane	shape	dog	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	clock=1 dog=9
+1027	neutral	1	bicycle1-bear1.png	bicycle	bear	shape	bicycle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bicycle=9 boat=1
+1028	neutral	1	knife1-clock2.png	knife	clock	shape	knife	shape	10	7	1	2	0	7	1	0.7	1.624504792712471	0.7	airplane=1 boat=1 clock=1 knife=7
+1029	neutral	1	elephant1-bear2.png	elephant	bear	shape	elephant	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	elephant=10
+1030	neutral	1	airplane6-keyboard3.png	airplane	keyboard	shape	airplane	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	airplane=8 car=1 knife=1
+1031	neutral	1	bicycle9-airplane2.png	bicycle	airplane	shape	bicycle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bicycle=10
+1032	neutral	1	airplane10-bear3.png	airplane	bear	shape	boat	other	10	4	0	6	0	0	0	0.4	1.3195079107728942	0.4	airplane=4 bicycle=1 bird=2 knife=1 oven=2
+1033	neutral	1	car9-truck3.png	car	truck	shape	car	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	car=10
+1034	neutral	1	truck1-dog1.png	truck	dog	shape	truck	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	truck=10
+1035	neutral	1	boat5-bicycle3.png	boat	bicycle	shape	boat	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	boat=9 car=1
+1036	neutral	1	car4-bicycle3.png	car	bicycle	shape	car	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	car=8 oven=2
+1037	neutral	1	bicycle1-elephant2.png	bicycle	elephant	shape	bicycle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bicycle=9 boat=1
+1038	neutral	1	bird9-keyboard1.png	bird	keyboard	shape	bird	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bird=10
+1039	neutral	1	clock9-bird2.png	clock	bird	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1040	neutral	1	dog5-elephant1.png	dog	elephant	shape	dog	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	dog=10
+1041	neutral	1	cat4-oven1.png	cat	oven	shape	cat	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	airplane=1 cat=9
+1042	neutral	1	keyboard9-elephant2.png	keyboard	elephant	shape	keyboard	shape	10	2	1	7	0	2	1	0.2	1.148698354997035	0.2	airplane=1 boat=2 chair=2 elephant=1 keyboard=2 knife=2
+1043	neutral	1	knife1-truck2.png	knife	truck	shape	knife	shape	10	3	1	6	0	3	1	0.3	1.2311444133449163	0.3	boat=1 car=2 cat=1 keyboard=1 knife=3 oven=1 truck=1
+1044	neutral	1	cat10-bicycle1.png	cat	bicycle	shape	car	other	10	5	1	4	0	0	0	0.5	1.4142135623730951	0.5	bicycle=1 bird=1 cat=5 dog=1 knife=1 oven=1
+1045	neutral	1	bear6-car2.png	bear	car	shape	bird	other	10	0	2	8	0	3	0	0.0	1.0	0.0	airplane=3 bird=3 boat=1 car=2 knife=1
+1046	neutral	1	car7-boat3.png	car	boat	shape	car	shape	10	9	1	0	0	9	1	0.9	1.8660659830736148	0.9	boat=1 car=9
+1047	neutral	1	car2-cat3.png	car	cat	shape	car	shape	10	9	1	0	0	9	1	0.9	1.8660659830736148	0.9	car=9 cat=1
+1048	neutral	1	bottle7-boat3.png	bottle	boat	shape	bottle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bottle=9 dog=1
+1049	neutral	1	dog2-knife3.png	dog	knife	shape	bottle	other	10	3	1	6	0	0	0	0.3	1.2311444133449163	0.3	bear=1 bicycle=1 boat=1 chair=2 dog=3 knife=1 oven=1
+1050	neutral	1	chair7-car2.png	chair	car	shape	chair	shape	10	9	1	0	0	9	1	0.9	1.8660659830736148	0.9	car=1 chair=9
+1051	neutral	1	truck2-airplane3.png	truck	airplane	shape	truck	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	truck=10
+1052	neutral	1	bear8-bottle1.png	bear	bottle	shape	bear	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bear=10
+1053	shape	3	chair2-boat1.png	chair	boat	shape	chair	shape	10	9	0	0	1	9	1	0.9	1.8660659830736148	1.0	chair=9 na=1
+1054	shape	2	dog1-bear1.png	dog	bear	shape	dog	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	dog=10
+1055	shape	2	elephant3-chair1.png	elephant	chair	shape	chair	texture	10	8	2	0	0	2	0	0.8	1.7411011265922482	0.8	chair=2 elephant=8
+1056	shape	2	oven3-car2.png	oven	car	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+1057	shape	2	oven2-chair1.png	oven	chair	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+1058	shape	3	airplane10-bear3.png	airplane	bear	shape	boat	other	10	6	0	4	0	1	0	0.6	1.515716566510398	0.6	airplane=6 bird=1 boat=1 cat=1 knife=1
+1059	shape	2	keyboard7-oven2.png	keyboard	oven	shape	keyboard	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	chair=1 keyboard=8 knife=1
+1060	shape	3	airplane8-oven2.png	airplane	oven	shape	knife	other	10	5	2	3	0	2	0	0.5	1.4142135623730951	0.5	airplane=5 boat=1 knife=2 oven=2
+1061	shape	2	airplane4-elephant1.png	airplane	elephant	shape	bicycle	other	10	4	0	6	0	0	0	0.4	1.3195079107728942	0.4	airplane=4 bird=1 boat=3 knife=2
+1062	shape	3	bicycle3-oven3.png	bicycle	oven	shape	bicycle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bicycle=9 clock=1
+1063	shape	2	dog5-oven1.png	dog	oven	shape	dog	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	bird=2 dog=7 truck=1
+1064	shape	2	bear7-truck1.png	bear	truck	shape	bear	shape	10	3	0	7	0	3	1	0.3	1.2311444133449163	0.3	bear=3 cat=1 elephant=6
+1065	shape	3	chair5-truck3.png	chair	truck	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+1066	shape	3	bottle9-car3.png	bottle	car	shape	bottle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bottle=10
+1067	shape	2	oven4-knife2.png	oven	knife	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+1068	shape	3	bicycle4-keyboard3.png	bicycle	keyboard	shape	bicycle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bicycle=10
+1069	shape	3	cat10-bicycle1.png	cat	bicycle	shape	car	other	10	2	0	8	0	0	0	0.2	1.148698354997035	0.2	bird=4 boat=1 cat=2 dog=1 keyboard=1 oven=1
+1070	shape	3	cat1-dog1.png	cat	dog	shape	cat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	cat=10
+1071	shape	2	clock2-dog1.png	clock	dog	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1072	shape	3	oven6-bear2.png	oven	bear	shape	chair	other	10	9	0	1	0	1	0	0.9	1.8660659830736148	0.9	chair=1 oven=9
+1073	shape	2	knife4-car2.png	knife	car	shape	airplane	other	10	6	0	3	1	2	0	0.6	1.515716566510398	0.6666666666666666	airplane=2 knife=6 na=1 oven=1
+1074	shape	3	bottle4-truck1.png	bottle	truck	shape	bottle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bottle=10
+1075	shape	3	boat6-dog1.png	boat	dog	shape	bird	other	10	2	0	8	0	3	0	0.2	1.148698354997035	0.2	airplane=1 bear=1 bird=3 boat=2 cat=1 knife=2
+1076	shape	2	bicycle1-elephant2.png	bicycle	elephant	shape	bicycle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bicycle=10
+1077	shape	3	bottle10-clock2.png	bottle	clock	shape	bottle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bottle=10
+1078	shape	2	airplane8-chair1.png	airplane	chair	shape	airplane	shape	10	4	1	5	0	4	1	0.4	1.3195079107728942	0.4	airplane=4 boat=1 chair=1 clock=1 keyboard=1 knife=1 oven=1
+1079	shape	2	oven9-boat2.png	oven	boat	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+1080	shape	3	keyboard4-bottle2.png	keyboard	bottle	shape	keyboard	shape	10	5	5	0	0	5	1	0.5	1.4142135623730951	0.5	bottle=5 keyboard=5
+1081	shape	3	bicycle9-airplane2.png	bicycle	airplane	shape	bicycle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bicycle=10
+1082	shape	3	knife6-chair3.png	knife	chair	shape	knife	shape	10	1	3	6	0	1	1	0.1	1.0717734625362931	0.1	airplane=1 boat=3 bottle=1 chair=3 knife=1 oven=1
+1083	shape	2	dog4-airplane3.png	dog	airplane	shape	dog	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	bird=1 car=1 cat=1 dog=7
+1084	shape	2	clock9-bird2.png	clock	bird	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1085	shape	2	elephant6-car3.png	elephant	car	shape	elephant	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	elephant=10
+1086	shape	2	chair1-clock2.png	chair	clock	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+1087	shape	2	keyboard6-chair1.png	keyboard	chair	shape	keyboard	shape	10	8	0	2	0	8	1	0.8	1.7411011265922482	0.8	boat=1 keyboard=8 knife=1
+1088	shape	2	keyboard9-elephant2.png	keyboard	elephant	shape	keyboard	shape	10	4	0	6	0	4	1	0.4	1.3195079107728942	0.4	boat=1 cat=1 keyboard=4 knife=4
+1089	shape	2	knife1-truck2.png	knife	truck	shape	knife	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	bird=1 boat=1 car=1 knife=7
+1090	shape	3	bird7-cat3.png	bird	cat	shape	bird	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bird=10
+1091	shape	2	airplane6-keyboard3.png	airplane	keyboard	shape	airplane	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	airplane=9 knife=1
+1092	shape	2	clock10-cat1.png	clock	cat	shape	clock	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bird=1 clock=9
+1093	shape	3	elephant6-knife2.png	elephant	knife	shape	elephant	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	bear=2 chair=1 elephant=7
+1094	shape	3	elephant3-oven1.png	elephant	oven	shape	chair	other	10	9	0	1	0	0	0	0.9	1.8660659830736148	0.9	cat=1 elephant=9
+1095	shape	3	airplane5-bottle3.png	airplane	bottle	shape	airplane	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	airplane=9 cat=1
+1096	shape	3	dog5-elephant1.png	dog	elephant	shape	dog	shape	10	9	0	0	1	9	1	0.9	1.8660659830736148	1.0	dog=9 na=1
+1097	shape	3	clock7-keyboard2.png	clock	keyboard	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1098	shape	3	elephant1-bear2.png	elephant	bear	shape	elephant	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	elephant=10
+1099	shape	2	knife6-boat3.png	knife	boat	shape	boat	texture	10	7	2	1	0	2	0	0.7	1.624504792712471	0.7	boat=2 cat=1 knife=7
+1100	shape	3	bottle6-bird1.png	bottle	bird	shape	bottle	shape	10	8	2	0	0	8	1	0.8	1.7411011265922482	0.8	bird=2 bottle=8
+1101	shape	2	bird9-keyboard1.png	bird	keyboard	shape	bird	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bird=9 cat=1
+1102	shape	2	car8-clock2.png	car	clock	shape	car	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	car=10
+1103	shape	3	bottle3-chair3.png	bottle	chair	shape	bottle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bottle=9 oven=1
+1104	shape	3	truck3-bicycle1.png	truck	bicycle	shape	truck	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	truck=10
+1105	shape	3	bird4-airplane1.png	bird	airplane	shape	bird	shape	10	8	0	1	1	8	1	0.8	1.7411011265922482	0.8888888888888888	bird=8 knife=1 na=1
+1106	shape	3	boat5-clock3.png	boat	clock	shape	boat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	boat=10
+1107	shape	3	bear10-chair2.png	bear	chair	shape	bear	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	bear=7 bird=2 boat=1
+1108	shape	2	knife8-bottle3.png	knife	bottle	shape	knife	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	knife=10
+1109	shape	2	keyboard2-knife1.png	keyboard	knife	shape	airplane	other	10	1	1	7	1	2	0	0.1	1.0717734625362931	0.1111111111111111	airplane=2 boat=3 keyboard=1 knife=1 na=1 oven=2
+1110	shape	2	boat9-cat3.png	boat	cat	shape	boat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	boat=10
+1111	shape	3	airplane4-knife1.png	airplane	knife	shape	airplane	shape	10	3	4	3	0	3	1	0.3	1.2311444133449163	0.3	airplane=3 boat=1 chair=1 knife=4 oven=1
+1112	shape	3	car2-cat3.png	car	cat	shape	car	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	car=10
+1113	shape	3	dog4-keyboard2.png	dog	keyboard	shape	dog	shape	10	5	0	5	0	5	1	0.5	1.4142135623730951	0.5	bear=2 bird=1 cat=1 dog=5 knife=1
+1114	shape	2	bear6-boat3.png	bear	boat	shape	airplane	other	10	3	3	4	0	1	0	0.3	1.2311444133449163	0.3	airplane=1 bear=3 boat=3 cat=2 dog=1
+1115	shape	3	cat1-keyboard3.png	cat	keyboard	shape	cat	shape	10	4	0	6	0	4	1	0.4	1.3195079107728942	0.4	bear=1 cat=4 chair=1 dog=4
+1116	shape	2	boat5-bicycle3.png	boat	bicycle	shape	boat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	boat=10
+1117	shape	2	car2-bird3.png	car	bird	shape	car	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	boat=1 car=9
+1118	shape	3	boat8-truck2.png	boat	truck	shape	boat	shape	10	8	1	1	0	8	1	0.8	1.7411011265922482	0.8	boat=8 clock=1 truck=1
+1119	shape	2	truck1-dog1.png	truck	dog	shape	truck	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	truck=10
+1120	shape	2	bird2-dog2.png	bird	dog	shape	bird	shape	10	5	1	4	0	5	1	0.5	1.4142135623730951	0.5	bird=5 cat=4 dog=1
+1121	shape	2	oven4-truck3.png	oven	truck	shape	oven	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	oven=10
+1122	shape	3	keyboard7-car3.png	keyboard	car	shape	car	texture	10	10	0	0	0	0	0	1.0	2.0	1.0	keyboard=10
+1123	shape	3	keyboard6-bear2.png	keyboard	bear	shape	keyboard	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	keyboard=9 knife=1
+1124	shape	2	bear8-bottle1.png	bear	bottle	shape	bear	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bear=9 bicycle=1
+1125	shape	3	clock2-bicycle1.png	clock	bicycle	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1126	shape	2	knife1-clock2.png	knife	clock	shape	knife	shape	10	7	0	3	0	7	1	0.7	1.624504792712471	0.7	airplane=3 knife=7
+1127	shape	3	cat10-airplane3.png	cat	airplane	shape	bird	other	10	6	0	4	0	1	0	0.6	1.515716566510398	0.6	bird=1 boat=2 cat=6 elephant=1
+1128	shape	2	bicycle1-bear1.png	bicycle	bear	shape	bicycle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bicycle=10
+1129	shape	2	bicycle10-dog3.png	bicycle	dog	shape	bicycle	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bicycle=10
+1130	shape	3	car9-truck3.png	car	truck	shape	car	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	car=10
+1131	shape	2	truck1-bird1.png	truck	bird	shape	truck	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	oven=1 truck=9
+1132	shape	2	clock9-airplane1.png	clock	airplane	shape	clock	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	clock=10
+1133	shape	3	elephant1-boat2.png	elephant	boat	shape	elephant	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bear=1 elephant=9
+1134	shape	3	bird1-bicycle2.png	bird	bicycle	shape	bird	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bird=10
+1135	shape	3	bottle7-boat3.png	bottle	boat	shape	bottle	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bottle=9 cat=1
+1136	shape	3	elephant6-bottle2.png	elephant	bottle	shape	elephant	shape	10	9	1	0	0	9	1	0.9	1.8660659830736148	0.9	bottle=1 elephant=9
+1137	shape	3	dog2-knife3.png	dog	knife	shape	cat	other	10	4	0	6	0	4	0	0.4	1.3195079107728942	0.4	airplane=1 boat=1 cat=4 dog=4
+1138	shape	2	boat8-bird2.png	boat	bird	shape	knife	other	10	7	1	2	0	1	0	0.7	1.624504792712471	0.7	airplane=1 bird=1 boat=7 knife=1
+1139	shape	2	chair7-bird1.png	chair	bird	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+1140	shape	2	bird10-elephant2.png	bird	elephant	shape	bird	shape	10	6	1	3	0	6	1	0.6	1.515716566510398	0.6	bird=6 boat=1 cat=1 dog=1 elephant=1
+1141	shape	2	truck2-airplane3.png	truck	airplane	shape	truck	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	car=1 truck=9
+1142	shape	2	bear9-knife2.png	bear	knife	shape	bear	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	bear=10
+1143	shape	2	bear6-car2.png	bear	car	shape	bird	other	10	2	0	8	0	3	0	0.2	1.148698354997035	0.2	airplane=2 bear=2 bicycle=2 bird=3 boat=1
+1144	shape	3	car4-bicycle3.png	car	bicycle	shape	car	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	car=10
+1145	shape	3	truck3-cat1.png	truck	cat	shape	truck	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	truck=10
+1146	shape	3	oven4-bottle2.png	oven	bottle	shape	oven	shape	10	7	1	2	0	7	1	0.7	1.624504792712471	0.7	bottle=1 cat=1 chair=1 oven=7
+1147	shape	3	cat4-oven1.png	cat	oven	shape	cat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	cat=10
+1148	shape	2	chair7-car2.png	chair	car	shape	chair	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	chair=10
+1149	shape	3	chair7-cat1.png	chair	cat	shape	chair	shape	10	9	0	1	0	9	1	0.9	1.8660659830736148	0.9	bird=1 chair=9
+1150	shape	2	car7-boat3.png	car	boat	shape	car	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	car=10
+1151	shape	2	truck2-clock1.png	truck	clock	shape	truck	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	truck=10
+1152	shape	3	cat7-elephant1.png	cat	elephant	shape	cat	shape	10	10	0	0	0	10	1	1.0	2.0	1.0	cat=10
+1153	texture	3	truck2-airplane3.png	truck	airplane	texture	airplane	texture	10	3	0	6	1	0	1	0.0	1.0	0.0	bicycle=2 boat=1 car=1 clock=1 knife=1 na=1 truck=3
+1154	texture	3	clock9-bird2.png	clock	bird	texture	dog	other	10	5	0	5	0	0	0	0.0	1.0	0.0	bear=1 boat=1 bottle=2 cat=1 clock=5
+1155	texture	3	bear8-bottle1.png	bear	bottle	texture	bottle	texture	10	4	5	1	0	5	1	0.5	1.4142135623730951	0.5	bear=4 bottle=5 clock=1
+1156	texture	3	oven4-knife2.png	oven	knife	texture	oven	shape	10	4	0	6	0	4	0	0.0	1.0	0.0	bicycle=1 bird=1 cat=1 chair=1 keyboard=2 oven=4
+1157	texture	2	knife6-chair3.png	knife	chair	texture	chair	texture	10	0	0	9	1	0	1	0.0	1.0	0.0	airplane=1 bird=1 boat=2 bottle=1 car=1 dog=1 keyboard=1 na=1 oven=1
+1158	texture	2	elephant1-boat2.png	elephant	boat	texture	truck	other	10	3	1	6	0	0	0	0.1	1.0717734625362931	0.1	boat=1 bottle=2 car=2 chair=1 clock=1 elephant=3
+1159	texture	3	oven4-truck3.png	oven	truck	texture	car	other	10	8	0	2	0	0	0	0.0	1.0	0.0	boat=1 clock=1 oven=8
+1160	texture	3	chair1-clock2.png	chair	clock	texture	clock	texture	10	3	4	3	0	4	1	0.4	1.3195079107728942	0.4	bottle=1 cat=1 chair=3 clock=4 oven=1
+1161	texture	3	car8-clock2.png	car	clock	texture	clock	texture	10	5	3	2	0	3	1	0.3	1.2311444133449163	0.3	car=5 chair=1 clock=3 dog=1
+1162	texture	3	boat8-bird2.png	boat	bird	texture	bird	texture	10	3	2	5	0	2	1	0.2	1.148698354997035	0.2	bird=2 boat=3 clock=1 dog=1 keyboard=1 knife=2
+1163	texture	2	elephant6-bottle2.png	elephant	bottle	texture	bottle	texture	10	3	4	3	0	4	1	0.4	1.3195079107728942	0.4	bottle=4 car=1 cat=1 clock=1 elephant=3
+1164	texture	2	car2-cat3.png	car	cat	texture	cat	texture	10	3	4	3	0	4	1	0.4	1.3195079107728942	0.4	car=3 cat=4 dog=2 elephant=1
+1165	texture	2	truck3-cat1.png	truck	cat	texture	dog	other	10	3	3	4	0	1	0	0.3	1.2311444133449163	0.3	bird=1 boat=1 cat=3 dog=1 keyboard=1 truck=3
+1166	texture	2	bottle10-clock2.png	bottle	clock	texture	clock	texture	10	4	2	4	0	2	1	0.2	1.148698354997035	0.2	bicycle=1 bird=1 bottle=4 cat=1 chair=1 clock=2
+1167	texture	2	clock7-keyboard2.png	clock	keyboard	texture	keyboard	texture	10	4	1	5	0	1	1	0.1	1.0717734625362931	0.1	airplane=2 boat=1 clock=4 keyboard=1 oven=2
+1168	texture	2	cat10-bicycle1.png	cat	bicycle	texture	bicycle	texture	10	2	1	7	0	1	1	0.1	1.0717734625362931	0.1	bicycle=1 bird=1 bottle=2 cat=2 chair=2 clock=1 knife=1
+1169	texture	3	chair7-car2.png	chair	car	texture	car	texture	10	3	1	6	0	1	1	0.1	1.0717734625362931	0.1	bear=1 bird=1 boat=1 bottle=1 car=1 chair=3 clock=1 knife=1
+1170	texture	3	elephant6-car3.png	elephant	car	texture	car	texture	10	3	2	4	1	2	1	0.2	1.148698354997035	0.2222222222222222	bicycle=1 car=2 clock=1 dog=1 elephant=3 na=1 oven=1
+1171	texture	3	airplane8-chair1.png	airplane	chair	texture	chair	texture	10	2	0	8	0	0	1	0.0	1.0	0.0	airplane=2 bottle=1 car=4 cat=1 oven=2
+1172	texture	3	bicycle1-bear1.png	bicycle	bear	texture	bear	texture	10	3	1	6	0	1	1	0.1	1.0717734625362931	0.1	bear=1 bicycle=3 bird=1 cat=2 dog=1 elephant=2
+1173	texture	3	car7-boat3.png	car	boat	texture	boat	texture	10	4	0	5	1	0	1	0.0	1.0	0.0	car=4 cat=1 clock=2 na=1 oven=1 truck=1
+1174	texture	3	truck2-clock1.png	truck	clock	texture	clock	texture	10	3	2	5	0	2	1	0.2	1.148698354997035	0.2	boat=1 bottle=1 car=1 clock=2 oven=2 truck=3
+1175	texture	3	dog1-bear1.png	dog	bear	texture	bear	texture	10	5	1	2	2	1	1	0.1	1.0717734625362931	0.125	bear=1 cat=2 dog=5 na=2
+1176	texture	2	bird7-cat3.png	bird	cat	texture	cat	texture	10	4	4	2	0	4	1	0.4	1.3195079107728942	0.4	bird=4 bottle=1 cat=4 dog=1
+1177	texture	3	clock2-dog1.png	clock	dog	texture	dog	texture	10	2	3	4	1	3	1	0.3	1.2311444133449163	0.3333333333333333	cat=1 clock=2 dog=3 elephant=1 keyboard=1 na=1 oven=1
+1178	texture	2	elephant3-oven1.png	elephant	oven	texture	oven	texture	10	3	1	6	0	1	1	0.1	1.0717734625362931	0.1	bicycle=1 bottle=2 clock=1 elephant=3 knife=2 oven=1
+1179	texture	2	keyboard7-car3.png	keyboard	car	texture	car	texture	10	3	1	5	1	1	1	0.1	1.0717734625362931	0.1111111111111111	airplane=1 car=1 clock=1 keyboard=3 knife=1 na=1 oven=2
+1180	texture	3	keyboard9-elephant2.png	keyboard	elephant	texture	elephant	texture	10	1	5	4	0	5	1	0.5	1.4142135623730951	0.5	boat=1 cat=1 dog=1 elephant=5 keyboard=1 knife=1
+1181	texture	3	boat9-cat3.png	boat	cat	texture	cat	texture	10	3	1	6	0	1	1	0.1	1.0717734625362931	0.1	bear=2 boat=3 cat=1 chair=1 dog=2 elephant=1
+1182	texture	2	dog4-keyboard2.png	dog	keyboard	texture	keyboard	texture	10	3	2	4	1	2	1	0.2	1.148698354997035	0.2222222222222222	bottle=1 clock=1 dog=3 keyboard=2 knife=2 na=1
+1183	texture	3	boat5-bicycle3.png	boat	bicycle	texture	bicycle	texture	10	3	0	7	0	0	1	0.0	1.0	0.0	bird=2 boat=3 car=1 cat=1 keyboard=2 truck=1
+1184	texture	2	oven6-bear2.png	oven	bear	texture	bear	texture	10	3	0	7	0	0	1	0.0	1.0	0.0	airplane=1 bird=1 cat=3 clock=1 elephant=1 oven=3
+1185	texture	3	bear7-truck1.png	bear	truck	texture	car	other	10	0	0	10	0	1	0	0.0	1.0	0.0	bicycle=1 bird=1 boat=1 bottle=2 car=1 cat=1 elephant=2 oven=1
+1186	texture	3	knife6-boat3.png	knife	boat	texture	boat	texture	10	3	1	6	0	1	1	0.1	1.0717734625362931	0.1	boat=1 bottle=1 car=4 knife=3 truck=1
+1187	texture	3	car2-bird3.png	car	bird	texture	bird	texture	10	3	1	5	1	1	1	0.1	1.0717734625362931	0.1111111111111111	bird=1 boat=1 bottle=1 car=3 cat=1 clock=1 knife=1 na=1
+1188	texture	3	knife8-bottle3.png	knife	bottle	texture	bottle	texture	10	4	2	3	1	2	1	0.2	1.148698354997035	0.2222222222222222	bear=1 bottle=2 keyboard=1 knife=4 na=1 oven=1
+1189	texture	2	car4-bicycle3.png	car	bicycle	texture	bicycle	texture	10	6	1	3	0	1	1	0.1	1.0717734625362931	0.1	airplane=1 bicycle=1 bird=1 bottle=1 car=6
+1190	texture	2	bottle6-bird1.png	bottle	bird	texture	bird	texture	10	4	0	6	0	0	1	0.0	1.0	0.0	bicycle=1 boat=1 bottle=4 cat=1 clock=1 elephant=1 knife=1
+1191	texture	2	cat7-elephant1.png	cat	elephant	texture	elephant	texture	10	4	5	0	1	5	1	0.5	1.4142135623730951	0.5555555555555556	cat=4 elephant=5 na=1
+1192	texture	2	bottle3-chair3.png	bottle	chair	texture	chair	texture	10	5	0	5	0	0	1	0.0	1.0	0.0	boat=2 bottle=5 car=1 oven=1 truck=1
+1193	texture	2	bear10-chair2.png	bear	chair	texture	chair	texture	10	2	2	6	0	2	1	0.2	1.148698354997035	0.2	bear=2 bird=1 bottle=1 cat=1 chair=2 clock=1 keyboard=2
+1194	texture	3	knife1-clock2.png	knife	clock	texture	clock	texture	10	3	4	3	0	4	1	0.4	1.3195079107728942	0.4	cat=1 clock=4 dog=1 elephant=1 knife=3
+1195	texture	3	oven9-boat2.png	oven	boat	texture	truck	other	10	5	0	5	0	0	0	0.0	1.0	0.0	bicycle=3 bird=1 bottle=1 oven=5
+1196	texture	3	truck1-dog1.png	truck	dog	texture	dog	texture	10	3	3	4	0	3	1	0.3	1.2311444133449163	0.3	bear=1 bicycle=1 bird=1 chair=1 dog=3 truck=3
+1197	texture	3	keyboard2-knife1.png	keyboard	knife	texture	airplane	other	10	0	0	10	0	1	0	0.0	1.0	0.0	airplane=1 bicycle=1 bird=1 boat=1 car=2 clock=2 oven=2
+1198	texture	2	elephant1-bear2.png	elephant	bear	texture	bear	texture	10	4	1	5	0	1	1	0.1	1.0717734625362931	0.1	bear=1 cat=3 dog=2 elephant=4
+1199	texture	3	oven2-chair1.png	oven	chair	texture	chair	texture	10	4	0	6	0	0	1	0.0	1.0	0.0	airplane=1 boat=3 bottle=1 car=1 oven=4
+1200	texture	3	bicycle10-dog3.png	bicycle	dog	texture	cat	other	10	3	2	5	0	2	0	0.2	1.148698354997035	0.2	bicycle=3 bird=1 bottle=1 cat=2 dog=2 elephant=1
+1201	texture	2	bottle4-truck1.png	bottle	truck	texture	car	other	10	4	0	6	0	2	0	0.0	1.0	0.0	boat=2 bottle=4 car=2 keyboard=1 oven=1
+1202	texture	3	dog5-oven1.png	dog	oven	texture	oven	texture	10	3	0	7	0	0	1	0.0	1.0	0.0	airplane=1 bottle=1 car=1 dog=3 keyboard=1 knife=3
+1203	texture	3	dog4-airplane3.png	dog	airplane	texture	airplane	texture	10	3	0	7	0	0	1	0.0	1.0	0.0	bicycle=2 boat=2 bottle=1 dog=3 keyboard=1 knife=1
+1204	texture	3	keyboard7-oven2.png	keyboard	oven	texture	oven	texture	10	4	1	5	0	1	1	0.1	1.0717734625362931	0.1	boat=1 car=1 clock=1 elephant=1 keyboard=4 knife=1 oven=1
+1205	texture	3	elephant3-chair1.png	elephant	chair	texture	chair	texture	10	2	0	8	0	0	1	0.0	1.0	0.0	bird=1 bottle=2 car=2 elephant=2 oven=1 truck=2
+1206	texture	2	boat5-clock3.png	boat	clock	texture	clock	texture	10	3	3	4	0	3	1	0.3	1.2311444133449163	0.3	airplane=1 bird=1 boat=3 bottle=2 clock=3
+1207	texture	3	bird9-keyboard1.png	bird	keyboard	texture	keyboard	texture	10	3	0	7	0	0	1	0.0	1.0	0.0	airplane=1 bird=3 car=1 chair=1 elephant=1 knife=1 oven=1 truck=1
+1208	texture	3	knife4-car2.png	knife	car	texture	car	texture	10	1	1	8	0	1	1	0.1	1.0717734625362931	0.1	airplane=1 boat=1 bottle=2 car=1 cat=1 chair=1 clock=1 knife=1 oven=1
+1209	texture	2	truck3-bicycle1.png	truck	bicycle	texture	bicycle	texture	10	3	0	7	0	0	1	0.0	1.0	0.0	bird=1 bottle=1 car=2 dog=1 elephant=1 keyboard=1 truck=3
+1210	texture	3	truck1-bird1.png	truck	bird	texture	bird	texture	10	3	2	5	0	2	1	0.2	1.148698354997035	0.2	bird=2 boat=1 bottle=2 car=1 cat=1 truck=3
+1211	texture	2	elephant6-knife2.png	elephant	knife	texture	oven	other	10	2	0	8	0	0	0	0.0	1.0	0.0	bear=3 boat=1 cat=2 chair=1 elephant=2 keyboard=1
+1212	texture	3	clock9-airplane1.png	clock	airplane	texture	keyboard	other	10	6	0	4	0	1	0	0.0	1.0	0.0	bicycle=1 boat=1 bottle=1 clock=6 keyboard=1
+1213	texture	2	chair7-cat1.png	chair	cat	texture	dog	other	10	4	2	4	0	1	0	0.2	1.148698354997035	0.2	bird=1 bottle=1 car=1 cat=2 chair=4 dog=1
+1214	texture	2	bird4-airplane1.png	bird	airplane	texture	keyboard	other	10	3	1	6	0	1	0	0.1	1.0717734625362931	0.1	airplane=1 bird=3 boat=1 chair=2 clock=2 keyboard=1
+1215	texture	3	bear9-knife2.png	bear	knife	texture	oven	other	10	5	0	5	0	1	0	0.0	1.0	0.0	airplane=1 bear=5 bottle=1 cat=1 oven=1 truck=1
+1216	texture	2	dog5-elephant1.png	dog	elephant	texture	elephant	texture	10	4	6	0	0	6	1	0.6	1.515716566510398	0.6	dog=4 elephant=6
+1217	texture	2	keyboard4-bottle2.png	keyboard	bottle	texture	bottle	texture	10	2	7	1	0	7	1	0.7	1.624504792712471	0.7	bottle=7 cat=1 keyboard=2
+1218	texture	2	clock2-bicycle1.png	clock	bicycle	texture	bicycle	texture	10	7	0	3	0	0	1	0.0	1.0	0.0	boat=1 car=1 chair=1 clock=7
+1219	texture	2	boat8-truck2.png	boat	truck	texture	truck	texture	10	2	1	7	0	1	1	0.1	1.0717734625362931	0.1	bird=1 boat=2 car=3 chair=1 oven=2 truck=1
+1220	texture	3	keyboard6-chair1.png	keyboard	chair	texture	chair	texture	10	2	1	7	0	1	1	0.1	1.0717734625362931	0.1	bear=1 bird=1 boat=1 car=3 cat=1 chair=1 keyboard=2
+1221	texture	2	bottle9-car3.png	bottle	car	texture	car	texture	10	6	2	2	0	2	1	0.2	1.148698354997035	0.2	bicycle=1 bottle=6 car=2 cat=1
+1222	texture	3	chair7-bird1.png	chair	bird	texture	bird	texture	10	4	0	5	1	0	1	0.0	1.0	0.0	bicycle=1 chair=4 keyboard=1 knife=1 na=1 oven=2
+1223	texture	2	cat10-airplane3.png	cat	airplane	texture	airplane	texture	10	0	0	9	1	0	1	0.0	1.0	0.0	bird=1 boat=2 bottle=1 car=3 keyboard=1 na=1 truck=1
+1224	texture	2	keyboard6-bear2.png	keyboard	bear	texture	bear	texture	10	4	0	6	0	0	1	0.0	1.0	0.0	cat=2 chair=1 elephant=2 keyboard=4 truck=1
+1225	texture	3	bicycle1-elephant2.png	bicycle	elephant	texture	elephant	texture	10	3	5	2	0	5	1	0.5	1.4142135623730951	0.5	bicycle=3 dog=2 elephant=5
+1226	texture	3	bear6-car2.png	bear	car	texture	car	texture	10	0	2	8	0	2	1	0.2	1.148698354997035	0.2	bird=3 bottle=1 car=2 dog=1 knife=1 oven=1 truck=1
+1227	texture	2	cat4-oven1.png	cat	oven	texture	oven	texture	10	3	0	7	0	0	1	0.0	1.0	0.0	boat=1 bottle=2 car=1 cat=3 keyboard=1 knife=2
+1228	texture	2	cat1-keyboard3.png	cat	keyboard	texture	keyboard	texture	10	3	1	6	0	1	1	0.1	1.0717734625362931	0.1	boat=2 bottle=1 cat=3 dog=1 keyboard=1 knife=2
+1229	texture	2	chair5-truck3.png	chair	truck	texture	car	other	10	4	0	5	1	2	0	0.0	1.0	0.0	bird=1 boat=1 car=2 chair=4 keyboard=1 na=1
+1230	texture	2	bottle7-boat3.png	bottle	boat	texture	boat	texture	10	6	0	4	0	0	1	0.0	1.0	0.0	bicycle=1 bird=1 bottle=6 clock=1 truck=1
+1231	texture	3	oven3-car2.png	oven	car	texture	car	texture	10	5	0	5	0	0	1	0.0	1.0	0.0	bicycle=1 bird=2 bottle=1 oven=5 truck=1
+1232	texture	2	airplane5-bottle3.png	airplane	bottle	texture	bottle	texture	10	3	2	4	1	2	1	0.2	1.148698354997035	0.2222222222222222	airplane=3 bird=1 boat=1 bottle=2 clock=1 na=1 oven=1
+1233	texture	2	oven4-bottle2.png	oven	bottle	texture	bottle	texture	10	5	3	2	0	3	1	0.3	1.2311444133449163	0.3	bottle=3 car=1 keyboard=1 oven=5
+1234	texture	2	airplane4-knife1.png	airplane	knife	texture	airplane	shape	10	1	2	7	0	1	0	0.2	1.148698354997035	0.2	airplane=1 bird=1 boat=1 car=2 clock=1 elephant=1 keyboard=1 knife=2
+1235	texture	2	airplane8-oven2.png	airplane	oven	texture	oven	texture	10	2	0	7	1	0	1	0.0	1.0	0.0	airplane=2 boat=1 car=1 cat=1 chair=1 clock=2 dog=1 na=1
+1236	texture	2	bicycle9-airplane2.png	bicycle	airplane	texture	airplane	texture	10	3	0	6	1	0	1	0.0	1.0	0.0	bear=1 bicycle=3 bird=1 boat=1 bottle=1 car=1 cat=1 na=1
+1237	texture	2	bird1-bicycle2.png	bird	bicycle	texture	bicycle	texture	10	3	1	6	0	1	1	0.1	1.0717734625362931	0.1	bicycle=1 bird=3 car=1 clock=1 elephant=1 keyboard=1 oven=2
+1238	texture	3	bear6-boat3.png	bear	boat	texture	boat	texture	10	0	1	9	0	1	1	0.1	1.0717734625362931	0.1	airplane=1 boat=1 bottle=2 car=1 dog=1 knife=1 oven=2 truck=1
+1239	texture	2	dog2-knife3.png	dog	knife	texture	knife	texture	10	1	2	7	0	2	1	0.2	1.148698354997035	0.2	bear=1 bicycle=1 boat=1 bottle=1 cat=2 dog=1 knife=2 truck=1
+1240	texture	3	bird10-elephant2.png	bird	elephant	texture	elephant	texture	10	2	5	3	0	5	1	0.5	1.4142135623730951	0.5	airplane=1 bird=2 cat=2 elephant=5
+1241	texture	3	clock10-cat1.png	clock	cat	texture	dog	other	10	3	3	4	0	1	0	0.3	1.2311444133449163	0.3	bear=1 cat=3 chair=2 clock=3 dog=1
+1242	texture	2	chair2-boat1.png	chair	boat	texture	truck	other	10	3	1	6	0	0	0	0.1	1.0717734625362931	0.1	boat=1 bottle=2 chair=3 clock=2 oven=2
+1243	texture	3	airplane4-elephant1.png	airplane	elephant	texture	elephant	texture	10	3	7	0	0	7	1	0.7	1.624504792712471	0.7	airplane=3 elephant=7
+1244	texture	2	airplane10-bear3.png	airplane	bear	texture	dog	other	10	2	1	7	0	2	0	0.1	1.0717734625362931	0.1	airplane=2 bear=1 bird=1 cat=2 dog=2 elephant=1 keyboard=1
+1245	texture	3	airplane6-keyboard3.png	airplane	keyboard	texture	keyboard	texture	10	4	0	6	0	0	1	0.0	1.0	0.0	airplane=4 bird=2 elephant=2 knife=1 truck=1
+1246	texture	2	bicycle3-oven3.png	bicycle	oven	texture	oven	texture	10	4	1	4	1	1	1	0.1	1.0717734625362931	0.1111111111111111	bicycle=4 car=2 clock=1 knife=1 na=1 oven=1
+1247	texture	2	cat1-dog1.png	cat	dog	texture	dog	texture	10	6	3	1	0	3	1	0.3	1.2311444133449163	0.3	bear=1 cat=6 dog=3
+1248	texture	3	knife1-truck2.png	knife	truck	texture	truck	texture	10	1	1	8	0	1	1	0.1	1.0717734625362931	0.1	boat=1 car=4 chair=1 knife=1 oven=2 truck=1
+1249	texture	2	car9-truck3.png	car	truck	texture	car	shape	10	3	0	6	1	3	0	0.0	1.0	0.0	bicycle=1 boat=1 bottle=2 car=3 na=1 oven=2
+1250	texture	2	boat6-dog1.png	boat	dog	texture	dog	texture	10	1	2	7	0	2	1	0.2	1.148698354997035	0.2	boat=1 cat=2 chair=1 clock=1 dog=2 elephant=2 knife=1
+1251	texture	3	bird2-dog2.png	bird	dog	texture	cat	other	10	2	1	7	0	3	0	0.1	1.0717734625362931	0.1	bear=1 bicycle=1 bird=2 cat=3 chair=1 dog=1 elephant=1
+1252	texture	2	bicycle4-keyboard3.png	bicycle	keyboard	texture	keyboard	texture	10	2	0	7	1	0	1	0.0	1.0	0.0	bear=1 bicycle=2 bird=1 boat=1 chair=1 clock=1 knife=2 na=1
