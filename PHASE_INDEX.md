@@ -351,3 +351,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 343 | [Can a synchrony curve predict a different reported percept without refitting?](notes/PHASE_343_CROSS_TASK_BOUNCE.md) |
 | 344 | [Does a study with both cues on every trial identify the Phase 245 interaction?](notes/PHASE_344_DESIGN_IDENTIFIABILITY.md) |
 | 345 | [What sample precision did the matched flash sessions achieve?](notes/PHASE_345_SUBJECT_PRECISION.md) |
+| 346 | [Can learned response selection and changed sensory encoding give exactly the same reports?](notes/PHASE_346_LEARNING_IDENTIFIABILITY.md) |
