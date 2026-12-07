@@ -142,3 +142,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 134 | [Does waking-like thought differ from hypnagogic imagery in the same study?](notes/PHASE_134_HYPNAGOGIC_CONTENT.md) |
 | 135 | [Does forgetting the content change the apparent signal contrast?](notes/PHASE_135_RECALL_CODING_EEG.md) |
 | 136 | [Do two EEG features generalize across laboratories?](notes/PHASE_136_EEG_LAB_TRANSFER.md) |
+| 137 | [What can an uninterpretable awakening tell us about experience?](notes/PHASE_137_SEDATION_BOUNDS.md) |
