@@ -259,3 +259,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 251 | [Does knowing which syllable was heard give the same time window as judging synchrony?](notes/PHASE_251_TWO_SPEECH_TASKS.md) |
 | 252 | [How much apparent fusion could come from errors on one sensory channel?](notes/PHASE_252_SPEECH_UNIMODAL.md) |
 | 253 | [Does a fitted plateau capture every measurable influence of audiovisual speech?](notes/PHASE_253_PLATEAU_CRITERION.md) |
+| 254 | [Does speech articulation affect hearing when the auditory style is held constant?](notes/PHASE_254_VISUAL_ARTICULATION.md) |
