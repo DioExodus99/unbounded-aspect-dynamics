@@ -329,3 +329,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 321 | [How much does sleep-stage matching change a neural report contrast?](notes/PHASE_321_STAGE_CONFOUNDING.md) |
 | 322 | [Can local EEG order predict recalled detail in observers the model has never seen?](notes/PHASE_322_DREAM_LOCAL_PREDICTION.md) |
 | 323 | [Does simultaneous motif dependence add predictive information beyond both local signals?](notes/PHASE_323_DREAM_JOINT_PREDICTION.md) |
+| 324 | [Which travels farther between laboratories, local patterns or their timing relationship?](notes/PHASE_324_DREAM_MOTIF_TRANSFER.md) |

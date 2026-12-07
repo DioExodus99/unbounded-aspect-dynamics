@@ -1,0 +1,34 @@
+{
+  "zhang to oudiette, local added gain": {
+    "n": 62,
+    "estimate": 0.002119824027378022,
+    "interval": [
+      -0.00914457040217612,
+      0.012228329696446383
+    ]
+  },
+  "oudiette to zhang, local added gain": {
+    "n": 28,
+    "estimate": 0.0,
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "zhang to oudiette, joint added gain": {
+    "n": 62,
+    "estimate": -0.00022231944639388446,
+    "interval": [
+      -0.0010964284864001942,
+      0.0005415984713787778
+    ]
+  },
+  "oudiette to zhang, joint added gain": {
+    "n": 28,
+    "estimate": 0.0,
+    "interval": [
+      0.0,
+      0.0
+    ]
+  }
+}
