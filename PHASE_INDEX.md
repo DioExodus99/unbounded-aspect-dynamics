@@ -113,3 +113,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 105 | [Does task ease track clarity across serial positions?](notes/PHASE_105_EASE_CLARITY.md) |
 | 106 | [Can a correct decision accompany the lowest visibility rating?](notes/PHASE_106_LOWEST_VISIBILITY.md) |
 | 107 | [Does visibility distinguish accuracy at matched mask delays?](notes/PHASE_107_MATCHED_VISIBILITY.md) |
+| 108 | [Does success uniquely determine reported clarity?](notes/PHASE_108_CORRECT_CLARITY.md) |
