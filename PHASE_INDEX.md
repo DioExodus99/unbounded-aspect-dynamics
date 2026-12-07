@@ -221,3 +221,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 213 | [Does perception require the predicted prefrontal onset-and-offset waveform?](notes/PHASE_213_OFFSET_IGNITION.md) |
 | 214 | [Does every feature stay decodable for as long as its object is present?](notes/PHASE_214_FEATURE_MAINTENANCE.md) |
 | 215 | [Is sustained posterior gamma-phase synchrony necessary in the tested visual task?](notes/PHASE_215_GAMMA_SYNCHRONY.md) |
+| 216 | [Does a phase-based test agree with a measure of co-varying amplitude?](notes/PHASE_216_COUPLING_DEFINITION.md) |
