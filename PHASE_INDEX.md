@@ -88,3 +88,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 80 | [Visual content during a different task](notes/PHASE_80_CONTENT.md) |
 | 81 | [A causal change in face perception](notes/PHASE_81_CAUSAL_FACE_CONTENT.md) |
 | 82 | [What experience measures can establish](notes/PHASE_82_WHAT_CONSCIOUSNESS_IS.md) |
+| 83 | [Ion gradients and membrane voltage](notes/PHASE_83_ION_GRADIENT.md) |
