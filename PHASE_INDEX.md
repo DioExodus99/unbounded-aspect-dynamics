@@ -218,3 +218,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 210 | [Does decoding an object category guarantee access to its orientation?](notes/PHASE_210_ORIENTATION_PRECISION.md) |
 | 211 | [Does adding prefrontal activity always improve decoding from posterior activity?](notes/PHASE_211_ADDITIONAL_REGION.md) |
 | 212 | [Is sustained content activity distributed across every responsive posterior site?](notes/PHASE_212_SUSTAINED_SUBSET.md) |
+| 213 | [Does perception require the predicted prefrontal onset-and-offset waveform?](notes/PHASE_213_OFFSET_IGNITION.md) |
