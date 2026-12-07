@@ -1,0 +1,6 @@
+{
+  "Largest mixture of the two reported unimodal error rates": 0.48,
+  "Sum-of-errors reference used in the paper": 0.53,
+  "Gap between the reference rates (percentage points)": 5.000000000000004,
+  "Width above summed reference (ms)": 434
+}
