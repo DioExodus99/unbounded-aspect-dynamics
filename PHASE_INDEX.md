@@ -224,3 +224,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 216 | [Does a phase-based test agree with a measure of co-varying amplitude?](notes/PHASE_216_COUPLING_DEFINITION.md) |
 | 217 | [Was there equal opportunity to find frontal and early visual coupling?](notes/PHASE_217_COVERAGE_CONTROL.md) |
 | 218 | [Does positive joint information require a nonlinear physical combination?](notes/PHASE_218_ADDITIVE_SYNERGY.md) |
+| 219 | [Can synergy be hidden by simultaneous redundancy?](notes/PHASE_219_CANCELLATION.md) |
