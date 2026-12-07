@@ -126,3 +126,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 118 | [Is the ownership effect specific relative to an appearance judgment?](notes/PHASE_118_HAND_APPEARANCE.md) |
 | 119 | [Does the order of the two stroking sessions matter?](notes/PHASE_119_HAND_ORDER.md) |
 | 120 | [Does a timing effect survive equal stated expectations?](notes/PHASE_120_HAND_EXPECTATION.md) |
+| 121 | [Which sleep records can count as distinct observations?](notes/PHASE_121_SLEEP_PROVENANCE.md) |
