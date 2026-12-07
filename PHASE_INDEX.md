@@ -317,3 +317,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 309 | [Can ordinary eye opening alter scalp complexity in awake people?](notes/PHASE_309_EYE_OPENING.md) |
 | 310 | [Does scalp temporal complexity add state information beyond the eye channel?](notes/PHASE_310_STATE_BEYOND_EYE.md) |
 | 311 | [Does paired motif timing improve state predictions once local patterns are known?](notes/PHASE_311_STATE_MOTIF_GAIN.md) |
+| 312 | [Does phrase parsing improve on the number of local sign changes?](notes/PHASE_312_STATE_PHRASE_GAIN.md) |

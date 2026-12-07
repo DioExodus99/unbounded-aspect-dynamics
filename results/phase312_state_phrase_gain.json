@@ -1,0 +1,10 @@
+{
+  "Held-out gain adding dictionary counts beyond crossings": {
+    "n": 20,
+    "estimate": 0.03352481296546272,
+    "interval": [
+      -0.002006195063136318,
+      0.07030449659024367
+    ]
+  }
+}
