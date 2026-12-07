@@ -1,0 +1,10 @@
+{
+  "Talker 1 listeners": 19,
+  "Talker 1 ba+ga retention values observed": 2,
+  "Talker 1 ba+ga rank correlation": -0.3278201692215051,
+  "Talker 1 ba+da secondary rank correlation": -0.7747198067781076,
+  "Talker 2 listeners": 9,
+  "Talker 2 ba+ga retention values observed": 1,
+  "Talker 2 ba+ga rank correlation": "undefined (constant retention)",
+  "Talker 2 ba+da secondary rank correlation": -0.15591575895192836
+}
