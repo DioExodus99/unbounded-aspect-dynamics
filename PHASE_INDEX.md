@@ -283,3 +283,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 275 | [Can the timing effect distinguish an integrated percept from an ability to respond?](notes/PHASE_275_PERCEPT_VS_CAPACITY.md) |
 | 276 | [Does sound timing change the apparent motion of two crossing objects?](notes/PHASE_276_BOUNCE_TIMING.md) |
 | 277 | [Does a temporal signal still alter motion reports in peripheral vision?](notes/PHASE_277_BOUNCE_LOCATION.md) |
+| 278 | [Does location change the timing effect over and above baseline bounce reports?](notes/PHASE_278_BOUNCE_LOCATION_INTERACTION.md) |

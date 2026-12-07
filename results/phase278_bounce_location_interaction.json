@@ -1,0 +1,10 @@
+{
+  "Peripheral minus central, difference in timing contrasts": {
+    "n": 19,
+    "estimate": -0.04057017543859649,
+    "interval": [
+      -0.08881578947368421,
+      0.019736842105263164
+    ]
+  }
+}
