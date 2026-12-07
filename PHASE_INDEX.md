@@ -343,3 +343,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 335 | [Is the site-by-content dissociation supported by a direct interaction test?](notes/PHASE_335_SITE_CONTENT_INTERACTION.md) |
 | 336 | [Which visual benefits survive when the fusion measure is reduced?](notes/PHASE_336_INTACT_SPEECH_BENEFITS.md) |
 | 337 | [Can repeated joint experience alter the next day’s sound-only percept?](notes/PHASE_337_LEARNED_PERCEPT.md) |
+| 338 | [Did listeners simply start giving the same syllable to unrelated sounds?](notes/PHASE_338_LEARNING_CONTROL.md) |
