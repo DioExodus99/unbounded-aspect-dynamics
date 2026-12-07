@@ -1,0 +1,72 @@
+{
+  "Cube": {
+    "switch": {
+      "contacts": 151,
+      "person_fraction": {
+        "n": 14,
+        "mean": 0.13120930715478138,
+        "participant_bootstrap95": [
+          0.07934896552518239,
+          0.18428828530939723
+        ]
+      }
+    },
+    "maintain": {
+      "contacts": 114,
+      "person_fraction": {
+        "n": 14,
+        "mean": 0.08805379799204661,
+        "participant_bootstrap95": [
+          0.046876377837314985,
+          0.13282283321711663
+        ]
+      }
+    },
+    "unclassified": {
+      "contacts": 1056,
+      "person_fraction": {
+        "n": 14,
+        "mean": 0.7807368948531719,
+        "participant_bootstrap95": [
+          0.7032408538320608,
+          0.8503304195854418
+        ]
+      }
+    }
+  },
+  "FaceVase": {
+    "switch": {
+      "contacts": 120,
+      "person_fraction": {
+        "n": 14,
+        "mean": 0.10012243940007923,
+        "participant_bootstrap95": [
+          0.0666511180869367,
+          0.13490023683284433
+        ]
+      }
+    },
+    "maintain": {
+      "contacts": 71,
+      "person_fraction": {
+        "n": 14,
+        "mean": 0.050655978956971756,
+        "participant_bootstrap95": [
+          0.025256379403740224,
+          0.08042741374958039
+        ]
+      }
+    },
+    "unclassified": {
+      "contacts": 1130,
+      "person_fraction": {
+        "n": 14,
+        "mean": 0.8492215816429489,
+        "participant_bootstrap95": [
+          0.7963027199459293,
+          0.8959842174068736
+        ]
+      }
+    }
+  }
+}
