@@ -89,3 +89,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 81 | [A causal change in face perception](notes/PHASE_81_CAUSAL_FACE_CONTENT.md) |
 | 82 | [What experience measures can establish](notes/PHASE_82_WHAT_CONSCIOUSNESS_IS.md) |
 | 83 | [Ion gradients and membrane voltage](notes/PHASE_83_ION_GRADIENT.md) |
+| 84 | [Recovery after a neuronal spike](notes/PHASE_84_SPIKE_RECOVERY.md) |
