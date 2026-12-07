@@ -1,0 +1,18 @@
+{
+  "Sedation minus eyes closed, O1 normalized spectral entropy": {
+    "n": 20,
+    "estimate": -0.10264079327416664,
+    "interval": [
+      -0.17442220517381246,
+      -0.031378569293374965
+    ]
+  },
+  "Sedation minus eyes open, O1 normalized spectral entropy": {
+    "n": 20,
+    "estimate": -0.07910840164416663,
+    "interval": [
+      -0.1386810696173125,
+      -0.015254218657083303
+    ]
+  }
+}
