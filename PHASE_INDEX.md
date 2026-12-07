@@ -83,3 +83,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 75 | [Item memory after a live decision](notes/PHASE_75_ITEM_MEMORY.md) |
 | 76 | [Atypical EEG before a response](notes/PHASE_76_EEG_ANOMALY.md) |
 | 77 | [EEG transfer between sleeper groups](notes/PHASE_77_TRANSFER.md) |
+| 78 | [Report demands and regional fMRI amplitude](notes/PHASE_78_REPORT_AMPLITUDE.md) |
