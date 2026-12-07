@@ -97,3 +97,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 89 | [Image position and reported content](notes/PHASE_89_VISUAL_CONTEXT.md) |
 | 90 | [Predicting a later perceptual preference](notes/PHASE_90_PRIOR_STABILITY.md) |
 | 91 | [Cortical activity around a perceptual switch](notes/PHASE_91_SWITCH_ACTIVITY.md) |
+| 92 | [Do the same cortical sites respond across images?](notes/PHASE_92_CROSS_IMAGE_SITES.md) |

@@ -1,0 +1,28 @@
+{
+  "0.05": {
+    "observed_same_active_category": 98,
+    "switch_on_both": 71,
+    "maintain_on_both": 27,
+    "classified_on_both": 98,
+    "contacts": 1321,
+    "null_mean": 40.135,
+    "null95": [
+      31.0,
+      49.0
+    ],
+    "permutation_tail": 0.0004997501249375312
+  },
+  "0.01": {
+    "observed_same_active_category": 56,
+    "switch_on_both": 43,
+    "maintain_on_both": 13,
+    "classified_on_both": 56,
+    "contacts": 1321,
+    "null_mean": 16.7385,
+    "null95": [
+      11.0,
+      24.0
+    ],
+    "permutation_tail": 0.0004997501249375312
+  }
+}

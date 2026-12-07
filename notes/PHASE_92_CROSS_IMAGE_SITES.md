@@ -1,0 +1,7 @@
+# Phase 92 — Do the same cortical sites respond across images?
+
+Do the same recording sites show a similar response when the image changes from a cube to a face–vase? We compared the sign of the Phase 91 contrast at physically corresponding contacts. We shuffled contact labels 2,000 times **within the same person and anatomical lobe**, preserving how many sites responded to each task in each stratum. Contacts without a thresholded effect in both images did not count as matches. [Source statistics](https://github.com/BiyuHeLab/NatCommun_Hardstone2021/tree/fec2ee0a08a26559fc4a33d1c0d1527ff866b03e/ExperimentalFigures) · [Figure 2D](https://doi.org/10.1038/s41467-021-26544-w)
+
+At p < .05, 98 contacts met threshold in both tasks. All agreed in sign: 71 around switches and 27 during maintenance. The shuffle expected 40.1 concordant contacts on average (central 95% range 31–49). At p < .01, 56 agreed, versus 16.7 expected. The assignments thus repeat across stimulus types beyond the counts expected from person and lobe alone. The shuffle does not preserve sublobar spatial clustering. Shared motor demands, contact quality and common circuitry could all produce concordance.
+
+Run `python reproducibility/phase92_cross_image_sites.py /path/to/data` from the repository root. [Calculation](../reproducibility/phase92_cross_image_sites.py) · [Numerical results](../results/phase92_cross_image_sites.json)
