@@ -319,3 +319,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 311 | [Does paired motif timing improve state predictions once local patterns are known?](notes/PHASE_311_STATE_MOTIF_GAIN.md) |
 | 312 | [Does phrase parsing improve on the number of local sign changes?](notes/PHASE_312_STATE_PHRASE_GAIN.md) |
 | 313 | [Do short recordings stay equally stationary across waking and sedation?](notes/PHASE_313_WITHIN_SEGMENT.md) |
+| 314 | [Does a participant with higher waking complexity also rank higher under sedation?](notes/PHASE_314_STATE_RANK.md) |
