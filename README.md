@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 653–952, from noticing a flash to identifying a feature
+
+At shared contrast and masking delay, 20 observers averaged 94.4% correct at locating a word and 61.3% at judging letter case during a reported glimpse. A second study measured orientation decisions on seen and unseen trials. A paired EEG pilot and a blinded assistant benchmark examine what follows from agreement in behavior. [Results, figure and all 300 phases](notes/GLIMPSE_653_952.md)
+
 ## Phases 353–652, comparing an assistant’s answers with human responses
 
 Across 300 items, one assistant matched the most frequent sentence ending 49 times in 60 and chose the majority lottery option 53 times in 60. On one image it answered “frog” while all 50 human observers answered “cat.” A separate cross-tabulation of 6,079 masked-word trials connects human decisions with what people reported seeing. [Analysis and all 300 phases](notes/ASSISTANT_HUMAN_353_652.md) · [Item-level data](results/assistant_human/comparisons.tsv)

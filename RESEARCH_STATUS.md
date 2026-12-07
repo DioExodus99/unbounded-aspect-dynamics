@@ -1,6 +1,10 @@
 # Research status and claim boundaries
 
-## Current status through Phase 652
+## Current status through Phase 952
+
+Finding a flashed stimulus and recognizing a feature separated within each of 20 human observers. A visually matched grating analysis retained a 42.1-point tilt-accuracy gap between reports of seeing and not seeing. Five-person EEG sensitivity checks leave the direction of the proposed coordination effect unresolved. [Synthesis and limitations](notes/GLIMPSE_653_952.md)
+
+## Status through Phase 652
 
 A single assistant’s frozen answers were scored on 300 items drawn from five public human datasets. Agreement varied by task and stimulus. The 300 comparisons measure outputs. A separate human analysis relates reported glimpses to word detection and letter-case judgments. The evidence leaves the proposed biological origin of subjective experience open. [Synthesis and limitations](notes/ASSISTANT_HUMAN_353_652.md) · [Observed responses](results/assistant_human/assistant_responses.tsv)
 

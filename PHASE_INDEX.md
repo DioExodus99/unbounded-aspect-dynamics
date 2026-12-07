@@ -658,3 +658,303 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 650 | [How easy did people find “residue” to imagine?](notes/assistant_human/PHASE_650.md) |
 | 651 | [How easy did people find “duke” to imagine?](notes/assistant_human/PHASE_651.md) |
 | 652 | [How easy did people find “physician” to imagine?](notes/assistant_human/PHASE_652.md) |
+| 653 | [Observer 01 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_653.md) |
+| 654 | [Observer 02 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_654.md) |
+| 655 | [Observer 03 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_655.md) |
+| 656 | [Observer 05 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_656.md) |
+| 657 | [Observer 06 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_657.md) |
+| 658 | [Observer 07 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_658.md) |
+| 659 | [Observer 08 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_659.md) |
+| 660 | [Observer 09 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_660.md) |
+| 661 | [Observer 10 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_661.md) |
+| 662 | [Observer 11 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_662.md) |
+| 663 | [Observer 13 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_663.md) |
+| 664 | [Observer 14 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_664.md) |
+| 665 | [Observer 15 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_665.md) |
+| 666 | [Observer 16 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_666.md) |
+| 667 | [Observer 18 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_667.md) |
+| 668 | [Observer 19 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_668.md) |
+| 669 | [Observer 20 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_669.md) |
+| 670 | [Observer 21 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_670.md) |
+| 671 | [Observer 22 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_671.md) |
+| 672 | [Observer 23 — During a glimpse, can this observer locate a word and distinguish its case?](notes/glimpse/PHASE_672.md) |
+| 673 | [Observer 01 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_673.md) |
+| 674 | [Observer 02 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_674.md) |
+| 675 | [Observer 03 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_675.md) |
+| 676 | [Observer 05 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_676.md) |
+| 677 | [Observer 06 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_677.md) |
+| 678 | [Observer 07 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_678.md) |
+| 679 | [Observer 08 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_679.md) |
+| 680 | [Observer 09 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_680.md) |
+| 681 | [Observer 10 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_681.md) |
+| 682 | [Observer 11 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_682.md) |
+| 683 | [Observer 13 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_683.md) |
+| 684 | [Observer 14 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_684.md) |
+| 685 | [Observer 15 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_685.md) |
+| 686 | [Observer 16 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_686.md) |
+| 687 | [Observer 18 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_687.md) |
+| 688 | [Observer 19 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_688.md) |
+| 689 | [Observer 20 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_689.md) |
+| 690 | [Observer 21 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_690.md) |
+| 691 | [Observer 22 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_691.md) |
+| 692 | [Observer 23 — Does the glimpse difference persist at common contrast and delay?](notes/glimpse/PHASE_692.md) |
+| 693 | [Observer 01 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_693.md) |
+| 694 | [Observer 02 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_694.md) |
+| 695 | [Observer 03 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_695.md) |
+| 696 | [Observer 05 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_696.md) |
+| 697 | [Observer 06 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_697.md) |
+| 698 | [Observer 07 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_698.md) |
+| 699 | [Observer 08 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_699.md) |
+| 700 | [Observer 09 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_700.md) |
+| 701 | [Observer 10 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_701.md) |
+| 702 | [Observer 11 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_702.md) |
+| 703 | [Observer 13 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_703.md) |
+| 704 | [Observer 14 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_704.md) |
+| 705 | [Observer 15 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_705.md) |
+| 706 | [Observer 16 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_706.md) |
+| 707 | [Observer 18 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_707.md) |
+| 708 | [Observer 19 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_708.md) |
+| 709 | [Observer 20 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_709.md) |
+| 710 | [Observer 21 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_710.md) |
+| 711 | [Observer 22 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_711.md) |
+| 712 | [Observer 23 — At fixed settings, does more reported detail accompany better case judgments?](notes/glimpse/PHASE_712.md) |
+| 713 | [Observer 01 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_713.md) |
+| 714 | [Observer 02 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_714.md) |
+| 715 | [Observer 03 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_715.md) |
+| 716 | [Observer 05 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_716.md) |
+| 717 | [Observer 06 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_717.md) |
+| 718 | [Observer 07 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_718.md) |
+| 719 | [Observer 08 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_719.md) |
+| 720 | [Observer 09 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_720.md) |
+| 721 | [Observer 10 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_721.md) |
+| 722 | [Observer 11 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_722.md) |
+| 723 | [Observer 13 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_723.md) |
+| 724 | [Observer 14 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_724.md) |
+| 725 | [Observer 15 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_725.md) |
+| 726 | [Observer 16 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_726.md) |
+| 727 | [Observer 18 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_727.md) |
+| 728 | [Observer 19 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_728.md) |
+| 729 | [Observer 20 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_729.md) |
+| 730 | [Observer 21 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_730.md) |
+| 731 | [Observer 22 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_731.md) |
+| 732 | [Observer 23 — How often did this observer report a glimpse on correct and incorrect word detection trials?](notes/glimpse/PHASE_732.md) |
+| 733 | [Observer 01 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_733.md) |
+| 734 | [Observer 02 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_734.md) |
+| 735 | [Observer 03 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_735.md) |
+| 736 | [Observer 05 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_736.md) |
+| 737 | [Observer 06 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_737.md) |
+| 738 | [Observer 07 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_738.md) |
+| 739 | [Observer 08 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_739.md) |
+| 740 | [Observer 09 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_740.md) |
+| 741 | [Observer 10 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_741.md) |
+| 742 | [Observer 11 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_742.md) |
+| 743 | [Observer 13 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_743.md) |
+| 744 | [Observer 14 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_744.md) |
+| 745 | [Observer 15 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_745.md) |
+| 746 | [Observer 16 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_746.md) |
+| 747 | [Observer 18 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_747.md) |
+| 748 | [Observer 19 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_748.md) |
+| 749 | [Observer 20 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_749.md) |
+| 750 | [Observer 21 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_750.md) |
+| 751 | [Observer 22 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_751.md) |
+| 752 | [Observer 23 — How often did this observer report a glimpse on correct and incorrect letter-case discrimination trials?](notes/glimpse/PHASE_752.md) |
+| 753 | [Participant 10 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_753.md) |
+| 754 | [Participant 11 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_754.md) |
+| 755 | [Participant 12 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_755.md) |
+| 756 | [Participant 13 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_756.md) |
+| 757 | [Participant 14 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_757.md) |
+| 758 | [Participant 15 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_758.md) |
+| 759 | [Participant 16 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_759.md) |
+| 760 | [Participant 18 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_760.md) |
+| 761 | [Participant 19 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_761.md) |
+| 762 | [Participant 20 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_762.md) |
+| 763 | [Participant 21 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_763.md) |
+| 764 | [Participant 22 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_764.md) |
+| 765 | [Participant 23 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_765.md) |
+| 766 | [Participant 24 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_766.md) |
+| 767 | [Participant 25 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_767.md) |
+| 768 | [Participant 26 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_768.md) |
+| 769 | [Participant 27 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_769.md) |
+| 770 | [Participant 28 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_770.md) |
+| 771 | [Participant 29 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_771.md) |
+| 772 | [Participant 30 — How accurate were tilt choices on reported-seen and reported-unseen targets?](notes/glimpse/PHASE_772.md) |
+| 773 | [Participant 10 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_773.md) |
+| 774 | [Participant 11 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_774.md) |
+| 775 | [Participant 12 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_775.md) |
+| 776 | [Participant 13 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_776.md) |
+| 777 | [Participant 14 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_777.md) |
+| 778 | [Participant 15 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_778.md) |
+| 779 | [Participant 16 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_779.md) |
+| 780 | [Participant 18 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_780.md) |
+| 781 | [Participant 19 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_781.md) |
+| 782 | [Participant 20 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_782.md) |
+| 783 | [Participant 21 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_783.md) |
+| 784 | [Participant 22 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_784.md) |
+| 785 | [Participant 23 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_785.md) |
+| 786 | [Participant 24 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_786.md) |
+| 787 | [Participant 25 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_787.md) |
+| 788 | [Participant 26 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_788.md) |
+| 789 | [Participant 27 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_789.md) |
+| 790 | [Participant 28 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_790.md) |
+| 791 | [Participant 29 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_791.md) |
+| 792 | [Participant 30 — Does the tilt accuracy gap survive matching within the same block and display settings?](notes/glimpse/PHASE_792.md) |
+| 793 | [Participant 10 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_793.md) |
+| 794 | [Participant 11 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_794.md) |
+| 795 | [Participant 12 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_795.md) |
+| 796 | [Participant 13 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_796.md) |
+| 797 | [Participant 14 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_797.md) |
+| 798 | [Participant 15 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_798.md) |
+| 799 | [Participant 16 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_799.md) |
+| 800 | [Participant 18 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_800.md) |
+| 801 | [Participant 19 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_801.md) |
+| 802 | [Participant 20 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_802.md) |
+| 803 | [Participant 21 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_803.md) |
+| 804 | [Participant 22 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_804.md) |
+| 805 | [Participant 23 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_805.md) |
+| 806 | [Participant 24 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_806.md) |
+| 807 | [Participant 25 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_807.md) |
+| 808 | [Participant 26 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_808.md) |
+| 809 | [Participant 27 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_809.md) |
+| 810 | [Participant 28 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_810.md) |
+| 811 | [Participant 29 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_811.md) |
+| 812 | [Participant 30 — How often did this participant report seeing a present or absent grating?](notes/glimpse/PHASE_812.md) |
+| 813 | [Participant 10 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_813.md) |
+| 814 | [Participant 11 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_814.md) |
+| 815 | [Participant 12 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_815.md) |
+| 816 | [Participant 13 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_816.md) |
+| 817 | [Participant 14 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_817.md) |
+| 818 | [Participant 15 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_818.md) |
+| 819 | [Participant 16 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_819.md) |
+| 820 | [Participant 18 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_820.md) |
+| 821 | [Participant 19 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_821.md) |
+| 822 | [Participant 20 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_822.md) |
+| 823 | [Participant 21 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_823.md) |
+| 824 | [Participant 22 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_824.md) |
+| 825 | [Participant 23 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_825.md) |
+| 826 | [Participant 24 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_826.md) |
+| 827 | [Participant 25 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_827.md) |
+| 828 | [Participant 26 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_828.md) |
+| 829 | [Participant 27 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_829.md) |
+| 830 | [Participant 28 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_830.md) |
+| 831 | [Participant 29 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_831.md) |
+| 832 | [Participant 30 — Did unseen tilt choices work equally well in both physical directions?](notes/glimpse/PHASE_832.md) |
+| 833 | [Participant 10 — Does posterior mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_833.md) |
+| 834 | [Participant 11 — Does posterior mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_834.md) |
+| 835 | [Participant 12 — Does posterior mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_835.md) |
+| 836 | [Participant 13 — Does posterior mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_836.md) |
+| 837 | [Participant 14 — Does posterior mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_837.md) |
+| 838 | [Participant 10 — Does frontal mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_838.md) |
+| 839 | [Participant 11 — Does frontal mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_839.md) |
+| 840 | [Participant 12 — Does frontal mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_840.md) |
+| 841 | [Participant 13 — Does frontal mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_841.md) |
+| 842 | [Participant 14 — Does frontal mean differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_842.md) |
+| 843 | [Participant 10 — Does posterior left–right correlation differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_843.md) |
+| 844 | [Participant 11 — Does posterior left–right correlation differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_844.md) |
+| 845 | [Participant 12 — Does posterior left–right correlation differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_845.md) |
+| 846 | [Participant 13 — Does posterior left–right correlation differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_846.md) |
+| 847 | [Participant 14 — Does posterior left–right correlation differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_847.md) |
+| 848 | [Participant 10 — Does eye-channel difference RMS differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_848.md) |
+| 849 | [Participant 11 — Does eye-channel difference RMS differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_849.md) |
+| 850 | [Participant 12 — Does eye-channel difference RMS differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_850.md) |
+| 851 | [Participant 13 — Does eye-channel difference RMS differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_851.md) |
+| 852 | [Participant 14 — Does eye-channel difference RMS differ between seen and unseen reports at -100 to 0 ms?](notes/glimpse/PHASE_852.md) |
+| 853 | [Participant 10 — Does posterior mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_853.md) |
+| 854 | [Participant 11 — Does posterior mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_854.md) |
+| 855 | [Participant 12 — Does posterior mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_855.md) |
+| 856 | [Participant 13 — Does posterior mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_856.md) |
+| 857 | [Participant 14 — Does posterior mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_857.md) |
+| 858 | [Participant 10 — Does frontal mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_858.md) |
+| 859 | [Participant 11 — Does frontal mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_859.md) |
+| 860 | [Participant 12 — Does frontal mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_860.md) |
+| 861 | [Participant 13 — Does frontal mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_861.md) |
+| 862 | [Participant 14 — Does frontal mean differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_862.md) |
+| 863 | [Participant 10 — Does posterior left–right correlation differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_863.md) |
+| 864 | [Participant 11 — Does posterior left–right correlation differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_864.md) |
+| 865 | [Participant 12 — Does posterior left–right correlation differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_865.md) |
+| 866 | [Participant 13 — Does posterior left–right correlation differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_866.md) |
+| 867 | [Participant 14 — Does posterior left–right correlation differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_867.md) |
+| 868 | [Participant 10 — Does eye-channel difference RMS differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_868.md) |
+| 869 | [Participant 11 — Does eye-channel difference RMS differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_869.md) |
+| 870 | [Participant 12 — Does eye-channel difference RMS differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_870.md) |
+| 871 | [Participant 13 — Does eye-channel difference RMS differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_871.md) |
+| 872 | [Participant 14 — Does eye-channel difference RMS differ between seen and unseen reports at 100 to 250 ms?](notes/glimpse/PHASE_872.md) |
+| 873 | [Participant 10 — Does posterior mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_873.md) |
+| 874 | [Participant 11 — Does posterior mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_874.md) |
+| 875 | [Participant 12 — Does posterior mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_875.md) |
+| 876 | [Participant 13 — Does posterior mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_876.md) |
+| 877 | [Participant 14 — Does posterior mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_877.md) |
+| 878 | [Participant 10 — Does frontal mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_878.md) |
+| 879 | [Participant 11 — Does frontal mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_879.md) |
+| 880 | [Participant 12 — Does frontal mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_880.md) |
+| 881 | [Participant 13 — Does frontal mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_881.md) |
+| 882 | [Participant 14 — Does frontal mean differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_882.md) |
+| 883 | [Participant 10 — Does posterior left–right correlation differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_883.md) |
+| 884 | [Participant 11 — Does posterior left–right correlation differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_884.md) |
+| 885 | [Participant 12 — Does posterior left–right correlation differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_885.md) |
+| 886 | [Participant 13 — Does posterior left–right correlation differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_886.md) |
+| 887 | [Participant 14 — Does posterior left–right correlation differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_887.md) |
+| 888 | [Participant 10 — Does eye-channel difference RMS differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_888.md) |
+| 889 | [Participant 11 — Does eye-channel difference RMS differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_889.md) |
+| 890 | [Participant 12 — Does eye-channel difference RMS differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_890.md) |
+| 891 | [Participant 13 — Does eye-channel difference RMS differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_891.md) |
+| 892 | [Participant 14 — Does eye-channel difference RMS differ between seen and unseen reports at 300 to 500 ms?](notes/glimpse/PHASE_892.md) |
+| 893 | [Image 893 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_893.md) |
+| 894 | [Image 894 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_894.md) |
+| 895 | [Image 895 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_895.md) |
+| 896 | [Image 896 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_896.md) |
+| 897 | [Image 897 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_897.md) |
+| 898 | [Image 898 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_898.md) |
+| 899 | [Image 899 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_899.md) |
+| 900 | [Image 900 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_900.md) |
+| 901 | [Image 901 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_901.md) |
+| 902 | [Image 902 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_902.md) |
+| 903 | [Image 903 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_903.md) |
+| 904 | [Image 904 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_904.md) |
+| 905 | [Image 905 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_905.md) |
+| 906 | [Image 906 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_906.md) |
+| 907 | [Image 907 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_907.md) |
+| 908 | [Image 908 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_908.md) |
+| 909 | [Image 909 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_909.md) |
+| 910 | [Image 910 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_910.md) |
+| 911 | [Image 911 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_911.md) |
+| 912 | [Image 912 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_912.md) |
+| 913 | [Image 913 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_913.md) |
+| 914 | [Image 914 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_914.md) |
+| 915 | [Image 915 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_915.md) |
+| 916 | [Image 916 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_916.md) |
+| 917 | [Image 917 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_917.md) |
+| 918 | [Image 918 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_918.md) |
+| 919 | [Image 919 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_919.md) |
+| 920 | [Image 920 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_920.md) |
+| 921 | [Image 921 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_921.md) |
+| 922 | [Image 922 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_922.md) |
+| 923 | [Image 923 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_923.md) |
+| 924 | [Image 924 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_924.md) |
+| 925 | [Image 925 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_925.md) |
+| 926 | [Image 926 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_926.md) |
+| 927 | [Image 927 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_927.md) |
+| 928 | [Image 928 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_928.md) |
+| 929 | [Image 929 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_929.md) |
+| 930 | [Image 930 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_930.md) |
+| 931 | [Image 931 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_931.md) |
+| 932 | [Image 932 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_932.md) |
+| 933 | [Image 933 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_933.md) |
+| 934 | [Image 934 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_934.md) |
+| 935 | [Image 935 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_935.md) |
+| 936 | [Image 936 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_936.md) |
+| 937 | [Image 937 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_937.md) |
+| 938 | [Image 938 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_938.md) |
+| 939 | [Image 939 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_939.md) |
+| 940 | [Image 940 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_940.md) |
+| 941 | [Image 941 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_941.md) |
+| 942 | [Image 942 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_942.md) |
+| 943 | [Image 943 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_943.md) |
+| 944 | [Image 944 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_944.md) |
+| 945 | [Image 945 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_945.md) |
+| 946 | [Image 946 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_946.md) |
+| 947 | [Image 947 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_947.md) |
+| 948 | [Image 948 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_948.md) |
+| 949 | [Image 949 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_949.md) |
+| 950 | [Image 950 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_950.md) |
+| 951 | [Image 951 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_951.md) |
+| 952 | [Image 952 — Could the assistant locate the patch and identify its tilt?](notes/glimpse/PHASE_952.md) |
