@@ -212,3 +212,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 204 | [Do the shared decreases concentrate in the independently mapped cortical workspace?](notes/PHASE_204_WORKSPACE_ENDPOINTS.md) |
 | 205 | [Does choosing a stricter threshold preserve the same regional result?](notes/PHASE_205_WORKSPACE_THRESHOLD.md) |
 | 206 | [Does the choice of integration measure change the scientific answer?](notes/PHASE_206_WORKSPACE_DEFINITION_CHOICE.md) |
+| 207 | [Does changing the spatial scale preserve both directions of change?](notes/PHASE_207_WORKSPACE_ATLAS.md) |
