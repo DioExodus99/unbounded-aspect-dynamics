@@ -1,0 +1,26 @@
+{
+  "motion within-person confidence AUC": {
+    "n": 24,
+    "estimate": 0.6984218988510605,
+    "interval": [
+      0.6666604692238688,
+      0.7272463387819313
+    ]
+  },
+  "energy within-person confidence AUC": {
+    "n": 56,
+    "estimate": 0.6417258017542584,
+    "interval": [
+      0.6290284920564669,
+      0.653781140344869
+    ]
+  },
+  "category within-person confidence AUC": {
+    "n": 11,
+    "estimate": 0.5975369013144644,
+    "interval": [
+      0.5822054765348099,
+      0.6119185130220699
+    ]
+  }
+}
