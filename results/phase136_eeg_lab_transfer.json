@@ -1,0 +1,20 @@
+{
+  "zhang to oudiette, Brier gain": {
+    "n": 62,
+    "estimate": -0.024466928147986056,
+    "interval": [
+      -0.035660173399624566,
+      -0.014230212825635802
+    ]
+  },
+  "zhang to oudiette, eligible reports": 235,
+  "oudiette to zhang, Brier gain": {
+    "n": 28,
+    "estimate": 0.0007787972868104493,
+    "interval": [
+      -0.008582611299818946,
+      0.010524730666238614
+    ]
+  },
+  "oudiette to zhang, eligible reports": 277
+}

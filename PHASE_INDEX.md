@@ -141,3 +141,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 133 | [Does scalp activity improve report prediction beyond stage and eye activity in a new observer?](notes/PHASE_133_SLEEP_HOLDOUT.md) |
 | 134 | [Does waking-like thought differ from hypnagogic imagery in the same study?](notes/PHASE_134_HYPNAGOGIC_CONTENT.md) |
 | 135 | [Does forgetting the content change the apparent signal contrast?](notes/PHASE_135_RECALL_CODING_EEG.md) |
+| 136 | [Do two EEG features generalize across laboratories?](notes/PHASE_136_EEG_LAB_TRANSFER.md) |
