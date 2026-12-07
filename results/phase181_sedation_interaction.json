@@ -1,0 +1,26 @@
+{
+  "Additive Brier loss": {
+    "n": 20,
+    "estimate": 0.10945973002578444,
+    "interval": [
+      0.07123658161419665,
+      0.15518055062090647
+    ]
+  },
+  "Product-model Brier loss": {
+    "n": 20,
+    "estimate": 0.11163211073640025,
+    "interval": [
+      0.0723560380093526,
+      0.15667395117904018
+    ]
+  },
+  "Gain from product beyond both main effects": {
+    "n": 20,
+    "estimate": -0.0021723807106158095,
+    "interval": [
+      -0.007424425873589272,
+      0.002322097615738148
+    ]
+  }
+}
