@@ -261,3 +261,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 253 | [Does a fitted plateau capture every measurable influence of audiovisual speech?](notes/PHASE_253_PLATEAU_CRITERION.md) |
 | 254 | [Does speech articulation affect hearing when the auditory style is held constant?](notes/PHASE_254_VISUAL_ARTICULATION.md) |
 | 255 | [Does the voice retain an independent influence when visual articulation is fixed?](notes/PHASE_255_ACOUSTIC_ARTICULATION.md) |
+| 256 | [Do auditory and visual speaking styles combine additively for every talker?](notes/PHASE_256_SPEAKER_INTERACTION.md) |
