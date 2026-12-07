@@ -207,3 +207,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 199 | [Can the published cortical workspace be recovered from strength ranks?](notes/PHASE_199_WORKSPACE_DEFINITION.md) |
 | 200 | [Do the pre-anesthesia and recovery comparisons point to similar regions?](notes/PHASE_200_WORKSPACE_RECOVERY.md) |
 | 201 | [Does the spatial pattern generalize from anesthesia to chronic brain injury?](notes/PHASE_201_WORKSPACE_ETIOLOGY.md) |
+| 202 | [Does every shared change in integrated information go in the same direction?](notes/PHASE_202_WORKSPACE_BIDIRECTIONAL.md) |
