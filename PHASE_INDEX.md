@@ -266,3 +266,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 258 | [Can a physical offset change a simultaneity report with the two events retained?](notes/PHASE_258_STEP_OFFSET.md) |
 | 259 | [At equal offset magnitude does the direction of delay change the answer?](notes/PHASE_259_STEP_ASYMMETRY.md) |
 | 260 | [Is the most frequently experienced synchrony at the physical zero?](notes/PHASE_260_STEP_PEAK.md) |
+| 261 | [Does reversing the polarity of one step abolish the timing effect?](notes/PHASE_261_STEP_POLARITY.md) |

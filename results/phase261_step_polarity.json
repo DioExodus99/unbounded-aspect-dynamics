@@ -1,0 +1,18 @@
+{
+  "equal gain codes zero minus 400 ms": {
+    "n": 8,
+    "estimate": 0.853125,
+    "interval": [
+      0.75625,
+      0.934375
+    ]
+  },
+  "opposite gain codes zero minus 400 ms": {
+    "n": 8,
+    "estimate": 0.7687499999999999,
+    "interval": [
+      0.675,
+      0.8656250000000001
+    ]
+  }
+}
