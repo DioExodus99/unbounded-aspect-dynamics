@@ -147,3 +147,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 139 | [Does a cortical perturbation give information when behavior is limited?](notes/PHASE_139_COMPLEXITY_CAPACITY.md) |
 | 140 | [Do focal brainstem lesions constrain where arousal is supported?](notes/PHASE_140_BRAINSTEM_LESION.md) |
 | 141 | [Can central thalamic stimulation change behavior within the same person?](notes/PHASE_141_THALAMUS_CROSSOVER.md) |
+| 142 | [How often did brain-based command following appear without a bedside response?](notes/PHASE_142_COVERT_COMMAND.md) |
