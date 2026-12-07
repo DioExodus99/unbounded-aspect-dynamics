@@ -1,0 +1,18 @@
+{
+  "Starting-phase half 1, inverted minus quarter-cycle": {
+    "n": 5,
+    "estimate": 0.65,
+    "interval": [
+      0.45,
+      0.85
+    ]
+  },
+  "Starting-phase half 2, inverted minus quarter-cycle": {
+    "n": 5,
+    "estimate": 0.7714285714285715,
+    "interval": [
+      0.5142857142857142,
+      0.9714285714285715
+    ]
+  }
+}
