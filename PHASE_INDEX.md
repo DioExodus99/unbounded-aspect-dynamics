@@ -298,3 +298,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 290 | [Can a second beep make one flash look like two, and does timing matter?](notes/PHASE_290_FLASH_FISSION.md) |
 | 291 | [Does timing influence the reverse illusion of seeing two flashes as one?](notes/PHASE_291_FLASH_FUSION.md) |
 | 292 | [Does it matter which sense leads the flash-count illusion?](notes/PHASE_292_FLASH_DIRECTION.md) |
+| 293 | [Is one timing function sufficient for the two opposite flash-count errors?](notes/PHASE_293_ILLUSION_ASYMMETRY.md) |
