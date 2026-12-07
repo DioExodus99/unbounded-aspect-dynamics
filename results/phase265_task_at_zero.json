@@ -1,0 +1,26 @@
+{
+  "Probability of order code 1 at zero": {
+    "n": 8,
+    "estimate": 0.553125,
+    "interval": [
+      0.471875,
+      0.6312500000000001
+    ]
+  },
+  "Probability of simultaneous report at zero": {
+    "n": 8,
+    "estimate": 0.875,
+    "interval": [
+      0.828125,
+      0.925
+    ]
+  },
+  "Paired difference of response probabilities": {
+    "n": 8,
+    "estimate": 0.321875,
+    "interval": [
+      0.221875,
+      0.4375
+    ]
+  }
+}
