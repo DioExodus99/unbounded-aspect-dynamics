@@ -205,3 +205,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 197 | [Is there a portable time-dependent interaction across both sleep laboratories?](notes/PHASE_197_TEMPORAL_TRANSFER.md) |
 | 198 | [Do synergistic and redundant interactions rank the same brain connections highly?](notes/PHASE_198_WORKSPACE_EDGE_RANKS.md) |
 | 199 | [Can the published cortical workspace be recovered from strength ranks?](notes/PHASE_199_WORKSPACE_DEFINITION.md) |
+| 200 | [Do the pre-anesthesia and recovery comparisons point to similar regions?](notes/PHASE_200_WORKSPACE_RECOVERY.md) |
