@@ -333,3 +333,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 325 | [Can changing the definition of a positive report change the predicted benefit?](notes/PHASE_325_DREAM_TARGET_DEFINITION.md) |
 | 326 | [How much do people who never change their report contribute to prediction scores?](notes/PHASE_326_VARIABLE_REPORTERS.md) |
 | 327 | [Does a result change when rare and common dream reports count equally?](notes/PHASE_327_RECALL_BALANCING.md) |
+| 328 | [Does the dream timing score survive re-pairing neural records with report labels?](notes/PHASE_328_DREAM_LABEL_SHUFFLE.md) |
