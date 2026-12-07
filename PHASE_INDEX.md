@@ -238,3 +238,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 230 | [Does a competing voice alter identification without a speaking face?](notes/PHASE_230_TWO_VOICES.md) |
 | 231 | [Does individual resistance to a competing voice predict the visual effect?](notes/PHASE_231_LISTENER_SUSCEPTIBILITY.md) |
 | 232 | [Does the identity of the visible syllable matter beyond the presence of a face?](notes/PHASE_232_VISEME_SELECTIVITY.md) |
+| 233 | [Does stricter scoring erase the shift in reported syllable?](notes/PHASE_233_RESPONSE_CODING.md) |
