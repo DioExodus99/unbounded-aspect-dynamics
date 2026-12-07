@@ -1,0 +1,40 @@
+{
+  "source_commit": "277020131d524f06bed5f66b694a92ed7f6e5224",
+  "source_sha256": "319ba3c6e4d827eb3115fe4838942af448376b513c02cea4b6b471bf6c21a346",
+  "pytorch": "2.15.0+cpu",
+  "controls": {
+    "max_unit_norm_residual": 1.1102230246251565e-16,
+    "max_inverse_residual": 2.220446049250313e-16,
+    "difference_residual": 2.220446049250313e-16,
+    "reverse_difference_residual": 1.1102230246251565e-16,
+    "second_residual": 1.1102230246251565e-16
+  },
+  "spatial": {
+    "recorded": {
+      "assistant": {
+        "side": 24,
+        "fore": 24,
+        "joint": 24
+      },
+      "full_transform": {
+        "side": 24,
+        "fore": 24,
+        "joint": 24
+      },
+      "always_A": {
+        "side": 17,
+        "fore": 16,
+        "joint": 13
+      },
+      "north_default": {
+        "side": 11,
+        "fore": 9,
+        "joint": 4
+      }
+    },
+    "new_rows": 24,
+    "new_transform_correct": 24,
+    "new_lookup_abstentions": 24
+  },
+  "max_attention_error": 3.3306690738754696e-16
+}

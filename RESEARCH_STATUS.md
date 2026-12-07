@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 2454
+
+Timed touch changed reported bodily ownership; code interventions isolated which selected source reaches an attention output. Sleep EEG power products did not consistently predict both affirmation and detail across studies. [Results, limits and 1,000 numbered records](notes/POINT_OF_VIEW_1455_2454.md)
+
 ## Findings through Phase 1454
 
 The current assistant and a deterministic pixel reader produced identical reports on 16 images. This gives an exact example of the limits of inferring a private experience from agreement on a task. [Definition, human evidence and code comparison](notes/PHASE_1454_CONSCIOUSNESS_AND_ASSISTANT_CODE.md)
