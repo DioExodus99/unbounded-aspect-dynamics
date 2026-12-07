@@ -1,0 +1,26 @@
+{
+  "Fraction choosing first interval": {
+    "n": 20,
+    "estimate": 0.6111450365555673,
+    "interval": [
+      0.5440897104500841,
+      0.6776139860986014
+    ]
+  },
+  "Fraction target in first interval": {
+    "n": 20,
+    "estimate": 0.4955202820589347,
+    "interval": [
+      0.45989679940629624,
+      0.5286029508427056
+    ]
+  },
+  "Excess first-interval choices over first-interval targets": {
+    "n": 20,
+    "estimate": 0.1156247544966325,
+    "interval": [
+      0.03515487674780149,
+      0.19565680353817433
+    ]
+  }
+}
