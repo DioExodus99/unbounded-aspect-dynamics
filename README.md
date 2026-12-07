@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[**Read the full research summary through Phase 1352**](notes/UAD_RESEARCH_SUMMARY_1_1352.md) for the strongest human results, the performance of the neural and assistant benchmarks, and the evidence for the consciousness hypothesis.
+
 ## Research fields and discoverability
 
 **Consciousness science · cognitive and computational neuroscience · EEG and brain-signal analysis · temporal neural dynamics · mathematical modeling · dynamical systems · causal inference · philosophy of mind · open science · reproducible research.**

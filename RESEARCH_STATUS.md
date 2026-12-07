@@ -1,6 +1,10 @@
 # Research status and claim boundaries
 
-## Current status through Phase 952
+## Findings through Phase 1352
+
+The [full research summary](notes/UAD_RESEARCH_SUMMARY_1_1352.md) compares the human, neural and assistant results, including the shape–texture and after-display studies.
+
+## Findings through Phase 952
 
 Finding a flashed stimulus and recognizing a feature separated within each of 20 human observers. A visually matched grating analysis retained a 42.1-point tilt-accuracy gap between reports of seeing and not seeing. Five-person EEG sensitivity checks leave the direction of the proposed coordination effect unresolved. [Synthesis and limitations](notes/GLIMPSE_653_952.md)
 

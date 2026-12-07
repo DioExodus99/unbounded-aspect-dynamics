@@ -1,0 +1,19 @@
+# What could the existing UAD research sell or license for?
+
+*Indicative USD asking prices as of December 7, 2026. These figures are discussion estimates. No offer or license is issued by this document.*
+
+**I would test a one-time price of $750 for one organization to use one documented UAD benchmark internally.** The buyer would receive a list of covered original scripts and reports, the scoring and reproduction instructions, an example output, and the conditions for obtaining each external input. The after-display benchmark is a concrete example because another reader can recount its 100 primary numerical pairs. The figures below assume the seller can document the rights granted. [Benchmark and reproduction instructions](../reproducibility/after_display/README.md) · [Current repository license notice](../LICENSE_NOTICE.md)
+
+| Transaction | Indicative price | What the figure buys |
+| --- | ---: | --- |
+| Read the published research | $0 | The repository can already be viewed publicly. |
+| Nonexclusive internal-use license for one benchmark at one organization | $500–$1,000 one time | Permission for internal use of specified, seller-controlled files. No custom analysis, updates or support contract assumed. |
+| Purchase of the transferable rights to a defined collection of original UAD materials | $1,500–$3,000 as an opening discussion range | Assignment of the documented, transferable rights in the named scripts, scoring documentation and reports. Third-party studies, datasets, previously public knowledge and future research fall outside this illustration. |
+
+**Basis for the numbers.** Psychology researchers can build and run experiments locally for free with PsychoPy. At the paid end, Inquisit Lab lists $595 for a new single-computer commercial license and $2,695 for the first year of a departmental commercial license. Those are public prices for established experimental software with substantially broader functionality. They show what alternatives cost and cannot establish a price for UAD advances or predict sales. The proposed $750 starting figure prices one specialist, reproducible benchmark for a buyer with that particular need. [PsychoPy prices](https://psychopy.org/pricing.html) · [Inquisit commercial prices](https://www.millisecond.com/products/lab/commercial)
+
+**Why the outright estimate is less certain.** At $750 per license, two to four hypothetical licenses would bring in $1,500–$3,000 before costs. That supplies a simple negotiating reference for giving up future licensing opportunities. The number of buyers is an assumption. The reviewed project materials provide no completed arm's-length UAD sale, licensing revenue, or buyer offer from which to infer a market value. With zero buyers, the realized proceeds are $0. Buyer-specific value could exceed this range. The calculation assigns no separate sale price to a theory of consciousness or to the phase count.
+
+**What could actually be transferred.** The repository has a pending general license, and individual external inputs have their own terms. A buyer would need a file-level list of human-authored or otherwise transferable contributions and any applicable third-party permissions. In particular, the existing record acknowledges substantial AI assistance. U.S. Copyright Office guidance considers the human expressive contribution to the particular work. An assignment could not give the buyer exclusive access to materials that have already been made public. [Repository notice](../LICENSE_NOTICE.md) · [GitHub repository licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) · [U.S. Copyright Office guidance](https://copyright.gov/newsnet/2025/1060.html)
+
+[Scientific findings and performance through Phase 1352](UAD_RESEARCH_SUMMARY_1_1352.md)
