@@ -1,0 +1,10 @@
+{
+  "Previous choice effect conditional on previous order sign and current stimulus": {
+    "n": 20,
+    "estimate": 0.04866606728938764,
+    "interval": [
+      0.001085747952988621,
+      0.09722288827365282
+    ]
+  }
+}
