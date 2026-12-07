@@ -1,0 +1,18 @@
+{
+  "Posterior state difference after subtracting phase-scrambled count": {
+    "n": 20,
+    "estimate": 0.16249999999999998,
+    "interval": [
+      -1.2666666666666668,
+      1.6041666666666665
+    ]
+  },
+  "Frontal state difference after subtracting phase-scrambled count": {
+    "n": 20,
+    "estimate": 0.37083333333333324,
+    "interval": [
+      -1.2336458333333333,
+      2.0584375
+    ]
+  }
+}
