@@ -281,3 +281,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 273 | [How much response information survives after folding the phase circle in half?](notes/PHASE_273_FOLDED_PHASE.md) |
 | 274 | [Does the recurring phase pattern depend on which observer supplies the curve?](notes/PHASE_274_PERIODIC_TRANSPORT.md) |
 | 275 | [Can the timing effect distinguish an integrated percept from an ability to respond?](notes/PHASE_275_PERCEPT_VS_CAPACITY.md) |
+| 276 | [Does sound timing change the apparent motion of two crossing objects?](notes/PHASE_276_BOUNCE_TIMING.md) |

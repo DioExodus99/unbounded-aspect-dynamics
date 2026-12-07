@@ -1,0 +1,27 @@
+{
+  "Observers with archived trials": 19,
+  "Zero-lag bounce-report fraction": {
+    "n": 19,
+    "estimate": 0.7439692982456141,
+    "interval": [
+      0.6617324561403509,
+      0.8174479166666667
+    ]
+  },
+  "At 510 ms in either direction": {
+    "n": 19,
+    "estimate": 0.16885964912280702,
+    "interval": [
+      0.09154331140350877,
+      0.26043037280701764
+    ]
+  },
+  "Paired difference": {
+    "n": 19,
+    "estimate": 0.575109649122807,
+    "interval": [
+      0.47257401315789477,
+      0.6743421052631579
+    ]
+  }
+}

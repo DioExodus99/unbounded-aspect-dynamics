@@ -1,0 +1,20 @@
+[
+  {
+    "name": "data_Ex1.csv",
+    "url": "https://osf.io/download/z2v9u/",
+    "size": 309856,
+    "sha256": "37837bbf5c2d9108db213c25a9bb6c98edfd68f3c7fd07476378d9b9e1daf637"
+  },
+  {
+    "name": "data_Ex2.csv",
+    "url": "https://osf.io/download/m9bpy/",
+    "size": 319520,
+    "sha256": "814d4be977944f178a6bf813cbc2cf598764a3f705d0cfc0dc590c3faabfb079"
+  },
+  {
+    "name": "data_Ex3.csv",
+    "url": "https://osf.io/download/5fe99dd2e3acd102344a658d/",
+    "size": 288697,
+    "sha256": "5fac708315d3b7c6909f2441194c7396727410dc49bbfba88db6f171d8f7d285"
+  }
+]
