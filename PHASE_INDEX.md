@@ -185,3 +185,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 177 | [Does the frequency distribution become less diverse during sedation?](notes/PHASE_177_SPECTRAL_ENTROPY.md) |
 | 178 | [Does slow activity change while the overall amplitude remains free to vary?](notes/PHASE_178_SLOW_FRACTION.md) |
 | 179 | [Does a frontal–posterior correlation survive a time-shift control?](notes/PHASE_179_TIMED_CORRELATION.md) |
+| 180 | [Do alpha envelopes rise and fall together at the scale of seconds?](notes/PHASE_180_ENVELOPE_TIMING.md) |

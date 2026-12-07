@@ -1,0 +1,18 @@
+{
+  "Sedation corrected temporal alignment": {
+    "n": 20,
+    "estimate": 0.5172839506178599,
+    "interval": [
+      0.43679292928818053,
+      0.589349046018671
+    ]
+  },
+  "Sedation minus eyes closed, alignment surplus": {
+    "n": 20,
+    "estimate": 0.10852974186155999,
+    "interval": [
+      -0.08339225590057729,
+      0.3048260381535644
+    ]
+  }
+}
