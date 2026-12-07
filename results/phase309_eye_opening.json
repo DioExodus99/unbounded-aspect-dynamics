@@ -1,0 +1,26 @@
+{
+  "Eyes open minus closed, posterior ordinal entropy": {
+    "n": 20,
+    "estimate": 0.03016881424705,
+    "interval": [
+      0.0017797609780574942,
+      0.05791535953311
+    ]
+  },
+  "Eyes open minus closed, eye-channel ordinal entropy": {
+    "n": 20,
+    "estimate": 0.0022323998282000046,
+    "interval": [
+      -0.009006303338983768,
+      0.014259735886226265
+    ]
+  },
+  "Eyes open minus closed, phrase count": {
+    "n": 20,
+    "estimate": -0.4,
+    "interval": [
+      -2.2,
+      1.3506250000000024
+    ]
+  }
+}

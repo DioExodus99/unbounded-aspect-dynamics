@@ -314,3 +314,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 306 | [Does preserving the power spectrum explain the phrase-count difference?](notes/PHASE_306_SPECTRAL_SURROGATE.md) |
 | 307 | [Does simply counting sign changes capture the state dependence?](notes/PHASE_307_SEDATION_CROSSINGS.md) |
 | 308 | [Are frontal and posterior patterns related beyond what a time shift preserves?](notes/PHASE_308_MOTIF_ALIGNMENT.md) |
+| 309 | [Can ordinary eye opening alter scalp complexity in awake people?](notes/PHASE_309_EYE_OPENING.md) |
