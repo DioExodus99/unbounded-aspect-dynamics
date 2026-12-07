@@ -2460,3 +2460,1003 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 2452 | [Does the selected spatial origin matter?](notes/pov/phases_2450_2454.md#phase-2452) |
 | 2453 | [Can a memorized answer imitate viewpoint use?](notes/pov/phases_2450_2454.md#phase-2453) |
 | 2454 | [What generates a point of view?](notes/pov/phases_2450_2454.md#phase-2454) |
+| 2455 | [Three-category forecast · Zhang awakening 1](notes/refine256/phases_2455_2504.md#phase-2455) |
+| 2456 | [Three-category forecast · Zhang awakening 2](notes/refine256/phases_2455_2504.md#phase-2456) |
+| 2457 | [Three-category forecast · Zhang awakening 3](notes/refine256/phases_2455_2504.md#phase-2457) |
+| 2458 | [Three-category forecast · Zhang awakening 4](notes/refine256/phases_2455_2504.md#phase-2458) |
+| 2459 | [Three-category forecast · Zhang awakening 5](notes/refine256/phases_2455_2504.md#phase-2459) |
+| 2460 | [Three-category forecast · Zhang awakening 6](notes/refine256/phases_2455_2504.md#phase-2460) |
+| 2461 | [Three-category forecast · Zhang awakening 7](notes/refine256/phases_2455_2504.md#phase-2461) |
+| 2462 | [Three-category forecast · Zhang awakening 8](notes/refine256/phases_2455_2504.md#phase-2462) |
+| 2463 | [Three-category forecast · Zhang awakening 9](notes/refine256/phases_2455_2504.md#phase-2463) |
+| 2464 | [Three-category forecast · Zhang awakening 10](notes/refine256/phases_2455_2504.md#phase-2464) |
+| 2465 | [Three-category forecast · Zhang awakening 11](notes/refine256/phases_2455_2504.md#phase-2465) |
+| 2466 | [Three-category forecast · Zhang awakening 12](notes/refine256/phases_2455_2504.md#phase-2466) |
+| 2467 | [Three-category forecast · Zhang awakening 13](notes/refine256/phases_2455_2504.md#phase-2467) |
+| 2468 | [Three-category forecast · Zhang awakening 14](notes/refine256/phases_2455_2504.md#phase-2468) |
+| 2469 | [Three-category forecast · Zhang awakening 15](notes/refine256/phases_2455_2504.md#phase-2469) |
+| 2470 | [Three-category forecast · Zhang awakening 16](notes/refine256/phases_2455_2504.md#phase-2470) |
+| 2471 | [Three-category forecast · Zhang awakening 17](notes/refine256/phases_2455_2504.md#phase-2471) |
+| 2472 | [Three-category forecast · Zhang awakening 18](notes/refine256/phases_2455_2504.md#phase-2472) |
+| 2473 | [Three-category forecast · Zhang awakening 19](notes/refine256/phases_2455_2504.md#phase-2473) |
+| 2474 | [Three-category forecast · Zhang awakening 20](notes/refine256/phases_2455_2504.md#phase-2474) |
+| 2475 | [Three-category forecast · Zhang awakening 21](notes/refine256/phases_2455_2504.md#phase-2475) |
+| 2476 | [Three-category forecast · Zhang awakening 22](notes/refine256/phases_2455_2504.md#phase-2476) |
+| 2477 | [Three-category forecast · Zhang awakening 23](notes/refine256/phases_2455_2504.md#phase-2477) |
+| 2478 | [Three-category forecast · Zhang awakening 24](notes/refine256/phases_2455_2504.md#phase-2478) |
+| 2479 | [Three-category forecast · Zhang awakening 25](notes/refine256/phases_2455_2504.md#phase-2479) |
+| 2480 | [Three-category forecast · Zhang awakening 26](notes/refine256/phases_2455_2504.md#phase-2480) |
+| 2481 | [Three-category forecast · Zhang awakening 27](notes/refine256/phases_2455_2504.md#phase-2481) |
+| 2482 | [Three-category forecast · Zhang awakening 28](notes/refine256/phases_2455_2504.md#phase-2482) |
+| 2483 | [Three-category forecast · Zhang awakening 29](notes/refine256/phases_2455_2504.md#phase-2483) |
+| 2484 | [Three-category forecast · Zhang awakening 30](notes/refine256/phases_2455_2504.md#phase-2484) |
+| 2485 | [Three-category forecast · Zhang awakening 31](notes/refine256/phases_2455_2504.md#phase-2485) |
+| 2486 | [Three-category forecast · Zhang awakening 32](notes/refine256/phases_2455_2504.md#phase-2486) |
+| 2487 | [Three-category forecast · Zhang awakening 33](notes/refine256/phases_2455_2504.md#phase-2487) |
+| 2488 | [Three-category forecast · Zhang awakening 34](notes/refine256/phases_2455_2504.md#phase-2488) |
+| 2489 | [Three-category forecast · Zhang awakening 35](notes/refine256/phases_2455_2504.md#phase-2489) |
+| 2490 | [Three-category forecast · Zhang awakening 36](notes/refine256/phases_2455_2504.md#phase-2490) |
+| 2491 | [Three-category forecast · Zhang awakening 37](notes/refine256/phases_2455_2504.md#phase-2491) |
+| 2492 | [Three-category forecast · Zhang awakening 38](notes/refine256/phases_2455_2504.md#phase-2492) |
+| 2493 | [Three-category forecast · Zhang awakening 39](notes/refine256/phases_2455_2504.md#phase-2493) |
+| 2494 | [Three-category forecast · Zhang awakening 40](notes/refine256/phases_2455_2504.md#phase-2494) |
+| 2495 | [Three-category forecast · Zhang awakening 41](notes/refine256/phases_2455_2504.md#phase-2495) |
+| 2496 | [Three-category forecast · Zhang awakening 42](notes/refine256/phases_2455_2504.md#phase-2496) |
+| 2497 | [Three-category forecast · Zhang awakening 43](notes/refine256/phases_2455_2504.md#phase-2497) |
+| 2498 | [Three-category forecast · Zhang awakening 44](notes/refine256/phases_2455_2504.md#phase-2498) |
+| 2499 | [Three-category forecast · Zhang awakening 45](notes/refine256/phases_2455_2504.md#phase-2499) |
+| 2500 | [Three-category forecast · Zhang awakening 46](notes/refine256/phases_2455_2504.md#phase-2500) |
+| 2501 | [Three-category forecast · Zhang awakening 47](notes/refine256/phases_2455_2504.md#phase-2501) |
+| 2502 | [Three-category forecast · Zhang awakening 48](notes/refine256/phases_2455_2504.md#phase-2502) |
+| 2503 | [Three-category forecast · Zhang awakening 49](notes/refine256/phases_2455_2504.md#phase-2503) |
+| 2504 | [Three-category forecast · Zhang awakening 50](notes/refine256/phases_2455_2504.md#phase-2504) |
+| 2505 | [Three-category forecast · Zhang awakening 51](notes/refine256/phases_2505_2554.md#phase-2505) |
+| 2506 | [Three-category forecast · Zhang awakening 52](notes/refine256/phases_2505_2554.md#phase-2506) |
+| 2507 | [Three-category forecast · Zhang awakening 53](notes/refine256/phases_2505_2554.md#phase-2507) |
+| 2508 | [Three-category forecast · Zhang awakening 54](notes/refine256/phases_2505_2554.md#phase-2508) |
+| 2509 | [Three-category forecast · Zhang awakening 55](notes/refine256/phases_2505_2554.md#phase-2509) |
+| 2510 | [Three-category forecast · Zhang awakening 56](notes/refine256/phases_2505_2554.md#phase-2510) |
+| 2511 | [Three-category forecast · Zhang awakening 57](notes/refine256/phases_2505_2554.md#phase-2511) |
+| 2512 | [Three-category forecast · Zhang awakening 58](notes/refine256/phases_2505_2554.md#phase-2512) |
+| 2513 | [Three-category forecast · Zhang awakening 59](notes/refine256/phases_2505_2554.md#phase-2513) |
+| 2514 | [Three-category forecast · Zhang awakening 60](notes/refine256/phases_2505_2554.md#phase-2514) |
+| 2515 | [Three-category forecast · Zhang awakening 61](notes/refine256/phases_2505_2554.md#phase-2515) |
+| 2516 | [Three-category forecast · Zhang awakening 62](notes/refine256/phases_2505_2554.md#phase-2516) |
+| 2517 | [Three-category forecast · Zhang awakening 63](notes/refine256/phases_2505_2554.md#phase-2517) |
+| 2518 | [Three-category forecast · Zhang awakening 64](notes/refine256/phases_2505_2554.md#phase-2518) |
+| 2519 | [Three-category forecast · Zhang awakening 65](notes/refine256/phases_2505_2554.md#phase-2519) |
+| 2520 | [Three-category forecast · Zhang awakening 66](notes/refine256/phases_2505_2554.md#phase-2520) |
+| 2521 | [Three-category forecast · Zhang awakening 67](notes/refine256/phases_2505_2554.md#phase-2521) |
+| 2522 | [Three-category forecast · Zhang awakening 68](notes/refine256/phases_2505_2554.md#phase-2522) |
+| 2523 | [Three-category forecast · Zhang awakening 69](notes/refine256/phases_2505_2554.md#phase-2523) |
+| 2524 | [Three-category forecast · Zhang awakening 70](notes/refine256/phases_2505_2554.md#phase-2524) |
+| 2525 | [Three-category forecast · Zhang awakening 71](notes/refine256/phases_2505_2554.md#phase-2525) |
+| 2526 | [Three-category forecast · Zhang awakening 72](notes/refine256/phases_2505_2554.md#phase-2526) |
+| 2527 | [Three-category forecast · Zhang awakening 73](notes/refine256/phases_2505_2554.md#phase-2527) |
+| 2528 | [Three-category forecast · Zhang awakening 74](notes/refine256/phases_2505_2554.md#phase-2528) |
+| 2529 | [Three-category forecast · Zhang awakening 75](notes/refine256/phases_2505_2554.md#phase-2529) |
+| 2530 | [Three-category forecast · Zhang awakening 76](notes/refine256/phases_2505_2554.md#phase-2530) |
+| 2531 | [Three-category forecast · Zhang awakening 77](notes/refine256/phases_2505_2554.md#phase-2531) |
+| 2532 | [Three-category forecast · Zhang awakening 78](notes/refine256/phases_2505_2554.md#phase-2532) |
+| 2533 | [Three-category forecast · Zhang awakening 79](notes/refine256/phases_2505_2554.md#phase-2533) |
+| 2534 | [Three-category forecast · Zhang awakening 80](notes/refine256/phases_2505_2554.md#phase-2534) |
+| 2535 | [Three-category forecast · Zhang awakening 81](notes/refine256/phases_2505_2554.md#phase-2535) |
+| 2536 | [Three-category forecast · Zhang awakening 82](notes/refine256/phases_2505_2554.md#phase-2536) |
+| 2537 | [Three-category forecast · Zhang awakening 83](notes/refine256/phases_2505_2554.md#phase-2537) |
+| 2538 | [Three-category forecast · Zhang awakening 84](notes/refine256/phases_2505_2554.md#phase-2538) |
+| 2539 | [Three-category forecast · Zhang awakening 85](notes/refine256/phases_2505_2554.md#phase-2539) |
+| 2540 | [Three-category forecast · Zhang awakening 86](notes/refine256/phases_2505_2554.md#phase-2540) |
+| 2541 | [Three-category forecast · Zhang awakening 87](notes/refine256/phases_2505_2554.md#phase-2541) |
+| 2542 | [Three-category forecast · Zhang awakening 88](notes/refine256/phases_2505_2554.md#phase-2542) |
+| 2543 | [Three-category forecast · Zhang awakening 89](notes/refine256/phases_2505_2554.md#phase-2543) |
+| 2544 | [Three-category forecast · Zhang awakening 90](notes/refine256/phases_2505_2554.md#phase-2544) |
+| 2545 | [Three-category forecast · Zhang awakening 91](notes/refine256/phases_2505_2554.md#phase-2545) |
+| 2546 | [Three-category forecast · Zhang awakening 92](notes/refine256/phases_2505_2554.md#phase-2546) |
+| 2547 | [Three-category forecast · Zhang awakening 93](notes/refine256/phases_2505_2554.md#phase-2547) |
+| 2548 | [Three-category forecast · Zhang awakening 94](notes/refine256/phases_2505_2554.md#phase-2548) |
+| 2549 | [Three-category forecast · Zhang awakening 95](notes/refine256/phases_2505_2554.md#phase-2549) |
+| 2550 | [Three-category forecast · Zhang awakening 96](notes/refine256/phases_2505_2554.md#phase-2550) |
+| 2551 | [Three-category forecast · Zhang awakening 97](notes/refine256/phases_2505_2554.md#phase-2551) |
+| 2552 | [Three-category forecast · Zhang awakening 98](notes/refine256/phases_2505_2554.md#phase-2552) |
+| 2553 | [Three-category forecast · Zhang awakening 99](notes/refine256/phases_2505_2554.md#phase-2553) |
+| 2554 | [Three-category forecast · Zhang awakening 100](notes/refine256/phases_2505_2554.md#phase-2554) |
+| 2555 | [Three-category forecast · Zhang awakening 101](notes/refine256/phases_2555_2604.md#phase-2555) |
+| 2556 | [Three-category forecast · Zhang awakening 102](notes/refine256/phases_2555_2604.md#phase-2556) |
+| 2557 | [Three-category forecast · Zhang awakening 103](notes/refine256/phases_2555_2604.md#phase-2557) |
+| 2558 | [Three-category forecast · Zhang awakening 104](notes/refine256/phases_2555_2604.md#phase-2558) |
+| 2559 | [Three-category forecast · Zhang awakening 105](notes/refine256/phases_2555_2604.md#phase-2559) |
+| 2560 | [Three-category forecast · Zhang awakening 106](notes/refine256/phases_2555_2604.md#phase-2560) |
+| 2561 | [Three-category forecast · Zhang awakening 107](notes/refine256/phases_2555_2604.md#phase-2561) |
+| 2562 | [Three-category forecast · Zhang awakening 108](notes/refine256/phases_2555_2604.md#phase-2562) |
+| 2563 | [Three-category forecast · Zhang awakening 109](notes/refine256/phases_2555_2604.md#phase-2563) |
+| 2564 | [Three-category forecast · Zhang awakening 110](notes/refine256/phases_2555_2604.md#phase-2564) |
+| 2565 | [Three-category forecast · Zhang awakening 111](notes/refine256/phases_2555_2604.md#phase-2565) |
+| 2566 | [Three-category forecast · Zhang awakening 112](notes/refine256/phases_2555_2604.md#phase-2566) |
+| 2567 | [Three-category forecast · Zhang awakening 113](notes/refine256/phases_2555_2604.md#phase-2567) |
+| 2568 | [Three-category forecast · Zhang awakening 114](notes/refine256/phases_2555_2604.md#phase-2568) |
+| 2569 | [Three-category forecast · Zhang awakening 115](notes/refine256/phases_2555_2604.md#phase-2569) |
+| 2570 | [Three-category forecast · Zhang awakening 116](notes/refine256/phases_2555_2604.md#phase-2570) |
+| 2571 | [Three-category forecast · Zhang awakening 117](notes/refine256/phases_2555_2604.md#phase-2571) |
+| 2572 | [Three-category forecast · Zhang awakening 118](notes/refine256/phases_2555_2604.md#phase-2572) |
+| 2573 | [Three-category forecast · Zhang awakening 119](notes/refine256/phases_2555_2604.md#phase-2573) |
+| 2574 | [Three-category forecast · Zhang awakening 120](notes/refine256/phases_2555_2604.md#phase-2574) |
+| 2575 | [Three-category forecast · Zhang awakening 121](notes/refine256/phases_2555_2604.md#phase-2575) |
+| 2576 | [Three-category forecast · Zhang awakening 122](notes/refine256/phases_2555_2604.md#phase-2576) |
+| 2577 | [Three-category forecast · Zhang awakening 123](notes/refine256/phases_2555_2604.md#phase-2577) |
+| 2578 | [Three-category forecast · Zhang awakening 124](notes/refine256/phases_2555_2604.md#phase-2578) |
+| 2579 | [Three-category forecast · Zhang awakening 125](notes/refine256/phases_2555_2604.md#phase-2579) |
+| 2580 | [Three-category forecast · Zhang awakening 126](notes/refine256/phases_2555_2604.md#phase-2580) |
+| 2581 | [Three-category forecast · Zhang awakening 127](notes/refine256/phases_2555_2604.md#phase-2581) |
+| 2582 | [Three-category forecast · Zhang awakening 128](notes/refine256/phases_2555_2604.md#phase-2582) |
+| 2583 | [Three-category forecast · Zhang awakening 129](notes/refine256/phases_2555_2604.md#phase-2583) |
+| 2584 | [Three-category forecast · Zhang awakening 130](notes/refine256/phases_2555_2604.md#phase-2584) |
+| 2585 | [Three-category forecast · Zhang awakening 131](notes/refine256/phases_2555_2604.md#phase-2585) |
+| 2586 | [Three-category forecast · Zhang awakening 132](notes/refine256/phases_2555_2604.md#phase-2586) |
+| 2587 | [Three-category forecast · Zhang awakening 133](notes/refine256/phases_2555_2604.md#phase-2587) |
+| 2588 | [Three-category forecast · Zhang awakening 134](notes/refine256/phases_2555_2604.md#phase-2588) |
+| 2589 | [Three-category forecast · Zhang awakening 135](notes/refine256/phases_2555_2604.md#phase-2589) |
+| 2590 | [Three-category forecast · Zhang awakening 136](notes/refine256/phases_2555_2604.md#phase-2590) |
+| 2591 | [Three-category forecast · Zhang awakening 137](notes/refine256/phases_2555_2604.md#phase-2591) |
+| 2592 | [Three-category forecast · Zhang awakening 138](notes/refine256/phases_2555_2604.md#phase-2592) |
+| 2593 | [Three-category forecast · Zhang awakening 139](notes/refine256/phases_2555_2604.md#phase-2593) |
+| 2594 | [Three-category forecast · Zhang awakening 140](notes/refine256/phases_2555_2604.md#phase-2594) |
+| 2595 | [Three-category forecast · Zhang awakening 141](notes/refine256/phases_2555_2604.md#phase-2595) |
+| 2596 | [Three-category forecast · Zhang awakening 142](notes/refine256/phases_2555_2604.md#phase-2596) |
+| 2597 | [Three-category forecast · Zhang awakening 143](notes/refine256/phases_2555_2604.md#phase-2597) |
+| 2598 | [Three-category forecast · Zhang awakening 144](notes/refine256/phases_2555_2604.md#phase-2598) |
+| 2599 | [Three-category forecast · Zhang awakening 145](notes/refine256/phases_2555_2604.md#phase-2599) |
+| 2600 | [Three-category forecast · Zhang awakening 146](notes/refine256/phases_2555_2604.md#phase-2600) |
+| 2601 | [Three-category forecast · Zhang awakening 147](notes/refine256/phases_2555_2604.md#phase-2601) |
+| 2602 | [Three-category forecast · Zhang awakening 148](notes/refine256/phases_2555_2604.md#phase-2602) |
+| 2603 | [Three-category forecast · Zhang awakening 149](notes/refine256/phases_2555_2604.md#phase-2603) |
+| 2604 | [Three-category forecast · Zhang awakening 150](notes/refine256/phases_2555_2604.md#phase-2604) |
+| 2605 | [Three-category forecast · Zhang awakening 151](notes/refine256/phases_2605_2654.md#phase-2605) |
+| 2606 | [Three-category forecast · Zhang awakening 152](notes/refine256/phases_2605_2654.md#phase-2606) |
+| 2607 | [Three-category forecast · Zhang awakening 153](notes/refine256/phases_2605_2654.md#phase-2607) |
+| 2608 | [Three-category forecast · Zhang awakening 154](notes/refine256/phases_2605_2654.md#phase-2608) |
+| 2609 | [Three-category forecast · Zhang awakening 155](notes/refine256/phases_2605_2654.md#phase-2609) |
+| 2610 | [Three-category forecast · Zhang awakening 156](notes/refine256/phases_2605_2654.md#phase-2610) |
+| 2611 | [Three-category forecast · Zhang awakening 157](notes/refine256/phases_2605_2654.md#phase-2611) |
+| 2612 | [Three-category forecast · Zhang awakening 158](notes/refine256/phases_2605_2654.md#phase-2612) |
+| 2613 | [Three-category forecast · Zhang awakening 159](notes/refine256/phases_2605_2654.md#phase-2613) |
+| 2614 | [Three-category forecast · Zhang awakening 160](notes/refine256/phases_2605_2654.md#phase-2614) |
+| 2615 | [Three-category forecast · Zhang awakening 161](notes/refine256/phases_2605_2654.md#phase-2615) |
+| 2616 | [Three-category forecast · Zhang awakening 162](notes/refine256/phases_2605_2654.md#phase-2616) |
+| 2617 | [Three-category forecast · Zhang awakening 163](notes/refine256/phases_2605_2654.md#phase-2617) |
+| 2618 | [Three-category forecast · Zhang awakening 164](notes/refine256/phases_2605_2654.md#phase-2618) |
+| 2619 | [Three-category forecast · Zhang awakening 165](notes/refine256/phases_2605_2654.md#phase-2619) |
+| 2620 | [Three-category forecast · Zhang awakening 166](notes/refine256/phases_2605_2654.md#phase-2620) |
+| 2621 | [Three-category forecast · Zhang awakening 167](notes/refine256/phases_2605_2654.md#phase-2621) |
+| 2622 | [Three-category forecast · Zhang awakening 168](notes/refine256/phases_2605_2654.md#phase-2622) |
+| 2623 | [Three-category forecast · Zhang awakening 169](notes/refine256/phases_2605_2654.md#phase-2623) |
+| 2624 | [Three-category forecast · Zhang awakening 170](notes/refine256/phases_2605_2654.md#phase-2624) |
+| 2625 | [Three-category forecast · Zhang awakening 171](notes/refine256/phases_2605_2654.md#phase-2625) |
+| 2626 | [Three-category forecast · Zhang awakening 172](notes/refine256/phases_2605_2654.md#phase-2626) |
+| 2627 | [Three-category forecast · Zhang awakening 173](notes/refine256/phases_2605_2654.md#phase-2627) |
+| 2628 | [Three-category forecast · Zhang awakening 174](notes/refine256/phases_2605_2654.md#phase-2628) |
+| 2629 | [Three-category forecast · Zhang awakening 175](notes/refine256/phases_2605_2654.md#phase-2629) |
+| 2630 | [Three-category forecast · Zhang awakening 176](notes/refine256/phases_2605_2654.md#phase-2630) |
+| 2631 | [Three-category forecast · Zhang awakening 177](notes/refine256/phases_2605_2654.md#phase-2631) |
+| 2632 | [Three-category forecast · Zhang awakening 178](notes/refine256/phases_2605_2654.md#phase-2632) |
+| 2633 | [Three-category forecast · Zhang awakening 179](notes/refine256/phases_2605_2654.md#phase-2633) |
+| 2634 | [Three-category forecast · Zhang awakening 180](notes/refine256/phases_2605_2654.md#phase-2634) |
+| 2635 | [Three-category forecast · Zhang awakening 181](notes/refine256/phases_2605_2654.md#phase-2635) |
+| 2636 | [Three-category forecast · Zhang awakening 182](notes/refine256/phases_2605_2654.md#phase-2636) |
+| 2637 | [Three-category forecast · Zhang awakening 183](notes/refine256/phases_2605_2654.md#phase-2637) |
+| 2638 | [Three-category forecast · Zhang awakening 184](notes/refine256/phases_2605_2654.md#phase-2638) |
+| 2639 | [Three-category forecast · Zhang awakening 185](notes/refine256/phases_2605_2654.md#phase-2639) |
+| 2640 | [Three-category forecast · Zhang awakening 186](notes/refine256/phases_2605_2654.md#phase-2640) |
+| 2641 | [Three-category forecast · Zhang awakening 187](notes/refine256/phases_2605_2654.md#phase-2641) |
+| 2642 | [Three-category forecast · Zhang awakening 188](notes/refine256/phases_2605_2654.md#phase-2642) |
+| 2643 | [Three-category forecast · Zhang awakening 189](notes/refine256/phases_2605_2654.md#phase-2643) |
+| 2644 | [Three-category forecast · Zhang awakening 190](notes/refine256/phases_2605_2654.md#phase-2644) |
+| 2645 | [Three-category forecast · Zhang awakening 191](notes/refine256/phases_2605_2654.md#phase-2645) |
+| 2646 | [Three-category forecast · Zhang awakening 192](notes/refine256/phases_2605_2654.md#phase-2646) |
+| 2647 | [Three-category forecast · Zhang awakening 193](notes/refine256/phases_2605_2654.md#phase-2647) |
+| 2648 | [Three-category forecast · Zhang awakening 194](notes/refine256/phases_2605_2654.md#phase-2648) |
+| 2649 | [Three-category forecast · Zhang awakening 195](notes/refine256/phases_2605_2654.md#phase-2649) |
+| 2650 | [Three-category forecast · Zhang awakening 196](notes/refine256/phases_2605_2654.md#phase-2650) |
+| 2651 | [Three-category forecast · Zhang awakening 197](notes/refine256/phases_2605_2654.md#phase-2651) |
+| 2652 | [Three-category forecast · Zhang awakening 198](notes/refine256/phases_2605_2654.md#phase-2652) |
+| 2653 | [Three-category forecast · Zhang awakening 199](notes/refine256/phases_2605_2654.md#phase-2653) |
+| 2654 | [Three-category forecast · Zhang awakening 200](notes/refine256/phases_2605_2654.md#phase-2654) |
+| 2655 | [Three-category forecast · Zhang awakening 201](notes/refine256/phases_2655_2704.md#phase-2655) |
+| 2656 | [Three-category forecast · Zhang awakening 202](notes/refine256/phases_2655_2704.md#phase-2656) |
+| 2657 | [Three-category forecast · Zhang awakening 203](notes/refine256/phases_2655_2704.md#phase-2657) |
+| 2658 | [Three-category forecast · Zhang awakening 204](notes/refine256/phases_2655_2704.md#phase-2658) |
+| 2659 | [Three-category forecast · Zhang awakening 205](notes/refine256/phases_2655_2704.md#phase-2659) |
+| 2660 | [Three-category forecast · Zhang awakening 206](notes/refine256/phases_2655_2704.md#phase-2660) |
+| 2661 | [Three-category forecast · Zhang awakening 207](notes/refine256/phases_2655_2704.md#phase-2661) |
+| 2662 | [Three-category forecast · Zhang awakening 208](notes/refine256/phases_2655_2704.md#phase-2662) |
+| 2663 | [Three-category forecast · Zhang awakening 209](notes/refine256/phases_2655_2704.md#phase-2663) |
+| 2664 | [Three-category forecast · Zhang awakening 210](notes/refine256/phases_2655_2704.md#phase-2664) |
+| 2665 | [Three-category forecast · Zhang awakening 211](notes/refine256/phases_2655_2704.md#phase-2665) |
+| 2666 | [Three-category forecast · Zhang awakening 212](notes/refine256/phases_2655_2704.md#phase-2666) |
+| 2667 | [Three-category forecast · Zhang awakening 213](notes/refine256/phases_2655_2704.md#phase-2667) |
+| 2668 | [Three-category forecast · Zhang awakening 214](notes/refine256/phases_2655_2704.md#phase-2668) |
+| 2669 | [Three-category forecast · Zhang awakening 215](notes/refine256/phases_2655_2704.md#phase-2669) |
+| 2670 | [Three-category forecast · Zhang awakening 216](notes/refine256/phases_2655_2704.md#phase-2670) |
+| 2671 | [Three-category forecast · Zhang awakening 217](notes/refine256/phases_2655_2704.md#phase-2671) |
+| 2672 | [Three-category forecast · Zhang awakening 218](notes/refine256/phases_2655_2704.md#phase-2672) |
+| 2673 | [Three-category forecast · Zhang awakening 219](notes/refine256/phases_2655_2704.md#phase-2673) |
+| 2674 | [Three-category forecast · Zhang awakening 220](notes/refine256/phases_2655_2704.md#phase-2674) |
+| 2675 | [Three-category forecast · Zhang awakening 221](notes/refine256/phases_2655_2704.md#phase-2675) |
+| 2676 | [Three-category forecast · Zhang awakening 222](notes/refine256/phases_2655_2704.md#phase-2676) |
+| 2677 | [Three-category forecast · Zhang awakening 223](notes/refine256/phases_2655_2704.md#phase-2677) |
+| 2678 | [Three-category forecast · Zhang awakening 224](notes/refine256/phases_2655_2704.md#phase-2678) |
+| 2679 | [Three-category forecast · Zhang awakening 225](notes/refine256/phases_2655_2704.md#phase-2679) |
+| 2680 | [Three-category forecast · Zhang awakening 226](notes/refine256/phases_2655_2704.md#phase-2680) |
+| 2681 | [Three-category forecast · Zhang awakening 227](notes/refine256/phases_2655_2704.md#phase-2681) |
+| 2682 | [Three-category forecast · Zhang awakening 228](notes/refine256/phases_2655_2704.md#phase-2682) |
+| 2683 | [Three-category forecast · Zhang awakening 229](notes/refine256/phases_2655_2704.md#phase-2683) |
+| 2684 | [Three-category forecast · Zhang awakening 230](notes/refine256/phases_2655_2704.md#phase-2684) |
+| 2685 | [Three-category forecast · Zhang awakening 231](notes/refine256/phases_2655_2704.md#phase-2685) |
+| 2686 | [Three-category forecast · Zhang awakening 232](notes/refine256/phases_2655_2704.md#phase-2686) |
+| 2687 | [Three-category forecast · Zhang awakening 233](notes/refine256/phases_2655_2704.md#phase-2687) |
+| 2688 | [Three-category forecast · Zhang awakening 234](notes/refine256/phases_2655_2704.md#phase-2688) |
+| 2689 | [Three-category forecast · Zhang awakening 235](notes/refine256/phases_2655_2704.md#phase-2689) |
+| 2690 | [Three-category forecast · Zhang awakening 236](notes/refine256/phases_2655_2704.md#phase-2690) |
+| 2691 | [Three-category forecast · Zhang awakening 237](notes/refine256/phases_2655_2704.md#phase-2691) |
+| 2692 | [Three-category forecast · Zhang awakening 238](notes/refine256/phases_2655_2704.md#phase-2692) |
+| 2693 | [Three-category forecast · Zhang awakening 239](notes/refine256/phases_2655_2704.md#phase-2693) |
+| 2694 | [Three-category forecast · Zhang awakening 240](notes/refine256/phases_2655_2704.md#phase-2694) |
+| 2695 | [Three-category forecast · Zhang awakening 241](notes/refine256/phases_2655_2704.md#phase-2695) |
+| 2696 | [Three-category forecast · Zhang awakening 242](notes/refine256/phases_2655_2704.md#phase-2696) |
+| 2697 | [Three-category forecast · Zhang awakening 243](notes/refine256/phases_2655_2704.md#phase-2697) |
+| 2698 | [Three-category forecast · Zhang awakening 244](notes/refine256/phases_2655_2704.md#phase-2698) |
+| 2699 | [Three-category forecast · Zhang awakening 245](notes/refine256/phases_2655_2704.md#phase-2699) |
+| 2700 | [Three-category forecast · Zhang awakening 246](notes/refine256/phases_2655_2704.md#phase-2700) |
+| 2701 | [Three-category forecast · Zhang awakening 247](notes/refine256/phases_2655_2704.md#phase-2701) |
+| 2702 | [Three-category forecast · Zhang awakening 248](notes/refine256/phases_2655_2704.md#phase-2702) |
+| 2703 | [Three-category forecast · Zhang awakening 249](notes/refine256/phases_2655_2704.md#phase-2703) |
+| 2704 | [Three-category forecast · Zhang awakening 250](notes/refine256/phases_2655_2704.md#phase-2704) |
+| 2705 | [Three-category forecast · Zhang awakening 251](notes/refine256/phases_2705_2754.md#phase-2705) |
+| 2706 | [Three-category forecast · Zhang awakening 252](notes/refine256/phases_2705_2754.md#phase-2706) |
+| 2707 | [Three-category forecast · Zhang awakening 253](notes/refine256/phases_2705_2754.md#phase-2707) |
+| 2708 | [Three-category forecast · Zhang awakening 254](notes/refine256/phases_2705_2754.md#phase-2708) |
+| 2709 | [Three-category forecast · Zhang awakening 255](notes/refine256/phases_2705_2754.md#phase-2709) |
+| 2710 | [Three-category forecast · Zhang awakening 256](notes/refine256/phases_2705_2754.md#phase-2710) |
+| 2711 | [Three-category forecast · Zhang awakening 257](notes/refine256/phases_2705_2754.md#phase-2711) |
+| 2712 | [Three-category forecast · Zhang awakening 258](notes/refine256/phases_2705_2754.md#phase-2712) |
+| 2713 | [Three-category forecast · Zhang awakening 259](notes/refine256/phases_2705_2754.md#phase-2713) |
+| 2714 | [Three-category forecast · Zhang awakening 260](notes/refine256/phases_2705_2754.md#phase-2714) |
+| 2715 | [Three-category forecast · Zhang awakening 261](notes/refine256/phases_2705_2754.md#phase-2715) |
+| 2716 | [Three-category forecast · Zhang awakening 262](notes/refine256/phases_2705_2754.md#phase-2716) |
+| 2717 | [Three-category forecast · Zhang awakening 263](notes/refine256/phases_2705_2754.md#phase-2717) |
+| 2718 | [Three-category forecast · Zhang awakening 264](notes/refine256/phases_2705_2754.md#phase-2718) |
+| 2719 | [Three-category forecast · Zhang awakening 265](notes/refine256/phases_2705_2754.md#phase-2719) |
+| 2720 | [Three-category forecast · Zhang awakening 266](notes/refine256/phases_2705_2754.md#phase-2720) |
+| 2721 | [Three-category forecast · Zhang awakening 267](notes/refine256/phases_2705_2754.md#phase-2721) |
+| 2722 | [Three-category forecast · Zhang awakening 268](notes/refine256/phases_2705_2754.md#phase-2722) |
+| 2723 | [Three-category forecast · Zhang awakening 269](notes/refine256/phases_2705_2754.md#phase-2723) |
+| 2724 | [Three-category forecast · Zhang awakening 270](notes/refine256/phases_2705_2754.md#phase-2724) |
+| 2725 | [Three-category forecast · Zhang awakening 271](notes/refine256/phases_2705_2754.md#phase-2725) |
+| 2726 | [Three-category forecast · Zhang awakening 272](notes/refine256/phases_2705_2754.md#phase-2726) |
+| 2727 | [Three-category forecast · Zhang awakening 273](notes/refine256/phases_2705_2754.md#phase-2727) |
+| 2728 | [Three-category forecast · Zhang awakening 274](notes/refine256/phases_2705_2754.md#phase-2728) |
+| 2729 | [Three-category forecast · Zhang awakening 275](notes/refine256/phases_2705_2754.md#phase-2729) |
+| 2730 | [Three-category forecast · Zhang awakening 276](notes/refine256/phases_2705_2754.md#phase-2730) |
+| 2731 | [Three-category forecast · Zhang awakening 277](notes/refine256/phases_2705_2754.md#phase-2731) |
+| 2732 | [Three-category forecast · Zhang awakening 278](notes/refine256/phases_2705_2754.md#phase-2732) |
+| 2733 | [Three-category forecast · Zhang awakening 279](notes/refine256/phases_2705_2754.md#phase-2733) |
+| 2734 | [Three-category forecast · Zhang awakening 280](notes/refine256/phases_2705_2754.md#phase-2734) |
+| 2735 | [Three-category forecast · Zhang awakening 281](notes/refine256/phases_2705_2754.md#phase-2735) |
+| 2736 | [Three-category forecast · Zhang awakening 282](notes/refine256/phases_2705_2754.md#phase-2736) |
+| 2737 | [Three-category forecast · Zhang awakening 283](notes/refine256/phases_2705_2754.md#phase-2737) |
+| 2738 | [Three-category forecast · Zhang awakening 284](notes/refine256/phases_2705_2754.md#phase-2738) |
+| 2739 | [Three-category forecast · Zhang awakening 285](notes/refine256/phases_2705_2754.md#phase-2739) |
+| 2740 | [Three-category forecast · Zhang awakening 286](notes/refine256/phases_2705_2754.md#phase-2740) |
+| 2741 | [Three-category forecast · Zhang awakening 287](notes/refine256/phases_2705_2754.md#phase-2741) |
+| 2742 | [Three-category forecast · Zhang awakening 288](notes/refine256/phases_2705_2754.md#phase-2742) |
+| 2743 | [Three-category forecast · Zhang awakening 289](notes/refine256/phases_2705_2754.md#phase-2743) |
+| 2744 | [Three-category forecast · Zhang awakening 290](notes/refine256/phases_2705_2754.md#phase-2744) |
+| 2745 | [Three-category forecast · Zhang awakening 291](notes/refine256/phases_2705_2754.md#phase-2745) |
+| 2746 | [Three-category forecast · Zhang awakening 292](notes/refine256/phases_2705_2754.md#phase-2746) |
+| 2747 | [Three-category forecast · Zhang awakening 293](notes/refine256/phases_2705_2754.md#phase-2747) |
+| 2748 | [Three-category forecast · Zhang awakening 294](notes/refine256/phases_2705_2754.md#phase-2748) |
+| 2749 | [Three-category forecast · Zhang awakening 295](notes/refine256/phases_2705_2754.md#phase-2749) |
+| 2750 | [Three-category forecast · Zhang awakening 296](notes/refine256/phases_2705_2754.md#phase-2750) |
+| 2751 | [Three-category forecast · Zhang awakening 297](notes/refine256/phases_2705_2754.md#phase-2751) |
+| 2752 | [Three-category forecast · Zhang awakening 298](notes/refine256/phases_2705_2754.md#phase-2752) |
+| 2753 | [Three-category forecast · Zhang awakening 299](notes/refine256/phases_2705_2754.md#phase-2753) |
+| 2754 | [Three-category forecast · Zhang awakening 300](notes/refine256/phases_2705_2754.md#phase-2754) |
+| 2755 | [Three-category forecast · Zhang awakening 301](notes/refine256/phases_2755_2804.md#phase-2755) |
+| 2756 | [Three-category forecast · Zhang awakening 302](notes/refine256/phases_2755_2804.md#phase-2756) |
+| 2757 | [Three-category forecast · Zhang awakening 303](notes/refine256/phases_2755_2804.md#phase-2757) |
+| 2758 | [Three-category forecast · Zhang awakening 304](notes/refine256/phases_2755_2804.md#phase-2758) |
+| 2759 | [Three-category forecast · Zhang awakening 305](notes/refine256/phases_2755_2804.md#phase-2759) |
+| 2760 | [Three-category forecast · Zhang awakening 306](notes/refine256/phases_2755_2804.md#phase-2760) |
+| 2761 | [Three-category forecast · Zhang awakening 307](notes/refine256/phases_2755_2804.md#phase-2761) |
+| 2762 | [Three-category forecast · Zhang awakening 308](notes/refine256/phases_2755_2804.md#phase-2762) |
+| 2763 | [Three-category forecast · Oudiette awakening 1](notes/refine256/phases_2755_2804.md#phase-2763) |
+| 2764 | [Three-category forecast · Oudiette awakening 2](notes/refine256/phases_2755_2804.md#phase-2764) |
+| 2765 | [Three-category forecast · Oudiette awakening 3](notes/refine256/phases_2755_2804.md#phase-2765) |
+| 2766 | [Three-category forecast · Oudiette awakening 4](notes/refine256/phases_2755_2804.md#phase-2766) |
+| 2767 | [Three-category forecast · Oudiette awakening 5](notes/refine256/phases_2755_2804.md#phase-2767) |
+| 2768 | [Three-category forecast · Oudiette awakening 6](notes/refine256/phases_2755_2804.md#phase-2768) |
+| 2769 | [Three-category forecast · Oudiette awakening 7](notes/refine256/phases_2755_2804.md#phase-2769) |
+| 2770 | [Three-category forecast · Oudiette awakening 8](notes/refine256/phases_2755_2804.md#phase-2770) |
+| 2771 | [Three-category forecast · Oudiette awakening 9](notes/refine256/phases_2755_2804.md#phase-2771) |
+| 2772 | [Three-category forecast · Oudiette awakening 10](notes/refine256/phases_2755_2804.md#phase-2772) |
+| 2773 | [Three-category forecast · Oudiette awakening 11](notes/refine256/phases_2755_2804.md#phase-2773) |
+| 2774 | [Three-category forecast · Oudiette awakening 12](notes/refine256/phases_2755_2804.md#phase-2774) |
+| 2775 | [Three-category forecast · Oudiette awakening 13](notes/refine256/phases_2755_2804.md#phase-2775) |
+| 2776 | [Three-category forecast · Oudiette awakening 14](notes/refine256/phases_2755_2804.md#phase-2776) |
+| 2777 | [Three-category forecast · Oudiette awakening 15](notes/refine256/phases_2755_2804.md#phase-2777) |
+| 2778 | [Three-category forecast · Oudiette awakening 16](notes/refine256/phases_2755_2804.md#phase-2778) |
+| 2779 | [Three-category forecast · Oudiette awakening 17](notes/refine256/phases_2755_2804.md#phase-2779) |
+| 2780 | [Three-category forecast · Oudiette awakening 18](notes/refine256/phases_2755_2804.md#phase-2780) |
+| 2781 | [Three-category forecast · Oudiette awakening 19](notes/refine256/phases_2755_2804.md#phase-2781) |
+| 2782 | [Three-category forecast · Oudiette awakening 20](notes/refine256/phases_2755_2804.md#phase-2782) |
+| 2783 | [Three-category forecast · Oudiette awakening 21](notes/refine256/phases_2755_2804.md#phase-2783) |
+| 2784 | [Three-category forecast · Oudiette awakening 22](notes/refine256/phases_2755_2804.md#phase-2784) |
+| 2785 | [Three-category forecast · Oudiette awakening 23](notes/refine256/phases_2755_2804.md#phase-2785) |
+| 2786 | [Three-category forecast · Oudiette awakening 24](notes/refine256/phases_2755_2804.md#phase-2786) |
+| 2787 | [Three-category forecast · Oudiette awakening 25](notes/refine256/phases_2755_2804.md#phase-2787) |
+| 2788 | [Three-category forecast · Oudiette awakening 26](notes/refine256/phases_2755_2804.md#phase-2788) |
+| 2789 | [Three-category forecast · Oudiette awakening 27](notes/refine256/phases_2755_2804.md#phase-2789) |
+| 2790 | [Three-category forecast · Oudiette awakening 28](notes/refine256/phases_2755_2804.md#phase-2790) |
+| 2791 | [Three-category forecast · Oudiette awakening 29](notes/refine256/phases_2755_2804.md#phase-2791) |
+| 2792 | [Three-category forecast · Oudiette awakening 30](notes/refine256/phases_2755_2804.md#phase-2792) |
+| 2793 | [Three-category forecast · Oudiette awakening 31](notes/refine256/phases_2755_2804.md#phase-2793) |
+| 2794 | [Three-category forecast · Oudiette awakening 32](notes/refine256/phases_2755_2804.md#phase-2794) |
+| 2795 | [Three-category forecast · Oudiette awakening 33](notes/refine256/phases_2755_2804.md#phase-2795) |
+| 2796 | [Three-category forecast · Oudiette awakening 34](notes/refine256/phases_2755_2804.md#phase-2796) |
+| 2797 | [Three-category forecast · Oudiette awakening 35](notes/refine256/phases_2755_2804.md#phase-2797) |
+| 2798 | [Three-category forecast · Oudiette awakening 36](notes/refine256/phases_2755_2804.md#phase-2798) |
+| 2799 | [Three-category forecast · Oudiette awakening 37](notes/refine256/phases_2755_2804.md#phase-2799) |
+| 2800 | [Three-category forecast · Oudiette awakening 38](notes/refine256/phases_2755_2804.md#phase-2800) |
+| 2801 | [Three-category forecast · Oudiette awakening 39](notes/refine256/phases_2755_2804.md#phase-2801) |
+| 2802 | [Three-category forecast · Oudiette awakening 40](notes/refine256/phases_2755_2804.md#phase-2802) |
+| 2803 | [Three-category forecast · Oudiette awakening 41](notes/refine256/phases_2755_2804.md#phase-2803) |
+| 2804 | [Three-category forecast · Oudiette awakening 42](notes/refine256/phases_2755_2804.md#phase-2804) |
+| 2805 | [Three-category forecast · Oudiette awakening 43](notes/refine256/phases_2805_2854.md#phase-2805) |
+| 2806 | [Three-category forecast · Oudiette awakening 44](notes/refine256/phases_2805_2854.md#phase-2806) |
+| 2807 | [Three-category forecast · Oudiette awakening 45](notes/refine256/phases_2805_2854.md#phase-2807) |
+| 2808 | [Three-category forecast · Oudiette awakening 46](notes/refine256/phases_2805_2854.md#phase-2808) |
+| 2809 | [Three-category forecast · Oudiette awakening 47](notes/refine256/phases_2805_2854.md#phase-2809) |
+| 2810 | [Three-category forecast · Oudiette awakening 48](notes/refine256/phases_2805_2854.md#phase-2810) |
+| 2811 | [Three-category forecast · Oudiette awakening 49](notes/refine256/phases_2805_2854.md#phase-2811) |
+| 2812 | [Three-category forecast · Oudiette awakening 50](notes/refine256/phases_2805_2854.md#phase-2812) |
+| 2813 | [Three-category forecast · Oudiette awakening 51](notes/refine256/phases_2805_2854.md#phase-2813) |
+| 2814 | [Three-category forecast · Oudiette awakening 52](notes/refine256/phases_2805_2854.md#phase-2814) |
+| 2815 | [Three-category forecast · Oudiette awakening 53](notes/refine256/phases_2805_2854.md#phase-2815) |
+| 2816 | [Three-category forecast · Oudiette awakening 54](notes/refine256/phases_2805_2854.md#phase-2816) |
+| 2817 | [Three-category forecast · Oudiette awakening 55](notes/refine256/phases_2805_2854.md#phase-2817) |
+| 2818 | [Three-category forecast · Oudiette awakening 56](notes/refine256/phases_2805_2854.md#phase-2818) |
+| 2819 | [Three-category forecast · Oudiette awakening 57](notes/refine256/phases_2805_2854.md#phase-2819) |
+| 2820 | [Three-category forecast · Oudiette awakening 58](notes/refine256/phases_2805_2854.md#phase-2820) |
+| 2821 | [Three-category forecast · Oudiette awakening 59](notes/refine256/phases_2805_2854.md#phase-2821) |
+| 2822 | [Three-category forecast · Oudiette awakening 60](notes/refine256/phases_2805_2854.md#phase-2822) |
+| 2823 | [Three-category forecast · Oudiette awakening 61](notes/refine256/phases_2805_2854.md#phase-2823) |
+| 2824 | [Three-category forecast · Oudiette awakening 62](notes/refine256/phases_2805_2854.md#phase-2824) |
+| 2825 | [Three-category forecast · Oudiette awakening 63](notes/refine256/phases_2805_2854.md#phase-2825) |
+| 2826 | [Three-category forecast · Oudiette awakening 64](notes/refine256/phases_2805_2854.md#phase-2826) |
+| 2827 | [Three-category forecast · Oudiette awakening 65](notes/refine256/phases_2805_2854.md#phase-2827) |
+| 2828 | [Three-category forecast · Oudiette awakening 66](notes/refine256/phases_2805_2854.md#phase-2828) |
+| 2829 | [Three-category forecast · Oudiette awakening 67](notes/refine256/phases_2805_2854.md#phase-2829) |
+| 2830 | [Three-category forecast · Oudiette awakening 68](notes/refine256/phases_2805_2854.md#phase-2830) |
+| 2831 | [Three-category forecast · Oudiette awakening 69](notes/refine256/phases_2805_2854.md#phase-2831) |
+| 2832 | [Three-category forecast · Oudiette awakening 70](notes/refine256/phases_2805_2854.md#phase-2832) |
+| 2833 | [Three-category forecast · Oudiette awakening 71](notes/refine256/phases_2805_2854.md#phase-2833) |
+| 2834 | [Three-category forecast · Oudiette awakening 72](notes/refine256/phases_2805_2854.md#phase-2834) |
+| 2835 | [Three-category forecast · Oudiette awakening 73](notes/refine256/phases_2805_2854.md#phase-2835) |
+| 2836 | [Three-category forecast · Oudiette awakening 74](notes/refine256/phases_2805_2854.md#phase-2836) |
+| 2837 | [Three-category forecast · Oudiette awakening 75](notes/refine256/phases_2805_2854.md#phase-2837) |
+| 2838 | [Three-category forecast · Oudiette awakening 76](notes/refine256/phases_2805_2854.md#phase-2838) |
+| 2839 | [Three-category forecast · Oudiette awakening 77](notes/refine256/phases_2805_2854.md#phase-2839) |
+| 2840 | [Three-category forecast · Oudiette awakening 78](notes/refine256/phases_2805_2854.md#phase-2840) |
+| 2841 | [Three-category forecast · Oudiette awakening 79](notes/refine256/phases_2805_2854.md#phase-2841) |
+| 2842 | [Three-category forecast · Oudiette awakening 80](notes/refine256/phases_2805_2854.md#phase-2842) |
+| 2843 | [Three-category forecast · Oudiette awakening 81](notes/refine256/phases_2805_2854.md#phase-2843) |
+| 2844 | [Three-category forecast · Oudiette awakening 82](notes/refine256/phases_2805_2854.md#phase-2844) |
+| 2845 | [Three-category forecast · Oudiette awakening 83](notes/refine256/phases_2805_2854.md#phase-2845) |
+| 2846 | [Three-category forecast · Oudiette awakening 84](notes/refine256/phases_2805_2854.md#phase-2846) |
+| 2847 | [Three-category forecast · Oudiette awakening 85](notes/refine256/phases_2805_2854.md#phase-2847) |
+| 2848 | [Three-category forecast · Oudiette awakening 86](notes/refine256/phases_2805_2854.md#phase-2848) |
+| 2849 | [Three-category forecast · Oudiette awakening 87](notes/refine256/phases_2805_2854.md#phase-2849) |
+| 2850 | [Three-category forecast · Oudiette awakening 88](notes/refine256/phases_2805_2854.md#phase-2850) |
+| 2851 | [Three-category forecast · Oudiette awakening 89](notes/refine256/phases_2805_2854.md#phase-2851) |
+| 2852 | [Three-category forecast · Oudiette awakening 90](notes/refine256/phases_2805_2854.md#phase-2852) |
+| 2853 | [Three-category forecast · Oudiette awakening 91](notes/refine256/phases_2805_2854.md#phase-2853) |
+| 2854 | [Three-category forecast · Oudiette awakening 92](notes/refine256/phases_2805_2854.md#phase-2854) |
+| 2855 | [Three-category forecast · Oudiette awakening 93](notes/refine256/phases_2855_2904.md#phase-2855) |
+| 2856 | [Three-category forecast · Oudiette awakening 94](notes/refine256/phases_2855_2904.md#phase-2856) |
+| 2857 | [Three-category forecast · Oudiette awakening 95](notes/refine256/phases_2855_2904.md#phase-2857) |
+| 2858 | [Three-category forecast · Oudiette awakening 96](notes/refine256/phases_2855_2904.md#phase-2858) |
+| 2859 | [Three-category forecast · Oudiette awakening 97](notes/refine256/phases_2855_2904.md#phase-2859) |
+| 2860 | [Three-category forecast · Oudiette awakening 98](notes/refine256/phases_2855_2904.md#phase-2860) |
+| 2861 | [Three-category forecast · Oudiette awakening 99](notes/refine256/phases_2855_2904.md#phase-2861) |
+| 2862 | [Three-category forecast · Oudiette awakening 100](notes/refine256/phases_2855_2904.md#phase-2862) |
+| 2863 | [Three-category forecast · Oudiette awakening 101](notes/refine256/phases_2855_2904.md#phase-2863) |
+| 2864 | [Three-category forecast · Oudiette awakening 102](notes/refine256/phases_2855_2904.md#phase-2864) |
+| 2865 | [Three-category forecast · Oudiette awakening 103](notes/refine256/phases_2855_2904.md#phase-2865) |
+| 2866 | [Three-category forecast · Oudiette awakening 104](notes/refine256/phases_2855_2904.md#phase-2866) |
+| 2867 | [Three-category forecast · Oudiette awakening 105](notes/refine256/phases_2855_2904.md#phase-2867) |
+| 2868 | [Three-category forecast · Oudiette awakening 106](notes/refine256/phases_2855_2904.md#phase-2868) |
+| 2869 | [Three-category forecast · Oudiette awakening 107](notes/refine256/phases_2855_2904.md#phase-2869) |
+| 2870 | [Three-category forecast · Oudiette awakening 108](notes/refine256/phases_2855_2904.md#phase-2870) |
+| 2871 | [Three-category forecast · Oudiette awakening 109](notes/refine256/phases_2855_2904.md#phase-2871) |
+| 2872 | [Three-category forecast · Oudiette awakening 110](notes/refine256/phases_2855_2904.md#phase-2872) |
+| 2873 | [Three-category forecast · Oudiette awakening 111](notes/refine256/phases_2855_2904.md#phase-2873) |
+| 2874 | [Three-category forecast · Oudiette awakening 112](notes/refine256/phases_2855_2904.md#phase-2874) |
+| 2875 | [Three-category forecast · Oudiette awakening 113](notes/refine256/phases_2855_2904.md#phase-2875) |
+| 2876 | [Three-category forecast · Oudiette awakening 114](notes/refine256/phases_2855_2904.md#phase-2876) |
+| 2877 | [Three-category forecast · Oudiette awakening 115](notes/refine256/phases_2855_2904.md#phase-2877) |
+| 2878 | [Three-category forecast · Oudiette awakening 116](notes/refine256/phases_2855_2904.md#phase-2878) |
+| 2879 | [Three-category forecast · Oudiette awakening 117](notes/refine256/phases_2855_2904.md#phase-2879) |
+| 2880 | [Three-category forecast · Oudiette awakening 118](notes/refine256/phases_2855_2904.md#phase-2880) |
+| 2881 | [Three-category forecast · Oudiette awakening 119](notes/refine256/phases_2855_2904.md#phase-2881) |
+| 2882 | [Three-category forecast · Oudiette awakening 120](notes/refine256/phases_2855_2904.md#phase-2882) |
+| 2883 | [Three-category forecast · Oudiette awakening 121](notes/refine256/phases_2855_2904.md#phase-2883) |
+| 2884 | [Three-category forecast · Oudiette awakening 122](notes/refine256/phases_2855_2904.md#phase-2884) |
+| 2885 | [Three-category forecast · Oudiette awakening 123](notes/refine256/phases_2855_2904.md#phase-2885) |
+| 2886 | [Three-category forecast · Oudiette awakening 124](notes/refine256/phases_2855_2904.md#phase-2886) |
+| 2887 | [Three-category forecast · Oudiette awakening 125](notes/refine256/phases_2855_2904.md#phase-2887) |
+| 2888 | [Three-category forecast · Oudiette awakening 126](notes/refine256/phases_2855_2904.md#phase-2888) |
+| 2889 | [Three-category forecast · Oudiette awakening 127](notes/refine256/phases_2855_2904.md#phase-2889) |
+| 2890 | [Three-category forecast · Oudiette awakening 128](notes/refine256/phases_2855_2904.md#phase-2890) |
+| 2891 | [Three-category forecast · Oudiette awakening 129](notes/refine256/phases_2855_2904.md#phase-2891) |
+| 2892 | [Three-category forecast · Oudiette awakening 130](notes/refine256/phases_2855_2904.md#phase-2892) |
+| 2893 | [Three-category forecast · Oudiette awakening 131](notes/refine256/phases_2855_2904.md#phase-2893) |
+| 2894 | [Three-category forecast · Oudiette awakening 132](notes/refine256/phases_2855_2904.md#phase-2894) |
+| 2895 | [Three-category forecast · Oudiette awakening 133](notes/refine256/phases_2855_2904.md#phase-2895) |
+| 2896 | [Three-category forecast · Oudiette awakening 134](notes/refine256/phases_2855_2904.md#phase-2896) |
+| 2897 | [Three-category forecast · Oudiette awakening 135](notes/refine256/phases_2855_2904.md#phase-2897) |
+| 2898 | [Three-category forecast · Oudiette awakening 136](notes/refine256/phases_2855_2904.md#phase-2898) |
+| 2899 | [Three-category forecast · Oudiette awakening 137](notes/refine256/phases_2855_2904.md#phase-2899) |
+| 2900 | [Three-category forecast · Oudiette awakening 138](notes/refine256/phases_2855_2904.md#phase-2900) |
+| 2901 | [Three-category forecast · Oudiette awakening 139](notes/refine256/phases_2855_2904.md#phase-2901) |
+| 2902 | [Three-category forecast · Oudiette awakening 140](notes/refine256/phases_2855_2904.md#phase-2902) |
+| 2903 | [Three-category forecast · Oudiette awakening 141](notes/refine256/phases_2855_2904.md#phase-2903) |
+| 2904 | [Three-category forecast · Oudiette awakening 142](notes/refine256/phases_2855_2904.md#phase-2904) |
+| 2905 | [Three-category forecast · Oudiette awakening 143](notes/refine256/phases_2905_2954.md#phase-2905) |
+| 2906 | [Three-category forecast · Oudiette awakening 144](notes/refine256/phases_2905_2954.md#phase-2906) |
+| 2907 | [Three-category forecast · Oudiette awakening 145](notes/refine256/phases_2905_2954.md#phase-2907) |
+| 2908 | [Three-category forecast · Oudiette awakening 146](notes/refine256/phases_2905_2954.md#phase-2908) |
+| 2909 | [Three-category forecast · Oudiette awakening 147](notes/refine256/phases_2905_2954.md#phase-2909) |
+| 2910 | [Three-category forecast · Oudiette awakening 148](notes/refine256/phases_2905_2954.md#phase-2910) |
+| 2911 | [Three-category forecast · Oudiette awakening 149](notes/refine256/phases_2905_2954.md#phase-2911) |
+| 2912 | [Three-category forecast · Oudiette awakening 150](notes/refine256/phases_2905_2954.md#phase-2912) |
+| 2913 | [Three-category forecast · Oudiette awakening 151](notes/refine256/phases_2905_2954.md#phase-2913) |
+| 2914 | [Three-category forecast · Oudiette awakening 152](notes/refine256/phases_2905_2954.md#phase-2914) |
+| 2915 | [Three-category forecast · Oudiette awakening 153](notes/refine256/phases_2905_2954.md#phase-2915) |
+| 2916 | [Three-category forecast · Oudiette awakening 154](notes/refine256/phases_2905_2954.md#phase-2916) |
+| 2917 | [Three-category forecast · Oudiette awakening 155](notes/refine256/phases_2905_2954.md#phase-2917) |
+| 2918 | [Three-category forecast · Oudiette awakening 156](notes/refine256/phases_2905_2954.md#phase-2918) |
+| 2919 | [Three-category forecast · Oudiette awakening 157](notes/refine256/phases_2905_2954.md#phase-2919) |
+| 2920 | [Three-category forecast · Oudiette awakening 158](notes/refine256/phases_2905_2954.md#phase-2920) |
+| 2921 | [Three-category forecast · Oudiette awakening 159](notes/refine256/phases_2905_2954.md#phase-2921) |
+| 2922 | [Three-category forecast · Oudiette awakening 160](notes/refine256/phases_2905_2954.md#phase-2922) |
+| 2923 | [Three-category forecast · Oudiette awakening 161](notes/refine256/phases_2905_2954.md#phase-2923) |
+| 2924 | [Three-category forecast · Oudiette awakening 162](notes/refine256/phases_2905_2954.md#phase-2924) |
+| 2925 | [Three-category forecast · Oudiette awakening 163](notes/refine256/phases_2905_2954.md#phase-2925) |
+| 2926 | [Three-category forecast · Oudiette awakening 164](notes/refine256/phases_2905_2954.md#phase-2926) |
+| 2927 | [Three-category forecast · Oudiette awakening 165](notes/refine256/phases_2905_2954.md#phase-2927) |
+| 2928 | [Three-category forecast · Oudiette awakening 166](notes/refine256/phases_2905_2954.md#phase-2928) |
+| 2929 | [Three-category forecast · Oudiette awakening 167](notes/refine256/phases_2905_2954.md#phase-2929) |
+| 2930 | [Three-category forecast · Oudiette awakening 168](notes/refine256/phases_2905_2954.md#phase-2930) |
+| 2931 | [Three-category forecast · Oudiette awakening 169](notes/refine256/phases_2905_2954.md#phase-2931) |
+| 2932 | [Three-category forecast · Oudiette awakening 170](notes/refine256/phases_2905_2954.md#phase-2932) |
+| 2933 | [Three-category forecast · Oudiette awakening 171](notes/refine256/phases_2905_2954.md#phase-2933) |
+| 2934 | [Three-category forecast · Oudiette awakening 172](notes/refine256/phases_2905_2954.md#phase-2934) |
+| 2935 | [Three-category forecast · Oudiette awakening 173](notes/refine256/phases_2905_2954.md#phase-2935) |
+| 2936 | [Three-category forecast · Oudiette awakening 174](notes/refine256/phases_2905_2954.md#phase-2936) |
+| 2937 | [Three-category forecast · Oudiette awakening 175](notes/refine256/phases_2905_2954.md#phase-2937) |
+| 2938 | [Three-category forecast · Oudiette awakening 176](notes/refine256/phases_2905_2954.md#phase-2938) |
+| 2939 | [Three-category forecast · Oudiette awakening 177](notes/refine256/phases_2905_2954.md#phase-2939) |
+| 2940 | [Three-category forecast · Oudiette awakening 178](notes/refine256/phases_2905_2954.md#phase-2940) |
+| 2941 | [Three-category forecast · Oudiette awakening 179](notes/refine256/phases_2905_2954.md#phase-2941) |
+| 2942 | [Three-category forecast · Oudiette awakening 180](notes/refine256/phases_2905_2954.md#phase-2942) |
+| 2943 | [Three-category forecast · Oudiette awakening 181](notes/refine256/phases_2905_2954.md#phase-2943) |
+| 2944 | [Three-category forecast · Oudiette awakening 182](notes/refine256/phases_2905_2954.md#phase-2944) |
+| 2945 | [Three-category forecast · Oudiette awakening 183](notes/refine256/phases_2905_2954.md#phase-2945) |
+| 2946 | [Three-category forecast · Oudiette awakening 184](notes/refine256/phases_2905_2954.md#phase-2946) |
+| 2947 | [Three-category forecast · Oudiette awakening 185](notes/refine256/phases_2905_2954.md#phase-2947) |
+| 2948 | [Three-category forecast · Oudiette awakening 186](notes/refine256/phases_2905_2954.md#phase-2948) |
+| 2949 | [Three-category forecast · Oudiette awakening 187](notes/refine256/phases_2905_2954.md#phase-2949) |
+| 2950 | [Three-category forecast · Oudiette awakening 188](notes/refine256/phases_2905_2954.md#phase-2950) |
+| 2951 | [Three-category forecast · Oudiette awakening 189](notes/refine256/phases_2905_2954.md#phase-2951) |
+| 2952 | [Three-category forecast · Oudiette awakening 190](notes/refine256/phases_2905_2954.md#phase-2952) |
+| 2953 | [Three-category forecast · Oudiette awakening 191](notes/refine256/phases_2905_2954.md#phase-2953) |
+| 2954 | [Three-category forecast · Oudiette awakening 192](notes/refine256/phases_2905_2954.md#phase-2954) |
+| 2955 | [Three-category forecast · Oudiette awakening 193](notes/refine256/phases_2955_3004.md#phase-2955) |
+| 2956 | [Three-category forecast · Oudiette awakening 194](notes/refine256/phases_2955_3004.md#phase-2956) |
+| 2957 | [Three-category forecast · Oudiette awakening 195](notes/refine256/phases_2955_3004.md#phase-2957) |
+| 2958 | [Three-category forecast · Oudiette awakening 196](notes/refine256/phases_2955_3004.md#phase-2958) |
+| 2959 | [Three-category forecast · Oudiette awakening 197](notes/refine256/phases_2955_3004.md#phase-2959) |
+| 2960 | [Three-category forecast · Oudiette awakening 198](notes/refine256/phases_2955_3004.md#phase-2960) |
+| 2961 | [Three-category forecast · Oudiette awakening 199](notes/refine256/phases_2955_3004.md#phase-2961) |
+| 2962 | [Three-category forecast · Oudiette awakening 200](notes/refine256/phases_2955_3004.md#phase-2962) |
+| 2963 | [Three-category forecast · Oudiette awakening 201](notes/refine256/phases_2955_3004.md#phase-2963) |
+| 2964 | [Three-category forecast · Oudiette awakening 202](notes/refine256/phases_2955_3004.md#phase-2964) |
+| 2965 | [Three-category forecast · Oudiette awakening 203](notes/refine256/phases_2955_3004.md#phase-2965) |
+| 2966 | [Three-category forecast · Oudiette awakening 204](notes/refine256/phases_2955_3004.md#phase-2966) |
+| 2967 | [Three-category forecast · Oudiette awakening 205](notes/refine256/phases_2955_3004.md#phase-2967) |
+| 2968 | [Three-category forecast · Oudiette awakening 206](notes/refine256/phases_2955_3004.md#phase-2968) |
+| 2969 | [Three-category forecast · Oudiette awakening 207](notes/refine256/phases_2955_3004.md#phase-2969) |
+| 2970 | [Three-category forecast · Oudiette awakening 208](notes/refine256/phases_2955_3004.md#phase-2970) |
+| 2971 | [Three-category forecast · Oudiette awakening 209](notes/refine256/phases_2955_3004.md#phase-2971) |
+| 2972 | [Three-category forecast · Oudiette awakening 210](notes/refine256/phases_2955_3004.md#phase-2972) |
+| 2973 | [Three-category forecast · Oudiette awakening 211](notes/refine256/phases_2955_3004.md#phase-2973) |
+| 2974 | [Three-category forecast · Oudiette awakening 212](notes/refine256/phases_2955_3004.md#phase-2974) |
+| 2975 | [Three-category forecast · Oudiette awakening 213](notes/refine256/phases_2955_3004.md#phase-2975) |
+| 2976 | [Three-category forecast · Oudiette awakening 214](notes/refine256/phases_2955_3004.md#phase-2976) |
+| 2977 | [Three-category forecast · Oudiette awakening 215](notes/refine256/phases_2955_3004.md#phase-2977) |
+| 2978 | [Three-category forecast · Oudiette awakening 216](notes/refine256/phases_2955_3004.md#phase-2978) |
+| 2979 | [Three-category forecast · Oudiette awakening 217](notes/refine256/phases_2955_3004.md#phase-2979) |
+| 2980 | [Three-category forecast · Oudiette awakening 218](notes/refine256/phases_2955_3004.md#phase-2980) |
+| 2981 | [Three-category forecast · Oudiette awakening 219](notes/refine256/phases_2955_3004.md#phase-2981) |
+| 2982 | [Three-category forecast · Oudiette awakening 220](notes/refine256/phases_2955_3004.md#phase-2982) |
+| 2983 | [Three-category forecast · Oudiette awakening 221](notes/refine256/phases_2955_3004.md#phase-2983) |
+| 2984 | [Three-category forecast · Oudiette awakening 222](notes/refine256/phases_2955_3004.md#phase-2984) |
+| 2985 | [Three-category forecast · Oudiette awakening 223](notes/refine256/phases_2955_3004.md#phase-2985) |
+| 2986 | [Three-category forecast · Oudiette awakening 224](notes/refine256/phases_2955_3004.md#phase-2986) |
+| 2987 | [Three-category forecast · Oudiette awakening 225](notes/refine256/phases_2955_3004.md#phase-2987) |
+| 2988 | [Three-category forecast · Oudiette awakening 226](notes/refine256/phases_2955_3004.md#phase-2988) |
+| 2989 | [Three-category forecast · Oudiette awakening 227](notes/refine256/phases_2955_3004.md#phase-2989) |
+| 2990 | [Three-category forecast · Oudiette awakening 228](notes/refine256/phases_2955_3004.md#phase-2990) |
+| 2991 | [Three-category forecast · Oudiette awakening 229](notes/refine256/phases_2955_3004.md#phase-2991) |
+| 2992 | [Three-category forecast · Oudiette awakening 230](notes/refine256/phases_2955_3004.md#phase-2992) |
+| 2993 | [Three-category forecast · Oudiette awakening 231](notes/refine256/phases_2955_3004.md#phase-2993) |
+| 2994 | [Three-category forecast · Oudiette awakening 232](notes/refine256/phases_2955_3004.md#phase-2994) |
+| 2995 | [Three-category forecast · Oudiette awakening 233](notes/refine256/phases_2955_3004.md#phase-2995) |
+| 2996 | [Three-category forecast · Oudiette awakening 234](notes/refine256/phases_2955_3004.md#phase-2996) |
+| 2997 | [Three-category forecast · Oudiette awakening 235](notes/refine256/phases_2955_3004.md#phase-2997) |
+| 2998 | [Three-category forecast · Oudiette awakening 236](notes/refine256/phases_2955_3004.md#phase-2998) |
+| 2999 | [Three-category forecast · Oudiette awakening 237](notes/refine256/phases_2955_3004.md#phase-2999) |
+| 3000 | [Three-category forecast · Oudiette awakening 238](notes/refine256/phases_2955_3004.md#phase-3000) |
+| 3001 | [Three-category forecast · Oudiette awakening 239](notes/refine256/phases_2955_3004.md#phase-3001) |
+| 3002 | [Three-category forecast · Oudiette awakening 240](notes/refine256/phases_2955_3004.md#phase-3002) |
+| 3003 | [Three-category forecast · Oudiette awakening 241](notes/refine256/phases_2955_3004.md#phase-3003) |
+| 3004 | [Three-category forecast · Oudiette awakening 242](notes/refine256/phases_2955_3004.md#phase-3004) |
+| 3005 | [Three-category forecast · Oudiette awakening 243](notes/refine256/phases_3005_3054.md#phase-3005) |
+| 3006 | [Three-category forecast · Oudiette awakening 244](notes/refine256/phases_3005_3054.md#phase-3006) |
+| 3007 | [Three-category forecast · Oudiette awakening 245](notes/refine256/phases_3005_3054.md#phase-3007) |
+| 3008 | [Three-category forecast · Oudiette awakening 246](notes/refine256/phases_3005_3054.md#phase-3008) |
+| 3009 | [Pose retrieval · block 1, load 1, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3009) |
+| 3010 | [Pose retrieval · block 1, load 1, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3010) |
+| 3011 | [Pose retrieval · block 1, load 1, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3011) |
+| 3012 | [Pose retrieval · block 1, load 1, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3012) |
+| 3013 | [Pose retrieval · block 1, load 4, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3013) |
+| 3014 | [Pose retrieval · block 1, load 4, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3014) |
+| 3015 | [Pose retrieval · block 1, load 4, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3015) |
+| 3016 | [Pose retrieval · block 1, load 4, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3016) |
+| 3017 | [Pose retrieval · block 1, load 16, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3017) |
+| 3018 | [Pose retrieval · block 1, load 16, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3018) |
+| 3019 | [Pose retrieval · block 1, load 16, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3019) |
+| 3020 | [Pose retrieval · block 1, load 16, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3020) |
+| 3021 | [Pose retrieval · block 1, load 64, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3021) |
+| 3022 | [Pose retrieval · block 1, load 64, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3022) |
+| 3023 | [Pose retrieval · block 1, load 64, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3023) |
+| 3024 | [Pose retrieval · block 1, load 64, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3024) |
+| 3025 | [Pose retrieval · block 2, load 1, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3025) |
+| 3026 | [Pose retrieval · block 2, load 1, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3026) |
+| 3027 | [Pose retrieval · block 2, load 1, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3027) |
+| 3028 | [Pose retrieval · block 2, load 1, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3028) |
+| 3029 | [Pose retrieval · block 2, load 4, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3029) |
+| 3030 | [Pose retrieval · block 2, load 4, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3030) |
+| 3031 | [Pose retrieval · block 2, load 4, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3031) |
+| 3032 | [Pose retrieval · block 2, load 4, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3032) |
+| 3033 | [Pose retrieval · block 2, load 16, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3033) |
+| 3034 | [Pose retrieval · block 2, load 16, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3034) |
+| 3035 | [Pose retrieval · block 2, load 16, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3035) |
+| 3036 | [Pose retrieval · block 2, load 16, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3036) |
+| 3037 | [Pose retrieval · block 2, load 64, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3037) |
+| 3038 | [Pose retrieval · block 2, load 64, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3038) |
+| 3039 | [Pose retrieval · block 2, load 64, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3039) |
+| 3040 | [Pose retrieval · block 2, load 64, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3040) |
+| 3041 | [Pose retrieval · block 3, load 1, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3041) |
+| 3042 | [Pose retrieval · block 3, load 1, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3042) |
+| 3043 | [Pose retrieval · block 3, load 1, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3043) |
+| 3044 | [Pose retrieval · block 3, load 1, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3044) |
+| 3045 | [Pose retrieval · block 3, load 4, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3045) |
+| 3046 | [Pose retrieval · block 3, load 4, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3046) |
+| 3047 | [Pose retrieval · block 3, load 4, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3047) |
+| 3048 | [Pose retrieval · block 3, load 4, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3048) |
+| 3049 | [Pose retrieval · block 3, load 16, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3049) |
+| 3050 | [Pose retrieval · block 3, load 16, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3050) |
+| 3051 | [Pose retrieval · block 3, load 16, 25.0% corruption](notes/refine256/phases_3005_3054.md#phase-3051) |
+| 3052 | [Pose retrieval · block 3, load 16, 50.0% corruption](notes/refine256/phases_3005_3054.md#phase-3052) |
+| 3053 | [Pose retrieval · block 3, load 64, 0.0% corruption](notes/refine256/phases_3005_3054.md#phase-3053) |
+| 3054 | [Pose retrieval · block 3, load 64, 12.5% corruption](notes/refine256/phases_3005_3054.md#phase-3054) |
+| 3055 | [Pose retrieval · block 3, load 64, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3055) |
+| 3056 | [Pose retrieval · block 3, load 64, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3056) |
+| 3057 | [Pose retrieval · block 4, load 1, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3057) |
+| 3058 | [Pose retrieval · block 4, load 1, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3058) |
+| 3059 | [Pose retrieval · block 4, load 1, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3059) |
+| 3060 | [Pose retrieval · block 4, load 1, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3060) |
+| 3061 | [Pose retrieval · block 4, load 4, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3061) |
+| 3062 | [Pose retrieval · block 4, load 4, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3062) |
+| 3063 | [Pose retrieval · block 4, load 4, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3063) |
+| 3064 | [Pose retrieval · block 4, load 4, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3064) |
+| 3065 | [Pose retrieval · block 4, load 16, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3065) |
+| 3066 | [Pose retrieval · block 4, load 16, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3066) |
+| 3067 | [Pose retrieval · block 4, load 16, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3067) |
+| 3068 | [Pose retrieval · block 4, load 16, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3068) |
+| 3069 | [Pose retrieval · block 4, load 64, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3069) |
+| 3070 | [Pose retrieval · block 4, load 64, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3070) |
+| 3071 | [Pose retrieval · block 4, load 64, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3071) |
+| 3072 | [Pose retrieval · block 4, load 64, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3072) |
+| 3073 | [Pose retrieval · block 5, load 1, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3073) |
+| 3074 | [Pose retrieval · block 5, load 1, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3074) |
+| 3075 | [Pose retrieval · block 5, load 1, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3075) |
+| 3076 | [Pose retrieval · block 5, load 1, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3076) |
+| 3077 | [Pose retrieval · block 5, load 4, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3077) |
+| 3078 | [Pose retrieval · block 5, load 4, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3078) |
+| 3079 | [Pose retrieval · block 5, load 4, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3079) |
+| 3080 | [Pose retrieval · block 5, load 4, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3080) |
+| 3081 | [Pose retrieval · block 5, load 16, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3081) |
+| 3082 | [Pose retrieval · block 5, load 16, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3082) |
+| 3083 | [Pose retrieval · block 5, load 16, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3083) |
+| 3084 | [Pose retrieval · block 5, load 16, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3084) |
+| 3085 | [Pose retrieval · block 5, load 64, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3085) |
+| 3086 | [Pose retrieval · block 5, load 64, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3086) |
+| 3087 | [Pose retrieval · block 5, load 64, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3087) |
+| 3088 | [Pose retrieval · block 5, load 64, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3088) |
+| 3089 | [Pose retrieval · block 6, load 1, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3089) |
+| 3090 | [Pose retrieval · block 6, load 1, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3090) |
+| 3091 | [Pose retrieval · block 6, load 1, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3091) |
+| 3092 | [Pose retrieval · block 6, load 1, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3092) |
+| 3093 | [Pose retrieval · block 6, load 4, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3093) |
+| 3094 | [Pose retrieval · block 6, load 4, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3094) |
+| 3095 | [Pose retrieval · block 6, load 4, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3095) |
+| 3096 | [Pose retrieval · block 6, load 4, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3096) |
+| 3097 | [Pose retrieval · block 6, load 16, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3097) |
+| 3098 | [Pose retrieval · block 6, load 16, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3098) |
+| 3099 | [Pose retrieval · block 6, load 16, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3099) |
+| 3100 | [Pose retrieval · block 6, load 16, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3100) |
+| 3101 | [Pose retrieval · block 6, load 64, 0.0% corruption](notes/refine256/phases_3055_3104.md#phase-3101) |
+| 3102 | [Pose retrieval · block 6, load 64, 12.5% corruption](notes/refine256/phases_3055_3104.md#phase-3102) |
+| 3103 | [Pose retrieval · block 6, load 64, 25.0% corruption](notes/refine256/phases_3055_3104.md#phase-3103) |
+| 3104 | [Pose retrieval · block 6, load 64, 50.0% corruption](notes/refine256/phases_3055_3104.md#phase-3104) |
+| 3105 | [Pose retrieval · block 7, load 1, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3105) |
+| 3106 | [Pose retrieval · block 7, load 1, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3106) |
+| 3107 | [Pose retrieval · block 7, load 1, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3107) |
+| 3108 | [Pose retrieval · block 7, load 1, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3108) |
+| 3109 | [Pose retrieval · block 7, load 4, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3109) |
+| 3110 | [Pose retrieval · block 7, load 4, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3110) |
+| 3111 | [Pose retrieval · block 7, load 4, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3111) |
+| 3112 | [Pose retrieval · block 7, load 4, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3112) |
+| 3113 | [Pose retrieval · block 7, load 16, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3113) |
+| 3114 | [Pose retrieval · block 7, load 16, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3114) |
+| 3115 | [Pose retrieval · block 7, load 16, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3115) |
+| 3116 | [Pose retrieval · block 7, load 16, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3116) |
+| 3117 | [Pose retrieval · block 7, load 64, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3117) |
+| 3118 | [Pose retrieval · block 7, load 64, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3118) |
+| 3119 | [Pose retrieval · block 7, load 64, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3119) |
+| 3120 | [Pose retrieval · block 7, load 64, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3120) |
+| 3121 | [Pose retrieval · block 8, load 1, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3121) |
+| 3122 | [Pose retrieval · block 8, load 1, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3122) |
+| 3123 | [Pose retrieval · block 8, load 1, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3123) |
+| 3124 | [Pose retrieval · block 8, load 1, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3124) |
+| 3125 | [Pose retrieval · block 8, load 4, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3125) |
+| 3126 | [Pose retrieval · block 8, load 4, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3126) |
+| 3127 | [Pose retrieval · block 8, load 4, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3127) |
+| 3128 | [Pose retrieval · block 8, load 4, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3128) |
+| 3129 | [Pose retrieval · block 8, load 16, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3129) |
+| 3130 | [Pose retrieval · block 8, load 16, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3130) |
+| 3131 | [Pose retrieval · block 8, load 16, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3131) |
+| 3132 | [Pose retrieval · block 8, load 16, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3132) |
+| 3133 | [Pose retrieval · block 8, load 64, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3133) |
+| 3134 | [Pose retrieval · block 8, load 64, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3134) |
+| 3135 | [Pose retrieval · block 8, load 64, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3135) |
+| 3136 | [Pose retrieval · block 8, load 64, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3136) |
+| 3137 | [Pose retrieval · block 9, load 1, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3137) |
+| 3138 | [Pose retrieval · block 9, load 1, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3138) |
+| 3139 | [Pose retrieval · block 9, load 1, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3139) |
+| 3140 | [Pose retrieval · block 9, load 1, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3140) |
+| 3141 | [Pose retrieval · block 9, load 4, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3141) |
+| 3142 | [Pose retrieval · block 9, load 4, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3142) |
+| 3143 | [Pose retrieval · block 9, load 4, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3143) |
+| 3144 | [Pose retrieval · block 9, load 4, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3144) |
+| 3145 | [Pose retrieval · block 9, load 16, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3145) |
+| 3146 | [Pose retrieval · block 9, load 16, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3146) |
+| 3147 | [Pose retrieval · block 9, load 16, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3147) |
+| 3148 | [Pose retrieval · block 9, load 16, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3148) |
+| 3149 | [Pose retrieval · block 9, load 64, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3149) |
+| 3150 | [Pose retrieval · block 9, load 64, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3150) |
+| 3151 | [Pose retrieval · block 9, load 64, 25.0% corruption](notes/refine256/phases_3105_3154.md#phase-3151) |
+| 3152 | [Pose retrieval · block 9, load 64, 50.0% corruption](notes/refine256/phases_3105_3154.md#phase-3152) |
+| 3153 | [Pose retrieval · block 10, load 1, 0.0% corruption](notes/refine256/phases_3105_3154.md#phase-3153) |
+| 3154 | [Pose retrieval · block 10, load 1, 12.5% corruption](notes/refine256/phases_3105_3154.md#phase-3154) |
+| 3155 | [Pose retrieval · block 10, load 1, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3155) |
+| 3156 | [Pose retrieval · block 10, load 1, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3156) |
+| 3157 | [Pose retrieval · block 10, load 4, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3157) |
+| 3158 | [Pose retrieval · block 10, load 4, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3158) |
+| 3159 | [Pose retrieval · block 10, load 4, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3159) |
+| 3160 | [Pose retrieval · block 10, load 4, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3160) |
+| 3161 | [Pose retrieval · block 10, load 16, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3161) |
+| 3162 | [Pose retrieval · block 10, load 16, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3162) |
+| 3163 | [Pose retrieval · block 10, load 16, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3163) |
+| 3164 | [Pose retrieval · block 10, load 16, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3164) |
+| 3165 | [Pose retrieval · block 10, load 64, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3165) |
+| 3166 | [Pose retrieval · block 10, load 64, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3166) |
+| 3167 | [Pose retrieval · block 10, load 64, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3167) |
+| 3168 | [Pose retrieval · block 10, load 64, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3168) |
+| 3169 | [Pose retrieval · block 11, load 1, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3169) |
+| 3170 | [Pose retrieval · block 11, load 1, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3170) |
+| 3171 | [Pose retrieval · block 11, load 1, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3171) |
+| 3172 | [Pose retrieval · block 11, load 1, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3172) |
+| 3173 | [Pose retrieval · block 11, load 4, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3173) |
+| 3174 | [Pose retrieval · block 11, load 4, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3174) |
+| 3175 | [Pose retrieval · block 11, load 4, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3175) |
+| 3176 | [Pose retrieval · block 11, load 4, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3176) |
+| 3177 | [Pose retrieval · block 11, load 16, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3177) |
+| 3178 | [Pose retrieval · block 11, load 16, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3178) |
+| 3179 | [Pose retrieval · block 11, load 16, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3179) |
+| 3180 | [Pose retrieval · block 11, load 16, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3180) |
+| 3181 | [Pose retrieval · block 11, load 64, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3181) |
+| 3182 | [Pose retrieval · block 11, load 64, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3182) |
+| 3183 | [Pose retrieval · block 11, load 64, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3183) |
+| 3184 | [Pose retrieval · block 11, load 64, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3184) |
+| 3185 | [Pose retrieval · block 12, load 1, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3185) |
+| 3186 | [Pose retrieval · block 12, load 1, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3186) |
+| 3187 | [Pose retrieval · block 12, load 1, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3187) |
+| 3188 | [Pose retrieval · block 12, load 1, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3188) |
+| 3189 | [Pose retrieval · block 12, load 4, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3189) |
+| 3190 | [Pose retrieval · block 12, load 4, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3190) |
+| 3191 | [Pose retrieval · block 12, load 4, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3191) |
+| 3192 | [Pose retrieval · block 12, load 4, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3192) |
+| 3193 | [Pose retrieval · block 12, load 16, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3193) |
+| 3194 | [Pose retrieval · block 12, load 16, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3194) |
+| 3195 | [Pose retrieval · block 12, load 16, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3195) |
+| 3196 | [Pose retrieval · block 12, load 16, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3196) |
+| 3197 | [Pose retrieval · block 12, load 64, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3197) |
+| 3198 | [Pose retrieval · block 12, load 64, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3198) |
+| 3199 | [Pose retrieval · block 12, load 64, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3199) |
+| 3200 | [Pose retrieval · block 12, load 64, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3200) |
+| 3201 | [Pose retrieval · block 13, load 1, 0.0% corruption](notes/refine256/phases_3155_3204.md#phase-3201) |
+| 3202 | [Pose retrieval · block 13, load 1, 12.5% corruption](notes/refine256/phases_3155_3204.md#phase-3202) |
+| 3203 | [Pose retrieval · block 13, load 1, 25.0% corruption](notes/refine256/phases_3155_3204.md#phase-3203) |
+| 3204 | [Pose retrieval · block 13, load 1, 50.0% corruption](notes/refine256/phases_3155_3204.md#phase-3204) |
+| 3205 | [Pose retrieval · block 13, load 4, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3205) |
+| 3206 | [Pose retrieval · block 13, load 4, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3206) |
+| 3207 | [Pose retrieval · block 13, load 4, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3207) |
+| 3208 | [Pose retrieval · block 13, load 4, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3208) |
+| 3209 | [Pose retrieval · block 13, load 16, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3209) |
+| 3210 | [Pose retrieval · block 13, load 16, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3210) |
+| 3211 | [Pose retrieval · block 13, load 16, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3211) |
+| 3212 | [Pose retrieval · block 13, load 16, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3212) |
+| 3213 | [Pose retrieval · block 13, load 64, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3213) |
+| 3214 | [Pose retrieval · block 13, load 64, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3214) |
+| 3215 | [Pose retrieval · block 13, load 64, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3215) |
+| 3216 | [Pose retrieval · block 13, load 64, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3216) |
+| 3217 | [Pose retrieval · block 14, load 1, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3217) |
+| 3218 | [Pose retrieval · block 14, load 1, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3218) |
+| 3219 | [Pose retrieval · block 14, load 1, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3219) |
+| 3220 | [Pose retrieval · block 14, load 1, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3220) |
+| 3221 | [Pose retrieval · block 14, load 4, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3221) |
+| 3222 | [Pose retrieval · block 14, load 4, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3222) |
+| 3223 | [Pose retrieval · block 14, load 4, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3223) |
+| 3224 | [Pose retrieval · block 14, load 4, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3224) |
+| 3225 | [Pose retrieval · block 14, load 16, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3225) |
+| 3226 | [Pose retrieval · block 14, load 16, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3226) |
+| 3227 | [Pose retrieval · block 14, load 16, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3227) |
+| 3228 | [Pose retrieval · block 14, load 16, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3228) |
+| 3229 | [Pose retrieval · block 14, load 64, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3229) |
+| 3230 | [Pose retrieval · block 14, load 64, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3230) |
+| 3231 | [Pose retrieval · block 14, load 64, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3231) |
+| 3232 | [Pose retrieval · block 14, load 64, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3232) |
+| 3233 | [Pose retrieval · block 15, load 1, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3233) |
+| 3234 | [Pose retrieval · block 15, load 1, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3234) |
+| 3235 | [Pose retrieval · block 15, load 1, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3235) |
+| 3236 | [Pose retrieval · block 15, load 1, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3236) |
+| 3237 | [Pose retrieval · block 15, load 4, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3237) |
+| 3238 | [Pose retrieval · block 15, load 4, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3238) |
+| 3239 | [Pose retrieval · block 15, load 4, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3239) |
+| 3240 | [Pose retrieval · block 15, load 4, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3240) |
+| 3241 | [Pose retrieval · block 15, load 16, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3241) |
+| 3242 | [Pose retrieval · block 15, load 16, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3242) |
+| 3243 | [Pose retrieval · block 15, load 16, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3243) |
+| 3244 | [Pose retrieval · block 15, load 16, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3244) |
+| 3245 | [Pose retrieval · block 15, load 64, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3245) |
+| 3246 | [Pose retrieval · block 15, load 64, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3246) |
+| 3247 | [Pose retrieval · block 15, load 64, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3247) |
+| 3248 | [Pose retrieval · block 15, load 64, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3248) |
+| 3249 | [Pose retrieval · block 16, load 1, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3249) |
+| 3250 | [Pose retrieval · block 16, load 1, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3250) |
+| 3251 | [Pose retrieval · block 16, load 1, 25.0% corruption](notes/refine256/phases_3205_3254.md#phase-3251) |
+| 3252 | [Pose retrieval · block 16, load 1, 50.0% corruption](notes/refine256/phases_3205_3254.md#phase-3252) |
+| 3253 | [Pose retrieval · block 16, load 4, 0.0% corruption](notes/refine256/phases_3205_3254.md#phase-3253) |
+| 3254 | [Pose retrieval · block 16, load 4, 12.5% corruption](notes/refine256/phases_3205_3254.md#phase-3254) |
+| 3255 | [Pose retrieval · block 16, load 4, 25.0% corruption](notes/refine256/phases_3255_3304.md#phase-3255) |
+| 3256 | [Pose retrieval · block 16, load 4, 50.0% corruption](notes/refine256/phases_3255_3304.md#phase-3256) |
+| 3257 | [Pose retrieval · block 16, load 16, 0.0% corruption](notes/refine256/phases_3255_3304.md#phase-3257) |
+| 3258 | [Pose retrieval · block 16, load 16, 12.5% corruption](notes/refine256/phases_3255_3304.md#phase-3258) |
+| 3259 | [Pose retrieval · block 16, load 16, 25.0% corruption](notes/refine256/phases_3255_3304.md#phase-3259) |
+| 3260 | [Pose retrieval · block 16, load 16, 50.0% corruption](notes/refine256/phases_3255_3304.md#phase-3260) |
+| 3261 | [Pose retrieval · block 16, load 64, 0.0% corruption](notes/refine256/phases_3255_3304.md#phase-3261) |
+| 3262 | [Pose retrieval · block 16, load 64, 12.5% corruption](notes/refine256/phases_3255_3304.md#phase-3262) |
+| 3263 | [Pose retrieval · block 16, load 64, 25.0% corruption](notes/refine256/phases_3255_3304.md#phase-3263) |
+| 3264 | [Pose retrieval · block 16, load 64, 50.0% corruption](notes/refine256/phases_3255_3304.md#phase-3264) |
+| 3265 | [Public attention · seed 0, 2 keys, 0 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3265) |
+| 3266 | [Public attention · seed 0, 2 keys, 0 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3266) |
+| 3267 | [Public attention · seed 0, 2 keys, 32 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3267) |
+| 3268 | [Public attention · seed 0, 2 keys, 32 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3268) |
+| 3269 | [Public attention · seed 0, 2 keys, 64 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3269) |
+| 3270 | [Public attention · seed 0, 2 keys, 64 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3270) |
+| 3271 | [Public attention · seed 0, 2 keys, 128 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3271) |
+| 3272 | [Public attention · seed 0, 2 keys, 128 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3272) |
+| 3273 | [Public attention · seed 0, 4 keys, 0 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3273) |
+| 3274 | [Public attention · seed 0, 4 keys, 0 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3274) |
+| 3275 | [Public attention · seed 0, 4 keys, 32 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3275) |
+| 3276 | [Public attention · seed 0, 4 keys, 32 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3276) |
+| 3277 | [Public attention · seed 0, 4 keys, 64 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3277) |
+| 3278 | [Public attention · seed 0, 4 keys, 64 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3278) |
+| 3279 | [Public attention · seed 0, 4 keys, 128 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3279) |
+| 3280 | [Public attention · seed 0, 4 keys, 128 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3280) |
+| 3281 | [Public attention · seed 0, 16 keys, 0 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3281) |
+| 3282 | [Public attention · seed 0, 16 keys, 0 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3282) |
+| 3283 | [Public attention · seed 0, 16 keys, 32 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3283) |
+| 3284 | [Public attention · seed 0, 16 keys, 32 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3284) |
+| 3285 | [Public attention · seed 0, 16 keys, 64 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3285) |
+| 3286 | [Public attention · seed 0, 16 keys, 64 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3286) |
+| 3287 | [Public attention · seed 0, 16 keys, 128 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3287) |
+| 3288 | [Public attention · seed 0, 16 keys, 128 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3288) |
+| 3289 | [Public attention · seed 0, 64 keys, 0 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3289) |
+| 3290 | [Public attention · seed 0, 64 keys, 0 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3290) |
+| 3291 | [Public attention · seed 0, 64 keys, 32 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3291) |
+| 3292 | [Public attention · seed 0, 64 keys, 32 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3292) |
+| 3293 | [Public attention · seed 0, 64 keys, 64 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3293) |
+| 3294 | [Public attention · seed 0, 64 keys, 64 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3294) |
+| 3295 | [Public attention · seed 0, 64 keys, 128 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3295) |
+| 3296 | [Public attention · seed 0, 64 keys, 128 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3296) |
+| 3297 | [Public attention · seed 1, 2 keys, 0 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3297) |
+| 3298 | [Public attention · seed 1, 2 keys, 0 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3298) |
+| 3299 | [Public attention · seed 1, 2 keys, 32 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3299) |
+| 3300 | [Public attention · seed 1, 2 keys, 32 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3300) |
+| 3301 | [Public attention · seed 1, 2 keys, 64 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3301) |
+| 3302 | [Public attention · seed 1, 2 keys, 64 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3302) |
+| 3303 | [Public attention · seed 1, 2 keys, 128 flips, anchor 0](notes/refine256/phases_3255_3304.md#phase-3303) |
+| 3304 | [Public attention · seed 1, 2 keys, 128 flips, anchor 1](notes/refine256/phases_3255_3304.md#phase-3304) |
+| 3305 | [Public attention · seed 1, 4 keys, 0 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3305) |
+| 3306 | [Public attention · seed 1, 4 keys, 0 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3306) |
+| 3307 | [Public attention · seed 1, 4 keys, 32 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3307) |
+| 3308 | [Public attention · seed 1, 4 keys, 32 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3308) |
+| 3309 | [Public attention · seed 1, 4 keys, 64 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3309) |
+| 3310 | [Public attention · seed 1, 4 keys, 64 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3310) |
+| 3311 | [Public attention · seed 1, 4 keys, 128 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3311) |
+| 3312 | [Public attention · seed 1, 4 keys, 128 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3312) |
+| 3313 | [Public attention · seed 1, 16 keys, 0 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3313) |
+| 3314 | [Public attention · seed 1, 16 keys, 0 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3314) |
+| 3315 | [Public attention · seed 1, 16 keys, 32 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3315) |
+| 3316 | [Public attention · seed 1, 16 keys, 32 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3316) |
+| 3317 | [Public attention · seed 1, 16 keys, 64 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3317) |
+| 3318 | [Public attention · seed 1, 16 keys, 64 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3318) |
+| 3319 | [Public attention · seed 1, 16 keys, 128 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3319) |
+| 3320 | [Public attention · seed 1, 16 keys, 128 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3320) |
+| 3321 | [Public attention · seed 1, 64 keys, 0 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3321) |
+| 3322 | [Public attention · seed 1, 64 keys, 0 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3322) |
+| 3323 | [Public attention · seed 1, 64 keys, 32 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3323) |
+| 3324 | [Public attention · seed 1, 64 keys, 32 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3324) |
+| 3325 | [Public attention · seed 1, 64 keys, 64 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3325) |
+| 3326 | [Public attention · seed 1, 64 keys, 64 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3326) |
+| 3327 | [Public attention · seed 1, 64 keys, 128 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3327) |
+| 3328 | [Public attention · seed 1, 64 keys, 128 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3328) |
+| 3329 | [Public attention · seed 2, 2 keys, 0 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3329) |
+| 3330 | [Public attention · seed 2, 2 keys, 0 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3330) |
+| 3331 | [Public attention · seed 2, 2 keys, 32 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3331) |
+| 3332 | [Public attention · seed 2, 2 keys, 32 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3332) |
+| 3333 | [Public attention · seed 2, 2 keys, 64 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3333) |
+| 3334 | [Public attention · seed 2, 2 keys, 64 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3334) |
+| 3335 | [Public attention · seed 2, 2 keys, 128 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3335) |
+| 3336 | [Public attention · seed 2, 2 keys, 128 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3336) |
+| 3337 | [Public attention · seed 2, 4 keys, 0 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3337) |
+| 3338 | [Public attention · seed 2, 4 keys, 0 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3338) |
+| 3339 | [Public attention · seed 2, 4 keys, 32 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3339) |
+| 3340 | [Public attention · seed 2, 4 keys, 32 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3340) |
+| 3341 | [Public attention · seed 2, 4 keys, 64 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3341) |
+| 3342 | [Public attention · seed 2, 4 keys, 64 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3342) |
+| 3343 | [Public attention · seed 2, 4 keys, 128 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3343) |
+| 3344 | [Public attention · seed 2, 4 keys, 128 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3344) |
+| 3345 | [Public attention · seed 2, 16 keys, 0 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3345) |
+| 3346 | [Public attention · seed 2, 16 keys, 0 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3346) |
+| 3347 | [Public attention · seed 2, 16 keys, 32 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3347) |
+| 3348 | [Public attention · seed 2, 16 keys, 32 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3348) |
+| 3349 | [Public attention · seed 2, 16 keys, 64 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3349) |
+| 3350 | [Public attention · seed 2, 16 keys, 64 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3350) |
+| 3351 | [Public attention · seed 2, 16 keys, 128 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3351) |
+| 3352 | [Public attention · seed 2, 16 keys, 128 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3352) |
+| 3353 | [Public attention · seed 2, 64 keys, 0 flips, anchor 0](notes/refine256/phases_3305_3354.md#phase-3353) |
+| 3354 | [Public attention · seed 2, 64 keys, 0 flips, anchor 1](notes/refine256/phases_3305_3354.md#phase-3354) |
+| 3355 | [Public attention · seed 2, 64 keys, 32 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3355) |
+| 3356 | [Public attention · seed 2, 64 keys, 32 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3356) |
+| 3357 | [Public attention · seed 2, 64 keys, 64 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3357) |
+| 3358 | [Public attention · seed 2, 64 keys, 64 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3358) |
+| 3359 | [Public attention · seed 2, 64 keys, 128 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3359) |
+| 3360 | [Public attention · seed 2, 64 keys, 128 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3360) |
+| 3361 | [Public attention · seed 3, 2 keys, 0 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3361) |
+| 3362 | [Public attention · seed 3, 2 keys, 0 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3362) |
+| 3363 | [Public attention · seed 3, 2 keys, 32 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3363) |
+| 3364 | [Public attention · seed 3, 2 keys, 32 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3364) |
+| 3365 | [Public attention · seed 3, 2 keys, 64 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3365) |
+| 3366 | [Public attention · seed 3, 2 keys, 64 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3366) |
+| 3367 | [Public attention · seed 3, 2 keys, 128 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3367) |
+| 3368 | [Public attention · seed 3, 2 keys, 128 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3368) |
+| 3369 | [Public attention · seed 3, 4 keys, 0 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3369) |
+| 3370 | [Public attention · seed 3, 4 keys, 0 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3370) |
+| 3371 | [Public attention · seed 3, 4 keys, 32 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3371) |
+| 3372 | [Public attention · seed 3, 4 keys, 32 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3372) |
+| 3373 | [Public attention · seed 3, 4 keys, 64 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3373) |
+| 3374 | [Public attention · seed 3, 4 keys, 64 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3374) |
+| 3375 | [Public attention · seed 3, 4 keys, 128 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3375) |
+| 3376 | [Public attention · seed 3, 4 keys, 128 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3376) |
+| 3377 | [Public attention · seed 3, 16 keys, 0 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3377) |
+| 3378 | [Public attention · seed 3, 16 keys, 0 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3378) |
+| 3379 | [Public attention · seed 3, 16 keys, 32 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3379) |
+| 3380 | [Public attention · seed 3, 16 keys, 32 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3380) |
+| 3381 | [Public attention · seed 3, 16 keys, 64 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3381) |
+| 3382 | [Public attention · seed 3, 16 keys, 64 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3382) |
+| 3383 | [Public attention · seed 3, 16 keys, 128 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3383) |
+| 3384 | [Public attention · seed 3, 16 keys, 128 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3384) |
+| 3385 | [Public attention · seed 3, 64 keys, 0 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3385) |
+| 3386 | [Public attention · seed 3, 64 keys, 0 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3386) |
+| 3387 | [Public attention · seed 3, 64 keys, 32 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3387) |
+| 3388 | [Public attention · seed 3, 64 keys, 32 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3388) |
+| 3389 | [Public attention · seed 3, 64 keys, 64 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3389) |
+| 3390 | [Public attention · seed 3, 64 keys, 64 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3390) |
+| 3391 | [Public attention · seed 3, 64 keys, 128 flips, anchor 0](notes/refine256/phases_3355_3404.md#phase-3391) |
+| 3392 | [Public attention · seed 3, 64 keys, 128 flips, anchor 1](notes/refine256/phases_3355_3404.md#phase-3392) |
+| 3393 | [Spatial perspective · scene 1, base](notes/refine256/phases_3355_3404.md#phase-3393) |
+| 3394 | [Spatial perspective · scene 1, world](notes/refine256/phases_3355_3404.md#phase-3394) |
+| 3395 | [Spatial perspective · scene 1, roll](notes/refine256/phases_3355_3404.md#phase-3395) |
+| 3396 | [Spatial perspective · scene 2, base](notes/refine256/phases_3355_3404.md#phase-3396) |
+| 3397 | [Spatial perspective · scene 2, world](notes/refine256/phases_3355_3404.md#phase-3397) |
+| 3398 | [Spatial perspective · scene 2, roll](notes/refine256/phases_3355_3404.md#phase-3398) |
+| 3399 | [Spatial perspective · scene 3, base](notes/refine256/phases_3355_3404.md#phase-3399) |
+| 3400 | [Spatial perspective · scene 3, world](notes/refine256/phases_3355_3404.md#phase-3400) |
+| 3401 | [Spatial perspective · scene 3, roll](notes/refine256/phases_3355_3404.md#phase-3401) |
+| 3402 | [Spatial perspective · scene 4, base](notes/refine256/phases_3355_3404.md#phase-3402) |
+| 3403 | [Spatial perspective · scene 4, world](notes/refine256/phases_3355_3404.md#phase-3403) |
+| 3404 | [Spatial perspective · scene 4, roll](notes/refine256/phases_3355_3404.md#phase-3404) |
+| 3405 | [Spatial perspective · scene 5, base](notes/refine256/phases_3405_3454.md#phase-3405) |
+| 3406 | [Spatial perspective · scene 5, world](notes/refine256/phases_3405_3454.md#phase-3406) |
+| 3407 | [Spatial perspective · scene 5, roll](notes/refine256/phases_3405_3454.md#phase-3407) |
+| 3408 | [Spatial perspective · scene 6, base](notes/refine256/phases_3405_3454.md#phase-3408) |
+| 3409 | [Spatial perspective · scene 6, world](notes/refine256/phases_3405_3454.md#phase-3409) |
+| 3410 | [Spatial perspective · scene 6, roll](notes/refine256/phases_3405_3454.md#phase-3410) |
+| 3411 | [Spatial perspective · scene 7, base](notes/refine256/phases_3405_3454.md#phase-3411) |
+| 3412 | [Spatial perspective · scene 7, world](notes/refine256/phases_3405_3454.md#phase-3412) |
+| 3413 | [Spatial perspective · scene 7, roll](notes/refine256/phases_3405_3454.md#phase-3413) |
+| 3414 | [Spatial perspective · scene 8, base](notes/refine256/phases_3405_3454.md#phase-3414) |
+| 3415 | [Spatial perspective · scene 8, world](notes/refine256/phases_3405_3454.md#phase-3415) |
+| 3416 | [Spatial perspective · scene 8, roll](notes/refine256/phases_3405_3454.md#phase-3416) |
+| 3417 | [Spatial perspective · scene 9, base](notes/refine256/phases_3405_3454.md#phase-3417) |
+| 3418 | [Spatial perspective · scene 9, world](notes/refine256/phases_3405_3454.md#phase-3418) |
+| 3419 | [Spatial perspective · scene 9, roll](notes/refine256/phases_3405_3454.md#phase-3419) |
+| 3420 | [Spatial perspective · scene 10, base](notes/refine256/phases_3405_3454.md#phase-3420) |
+| 3421 | [Spatial perspective · scene 10, world](notes/refine256/phases_3405_3454.md#phase-3421) |
+| 3422 | [Spatial perspective · scene 10, roll](notes/refine256/phases_3405_3454.md#phase-3422) |
+| 3423 | [Spatial perspective · scene 11, base](notes/refine256/phases_3405_3454.md#phase-3423) |
+| 3424 | [Spatial perspective · scene 11, world](notes/refine256/phases_3405_3454.md#phase-3424) |
+| 3425 | [Spatial perspective · scene 11, roll](notes/refine256/phases_3405_3454.md#phase-3425) |
+| 3426 | [Spatial perspective · scene 12, base](notes/refine256/phases_3405_3454.md#phase-3426) |
+| 3427 | [Spatial perspective · scene 12, world](notes/refine256/phases_3405_3454.md#phase-3427) |
+| 3428 | [Spatial perspective · scene 12, roll](notes/refine256/phases_3405_3454.md#phase-3428) |
+| 3429 | [Spatial perspective · scene 13, base](notes/refine256/phases_3405_3454.md#phase-3429) |
+| 3430 | [Spatial perspective · scene 13, world](notes/refine256/phases_3405_3454.md#phase-3430) |
+| 3431 | [Spatial perspective · scene 13, roll](notes/refine256/phases_3405_3454.md#phase-3431) |
+| 3432 | [Spatial perspective · scene 14, base](notes/refine256/phases_3405_3454.md#phase-3432) |
+| 3433 | [Spatial perspective · scene 14, world](notes/refine256/phases_3405_3454.md#phase-3433) |
+| 3434 | [Spatial perspective · scene 14, roll](notes/refine256/phases_3405_3454.md#phase-3434) |
+| 3435 | [Spatial perspective · scene 15, base](notes/refine256/phases_3405_3454.md#phase-3435) |
+| 3436 | [Spatial perspective · scene 15, world](notes/refine256/phases_3405_3454.md#phase-3436) |
+| 3437 | [Spatial perspective · scene 15, roll](notes/refine256/phases_3405_3454.md#phase-3437) |
+| 3438 | [Spatial perspective · scene 16, base](notes/refine256/phases_3405_3454.md#phase-3438) |
+| 3439 | [Spatial perspective · scene 16, world](notes/refine256/phases_3405_3454.md#phase-3439) |
+| 3440 | [Spatial perspective · scene 16, roll](notes/refine256/phases_3405_3454.md#phase-3440) |
+| 3441 | [Spatial perspective · scene 17, base](notes/refine256/phases_3405_3454.md#phase-3441) |
+| 3442 | [Spatial perspective · scene 17, world](notes/refine256/phases_3405_3454.md#phase-3442) |
+| 3443 | [Spatial perspective · scene 17, roll](notes/refine256/phases_3405_3454.md#phase-3443) |
+| 3444 | [Spatial perspective · scene 18, base](notes/refine256/phases_3405_3454.md#phase-3444) |
+| 3445 | [Spatial perspective · scene 18, world](notes/refine256/phases_3405_3454.md#phase-3445) |
+| 3446 | [Spatial perspective · scene 18, roll](notes/refine256/phases_3405_3454.md#phase-3446) |
+| 3447 | [Spatial perspective · scene 19, base](notes/refine256/phases_3405_3454.md#phase-3447) |
+| 3448 | [Spatial perspective · scene 19, world](notes/refine256/phases_3405_3454.md#phase-3448) |
+| 3449 | [Spatial perspective · scene 19, roll](notes/refine256/phases_3405_3454.md#phase-3449) |
+| 3450 | [Spatial perspective · scene 20, base](notes/refine256/phases_3405_3454.md#phase-3450) |
+| 3451 | [Spatial perspective · scene 20, world](notes/refine256/phases_3405_3454.md#phase-3451) |
+| 3452 | [Spatial perspective · scene 20, roll](notes/refine256/phases_3405_3454.md#phase-3452) |
+| 3453 | [Equation identities and a common bit permutation](notes/refine256/phases_3405_3454.md#phase-3453) |
+| 3454 | [What does an observer-specific computation establish?](notes/refine256/phases_3405_3454.md#phase-3454) |

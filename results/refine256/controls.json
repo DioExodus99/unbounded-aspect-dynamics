@@ -1,0 +1,55 @@
+{
+  "geometry": {
+    "example_inputs": [
+      [
+        0.8,
+        0.2,
+        0.0
+      ],
+      [
+        0.1,
+        0.1,
+        0.8
+      ]
+    ],
+    "hellinger_error": 2.498001805406602e-16,
+    "inverse_error": 1.1102230246251565e-16,
+    "midpoint_examples": {
+      "flat": [
+        0.45,
+        0.15000000000000002,
+        0.4
+      ],
+      "mass": [
+        0.514541318968599,
+        0.20461188528112226,
+        0.2808467957502788
+      ],
+      "stereo": [
+        0.49838296127829584,
+        0.20894847194999455,
+        0.2926685667717096
+      ]
+    },
+    "norm_error": 2.220446049250313e-16,
+    "points": 561,
+    "pool_sum_error": 4.440892098500626e-16,
+    "stereo_inverse_error": 1.1102230246251565e-16
+  },
+  "recoding": {
+    "direct_signed_dots": 2048,
+    "recoded_worlds": 16,
+    "unchanged_distances": 2048
+  },
+  "spatial": {
+    "holdout": {
+      "fixed_world": 4,
+      "transform": 60
+    },
+    "session": {
+      "assistant": 60,
+      "fixed_world": 9,
+      "transform": 60
+    }
+  }
+}

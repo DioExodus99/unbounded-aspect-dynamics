@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 3454
+
+At 16 stored observers, widening a clean associative memory from 32 to 256 bits raised exact pose recovery from 7.86% to 69.24%. The sphere-angle equation predicted source effects in 128 public attention probes. A square-root probability sphere improved one sleep-study transfer and tied the other, missing the predeclared two-direction criterion. The origin of subjective experience remains open. [Report, comparisons and 1,000 records](notes/REFINING_DNE_2455_3454.md)
+
 ## Findings through Phase 2454
 
 Timed touch changed reported bodily ownership; code interventions isolated which selected source reaches an attention output. Sleep EEG power products did not consistently predict both affirmation and detail across studies. [Results, limits and 1,000 numbered records](notes/POINT_OF_VIEW_1455_2454.md)

@@ -1,0 +1,19 @@
+{
+  "algorithm": "SHA-256",
+  "root": "88695e4d9859868b11d1707296caaea52b2e9961105b464c113fc5bd3ff50577",
+  "level_widths": [
+    1000,
+    500,
+    250,
+    125,
+    63,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "leaves": 1000,
+  "changed_first_phase_root": "eda16104a5529d359214b289af5c2c31b48ee8c88197a8994e66299f2876082e"
+}

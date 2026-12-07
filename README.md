@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[**Phases 2455–3454 · How much of a point of view fits in 256 bits?**](notes/REFINING_DNE_2455_3454.md) tests observer-specific memory, a new probability-sphere equation, and a precise link between sphere angles and public attention code.
+
 [**Read the full research summary through Phase 1352**](notes/UAD_RESEARCH_SUMMARY_1_1352.md) for the strongest human results, the performance of the neural and assistant benchmarks, and the evidence for the consciousness hypothesis.
 
 [**Phases 1455–2454 · What gives a system a point of view?**](notes/POINT_OF_VIEW_1455_2454.md) tests bodily ownership, reports after awakening, and interventions in the public gpt-oss attention code alongside fresh assistant judgments.
