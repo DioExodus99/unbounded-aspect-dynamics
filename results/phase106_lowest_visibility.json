@@ -1,0 +1,20 @@
+{
+  "Fraction correct at minimum visibility, task a": {
+    "n": 20,
+    "estimate": 0.538967553219028,
+    "interval": [
+      0.4820094875331284,
+      0.5855423295785794
+    ]
+  },
+  "Fraction correct at minimum visibility, task c": {
+    "n": 20,
+    "estimate": 0.4649835473641043,
+    "interval": [
+      0.43320465549163617,
+      0.49637778444554503
+    ]
+  },
+  "Two-interval chance level": 0.5,
+  "Eligible scored trials": 1367
+}

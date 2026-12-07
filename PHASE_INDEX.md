@@ -111,3 +111,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 103 | [Can people report different clarity at the same display settings?](notes/PHASE_103_CLARITY_VARIATION.md) |
 | 104 | [Does later serial position preserve a color?](notes/PHASE_104_SERIAL_COLOR.md) |
 | 105 | [Does task ease track clarity across serial positions?](notes/PHASE_105_EASE_CLARITY.md) |
+| 106 | [Can a correct decision accompany the lowest visibility rating?](notes/PHASE_106_LOWEST_VISIBILITY.md) |
