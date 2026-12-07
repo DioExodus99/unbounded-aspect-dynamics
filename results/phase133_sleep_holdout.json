@@ -1,0 +1,11 @@
+{
+  "Held-out Brier reduction from two O1 features": {
+    "n": 28,
+    "estimate": -2.7909378181690956e-05,
+    "interval": [
+      -0.006391981266137608,
+      0.006779322942923688
+    ]
+  },
+  "Observers with lower loss": 14
+}
