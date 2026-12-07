@@ -254,3 +254,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 246 | [How precise would the proposed timing contrast need to be?](notes/PHASE_246_TIMING_PRECISION.md) |
 | 247 | [Is consciousness synergy in action?](notes/PHASE_247_SYNERGY_IN_ACTION.md) |
 | 248 | [Does syllable fusion require simultaneous physical onsets?](notes/PHASE_248_SPEECH_DELAY.md) |
+| 249 | [Is sound lead interchangeable with an equal sound lag?](notes/PHASE_249_LEAD_LAG.md) |
