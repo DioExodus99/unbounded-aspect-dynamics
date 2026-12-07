@@ -1,0 +1,11 @@
+{
+  "Held-out phase curve gain over constant rate": {
+    "n": 5,
+    "estimate": 0.07868840277777778,
+    "interval": [
+      0.03006006944444445,
+      0.10975982638888894
+    ]
+  },
+  "Smallest observer-specific gain": -0.015713888888888878
+}
