@@ -1,0 +1,18 @@
+{
+  "High-minus-low physical difference, confidence range units": {
+    "n": 56,
+    "estimate": 0.06900321002408201,
+    "interval": [
+      0.05268245805671646,
+      0.08594274190124261
+    ]
+  },
+  "Fraction at or below half confidence among high-evidence trials": {
+    "n": 56,
+    "estimate": 0.30209381457292916,
+    "interval": [
+      0.26245000821014797,
+      0.34660276286690084
+    ]
+  }
+}

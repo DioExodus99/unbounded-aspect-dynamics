@@ -169,3 +169,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 161 | [Can a person be certain and mistaken about motion?](notes/PHASE_161_CERTAIN_ERRORS.md) |
 | 162 | [Is a reported guess equivalent to a random decision?](notes/PHASE_162_GUESS_MOTION.md) |
 | 163 | [Does certainty reliably rank this observer’s correct choices above errors?](notes/PHASE_163_METACOGNITIVE_RANKING.md) |
+| 164 | [Does strong physical evidence guarantee high confidence?](notes/PHASE_164_STIMULUS_UNCERTAINTY.md) |
