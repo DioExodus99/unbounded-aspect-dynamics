@@ -306,3 +306,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 298 | [Can one setting predict a listener’s entire response curve in another?](notes/PHASE_298_PERSONAL_CURVE.md) |
 | 299 | [Does collection setting change the effect of timing itself?](notes/PHASE_299_TIMING_BY_SETTING.md) |
 | 300 | [How often does the timing contrast point the same way across the two sessions?](notes/PHASE_300_INDIVIDUAL_DIRECTION.md) |
+| 301 | [Does the near-to-far flash effect depend on one influential observer?](notes/PHASE_301_FLASH_INFLUENCE.md) |
