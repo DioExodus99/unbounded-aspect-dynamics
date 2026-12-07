@@ -1,0 +1,20 @@
+{
+  "Mean absolute angular error (degrees)": {
+    "n": 27,
+    "estimate": 21.6099653996469,
+    "interval": [
+      17.81114892606815,
+      26.122485470847256
+    ]
+  },
+  "Uniform random matching benchmark (degrees)": 90,
+  "Advantage over uniform guessing (degrees)": {
+    "n": 27,
+    "estimate": 68.3900346003531,
+    "interval": [
+      63.877514529152734,
+      72.18885107393186
+    ]
+  },
+  "Color-wheel trials": 6387
+}
