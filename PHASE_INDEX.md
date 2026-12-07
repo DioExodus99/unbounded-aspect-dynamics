@@ -151,3 +151,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 143 | [How informative is a negative brain-based command test?](notes/PHASE_143_COMMAND_NEGATIVE.md) |
 | 144 | [Does covert command following predict later function in acute injury?](notes/PHASE_144_ACUTE_FOLLOWUP.md) |
 | 145 | [Can a sham-controlled intervention change observable signs?](notes/PHASE_145_CORTICAL_CROSSOVER.md) |
+| 146 | [Can changing a cortical site change the reported color of the scene?](notes/PHASE_146_CAUSAL_COLOR.md) |
