@@ -1,0 +1,10 @@
+{
+  "High minus low visibility, accuracy fraction": {
+    "n": 20,
+    "estimate": 0.15367562582377653,
+    "interval": [
+      0.12769658905463996,
+      0.1792806898798758
+    ]
+  }
+}
