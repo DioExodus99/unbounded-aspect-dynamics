@@ -1,0 +1,10 @@
+{
+  "Held-out gain from a frontal alpha main effect beyond posterior alpha, stage and eye features": {
+    "n": 28,
+    "estimate": -0.000770453597731439,
+    "interval": [
+      -0.0028303078207960715,
+      0.001051848096315322
+    ]
+  }
+}
