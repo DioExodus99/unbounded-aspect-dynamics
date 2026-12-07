@@ -339,3 +339,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 331 | [Does perturbing one cortical region change which syllable a person hears?](notes/PHASE_331_SPEECH_PERTURBATION.md) |
 | 332 | [Does the site effect exceed changes in control speech responses?](notes/PHASE_332_SPEECH_SITE_SPECIFICITY.md) |
 | 333 | [Could reduced fusion be explained as generally slower answers?](notes/PHASE_333_SPEECH_RESPONSE_TIME.md) |
+| 334 | [Are prior findings about one syllable selective enough to generalize to words?](notes/PHASE_334_WORD_FUSION.md) |
