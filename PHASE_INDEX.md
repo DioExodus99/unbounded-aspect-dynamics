@@ -237,3 +237,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 229 | [Can a third-syllable response appear when the video is silent?](notes/PHASE_229_SILENT_SYLLABLE.md) |
 | 230 | [Does a competing voice alter identification without a speaking face?](notes/PHASE_230_TWO_VOICES.md) |
 | 231 | [Does individual resistance to a competing voice predict the visual effect?](notes/PHASE_231_LISTENER_SUSCEPTIBILITY.md) |
+| 232 | [Does the identity of the visible syllable matter beyond the presence of a face?](notes/PHASE_232_VISEME_SELECTIVITY.md) |

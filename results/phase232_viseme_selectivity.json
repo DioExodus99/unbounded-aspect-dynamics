@@ -1,0 +1,82 @@
+{
+  "Talker 1 d/t/th with visible da": {
+    "n": 19,
+    "estimate": 0.2662280701754386,
+    "interval": [
+      0.1298245614035088,
+      0.42061403508771933
+    ]
+  },
+  "Talker 1 d/t/th with visible ga": {
+    "n": 19,
+    "estimate": 0.30760233918128654,
+    "interval": [
+      0.1649122807017544,
+      0.4666666666666666
+    ]
+  },
+  "Talker 1 d/t/th with visible la": {
+    "n": 19,
+    "estimate": 0.30760233918128654,
+    "interval": [
+      0.16023391812865495,
+      0.4760526315789475
+    ]
+  },
+  "Talker 1 d/t/th with visible sa": {
+    "n": 19,
+    "estimate": 0.3541666666666667,
+    "interval": [
+      0.1960526315789474,
+      0.5228070175438596
+    ]
+  },
+  "Talker 1 paired da-minus-la visual contrast": {
+    "n": 19,
+    "estimate": -0.04137426900584796,
+    "interval": [
+      -0.08771929824561404,
+      -0.0020467836257309956
+    ]
+  },
+  "Talker 2 d/t/th with visible da": {
+    "n": 9,
+    "estimate": 0.7191358024691358,
+    "interval": [
+      0.6111111111111112,
+      0.8395061728395061
+    ]
+  },
+  "Talker 2 d/t/th with visible ga": {
+    "n": 9,
+    "estimate": 0.6203703703703703,
+    "interval": [
+      0.4722222222222222,
+      0.7777777777777778
+    ]
+  },
+  "Talker 2 d/t/th with visible la": {
+    "n": 9,
+    "estimate": 0.7098765432098766,
+    "interval": [
+      0.5740740740740741,
+      0.8395833333333336
+    ]
+  },
+  "Talker 2 d/t/th with visible sa": {
+    "n": 9,
+    "estimate": 0.7160493827160495,
+    "interval": [
+      0.5895061728395062,
+      0.8487654320987654
+    ]
+  },
+  "Talker 2 paired da-minus-la visual contrast": {
+    "n": 9,
+    "estimate": 0.00925925925925927,
+    "interval": [
+      -0.03703703703703701,
+      0.0617283950617284
+    ]
+  }
+}
