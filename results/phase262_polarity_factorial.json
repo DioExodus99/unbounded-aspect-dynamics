@@ -1,0 +1,26 @@
+{
+  "Polarity interaction at zero": {
+    "n": 8,
+    "estimate": 0.19999999999999998,
+    "interval": [
+      0.06249999999999997,
+      0.35
+    ]
+  },
+  "At extreme offsets": {
+    "n": 8,
+    "estimate": 0.03125,
+    "interval": [
+      -0.01875,
+      0.08124999999999999
+    ]
+  },
+  "Difference between interactions": {
+    "n": 8,
+    "estimate": 0.16874999999999998,
+    "interval": [
+      0.06874999999999995,
+      0.2875
+    ]
+  }
+}
