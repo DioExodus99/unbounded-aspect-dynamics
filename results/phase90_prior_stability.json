@@ -1,0 +1,16 @@
+{
+  "Cube": {
+    "people": 24,
+    "correct_own_past": 17,
+    "correct_population_baseline": 17,
+    "rank_correlation": 0.45652173913043476,
+    "actual_positive_fraction": 0.7083333333333334
+  },
+  "FaceVase": {
+    "people": 24,
+    "correct_own_past": 18,
+    "correct_population_baseline": 14,
+    "rank_correlation": 0.6347826086956522,
+    "actual_positive_fraction": 0.5833333333333334
+  }
+}
