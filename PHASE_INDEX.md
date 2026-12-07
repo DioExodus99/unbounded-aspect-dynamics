@@ -263,3 +263,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 255 | [Does the voice retain an independent influence when visual articulation is fixed?](notes/PHASE_255_ACOUSTIC_ARTICULATION.md) |
 | 256 | [Do auditory and visual speaking styles combine additively for every talker?](notes/PHASE_256_SPEAKER_INTERACTION.md) |
 | 257 | [Do cues from one talker transfer across the others without a baseline adjustment?](notes/PHASE_257_SPEAKER_TRANSFER.md) |
+| 258 | [Can a physical offset change a simultaneity report with the two events retained?](notes/PHASE_258_STEP_OFFSET.md) |

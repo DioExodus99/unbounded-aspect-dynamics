@@ -1,0 +1,28 @@
+{
+  "Observers": 8,
+  "Scored trials": 4800,
+  "Synchronous report at zero": {
+    "n": 8,
+    "estimate": 0.875,
+    "interval": [
+      0.828125,
+      0.925
+    ]
+  },
+  "At either 400 ms offset": {
+    "n": 8,
+    "estimate": 0.0640625,
+    "interval": [
+      0.025,
+      0.1171875
+    ]
+  },
+  "Paired zero minus far": {
+    "n": 8,
+    "estimate": 0.8109375,
+    "interval": [
+      0.71875,
+      0.8953125
+    ]
+  }
+}
