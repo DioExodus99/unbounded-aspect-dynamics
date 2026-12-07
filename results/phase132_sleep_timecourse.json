@@ -1,0 +1,10 @@
+{
+  "Late minus early O1 slow fraction, content minus no content": {
+    "n": 23,
+    "estimate": -0.011783237141925468,
+    "interval": [
+      -0.07316782594523681,
+      0.046330959225781586
+    ]
+  }
+}

@@ -137,3 +137,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 129 | [What does the underlying sleep record say when a registry entry is negative?](notes/PHASE_129_SLEEP_LABEL_AUDIT.md) |
 | 130 | [Does posterior slow activity differ before a remembered experience?](notes/PHASE_130_POSTERIOR_SLOW.md) |
 | 131 | [Is the report association spatially specific for alpha power?](notes/PHASE_131_POSTERIOR_FRONT.md) |
+| 132 | [Does the approach to awakening carry a different slow-power signal?](notes/PHASE_132_SLEEP_TIMECOURSE.md) |
