@@ -84,3 +84,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 76 | [Atypical EEG before a response](notes/PHASE_76_EEG_ANOMALY.md) |
 | 77 | [EEG transfer between sleeper groups](notes/PHASE_77_TRANSFER.md) |
 | 78 | [Report demands and regional fMRI amplitude](notes/PHASE_78_REPORT_AMPLITUDE.md) |
+| 79 | [Visibility patterns across report instructions](notes/PHASE_79_VISIBILITY_TRANSFER.md) |
