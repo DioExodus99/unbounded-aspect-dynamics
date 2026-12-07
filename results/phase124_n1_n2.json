@@ -1,0 +1,10 @@
+{
+  "N1 minus N2, affirmative report fraction": {
+    "n": 50,
+    "estimate": 0.21006565656565657,
+    "interval": [
+      0.10135144300144301,
+      0.3153911976911979
+    ]
+  }
+}
