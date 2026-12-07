@@ -157,3 +157,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 149 | [Can someone deny noticing a bar yet locate it?](notes/PHASE_149_UNNOTICED_LOCATION.md) |
 | 150 | [Can the color of an unreported object be recovered?](notes/PHASE_150_UNNOTICED_HUE.md) |
 | 151 | [Is reporting an unexpected item as simple as detecting its presence?](notes/PHASE_151_NOTICE_CRITERION.md) |
+| 152 | [Does maximal confidence in a denial eliminate location information?](notes/PHASE_152_CERTAIN_DENIALS.md) |

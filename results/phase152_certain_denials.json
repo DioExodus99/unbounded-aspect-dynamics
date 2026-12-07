@@ -1,0 +1,18 @@
+{
+  "Highest certainty denial, correct side": {
+    "n": 204,
+    "estimate": 0.5637254901960784,
+    "interval": [
+      0.4951162998369087,
+      0.6299790499913964
+    ]
+  },
+  "Other certainty levels, correct side": {
+    "n": 1430,
+    "estimate": 0.5573426573426573,
+    "interval": [
+      0.5314791362374044,
+      0.5828989206886986
+    ]
+  }
+}
