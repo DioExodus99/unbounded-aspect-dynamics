@@ -1,0 +1,10 @@
+{
+  "Near-zero minus extreme median response time, recorded seconds": {
+    "n": 8,
+    "estimate": 0.8955861330000374,
+    "interval": [
+      0.6569689620624928,
+      1.2362653698345718
+    ]
+  }
+}

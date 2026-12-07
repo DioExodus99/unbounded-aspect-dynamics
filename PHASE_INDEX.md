@@ -271,3 +271,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 263 | [Can a direction-blind timing model predict a new observer?](notes/PHASE_263_STEP_SIGNED_MODEL.md) |
 | 264 | [Can observers report the order even when event polarity changes?](notes/PHASE_264_ORDER_REVERSAL.md) |
 | 265 | [Does a zero-lag order choice measure the same quantity as a simultaneity judgment?](notes/PHASE_265_TASK_AT_ZERO.md) |
+| 266 | [Does a higher confidence in physical order coincide with faster responses?](notes/PHASE_266_ORDER_TIME.md) |
