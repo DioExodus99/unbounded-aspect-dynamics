@@ -165,3 +165,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 157 | [Can the order of later questions affect what is recoverable?](notes/PHASE_157_QUESTION_ORDER.md) |
 | 158 | [What answer biases remain when the unexpected object is absent?](notes/PHASE_158_ABSENT_BIAS.md) |
 | 159 | [Can shape sensitivity survive balancing a response preference?](notes/PHASE_159_SHAPE_SENSITIVITY.md) |
+| 160 | [How much of the noticing contrast transfers between moving-object experiments?](notes/PHASE_160_NOTICING_TRANSFER.md) |
