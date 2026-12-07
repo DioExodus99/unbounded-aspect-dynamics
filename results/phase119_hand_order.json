@@ -1,0 +1,21 @@
+{
+  "Synchronous-first ownership change": {
+    "n": 185,
+    "estimate": 1.5243243243243243,
+    "interval": [
+      1.2378378378378379,
+      1.8054054054054054
+    ]
+  },
+  "Asynchronous-first ownership change": {
+    "n": 168,
+    "estimate": 1.8273809523809523,
+    "interval": [
+      1.5476190476190477,
+      2.1072916666666672
+    ]
+  },
+  "Synchronous-first minus asynchronous-first": -0.30305662805662803,
+  "Difference lower 95% bootstrap bound": -0.7038191763191763,
+  "Difference upper 95% bootstrap bound": 0.09618162805662796
+}
