@@ -1,0 +1,34 @@
+{
+  "oudiette ocular report contrast": {
+    "n": 13,
+    "estimate": -0.0077507639512051345,
+    "interval": [
+      -0.03498790444682215,
+      0.019660748369340408
+    ]
+  },
+  "oudiette posterior minus ocular report contrasts": {
+    "n": 13,
+    "estimate": 0.01552430770571794,
+    "interval": [
+      -0.008879354905282731,
+      0.03984322580520229
+    ]
+  },
+  "zhang ocular report contrast": {
+    "n": 23,
+    "estimate": 0.012114667660825616,
+    "interval": [
+      -0.003164006203357157,
+      0.02940079829095995
+    ]
+  },
+  "zhang posterior minus ocular report contrasts": {
+    "n": 23,
+    "estimate": 0.00502962636427087,
+    "interval": [
+      -0.0027786837492624413,
+      0.012822236147998363
+    ]
+  }
+}
