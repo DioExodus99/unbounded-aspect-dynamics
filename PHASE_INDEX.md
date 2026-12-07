@@ -232,3 +232,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 224 | [Can identical observed joint information conceal different causal mechanisms?](notes/PHASE_224_CAUSAL_EQUIVALENCE.md) |
 | 225 | [Can a distributed process survive loss of either component?](notes/PHASE_225_REDUNDANT_PATHS.md) |
 | 226 | [Does a measured core have to change whenever experience changes?](notes/PHASE_226_CORE_TIMESCALE.md) |
+| 227 | [Can changing the choice of coordinates change the measured synergy?](notes/PHASE_227_COORDINATE_CHOICE.md) |
