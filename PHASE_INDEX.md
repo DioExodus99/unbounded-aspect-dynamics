@@ -198,3 +198,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 190 | [Does the interaction depend on remembering detail versus endorsing any experience?](notes/PHASE_190_DREAM_ENDPOINT.md) |
 | 191 | [Does the relative change across regions predict anything beyond their levels?](notes/PHASE_191_DREAM_TIME_CHANGE.md) |
 | 192 | [Do changes at the two sites interact over time?](notes/PHASE_192_JOINT_CHANGE.md) |
+| 193 | [Does breaking trial pairing remove the apparent interaction?](notes/PHASE_193_PAIR_SHUFFLE.md) |

@@ -1,0 +1,7 @@
+{
+  "Observed mean Brier gain": -0.001251997458687546,
+  "Mean after conditional shuffle": -0.001973656558946366,
+  "Minimum shuffled gain": -0.004815506083274927,
+  "Maximum shuffled gain": 0.00031839574237206564,
+  "Fraction of rows in exchangeable cells of size two or more": 0.7987012987012987
+}
