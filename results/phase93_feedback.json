@@ -1,0 +1,68 @@
+{
+  "Cube": {
+    "people": 9,
+    "pairs": 2654,
+    "max_person_share_pairs": 0.5486058779201206,
+    "counts_pref_feedback_pref_forward_nonpref_feedback_nonpref_forward": [
+      136,
+      37,
+      54,
+      339
+    ],
+    "preferred_feedback_excess": {
+      "n": 9,
+      "mean": 0.015005955978178201,
+      "participant_bootstrap95": [
+        0.0010394620811287475,
+        0.029584857015412573
+      ]
+    },
+    "nonpreferred_forward_excess": {
+      "n": 9,
+      "mean": 0.05226756899515185,
+      "participant_bootstrap95": [
+        0.010450821920120167,
+        0.10039147725063903
+      ]
+    },
+    "pooled_preferred_excess": 0.03730218538055765,
+    "pooled_nonpreferred_excess": 0.10738507912584777,
+    "people_with_positive_excess": [
+      5,
+      7
+    ]
+  },
+  "FaceVase": {
+    "people": 9,
+    "pairs": 2654,
+    "max_person_share_pairs": 0.5486058779201206,
+    "counts_pref_feedback_pref_forward_nonpref_feedback_nonpref_forward": [
+      75,
+      29,
+      130,
+      564
+    ],
+    "preferred_feedback_excess": {
+      "n": 9,
+      "mean": 0.008102033516263535,
+      "participant_bootstrap95": [
+        -0.007055201134148503,
+        0.024941211052322162
+      ]
+    },
+    "nonpreferred_forward_excess": {
+      "n": 9,
+      "mean": 0.03904786508344013,
+      "participant_bootstrap95": [
+        -0.005057963107122464,
+        0.10784650291229238
+      ]
+    },
+    "pooled_preferred_excess": 0.01733232856066315,
+    "pooled_nonpreferred_excess": 0.16352675207234363,
+    "people_with_positive_excess": [
+      4,
+      5
+    ]
+  }
+}
