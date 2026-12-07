@@ -1,0 +1,11 @@
+{
+  "Mean squared-rate gain using own lab curve over other observers\u2019 online mean": {
+    "n": 21,
+    "estimate": 0.05355498511904761,
+    "interval": [
+      0.023639034598214287,
+      0.08607844959077382
+    ]
+  },
+  "People improved by own curve": 15
+}

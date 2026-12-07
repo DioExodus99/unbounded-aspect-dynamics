@@ -303,3 +303,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 295 | [Could visual counting limits alone account for the missing-flash effect?](notes/PHASE_295_FLASH_VISUAL_CONTROL.md) |
 | 296 | [Can two settings agree on the average while differing for individuals?](notes/PHASE_296_SETTING_AGREEMENT.md) |
 | 297 | [Does an observer’s susceptibility rank carry from the laboratory to the web?](notes/PHASE_297_SETTING_RANK.md) |
+| 298 | [Can one setting predict a listener’s entire response curve in another?](notes/PHASE_298_PERSONAL_CURVE.md) |
