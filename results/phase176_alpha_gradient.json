@@ -1,0 +1,18 @@
+{
+  "Sedation minus awake change in frontal-minus-occipital alpha fraction": {
+    "n": 20,
+    "estimate": 0.16807374898525,
+    "interval": [
+      0.12051142636866251,
+      0.21586409471375417
+    ]
+  },
+  "Same gradient with open versus closed eyes": {
+    "n": 20,
+    "estimate": 0.07957714259100002,
+    "interval": [
+      0.013506434045675038,
+      0.14457303457702497
+    ]
+  }
+}
