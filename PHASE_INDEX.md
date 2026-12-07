@@ -159,3 +159,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 151 | [Is reporting an unexpected item as simple as detecting its presence?](notes/PHASE_151_NOTICE_CRITERION.md) |
 | 152 | [Does maximal confidence in a denial eliminate location information?](notes/PHASE_152_CERTAIN_DENIALS.md) |
 | 153 | [Does certainty about noticing change meaning with the answer given?](notes/PHASE_153_CERTAINTY_INTERACTION.md) |
+| 154 | [Do unexpected moving objects leave the same information about every feature?](notes/PHASE_154_MOVING_FEATURES.md) |

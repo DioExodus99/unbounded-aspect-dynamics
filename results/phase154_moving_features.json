@@ -1,0 +1,26 @@
+{
+  "Correct shape among non-noticers": {
+    "n": 560,
+    "estimate": 0.5410714285714285,
+    "interval": [
+      0.49965964064986945,
+      0.5819235761930557
+    ]
+  },
+  "Correct location among non-noticers": {
+    "n": 560,
+    "estimate": 0.5196428571428572,
+    "interval": [
+      0.4782701861537903,
+      0.5607478740754349
+    ]
+  },
+  "Correct color among non-noticers": {
+    "n": 560,
+    "estimate": 0.6535714285714286,
+    "interval": [
+      0.6132355980540262,
+      0.6918146910108248
+    ]
+  }
+}
