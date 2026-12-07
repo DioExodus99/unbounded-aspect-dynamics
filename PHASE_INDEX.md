@@ -100,3 +100,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 92 | [Do the same cortical sites respond across images?](notes/PHASE_92_CROSS_IMAGE_SITES.md) |
 | 93 | [Feedback and feedforward signals during stable perception](notes/PHASE_93_FEEDBACK.md) |
 | 94 | [Does proximity to a report explain the directional signal?](notes/PHASE_94_SWITCH_PROXIMITY.md) |
+| 95 | [How far does a report lag a physical visual change?](notes/PHASE_95_REPLAY_LATENCY.md) |

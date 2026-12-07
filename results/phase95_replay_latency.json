@@ -1,0 +1,16 @@
+{
+  "people": 30,
+  "eligible": 3236,
+  "wrong_first_pure": 76,
+  "no_new_pure_report": 689,
+  "correct_first_pure": 2471,
+  "mean_personal_median_seconds": {
+    "n": 28,
+    "mean": 0.4484078348034148,
+    "participant_bootstrap95": [
+      0.38350294283517233,
+      0.5295264769907009
+    ]
+  },
+  "median_of_personal_medians_seconds": 0.4159562906766041
+}
