@@ -337,3 +337,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 329 | [Do eye signals show the same kind of recall association as the scalp?](notes/PHASE_329_OCULAR_COMPARATOR.md) |
 | 330 | [Can one brain statistic explain both recorded state and subsequent recollection?](notes/PHASE_330_STATE_REPORT_COORDINATES.md) |
 | 331 | [Does perturbing one cortical region change which syllable a person hears?](notes/PHASE_331_SPEECH_PERTURBATION.md) |
+| 332 | [Does the site effect exceed changes in control speech responses?](notes/PHASE_332_SPEECH_SITE_SPECIFICITY.md) |
