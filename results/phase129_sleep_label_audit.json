@@ -1,0 +1,8 @@
+{
+  "Source EEG files processed in both studies": 554,
+  "Oudiette cases reconciled": 246,
+  "Explicit source zero codes": 7,
+  "Registry negative labels": 18,
+  "Missing source labels mapped to no experience in registry": 11,
+  "Completeness of all extracted band features": 1.0
+}
