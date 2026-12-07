@@ -1,0 +1,10 @@
+{
+  "Held-out gain from adding changes over time": {
+    "n": 28,
+    "estimate": -0.0028234390390750033,
+    "interval": [
+      -0.004573977559722746,
+      -0.0014199652686580266
+    ]
+  }
+}
