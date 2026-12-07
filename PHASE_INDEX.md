@@ -161,3 +161,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 153 | [Does certainty about noticing change meaning with the answer given?](notes/PHASE_153_CERTAINTY_INTERACTION.md) |
 | 154 | [Do unexpected moving objects leave the same information about every feature?](notes/PHASE_154_MOVING_FEATURES.md) |
 | 155 | [Does attending to a matching color change noticing?](notes/PHASE_155_ATTENDED_COLOR.md) |
+| 156 | [Does remembering several features require treating an object as all-or-none?](notes/PHASE_156_FEATURE_BUNDLE.md) |

@@ -1,0 +1,36 @@
+{
+  "Fraction with 0 of three features correct": {
+    "n": 2339,
+    "estimate": 0.11329628046173579,
+    "interval": [
+      0.10108034375895929,
+      0.1267803408856652
+    ]
+  },
+  "Fraction with 1 of three features correct": {
+    "n": 2339,
+    "estimate": 0.33988884138520736,
+    "interval": [
+      0.3209693502840801,
+      0.3593333875814942
+    ]
+  },
+  "Fraction with 2 of three features correct": {
+    "n": 2339,
+    "estimate": 0.40487387772552375,
+    "interval": [
+      0.38515268913053985,
+      0.42490701494179733
+    ]
+  },
+  "Fraction with 3 of three features correct": {
+    "n": 2339,
+    "estimate": 0.14194100042753313,
+    "interval": [
+      0.1283843758166542,
+      0.15667181366910918
+    ]
+  },
+  "All-three under independent guesses": 0.125,
+  "All-three under independent observed marginal accuracies": 0.1446268165010582
+}
