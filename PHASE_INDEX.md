@@ -292,3 +292,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 284 | [Does the previous stimulus order influence the next judgment at matched current input?](notes/PHASE_284_ORDER_HISTORY.md) |
 | 285 | [Can previous stimulus and previous choice be separated in the order task?](notes/PHASE_285_HISTORY_CHOICE.md) |
 | 286 | [Does timing history shift the two sides of the simultaneity curve differently?](notes/PHASE_286_SYNCHRONY_HISTORY.md) |
+| 287 | [Does the previous beep order also affect the reported motion percept?](notes/PHASE_287_BOUNCE_HISTORY.md) |

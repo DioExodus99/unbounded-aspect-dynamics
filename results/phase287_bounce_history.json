@@ -1,0 +1,10 @@
+{
+  "Previous-order difference, matched bounce-report probability": {
+    "n": 19,
+    "estimate": -0.017521124963647116,
+    "interval": [
+      -0.04124437847467211,
+      0.004226825310782692
+    ]
+  }
+}
