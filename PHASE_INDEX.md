@@ -149,3 +149,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 141 | [Can central thalamic stimulation change behavior within the same person?](notes/PHASE_141_THALAMUS_CROSSOVER.md) |
 | 142 | [How often did brain-based command following appear without a bedside response?](notes/PHASE_142_COVERT_COMMAND.md) |
 | 143 | [How informative is a negative brain-based command test?](notes/PHASE_143_COMMAND_NEGATIVE.md) |
+| 144 | [Does covert command following predict later function in acute injury?](notes/PHASE_144_ACUTE_FOLLOWUP.md) |
