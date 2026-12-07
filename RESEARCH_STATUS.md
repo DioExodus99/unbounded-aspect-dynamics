@@ -1,6 +1,10 @@
 # Research status and claim boundaries
 
-## Current status through Phase 349
+## Current status through Phase 350
+
+The same set of reports yielded 77.5% with at least a glimpse and 49.9% with at least some identifiable detail. What counts as a positive result therefore depends on which report distinctions the model retains. The analysis supplies no answer to whether mathematics can explain subjective experience itself. [Equations and behavioral data](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md)
+
+## Status through Phase 349
 
 Direct mouse recordings support a relationship between neuronal ATP and changing electrical activity across sleep onset, with distinct time courses across metabolic, vascular and activity indicators after stimulation. Human PET and EEG modestly improved classification of bedside signs in one exploratory model. The human measurements were acquired on different days, leaving moment-to-moment coordination and its relation to subjective experience open. [Mouse measurements](notes/PHASE_348_ENERGY_TIMING.md) · [Human measurements](notes/PHASE_349_METABOLISM_AND_EEG.md)
 

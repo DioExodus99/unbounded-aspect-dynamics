@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 350, what changes when a glimpse is scored as unseen?
+
+In 6,079 masked-word trials, the fraction counted as seen shifted by 27.6 percentage points when the same reports were required to contain identifiable detail. The calculation also shows how to compare the angular size of a target across viewing distances. [Measurement, equations and limits](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md)
+
 ## Phases 348–349, how do brain cells coordinate electrical activity and energy use?
 
 Measurements in the same four mice show that neuronal ATP fell while slow-wave EEG activity rose during sleep onset. In 52 people with severe brain injury, glucose uptake and EEG supplied partly complementary information about bedside responsiveness. The human tests took place on different days. [Cellular timing](notes/PHASE_348_ENERGY_TIMING.md) · [Human data and model comparison](notes/PHASE_349_METABOLISM_AND_EEG.md)

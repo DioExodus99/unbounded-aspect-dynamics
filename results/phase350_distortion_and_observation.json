@@ -1,0 +1,43 @@
+{
+  "reports": {
+    "a": {
+      "participants": 20,
+      "rated_trials": 3040,
+      "glimpse_trials": 895,
+      "any_glimpse_or_clearer_person_mean": 0.6901315789473685,
+      "some_identifiable_detail_or_clearer_person_mean": 0.3957236842105263,
+      "person_mean_glimpse_only": 0.2944078947368421,
+      "participants_reporting_a_glimpse": 20
+    },
+    "c": {
+      "participants": 20,
+      "rated_trials": 3039,
+      "glimpse_trials": 783,
+      "any_glimpse_or_clearer_person_mean": 0.8601625130707562,
+      "some_identifiable_detail_or_clearer_person_mean": 0.6024790867898223,
+      "person_mean_glimpse_only": 0.2576834262809341,
+      "participants_reporting_a_glimpse": 20
+    },
+    "combined": {
+      "participants": 20,
+      "rated_trials": 6079,
+      "glimpse_trials": 1678,
+      "any_glimpse_or_clearer_person_mean": 0.7751514460656592,
+      "some_identifiable_detail_or_clearer_person_mean": 0.4990869810665277,
+      "person_mean_glimpse_only": 0.27606446499913145,
+      "participants_reporting_a_glimpse": 20
+    }
+  },
+  "scored_trials_missing_a_rating": 0,
+  "hypothetical_geometry": {
+    "width_mm": 10,
+    "distances_mm": [
+      500,
+      1000
+    ],
+    "angular_width_degrees": [
+      1.1458773953669719,
+      0.572953020554149
+    ]
+  }
+}
