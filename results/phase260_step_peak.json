@@ -1,0 +1,11 @@
+{
+  "Mean empirical peak lag (ms), ties averaged": {
+    "n": 8,
+    "estimate": -64.28571428571426,
+    "interval": [
+      -85.71428571428572,
+      -42.857142857142826
+    ]
+  },
+  "Observers with zero among empirical maxima": 1
+}

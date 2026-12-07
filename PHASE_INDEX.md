@@ -265,3 +265,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 257 | [Do cues from one talker transfer across the others without a baseline adjustment?](notes/PHASE_257_SPEAKER_TRANSFER.md) |
 | 258 | [Can a physical offset change a simultaneity report with the two events retained?](notes/PHASE_258_STEP_OFFSET.md) |
 | 259 | [At equal offset magnitude does the direction of delay change the answer?](notes/PHASE_259_STEP_ASYMMETRY.md) |
+| 260 | [Is the most frequently experienced synchrony at the physical zero?](notes/PHASE_260_STEP_PEAK.md) |
