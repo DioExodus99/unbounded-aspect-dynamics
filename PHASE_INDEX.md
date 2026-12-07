@@ -226,3 +226,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 218 | [Does positive joint information require a nonlinear physical combination?](notes/PHASE_218_ADDITIVE_SYNERGY.md) |
 | 219 | [Can synergy be hidden by simultaneous redundancy?](notes/PHASE_219_CANCELLATION.md) |
 | 220 | [Can perfect synchrony arise without direct communication?](notes/PHASE_220_COMMON_DRIVE.md) |
+| 221 | [Can a pair perform a joint computation while its two inputs are uncorrelated?](notes/PHASE_221_UNCORRELATED_PAIR.md) |
