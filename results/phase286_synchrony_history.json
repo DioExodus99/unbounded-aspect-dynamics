@@ -1,0 +1,18 @@
+{
+  "Previous vision-first minus audio-first, current sign -1": {
+    "n": 21,
+    "estimate": -0.035260220379267994,
+    "interval": [
+      -0.06367425949271187,
+      -0.006008967333372079
+    ]
+  },
+  "Previous vision-first minus audio-first, current sign 1": {
+    "n": 21,
+    "estimate": 0.06933589999066189,
+    "interval": [
+      0.043575003314586636,
+      0.09727699053591914
+    ]
+  }
+}
