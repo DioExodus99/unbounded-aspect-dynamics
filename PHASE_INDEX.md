@@ -308,3 +308,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 300 | [How often does the timing contrast point the same way across the two sessions?](notes/PHASE_300_INDIVIDUAL_DIRECTION.md) |
 | 301 | [Does the near-to-far flash effect depend on one influential observer?](notes/PHASE_301_FLASH_INFLUENCE.md) |
 | 302 | [Does a timing-dependent error survive at an intermediate separation?](notes/PHASE_302_INTERMEDIATE_FLASH.md) |
+| 303 | [Do the short sequences of neural voltage changes become more ordered under sedation?](notes/PHASE_303_SEDATION_PATTERNS.md) |

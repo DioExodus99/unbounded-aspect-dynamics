@@ -1,0 +1,19 @@
+{
+  "SED minus eyes closed, posterior normalized ordinal entropy": {
+    "n": 20,
+    "estimate": 0.01653340499494167,
+    "interval": [
+      -0.02339043079891916,
+      0.05379350442168771
+    ]
+  },
+  "SED minus eyes open": {
+    "n": 20,
+    "estimate": -0.013635409252108332,
+    "interval": [
+      -0.048425211273003116,
+      0.018819501717899177
+    ]
+  },
+  "Recordings passing signal checks": 91
+}
