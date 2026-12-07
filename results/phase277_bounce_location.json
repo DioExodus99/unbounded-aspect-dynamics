@@ -1,0 +1,18 @@
+{
+  "center zero minus distant bounce fraction": {
+    "n": 19,
+    "estimate": 0.5953947368421053,
+    "interval": [
+      0.49122807017543846,
+      0.6995888157894737
+    ]
+  },
+  "periphery zero minus distant bounce fraction": {
+    "n": 19,
+    "estimate": 0.5548245614035089,
+    "interval": [
+      0.4484649122807017,
+      0.6589912280701755
+    ]
+  }
+}
