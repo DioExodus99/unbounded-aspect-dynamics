@@ -104,3 +104,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 96 | [Does the order of EEG activity anticipate a report?](notes/PHASE_96_PREREPORT_TIMING.md) |
 | 97 | [Reported color, timing and the experience of redness](notes/PHASE_97_CONTENT_AND_TIMING.md) |
 | 98 | [Matching a remembered hue without naming it](notes/PHASE_98_HUE_MATCH.md) |
+| 99 | [Does adding more colors reduce precision?](notes/PHASE_99_COLOR_LOAD.md) |

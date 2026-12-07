@@ -1,0 +1,10 @@
+{
+  "Six minus one item, angular error in degrees": {
+    "n": 27,
+    "estimate": 45.812951191281456,
+    "interval": [
+      41.79598841570236,
+      49.70037404783653
+    ]
+  }
+}
