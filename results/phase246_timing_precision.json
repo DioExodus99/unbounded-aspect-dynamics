@@ -1,0 +1,7 @@
+{
+  "Variance coefficient for the eight-cell difference": 1.8175,
+  "Illustrative 95% half-width at 50 independent trials per cell": 0.3736803823218868,
+  "Illustrative 95% half-width at 200 independent trials per cell": 0.1868401911609434,
+  "Illustrative 95% half-width at 800 independent trials per cell": 0.0934200955804717,
+  "Independent trials per cell for expected half-width <=0.075": 1242
+}
