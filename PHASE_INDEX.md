@@ -295,3 +295,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 287 | [Does the previous beep order also affect the reported motion percept?](notes/PHASE_287_BOUNCE_HISTORY.md) |
 | 288 | [How stable is the timing effect from the start to the end of a session?](notes/PHASE_288_WITHIN_SESSION.md) |
 | 289 | [Do current cue location and signed delay improve prediction in new observers?](notes/PHASE_289_MOTION_HELDOUT.md) |
+| 290 | [Can a second beep make one flash look like two, and does timing matter?](notes/PHASE_290_FLASH_FISSION.md) |
