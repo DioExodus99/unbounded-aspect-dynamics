@@ -1,0 +1,18 @@
+{
+  "oudiette held-out Brier gain from relative motif timing": {
+    "n": 62,
+    "estimate": 0.0010406089120596495,
+    "interval": [
+      -0.0009453470629975822,
+      0.0031105127313243264
+    ]
+  },
+  "zhang held-out Brier gain from relative motif timing": {
+    "n": 28,
+    "estimate": -0.001342666190542501,
+    "interval": [
+      -0.0032355912116313,
+      0.0005020209512699668
+    ]
+  }
+}
