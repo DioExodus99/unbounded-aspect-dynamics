@@ -1,0 +1,11 @@
+{
+  "Fraction of eligible cells using multiple confidence ratings": {
+    "n": 11,
+    "estimate": 1.0,
+    "interval": [
+      1.0,
+      1.0
+    ]
+  },
+  "Eligible person-task-difficulty-accuracy cells": 264
+}

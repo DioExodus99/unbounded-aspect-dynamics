@@ -170,3 +170,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 162 | [Is a reported guess equivalent to a random decision?](notes/PHASE_162_GUESS_MOTION.md) |
 | 163 | [Does certainty reliably rank this observer’s correct choices above errors?](notes/PHASE_163_METACOGNITIVE_RANKING.md) |
 | 164 | [Does strong physical evidence guarantee high confidence?](notes/PHASE_164_STIMULUS_UNCERTAINTY.md) |
+| 165 | [Can confidence change while the recorded physical difficulty and choice accuracy stay fixed?](notes/PHASE_165_WITHIN_CONDITION_CONFIDENCE.md) |
