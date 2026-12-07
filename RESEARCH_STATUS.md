@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 1453
+
+Spherical DNE represents a constant second reading by a family of circles. A free-axis rotation transferred less accurately than a flat rigid fit in each of four human experiments. [Equations, results and noise checks](notes/SPHERICAL_DNE_1354_1453.md)
+
 ## Findings through Phase 1352
 
 The [full research summary](notes/UAD_RESEARCH_SUMMARY_1_1352.md) compares the human, neural and assistant results, including the shape–texture and after-display studies.

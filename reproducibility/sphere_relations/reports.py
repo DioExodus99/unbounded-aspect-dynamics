@@ -1,0 +1,78 @@
+"""Generate an auditable phase page for each observer or mathematical check."""
+
+from models import NAMES, lift
+from observations import CONDITIONS, FEATURES
+
+TITLES = {"unchanged": "Unchanged readings", "mean": "Source target mean",
+          "translation": "Planar translation", "shrinkage": "Mean plus scaled baseline difference",
+          "plane": "Planar rigid motion", "sphere": "Spherical rigid rotation"}
+BASE = "../../results/sphere_relations"
+
+
+def write_reports(root, records, controls, audits):
+    pages = root / "notes/sphere_relations"
+    pages.mkdir(parents=True, exist_ok=True)
+    for r in records:
+        phase, task, obs = r["phase"], r["target"], r["observer"]
+        first, second = FEATURES[task]
+        start, end = CONDITIONS[task[:-1]]
+        observed = [[r["base_a"], r["base_b"]], [r["target_a"], r["target_b"]]]
+        points = lift(observed, 1)
+        title = f"{task[:-1].capitalize()} experiment {task[-1]}, observer {obs}"
+        table = "\n".join(f"| {TITLES[name]} | {r[name + '_pred_a']:.2%} | "
+                          f"{r[name + '_pred_b']:.2%} | {r[name + '_rmse_pp']:.2f} |" for name in NAMES)
+        delta = [100 * (b - a) for a, b in zip(*observed)]
+        coords = ["(" + ", ".join(f"{x:+.4f}" for x in v) + ")" for v in points]
+        better = "spherical" if r["sphere_rmse_pp"] < r["plane_rmse_pp"] else "planar"
+        text = f"""# Phase {phase} · {title}
+
+Can one rigid motion estimated in experiment {r['source'][-1]} describe this person's cue contrast in experiment {task[-1]}? The two direct DNE readings are {first} and {second}. Each chart unit is one full probability unit.
+
+| Cue | {first.capitalize()} | {second.capitalize()} | Spherical coordinates (X, Y, Z) |
+| --- | ---: | ---: | --- |
+| {start.capitalize()} | {observed[0][0]:.2%} | {observed[0][1]:.2%} | {coords[0]} |
+| {end.capitalize()} | {observed[1][0]:.2%} | {observed[1][1]:.2%} | {coords[1]} |
+
+The readings changed by **{delta[0]:+.2f} and {delta[1]:+.2f} percentage points**. Their spherical separation was {r['angle_deg']:.2f}°. A common rigid rotation also has to preserve the angles from this observer to every other observer. Those angles changed by {r['mean_pairwise_change_deg']:.2f}° on average in absolute value. This second calculation uses the observed outcomes for description.
+
+As an additional descriptive check, the endpoint lies {r['constant_b_gap_deg']:.2f}° from the starting circle that preserves the second direct reading and {r['fixed_y_gap_deg']:.2f}° from the starting circle that preserves spherical Y. These circles usually differ. [Equation and control](PHASE_1452.md)
+
+| Transferred rule | Predicted {first} | Predicted {second} | Two-reading error (pp RMSE) |
+| --- | ---: | ---: | ---: |
+{table}
+
+The {better} rigid model had the smaller error on this record. All model parameters came from the source experiment. The baseline pair comes from this observer. The comparison uses estimated rates in distinct conditions and cannot recover the trajectory of a single trial.
+
+[Transfer results](../SPHERICAL_DNE_1354_1453.md) · [All predictions]({BASE}/forecasts.tsv) · [Protocol](../../reproducibility/sphere_relations/PROTOCOL.md)
+"""
+        (pages / f"PHASE_{phase}.md").write_text(text)
+    e = controls["known_rule_test_rmse_pp"]
+    (pages / "PHASE_1452.md").write_text(f"""# Phase 1452 · Which circles preserve an original reading?
+
+On the unit-scale DNE sphere the second direct reading satisfies $b=Y/(1-Z)$. Setting $b=k$ gives **$Y+kZ=k$**. This plane cuts the sphere in a circle for every finite $k$. Its center is $(0,k/(1+k^2),k^2/(1+k^2))$ and its radius is $1/\\sqrt{{1+k^2}}$. Every circle passes through the excluded north pole. Removing it leaves the image of a complete planar line. Each value of $k$ has its own circle. The constraint is symmetric between two observations sharing $k$ and requires no final point.
+
+Translate the first direct reading by $d$. With $H=2+2dX+d^2(1-Z)$ the resulting coordinates are $(2(X+d(1-Z))/H,\\;2Y/H,\\;1-2(1-Z)/H)$. Substituting into $Y/(1-Z)$ cancels $H$, leaving the second reading unchanged. A fixed nonzero spherical $Y$ generally implies a different rule.
+
+**Check.** We moved the first reading by +0.14 on {controls['grid_points']} known pairs. The largest absolute residual in the circle equation was {controls['circle_residual']:.2g}. Spherical $Y$ itself changed by as much as {controls['max_fixed_y_change']:.4f}. Direct transport on the sphere agreed with decoding, translating and lifting to within {controls['transport_residual']:.2g} per coordinate.
+
+| Generating rule | Planar fit, held-out error (pp RMSE) | Spherical fit, held-out error (pp RMSE) |
+| --- | ---: | ---: |
+| Known planar rigid motion | {e['plane']['plane']:.3g} | {e['plane']['sphere']:.3g} |
+| Known spherical rigid rotation | {e['sphere']['plane']:.3g} | {e['sphere']['sphere']:.3g} |
+
+Each test used 16 training points and four different test points. Both methods recovered data generated by their own rule to numerical precision. These calculations give the empirical comparison a positive control. [Control results]({BASE}/controls.json) · [Derivation and interpretation](../SPHERICAL_DNE_1354_1453.md)
+""")
+    lines = "\n".join(f"| {x['target']} | {x['source_trials']:,} | {x['pairs']} | {x['full_angle_change_deg']:.2f}° | "
+                      f"{x['cross_deg']:.2f}° | {x['within_deg']:.2f}° | {x['difference_deg']:+.2f}° |" for x in audits)
+    (pages / "PHASE_1453.md").write_text(f"""# Phase 1453 · Does a cue change the shape of the group on the sphere?
+
+One rotation for everyone must preserve each angle between two observers. We compared these angles across the two cue conditions and checked how much the same quantities fluctuate when recomputed from different trials within a condition. The scale was one full probability unit throughout.
+
+| Experiment | Included trials | Observer pairs | Full data, cross-condition | Half samples, cross-condition | Half samples, within-condition | Cross minus within |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+{lines}
+
+Entries are mean absolute changes in degrees. The full-data estimate uses all included trials. The two half-sample columns use the same within-cell splitting scheme and are the comparable pair. Each of 256 deterministic splits divides trials within each observer, cue and duration or probe. An odd trial is randomly omitted within its cell for that split. Word cells in opposite conditions can still have different counts. Repeated splits reuse observations. The differences measure excess distortion relative to this trial-noise comparison and do not supply a significance test. Even exact preservation of all pairwise angles is only a necessary test for a proper rotation, since a reflection can also preserve them.
+
+[All 1,024 split comparisons]({BASE}/splits.tsv) · [Cohort geometry]({BASE}/geometry.tsv) · [Series results](../SPHERICAL_DNE_1354_1453.md)
+""")

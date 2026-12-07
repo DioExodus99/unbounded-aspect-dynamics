@@ -1,0 +1,18 @@
+{
+  "grid_points": 16,
+  "heldout_points": 4,
+  "circle_residual": 1.1102230246251565e-16,
+  "max_fixed_y_change": 0.06960635271857807,
+  "transport_residual": 3.3306690738754696e-16,
+  "inverse_residual": 2.220446049250313e-16,
+  "known_rule_test_rmse_pp": {
+    "plane": {
+      "plane": 7.076311083754594e-15,
+      "sphere": 1.0554372230344617
+    },
+    "sphere": {
+      "plane": 2.6867070218525906,
+      "sphere": 1.962615573354719e-15
+    }
+  }
+}
