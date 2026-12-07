@@ -85,3 +85,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 77 | [EEG transfer between sleeper groups](notes/PHASE_77_TRANSFER.md) |
 | 78 | [Report demands and regional fMRI amplitude](notes/PHASE_78_REPORT_AMPLITUDE.md) |
 | 79 | [Visibility patterns across report instructions](notes/PHASE_79_VISIBILITY_TRANSFER.md) |
+| 80 | [Visual content during a different task](notes/PHASE_80_CONTENT.md) |
