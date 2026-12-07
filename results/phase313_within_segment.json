@@ -1,0 +1,18 @@
+{
+  "SED minus eyes closed, absolute entropy drift between halves": {
+    "n": 20,
+    "estimate": 0.00408877572550429,
+    "interval": [
+      -0.016947453978950713,
+      0.01839791134055893
+    ]
+  },
+  "Signed drift difference": {
+    "n": 20,
+    "estimate": -0.01044066553101734,
+    "interval": [
+      -0.030594465274574607,
+      0.005336103711427928
+    ]
+  }
+}
