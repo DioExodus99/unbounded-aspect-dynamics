@@ -155,3 +155,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 147 | [What changes a perspective, and what makes one possible?](notes/PHASE_147_PERSPECTIVE.md) |
 | 148 | [Which sense of synergy could explain a perspective?](notes/PHASE_148_SYNERGY_QUESTION.md) |
 | 149 | [Can someone deny noticing a bar yet locate it?](notes/PHASE_149_UNNOTICED_LOCATION.md) |
+| 150 | [Can the color of an unreported object be recovered?](notes/PHASE_150_UNNOTICED_HUE.md) |

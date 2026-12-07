@@ -1,0 +1,11 @@
+{
+  "Correct red or blue after a no response": {
+    "n": 234,
+    "estimate": 0.5854700854700855,
+    "interval": [
+      0.521465723700544,
+      0.646713534021532
+    ]
+  },
+  "Accuracy balancing the two colors": 0.5602436323366555
+}
