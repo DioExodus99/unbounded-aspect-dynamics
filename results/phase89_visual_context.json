@@ -1,0 +1,27 @@
+{
+  "starting_people": 21,
+  "vertical_vase_fraction": {
+    "n": 16,
+    "mean": 0.5629114252350595,
+    "participant_bootstrap95": [
+      0.40869862645653077,
+      0.7144499911688963
+    ]
+  },
+  "horizontal_vase_fraction": {
+    "n": 16,
+    "mean": 0.3206853545700415,
+    "participant_bootstrap95": [
+      0.20114196264341525,
+      0.4601988441211173
+    ]
+  },
+  "vertical_minus_horizontal": {
+    "n": 16,
+    "mean": 0.2422260706650181,
+    "participant_bootstrap95": [
+      0.12209553707688257,
+      0.3849849755160855
+    ]
+  }
+}
