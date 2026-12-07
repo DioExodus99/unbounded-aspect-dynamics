@@ -93,3 +93,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 85 | [Timing inputs at equal charge](notes/PHASE_85_INPUT_SPACING.md) |
 | 86 | [Perceptual switches with an unchanged image](notes/PHASE_86_CONSTANT_IMAGE.md) |
 | 87 | [Does a percept become less stable with age?](notes/PHASE_87_PERCEPT_DURATION.md) |
+| 88 | [Geometry, color and response mapping](notes/PHASE_88_CUBE_ORIENTATION.md) |

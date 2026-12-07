@@ -1,0 +1,46 @@
+{
+  "all": {
+    "n": 38,
+    "mean": 0.5836290137410337,
+    "participant_bootstrap95": [
+      0.5083980486452047,
+      0.6590605356460489
+    ]
+  },
+  "by_color": {
+    "ViewFromAboveBlue": {
+      "n": 21,
+      "mean": 0.553758788498906,
+      "participant_bootstrap95": [
+        0.451486377252826,
+        0.6479972150661489
+      ]
+    },
+    "ViewFromAboveGreen": {
+      "n": 17,
+      "mean": 0.620527527275427,
+      "participant_bootstrap95": [
+        0.4980876509366026,
+        0.7388260700850408
+      ]
+    }
+  },
+  "by_index_finger_reports_above": {
+    "False": {
+      "n": 20,
+      "mean": 0.4624042459224154,
+      "participant_bootstrap95": [
+        0.3642662702599576,
+        0.5488900513258673
+      ]
+    },
+    "True": {
+      "n": 18,
+      "mean": 0.7183232002061655,
+      "participant_bootstrap95": [
+        0.6304049351008278,
+        0.8081778149847274
+      ]
+    }
+  }
+}
