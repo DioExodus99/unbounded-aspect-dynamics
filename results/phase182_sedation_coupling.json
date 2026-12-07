@@ -1,0 +1,11 @@
+{
+  "Held-out gain from actual envelope alignment": {
+    "n": 20,
+    "estimate": -0.0020665087884293243,
+    "interval": [
+      -0.006702750705142886,
+      0.0021888080459649493
+    ]
+  },
+  "People with improvement": 11
+}

@@ -187,3 +187,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 179 | [Does a frontal–posterior correlation survive a time-shift control?](notes/PHASE_179_TIMED_CORRELATION.md) |
 | 180 | [Do alpha envelopes rise and fall together at the scale of seconds?](notes/PHASE_180_ENVELOPE_TIMING.md) |
 | 181 | [Is the state interaction reproducible in new participants?](notes/PHASE_181_SEDATION_INTERACTION.md) |
+| 182 | [Does measured timing improve an additive power model?](notes/PHASE_182_SEDATION_COUPLING.md) |
