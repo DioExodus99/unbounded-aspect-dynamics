@@ -184,3 +184,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 176 | [Does the spatial distribution of alpha change with sedation?](notes/PHASE_176_ALPHA_GRADIENT.md) |
 | 177 | [Does the frequency distribution become less diverse during sedation?](notes/PHASE_177_SPECTRAL_ENTROPY.md) |
 | 178 | [Does slow activity change while the overall amplitude remains free to vary?](notes/PHASE_178_SLOW_FRACTION.md) |
+| 179 | [Does a frontal–posterior correlation survive a time-shift control?](notes/PHASE_179_TIMED_CORRELATION.md) |

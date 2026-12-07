@@ -1,0 +1,26 @@
+{
+  "EC same-time minus one-second-shift absolute correlation": {
+    "n": 20,
+    "estimate": 0.2577147391511,
+    "interval": [
+      0.14977687984675625,
+      0.3596171822475962
+    ]
+  },
+  "EO same-time minus one-second-shift absolute correlation": {
+    "n": 20,
+    "estimate": 0.3663669606275,
+    "interval": [
+      0.25064963728155004,
+      0.48200966840511256
+    ]
+  },
+  "SED same-time minus one-second-shift absolute correlation": {
+    "n": 20,
+    "estimate": 0.2911662302877167,
+    "interval": [
+      0.2086269599723342,
+      0.37412769494820625
+    ]
+  }
+}
