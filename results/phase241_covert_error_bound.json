@@ -1,0 +1,7 @@
+{
+  "Observed positive fraction": 0.24896265560165975,
+  "False-positive rate needed if all lacked task capacity": 0.24896265560165975,
+  "Lower capacity fraction if false positives at most 1%": 0.24137641979965632,
+  "Lower capacity fraction if false positives at most 5%": 0.20943437431753661,
+  "Lower capacity fraction if false positives at most 10%": 0.16551406177962194
+}
