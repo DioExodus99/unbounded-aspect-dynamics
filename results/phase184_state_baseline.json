@@ -1,0 +1,18 @@
+{
+  "EO comparison, gain over ocular model": {
+    "n": 20,
+    "estimate": 0.04268500041600652,
+    "interval": [
+      0.010756014119234953,
+      0.07465083989417952
+    ]
+  },
+  "EC comparison, gain over ocular model": {
+    "n": 20,
+    "estimate": 0.15124989640647385,
+    "interval": [
+      0.11017122356446075,
+      0.18968725991218685
+    ]
+  }
+}
