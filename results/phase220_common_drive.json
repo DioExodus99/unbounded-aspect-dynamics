@@ -1,0 +1,5 @@
+{
+  "Unconditional mutual information between outputs (bits)": 1.0,
+  "Information conditional on the generator (bits)": 0.0,
+  "Direct links between the outputs in the specified graph": 0
+}
