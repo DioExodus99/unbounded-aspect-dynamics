@@ -178,3 +178,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 170 | [Does a confidence-by-time interaction predict accuracy in new people?](notes/PHASE_170_BEHAVIOR_SYNERGY.md) |
 | 171 | [Does behavioral nonadditivity travel to a different experiment?](notes/PHASE_171_BEHAVIOR_TRANSFER.md) |
 | 172 | [Can correct discrimination and informative confidence dissociate mathematically?](notes/PHASE_172_METACOGNITIVE_NULL.md) |
+| 173 | [Which recordings actually enter the state test?](notes/PHASE_173_RESTING_EEG_INVENTORY.md) |
