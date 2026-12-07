@@ -1,0 +1,10 @@
+{
+  "O1 slow-power fraction, recalled content minus no content": {
+    "n": 23,
+    "estimate": -0.04527847708987232,
+    "interval": [
+      -0.10496731743571083,
+      0.007932693772828694
+    ]
+  }
+}
