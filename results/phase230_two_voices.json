@@ -1,0 +1,50 @@
+{
+  "Talker 1 b/p for two ba voices": {
+    "n": 19,
+    "estimate": 0.8497525865946919,
+    "interval": [
+      0.7444856800119958,
+      0.9394212025790972
+    ]
+  },
+  "Talker 1 b/p for superimposed ba and ga": {
+    "n": 19,
+    "estimate": 0.001949317738791423,
+    "interval": [
+      0.0,
+      0.005847953216374269
+    ]
+  },
+  "Talker 1 paired difference, two ba minus ba+ga": {
+    "n": 19,
+    "estimate": 0.8478032688559004,
+    "interval": [
+      0.7425401109611637,
+      0.9357100014994754
+    ]
+  },
+  "Talker 2 b/p for two ba voices": {
+    "n": 9,
+    "estimate": 0.5462962962962963,
+    "interval": [
+      0.4165895061728396,
+      0.6697530864197531
+    ]
+  },
+  "Talker 2 b/p for superimposed ba and ga": {
+    "n": 9,
+    "estimate": 0.0,
+    "interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "Talker 2 paired difference, two ba minus ba+ga": {
+    "n": 9,
+    "estimate": 0.5462962962962963,
+    "interval": [
+      0.4165895061728396,
+      0.6697530864197531
+    ]
+  }
+}
