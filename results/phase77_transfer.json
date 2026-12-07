@@ -1,0 +1,70 @@
+{
+  "test_Narcos": {
+    "people": 23,
+    "trials": 774,
+    "responsive": 139,
+    "mixed_people": 21,
+    "brier": {
+      "rate": 0.1558008437101339,
+      "anomaly": 0.1557831699759312,
+      "signed": 0.15506755118510313,
+      "both": 0.15506536981992025
+    },
+    "within_person_auc": {
+      "rate": 0.5,
+      "anomaly": 0.48120361980652826,
+      "signed": 0.5232243607778809,
+      "both": 0.5235782515740134
+    },
+    "anomaly_gain_given_signed": {
+      "people": 23,
+      "mean": 2.181365182888014e-06,
+      "bootstrap95": [
+        -3.7928818524946376e-05,
+        4.195249316156272e-05
+      ]
+    },
+    "signed_gain_given_anomaly": {
+      "people": 23,
+      "mean": 0.0007178001560109599,
+      "bootstrap95": [
+        -0.0005296038645805631,
+        0.00233676266742763
+      ]
+    }
+  },
+  "test_SS": {
+    "people": 19,
+    "trials": 671,
+    "responsive": 42,
+    "mixed_people": 12,
+    "brier": {
+      "rate": 0.07160288266387417,
+      "anomaly": 0.0715878593924593,
+      "signed": 0.07178534276946984,
+      "both": 0.07175348719438857
+    },
+    "within_person_auc": {
+      "rate": 0.5,
+      "anomaly": 0.4403802524044535,
+      "signed": 0.48944502823144737,
+      "both": 0.49560286172715684
+    },
+    "anomaly_gain_given_signed": {
+      "people": 19,
+      "mean": 3.185557508127029e-05,
+      "bootstrap95": [
+        -0.00021083532566288263,
+        0.00028849034088678324
+      ]
+    },
+    "signed_gain_given_anomaly": {
+      "people": 19,
+      "mean": -0.00016562780192927343,
+      "bootstrap95": [
+        -0.002079015722310615,
+        0.001714457063906515
+      ]
+    }
+  }
+}
