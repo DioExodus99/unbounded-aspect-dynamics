@@ -1,0 +1,7 @@
+{
+  "Original selected-edge score sum": -25.367809167159606,
+  "Minimum sum after deleting one edge": -48.338174856193575,
+  "Maximum sum after deleting one edge": 4.85969884272917,
+  "Deletions reversing the original sign": 2,
+  "Distinct deletions": 20
+}
