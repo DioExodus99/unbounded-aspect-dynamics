@@ -29,3 +29,11 @@ An illustrative two-sided exact sign test at the 5% level, with one independent,
 Recruitment would need to allow for unreadable recordings, ties and participants who never supply both report types at comparable spread. Repeating thousands of pulses in one person cannot supply the independent people assumed in this calculation. This is a design calculation for a future test.
 
 [Exact calculation and dual readings](../results/phase71_evidence_balance.json) · [Code](../reproducibility/phase71_evidence_balance.py) · [Phase index](../PHASE_INDEX.md)
+
+## Open hypothesis — Could an anomaly help us recognize conscious experience?
+
+Joe Lewis proposed retaining this possibility. One testable version is that a person's brain activity sometimes departs from their usual pattern in the same sleep stage, and that the size of the departure helps identify awakenings followed by a report of experience. The exact waveform could vary on each occasion. The relationship between the departure and the report is what would need to recur.
+
+For example, estimate how often one scalp area responds before another in separate baseline recordings from the same person. Fix the scoring rule before examining the test reports. Then compare unusual response orders across matched awakenings, keeping reports of experience without recalled content identifiable. Count both unusual sequences followed by a report of none and ordinary sequences followed by a report of experience. Check whether the anomaly score improves held-out predictions beyond response spread, arousal and recording quality. If the same departures occur just as often before both kinds of report, that finding would weigh against this particular marker.
+
+Phases 62–71 did not test this hypothesis. The low overlap in Phase 63 leaves genuine variability and measurement noise as possible explanations. Even a reliable association would leave open whether the anomaly reflects experience itself, a transition in brain state, or the ability to remember and report it.
