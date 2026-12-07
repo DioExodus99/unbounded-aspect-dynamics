@@ -247,3 +247,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 239 | [How much does the net integration score depend on one connection?](notes/PHASE_239_EDGE_INFLUENCE.md) |
 | 240 | [What size of two-site prediction benefit remains compatible with these EEG results?](notes/PHASE_240_GAIN_RESOLUTION.md) |
 | 241 | [Could a small false-positive rate account for every covert command response?](notes/PHASE_241_COVERT_ERROR_BOUND.md) |
+| 242 | [How do missing reports and mistaken recollection change the sedation inference?](notes/PHASE_242_SEDATION_REPORT_BOUNDS.md) |

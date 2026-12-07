@@ -1,0 +1,9 @@
+{
+  "Attempted awakenings": 52,
+  "Uninformative attempts": 23,
+  "Lower experienced fraction with at most 0 false affirmations": 0.46153846153846156,
+  "Lower experienced fraction with at most 3 false affirmations": 0.40384615384615385,
+  "Lower experienced fraction with at most 6 false affirmations": 0.34615384615384615,
+  "Upper fraction if every explicit no is accurate": 0.9038461538461539,
+  "Upper fraction if negative and missing reports can reflect forgetting": 1.0
+}
