@@ -1,0 +1,18 @@
+{
+  "Fraction of conditions with multiple ratings": {
+    "n": 27,
+    "estimate": 1.0,
+    "interval": [
+      1.0,
+      1.0
+    ]
+  },
+  "Typical within-condition rating SD": {
+    "n": 27,
+    "estimate": 0.7265301226855633,
+    "interval": [
+      0.6759591019930137,
+      0.7808749283142669
+    ]
+  }
+}
