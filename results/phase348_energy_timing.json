@@ -1,0 +1,63 @@
+{
+  "n_sleep_mice": 4,
+  "REM_minus_wake_ATP_and_flow_z": {
+    "first_mean": -1.7480682411059378,
+    "second_mean": 2.456838227116866,
+    "first_falls_and_second_rises": 4,
+    "animal_differences": [
+      [
+        -1.198299,
+        2.997194
+      ],
+      [
+        -1.203215,
+        1.317681
+      ],
+      [
+        -2.134338,
+        2.300724
+      ],
+      [
+        -2.456422,
+        3.211754
+      ]
+    ]
+  },
+  "wake_to_NREM_first16s_minus_last16s_ATP_and_EEG_delta_z": {
+    "first_mean": -0.45646790280718225,
+    "second_mean": 1.3242224322110576,
+    "first_falls_and_second_rises": 4,
+    "animal_differences": [
+      [
+        -0.114544,
+        1.635134
+      ],
+      [
+        -0.564776,
+        0.627898
+      ],
+      [
+        -0.904512,
+        1.414224
+      ],
+      [
+        -0.242039,
+        1.619633
+      ]
+    ]
+  },
+  "stimulation_marker_latencies": {
+    "ATP_trough": {
+      "n": 7,
+      "mean_seconds": 11.584000000000001
+    },
+    "calcium_peak": {
+      "n": 6,
+      "mean_seconds": 2.628
+    },
+    "blood_flow_peak": {
+      "n": 7,
+      "mean_seconds": 3.347428571428572
+    }
+  }
+}
