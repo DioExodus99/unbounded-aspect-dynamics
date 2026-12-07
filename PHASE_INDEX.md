@@ -326,3 +326,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 318 | [Does coarser temporal sampling change the dream-recall association?](notes/PHASE_318_DREAM_TIME_SCALE.md) |
 | 319 | [Can posterior phrase novelty distinguish recall after matching person and sleep stage?](notes/PHASE_319_DREAM_PHRASES.md) |
 | 320 | [Does coordinated front-to-back motif timing track recalled content?](notes/PHASE_320_DREAM_MOTIF_ALIGNMENT.md) |
+| 321 | [How much does sleep-stage matching change a neural report contrast?](notes/PHASE_321_STAGE_CONFOUNDING.md) |

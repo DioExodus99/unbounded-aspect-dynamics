@@ -1,0 +1,18 @@
+{
+  "oudiette matched minus pooled, same eligible people": {
+    "n": 13,
+    "estimate": 0.004497813924935885,
+    "interval": [
+      0.00011939047614196016,
+      0.009811186614640057
+    ]
+  },
+  "zhang matched minus pooled, same eligible people": {
+    "n": 23,
+    "estimate": -0.0016680920606146714,
+    "interval": [
+      -0.017742649107673338,
+      0.017708979614238052
+    ]
+  }
+}
