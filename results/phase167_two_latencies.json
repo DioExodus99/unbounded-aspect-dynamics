@@ -1,0 +1,18 @@
+{
+  "Within-person rank correlation between decision and rating times": {
+    "n": 24,
+    "estimate": 0.03317173463552201,
+    "interval": [
+      0.0030341137242584416,
+      0.0644731185721254
+    ]
+  },
+  "Rating time minus decision time, seconds": {
+    "n": 24,
+    "estimate": 0.4786892287768789,
+    "interval": [
+      0.4041860301063577,
+      0.5509501469153733
+    ]
+  }
+}

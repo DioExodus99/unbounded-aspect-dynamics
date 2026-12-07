@@ -172,3 +172,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 164 | [Does strong physical evidence guarantee high confidence?](notes/PHASE_164_STIMULUS_UNCERTAINTY.md) |
 | 165 | [Can confidence change while the recorded physical difficulty and choice accuracy stay fixed?](notes/PHASE_165_WITHIN_CONDITION_CONFIDENCE.md) |
 | 166 | [Does elapsed decision time contain information within a confidence level?](notes/PHASE_166_DECISION_LATENCY.md) |
+| 167 | [Does taking longer to state confidence mean the same as taking longer to decide?](notes/PHASE_167_TWO_LATENCIES.md) |
