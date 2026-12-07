@@ -323,3 +323,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 315 | [How often does the state-related entropy change run in the same direction across people?](notes/PHASE_315_INDIVIDUAL_STATE.md) |
 | 316 | [Can the waveform collection support a within-person test at fixed sleep stage?](notes/PHASE_316_SLEEP_COMPARABILITY.md) |
 | 317 | [Is posterior temporal disorder higher before a detailed dream report?](notes/PHASE_317_DREAM_MOTIF_ENTROPY.md) |
+| 318 | [Does coarser temporal sampling change the dream-recall association?](notes/PHASE_318_DREAM_TIME_SCALE.md) |

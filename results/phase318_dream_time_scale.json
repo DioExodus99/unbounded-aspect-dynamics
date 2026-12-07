@@ -1,0 +1,18 @@
+{
+  "oudiette recall contrast on 50-minus-10 ms entropy": {
+    "n": 13,
+    "estimate": -0.009369875852538448,
+    "interval": [
+      -0.02156364413681826,
+      0.0033141896498878145
+    ]
+  },
+  "zhang recall contrast on 50-minus-10 ms entropy": {
+    "n": 23,
+    "estimate": -0.016421063096424927,
+    "interval": [
+      -0.03522844475261017,
+      -0.0003063368529214164
+    ]
+  }
+}
