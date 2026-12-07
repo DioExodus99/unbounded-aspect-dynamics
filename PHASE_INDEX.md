@@ -105,3 +105,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 97 | [Reported color, timing and the experience of redness](notes/PHASE_97_CONTENT_AND_TIMING.md) |
 | 98 | [Matching a remembered hue without naming it](notes/PHASE_98_HUE_MATCH.md) |
 | 99 | [Does adding more colors reduce precision?](notes/PHASE_99_COLOR_LOAD.md) |
+| 100 | [Does additional viewing time recover color detail?](notes/PHASE_100_COLOR_TIME.md) |
