@@ -101,3 +101,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 93 | [Feedback and feedforward signals during stable perception](notes/PHASE_93_FEEDBACK.md) |
 | 94 | [Does proximity to a report explain the directional signal?](notes/PHASE_94_SWITCH_PROXIMITY.md) |
 | 95 | [How far does a report lag a physical visual change?](notes/PHASE_95_REPLAY_LATENCY.md) |
+| 96 | [Does the order of EEG activity anticipate a report?](notes/PHASE_96_PREREPORT_TIMING.md) |
