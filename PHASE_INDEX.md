@@ -248,3 +248,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 240 | [What size of two-site prediction benefit remains compatible with these EEG results?](notes/PHASE_240_GAIN_RESOLUTION.md) |
 | 241 | [Could a small false-positive rate account for every covert command response?](notes/PHASE_241_COVERT_ERROR_BOUND.md) |
 | 242 | [How do missing reports and mistaken recollection change the sedation inference?](notes/PHASE_242_SEDATION_REPORT_BOUNDS.md) |
+| 243 | [When do a process theory and a no-extra-property account make identical predictions?](notes/PHASE_243_OBSERVABLE_EQUIVALENCE.md) |
