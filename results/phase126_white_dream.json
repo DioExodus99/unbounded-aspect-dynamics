@@ -1,0 +1,27 @@
+{
+  "Studies observing the without-recall category": 9,
+  "Affirmative with or without detail": {
+    "n": 149,
+    "estimate": 0.8008569447748699,
+    "interval": [
+      0.754375736620144,
+      0.8434008537767516
+    ]
+  },
+  "Affirmative with detail": {
+    "n": 149,
+    "estimate": 0.6957645137472088,
+    "interval": [
+      0.6467858893245182,
+      0.7412672119862529
+    ]
+  },
+  "Difference due to affirmative without recall": {
+    "n": 149,
+    "estimate": 0.10509243102766107,
+    "interval": [
+      0.08202165389999934,
+      0.1297659796322927
+    ]
+  }
+}
