@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 72, dream communication and later memory
+
+The [crossed dream experiment](notes/PHASE_72_DREAM_RESPONSE_AND_MEMORY.md) pairs answers during REM sleep with later memory for the same question. It sets out competing predictions for EEG anomalies, network timing and sensory surprise, and includes a synthetic check of what the analysis can distinguish.
+
 ## Phases 62–71, network timing and dream reports
 
 The [ten-phase synthesis](notes/PHASE_71_NETWORK_EVIDENCE.md) brings together pulse-response reliability under sedation, a dream-report audit, and an independent laboratory test of a home-trained recall model. The [phase index](PHASE_INDEX.md) links to each report and its reproducible calculations.

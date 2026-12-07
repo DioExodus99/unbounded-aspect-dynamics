@@ -77,3 +77,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 69 | [Timing of alpha activity and recall at home](notes/PHASE_69_N2_SLEEP_TIMING.md) |
 | 70 | [External sleep laboratory test](notes/PHASE_70_EXTERNAL_SLEEP.md) |
 | 71 | [Network evidence and an independent test design](notes/PHASE_71_NETWORK_EVIDENCE.md) |
+| 72 | [Dream communication, network timing, anomaly and memory](notes/PHASE_72_DREAM_RESPONSE_AND_MEMORY.md) |

@@ -1,0 +1,80 @@
+{
+  "published_table_1": {
+    "counts": {
+      "correct": 29,
+      "incorrect": 5,
+      "ambiguous": 28,
+      "no_answer": 96
+    },
+    "correct_per_attempt": 0.18354430379746836,
+    "correct_per_decodable_answer": 0.8529411764705882
+  },
+  "synthetic_only": {
+    "seed": 7201,
+    "training_people": 320,
+    "held_out_people": 160,
+    "active_design_slots": 32,
+    "scenarios": {
+      "network_to_live": {
+        "live": {
+          "gain_network_given_anomaly": 0.012465,
+          "gain_anomaly_given_network": -0.000149,
+          "gain_joint_over_controls": 0.012304
+        },
+        "recall": {
+          "gain_network_given_anomaly": 1.5e-05,
+          "gain_anomaly_given_network": -7.5e-05,
+          "gain_joint_over_controls": -6e-05
+        }
+      },
+      "anomaly_to_live": {
+        "live": {
+          "gain_network_given_anomaly": -0.000254,
+          "gain_anomaly_given_network": 0.013149,
+          "gain_joint_over_controls": 0.012951
+        },
+        "recall": {
+          "gain_network_given_anomaly": 2.9e-05,
+          "gain_anomaly_given_network": -5.7e-05,
+          "gain_joint_over_controls": -2.8e-05
+        }
+      },
+      "anomaly_to_recall": {
+        "live": {
+          "gain_network_given_anomaly": -0.000198,
+          "gain_anomaly_given_network": -0.000226,
+          "gain_joint_over_controls": -0.000426
+        },
+        "recall": {
+          "gain_network_given_anomaly": 1.7e-05,
+          "gain_anomaly_given_network": 0.032729,
+          "gain_joint_over_controls": 0.032757
+        }
+      },
+      "salience_only": {
+        "live": {
+          "gain_network_given_anomaly": -0.000198,
+          "gain_anomaly_given_network": -0.000226,
+          "gain_joint_over_controls": -0.000426
+        },
+        "recall": {
+          "gain_network_given_anomaly": 1.2e-05,
+          "gain_anomaly_given_network": -6.5e-05,
+          "gain_joint_over_controls": -5.3e-05
+        }
+      },
+      "inseparable": {
+        "live": {
+          "gain_network_given_anomaly": -0.0,
+          "gain_anomaly_given_network": -0.0,
+          "gain_joint_over_controls": 0.012453
+        },
+        "recall": {
+          "gain_network_given_anomaly": 0.0,
+          "gain_anomaly_given_network": 0.0,
+          "gain_joint_over_controls": 1.5e-05
+        }
+      }
+    }
+  }
+}
