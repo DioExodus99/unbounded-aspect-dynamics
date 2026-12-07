@@ -1,0 +1,11 @@
+{
+  "Within-person range of O1 alpha fractions across sedation runs": {
+    "n": 18,
+    "estimate": 0.11905572868666667,
+    "interval": [
+      0.09065602840345835,
+      0.14936101514522224
+    ]
+  },
+  "People with repeated runs": 18
+}
