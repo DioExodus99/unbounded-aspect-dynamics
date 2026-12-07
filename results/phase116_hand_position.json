@@ -1,0 +1,26 @@
+{
+  "Signed synchronous post-minus-pre position (cm)": {
+    "n": 353,
+    "estimate": 1.0509915014164306,
+    "interval": [
+      0.7435906515580737,
+      1.3654390934844192
+    ]
+  },
+  "Signed asynchronous post-minus-pre position (cm)": {
+    "n": 353,
+    "estimate": 0.4915014164305949,
+    "interval": [
+      0.20821529745042494,
+      0.7819050991501418
+    ]
+  },
+  "Synchronous minus asynchronous displacement (cm)": {
+    "n": 353,
+    "estimate": 0.5594900849858357,
+    "interval": [
+      0.24787535410764872,
+      0.8725212464589235
+    ]
+  }
+}

@@ -121,3 +121,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 113 | [Does visibility improve prediction for a held-out observer?](notes/PHASE_113_MASK_TRANSFER.md) |
 | 114 | [Can timing change whether a visible hand feels like yours?](notes/PHASE_114_OWNERSHIP.md) |
 | 115 | [Do touch localization and ownership change equally?](notes/PHASE_115_LOCALIZATION.md) |
+| 116 | [Does perceived hand position shift with touch timing?](notes/PHASE_116_HAND_POSITION.md) |
