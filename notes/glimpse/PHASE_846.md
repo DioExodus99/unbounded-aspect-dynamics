@@ -1,0 +1,12 @@
+# Phase 846 — Does posterior left–right correlation differ between seen and unseen reports at -100 to 0 ms?
+
+**Participant 13.** The hash selected 20 matched pairs. The joint amplitude screen retained 5. 5 supplied both readings for this measurement. All paired trials had a correct tilt response, the same actual tilt and contrast, and came from the same participant, session and block. The sample clock is relative to the EEG target marker.
+
+| Reading | Value | Source observations |
+| --- | ---: | ---: |
+| seen posterior left–right correlation | 0.9471 Pearson r | 5 |
+| unseen posterior left–right correlation | 0.8721 Pearson r | 5 |
+
+The direct DNE pair is **[0.947107 ∣ 0.872149]** in Pearson r units. Its signed difference is +0.0749581. The base-two encoding of the right coordinate is 1.8303868, after division by one stated unit.
+
+[Study source or displayed stimulus](https://doi.org/10.1038/s41598-025-92490-y) · [Series results and interpretation](../GLIMPSE_653_952.md) · [Protocol](../../reproducibility/glimpse/PROTOCOL.md)
