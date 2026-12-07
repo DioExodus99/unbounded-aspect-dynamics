@@ -304,3 +304,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 296 | [Can two settings agree on the average while differing for individuals?](notes/PHASE_296_SETTING_AGREEMENT.md) |
 | 297 | [Does an observer’s susceptibility rank carry from the laboratory to the web?](notes/PHASE_297_SETTING_RANK.md) |
 | 298 | [Can one setting predict a listener’s entire response curve in another?](notes/PHASE_298_PERSONAL_CURVE.md) |
+| 299 | [Does collection setting change the effect of timing itself?](notes/PHASE_299_TIMING_BY_SETTING.md) |
