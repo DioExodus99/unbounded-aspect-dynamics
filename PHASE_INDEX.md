@@ -215,3 +215,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 207 | [Does changing the spatial scale preserve both directions of change?](notes/PHASE_207_WORKSPACE_ATLAS.md) |
 | 208 | [Does a well-powered visible-content study identify what makes vision conscious?](notes/PHASE_208_VISIBLE_DESIGN.md) |
 | 209 | [Can category information be shared across a change in task relevance?](notes/PHASE_209_CROSS_TASK_CATEGORY.md) |
+| 210 | [Does decoding an object category guarantee access to its orientation?](notes/PHASE_210_ORIENTATION_PRECISION.md) |
