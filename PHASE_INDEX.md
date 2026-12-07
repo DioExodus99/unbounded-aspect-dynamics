@@ -234,3 +234,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 226 | [Does a measured core have to change whenever experience changes?](notes/PHASE_226_CORE_TIMESCALE.md) |
 | 227 | [Can changing the choice of coordinates change the measured synergy?](notes/PHASE_227_COORDINATE_CHOICE.md) |
 | 228 | [Can changing only the visible syllable change what listeners say they heard?](notes/PHASE_228_MOUTH_CHANGES_SOUND.md) |
+| 229 | [Can a third-syllable response appear when the video is silent?](notes/PHASE_229_SILENT_SYLLABLE.md) |
