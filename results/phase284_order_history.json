@@ -1,0 +1,10 @@
+{
+  "Previous vision-first minus audio-first effect on current vision-first reports": {
+    "n": 20,
+    "estimate": 0.005379087039981004,
+    "interval": [
+      -0.017504703082811157,
+      0.029960994195862622
+    ]
+  }
+}
