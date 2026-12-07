@@ -154,3 +154,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 146 | [Can changing a cortical site change the reported color of the scene?](notes/PHASE_146_CAUSAL_COLOR.md) |
 | 147 | [What changes a perspective, and what makes one possible?](notes/PHASE_147_PERSPECTIVE.md) |
 | 148 | [Which sense of synergy could explain a perspective?](notes/PHASE_148_SYNERGY_QUESTION.md) |
+| 149 | [Can someone deny noticing a bar yet locate it?](notes/PHASE_149_UNNOTICED_LOCATION.md) |

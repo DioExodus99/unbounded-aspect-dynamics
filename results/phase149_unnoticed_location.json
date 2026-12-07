@@ -1,0 +1,12 @@
+{
+  "Correct side after a no response": {
+    "n": 107,
+    "estimate": 0.6355140186915887,
+    "interval": [
+      0.5410961319079854,
+      0.7205388222738489
+    ]
+  },
+  "Accuracy balancing left/right targets": 0.6381118881118881,
+  "Uniform two-choice baseline": 0.5
+}
