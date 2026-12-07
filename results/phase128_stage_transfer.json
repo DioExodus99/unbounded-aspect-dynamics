@@ -1,0 +1,11 @@
+{
+  "Study-average Brier reduction from sleep stage": {
+    "n": 18,
+    "estimate": 0.007320707210129763,
+    "interval": [
+      -0.002642723751805515,
+      0.01663157264197295
+    ]
+  },
+  "Held-out studies with improvement": 12
+}

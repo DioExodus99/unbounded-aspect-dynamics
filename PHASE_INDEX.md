@@ -133,3 +133,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 125 | [Can people report an experience after deep non-REM sleep?](notes/PHASE_125_DEEP_SLEEP.md) |
 | 126 | [How much does demanding remembered detail change the count?](notes/PHASE_126_WHITE_DREAM.md) |
 | 127 | [Can the same person give opposite reports in the same stage?](notes/PHASE_127_SLEEP_REPEAT.md) |
+| 128 | [Does a stage-only rule transfer to a new sleep study?](notes/PHASE_128_STAGE_TRANSFER.md) |
