@@ -214,3 +214,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 206 | [Does the choice of integration measure change the scientific answer?](notes/PHASE_206_WORKSPACE_DEFINITION_CHOICE.md) |
 | 207 | [Does changing the spatial scale preserve both directions of change?](notes/PHASE_207_WORKSPACE_ATLAS.md) |
 | 208 | [Does a well-powered visible-content study identify what makes vision conscious?](notes/PHASE_208_VISIBLE_DESIGN.md) |
+| 209 | [Can category information be shared across a change in task relevance?](notes/PHASE_209_CROSS_TASK_CATEGORY.md) |

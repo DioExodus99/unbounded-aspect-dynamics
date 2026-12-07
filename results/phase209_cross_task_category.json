@@ -1,0 +1,6 @@
+{
+  "Two-category chance": 0.5,
+  "Posterior accuracy reported above (approximate bound)": 0.95,
+  "Prefrontal accuracy (approximate)": 0.7,
+  "Prefrontal interval of reported generalization (seconds, approximate width)": 0.2
+}
