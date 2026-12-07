@@ -174,3 +174,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 166 | [Does elapsed decision time contain information within a confidence level?](notes/PHASE_166_DECISION_LATENCY.md) |
 | 167 | [Does taking longer to state confidence mean the same as taking longer to decide?](notes/PHASE_167_TWO_LATENCIES.md) |
 | 168 | [Can a single numerical confidence rating be read as a calibrated probability?](notes/PHASE_168_CONFIDENCE_CALIBRATION.md) |
+| 169 | [Does the form of the category rule change metacognitive discrimination?](notes/PHASE_169_TASK_RULE.md) |
