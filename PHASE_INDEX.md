@@ -347,3 +347,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 339 | [Does the lasting change occur equally often for two exposure tokens?](notes/PHASE_339_TOKEN_DEPENDENCE.md) |
 | 340 | [Did recalibration recur with new listeners and a new syllable pair?](notes/PHASE_340_LEARNING_REPLICATION.md) |
 | 341 | [How representative are the responses that persisted for roughly a year?](notes/PHASE_341_LEARNING_PERSISTENCE.md) |
+| 342 | [Does a timing curve learned in one lab predict synchrony judgments in another?](notes/PHASE_342_CROSS_STUDY_SYNCHRONY.md) |

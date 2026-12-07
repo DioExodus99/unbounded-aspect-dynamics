@@ -1,0 +1,34 @@
+{
+  "step to field held-out Brier gain over source base rate": {
+    "n": 21,
+    "estimate": 0.14711291430933554,
+    "interval": [
+      0.12363322033260361,
+      0.16725716510673444
+    ]
+  },
+  "step to field signed probability bias": {
+    "n": 21,
+    "estimate": -0.049450595209168335,
+    "interval": [
+      -0.10340334818535883,
+      0.0026358383225777095
+    ]
+  },
+  "field to step held-out Brier gain over source base rate": {
+    "n": 8,
+    "estimate": 0.1494377011304084,
+    "interval": [
+      0.1106938668393529,
+      0.1883468501909423
+    ]
+  },
+  "field to step signed probability bias": {
+    "n": 8,
+    "estimate": 0.028986262260628767,
+    "interval": [
+      -0.021222071072704567,
+      0.07565292892729543
+    ]
+  }
+}
