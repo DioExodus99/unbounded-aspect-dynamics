@@ -1,0 +1,38 @@
+{
+  "healthy": {
+    "people_all": 21,
+    "opportunities": 1741,
+    "responses": 85,
+    "correct": 69,
+    "people_with_response": 17,
+    "response_coverage": 0.048822515795519814,
+    "correct_per_opportunity": 0.03963239517518667,
+    "accuracy_given_response": 0.8117647058823529,
+    "mean_balanced_accuracy": {
+      "people": 12,
+      "mean": 0.8189484126984127,
+      "bootstrap95": [
+        0.7170138888888888,
+        0.9122023809523809
+      ]
+    }
+  },
+  "narcolepsy": {
+    "people_all": 26,
+    "opportunities": 2166,
+    "responses": 439,
+    "correct": 323,
+    "people_with_response": 25,
+    "response_coverage": 0.20267774699907665,
+    "correct_per_opportunity": 0.14912280701754385,
+    "accuracy_given_response": 0.7357630979498861,
+    "mean_balanced_accuracy": {
+      "people": 23,
+      "mean": 0.6662384208056452,
+      "bootstrap95": [
+        0.5748994467885131,
+        0.7492563330587918
+      ]
+    }
+  }
+}
