@@ -245,3 +245,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 237 | [Can switching between the measured unimodal response rates explain the combined rate?](notes/PHASE_237_UNIMODAL_MIXTURE.md) |
 | 238 | [Are the affected links confined to one functional role in the proposed workspace?](notes/PHASE_238_WORKSPACE_ROLES.md) |
 | 239 | [How much does the net integration score depend on one connection?](notes/PHASE_239_EDGE_INFLUENCE.md) |
+| 240 | [What size of two-site prediction benefit remains compatible with these EEG results?](notes/PHASE_240_GAIN_RESOLUTION.md) |

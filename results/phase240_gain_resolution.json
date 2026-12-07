@@ -1,0 +1,10 @@
+{
+  "state descriptive upper limit on Brier gain": 0.002322097615738148,
+  "state whole descriptive interval within +/-0.001": false,
+  "state whole descriptive interval within +/-0.005": false,
+  "state whole descriptive interval within +/-0.01": true,
+  "dream detail descriptive upper limit on Brier gain": 0.002561832705069045,
+  "dream detail whole descriptive interval within +/-0.001": false,
+  "dream detail whole descriptive interval within +/-0.005": false,
+  "dream detail whole descriptive interval within +/-0.01": true
+}
