@@ -1,0 +1,19 @@
+{
+  "Mean signed online minus lab fission fraction": {
+    "n": 21,
+    "estimate": -0.027678571428571424,
+    "interval": [
+      -0.07232142857142854,
+      0.01697172619047622
+    ]
+  },
+  "Mean absolute within-person difference": {
+    "n": 21,
+    "estimate": 0.08422619047619047,
+    "interval": [
+      0.05833333333333333,
+      0.11458333333333331
+    ]
+  },
+  "Largest individual absolute difference": 0.30625
+}
