@@ -288,3 +288,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 280 | [How steep is the loss of perceived simultaneity across delays?](notes/PHASE_280_FIELD_TIMING_CURVE.md) |
 | 281 | [Do the same delay magnitudes have the same effect on two different perceptions?](notes/PHASE_281_MOTION_VS_SYNCHRONY.md) |
 | 282 | [Is a change of retinal location visible in order judgments near simultaneity?](notes/PHASE_282_ORDER_LOCATION.md) |
+| 283 | [Can observers discriminate order at long offsets in both visual fields?](notes/PHASE_283_ORDER_DISCRIMINATION.md) |
