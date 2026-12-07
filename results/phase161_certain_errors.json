@@ -1,0 +1,12 @@
+{
+  "Error fraction at maximum confidence": {
+    "n": 23,
+    "estimate": 0.04923483198999461,
+    "interval": [
+      0.01627689823566478,
+      0.08875557564784559
+    ]
+  },
+  "Certain but incorrect trials": 31,
+  "Maximum-confidence trials": 419
+}
