@@ -1,0 +1,53 @@
+{
+  "quality_counts": {
+    "retained": 791,
+    "off_duration": 23,
+    "display_error": 26
+  },
+  "Cube": {
+    "people": 38,
+    "trials": 516,
+    "both_interpretations": 333,
+    "switches": 4307,
+    "trials_without_pure_report": 23,
+    "per_person_fraction_with_both": {
+      "n": 38,
+      "mean": 0.6326874879506459,
+      "participant_bootstrap95": [
+        0.4942042606516291,
+        0.763016917293233
+      ]
+    },
+    "sensitivity_exclude_frequent_rapid_changes": {
+      "n": 35,
+      "mean": 0.6236525379382523,
+      "participant_bootstrap95": [
+        0.47330847723704866,
+        0.7632783882783881
+      ]
+    }
+  },
+  "FaceVase": {
+    "people": 21,
+    "trials": 275,
+    "both_interpretations": 127,
+    "switches": 1679,
+    "trials_without_pure_report": 35,
+    "per_person_fraction_with_both": {
+      "n": 21,
+      "mean": 0.43475572047000616,
+      "participant_bootstrap95": [
+        0.25510204081632654,
+        0.6178107606679035
+      ]
+    },
+    "sensitivity_exclude_frequent_rapid_changes": {
+      "n": 19,
+      "mean": 0.45112781954887216,
+      "participant_bootstrap95": [
+        0.2593984962406015,
+        0.6541353383458646
+      ]
+    }
+  }
+}

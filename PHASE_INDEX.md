@@ -91,3 +91,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 83 | [Ion gradients and membrane voltage](notes/PHASE_83_ION_GRADIENT.md) |
 | 84 | [Recovery after a neuronal spike](notes/PHASE_84_SPIKE_RECOVERY.md) |
 | 85 | [Timing inputs at equal charge](notes/PHASE_85_INPUT_SPACING.md) |
+| 86 | [Perceptual switches with an unchanged image](notes/PHASE_86_CONSTANT_IMAGE.md) |

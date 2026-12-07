@@ -1,0 +1,7 @@
+# Phase 86 — Perceptual switches with an unchanged image
+
+Could a person's reported percept change while the displayed image remained physically constant? We read the key-event times in Hardstone et al.’s public online experiment. Each trial showed the same image for approximately one minute. Of 840 trials in 60 records, 26 carried an image-display error and 23 others ended outside 59.5–60.5 s. The remaining 791 came from 59 people. Time before the first response stayed unknown. A switch required two different clear labels within the same trial. An intervening “unsure” was allowed. [Trial data](https://doi.org/10.6084/m9.figshare.16716106) · [Study](https://doi.org/10.1038/s41467-021-26544-w)
+
+Both interpretations appeared in 333/516 cube trials and 127/275 face–vase trials. Averaging trial fractions within each observer gave 63.3% and 43.5%. Trials without a clear report stayed in the denominators. As an exploratory input-quality check, removing observers who made more than 10% of their completed report intervals shorter than 250 ms gave 62.4% and 45.1%. These are reports of perceptual change. Eye movements, attention and key choices could change during a physically constant display. Counts of button events do not measure the number of conscious moments.
+
+Run `python reproducibility/phase86_constant_image.py /path/to/data` from the repository root. [Calculation](../reproducibility/phase86_constant_image.py) · [Numerical results](../results/phase86_constant_image.json)
