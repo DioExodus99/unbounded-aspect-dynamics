@@ -1,0 +1,22 @@
+{
+  "Talker 1 paired person-by-sound-token cells": 95,
+  "Talker 1 exemplar-matched ga-minus-ba effect": {
+    "n": 19,
+    "estimate": 0.2982456140350877,
+    "interval": [
+      0.16140350877192983,
+      0.44912280701754387
+    ]
+  },
+  "Talker 1 distinct acoustic tokens": 5,
+  "Talker 2 paired person-by-sound-token cells": 54,
+  "Talker 2 exemplar-matched ga-minus-ba effect": {
+    "n": 9,
+    "estimate": 0.558641975308642,
+    "interval": [
+      0.39814814814814814,
+      0.7314814814814815
+    ]
+  },
+  "Talker 2 distinct acoustic tokens": 6
+}
