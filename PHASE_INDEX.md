@@ -255,3 +255,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 247 | [Is consciousness synergy in action?](notes/PHASE_247_SYNERGY_IN_ACTION.md) |
 | 248 | [Does syllable fusion require simultaneous physical onsets?](notes/PHASE_248_SPEECH_DELAY.md) |
 | 249 | [Is sound lead interchangeable with an equal sound lag?](notes/PHASE_249_LEAD_LAG.md) |
+| 250 | [Does stimulus agreement affect apparent simultaneity at zero delay?](notes/PHASE_250_SPEECH_CONGRUENCE.md) |
