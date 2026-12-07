@@ -1,0 +1,34 @@
+{
+  "lab visual-only error change": {
+    "n": 21,
+    "estimate": 0.06904761904761905,
+    "interval": [
+      0.0071428571428571435,
+      0.1630952380952381
+    ]
+  },
+  "lab fusion change above visual-only change": {
+    "n": 21,
+    "estimate": 0.12619047619047616,
+    "interval": [
+      0.0713988095238095,
+      0.1892857142857143
+    ]
+  },
+  "online visual-only error change": {
+    "n": 21,
+    "estimate": 0.0857142857142857,
+    "interval": [
+      0.027380952380952377,
+      0.17738095238095236
+    ]
+  },
+  "online fusion change above visual-only change": {
+    "n": 21,
+    "estimate": 0.09523809523809523,
+    "interval": [
+      0.021428571428571432,
+      0.17145833333333346
+    ]
+  }
+}
