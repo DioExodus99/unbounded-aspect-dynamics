@@ -1,0 +1,34 @@
+{
+  "step synchrony to bounce, Brier gain over source base rate": {
+    "n": 19,
+    "estimate": 0.05116174753363082,
+    "interval": [
+      0.014405417054171395,
+      0.0854214749122471
+    ]
+  },
+  "step synchrony to bounce, overprediction in probability": {
+    "n": 19,
+    "estimate": 0.03494659568473307,
+    "interval": [
+      -0.03358753260474061,
+      0.10087998384262785
+    ]
+  },
+  "field synchrony to bounce, Brier gain over source base rate": {
+    "n": 19,
+    "estimate": 0.03235150788047144,
+    "interval": [
+      0.0037610707609880326,
+      0.06127666723281102
+    ]
+  },
+  "field synchrony to bounce, overprediction in probability": {
+    "n": 19,
+    "estimate": 0.04634487445370146,
+    "interval": [
+      -0.021969270283140652,
+      0.10896274726071903
+    ]
+  }
+}
