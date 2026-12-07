@@ -1,0 +1,18 @@
+{
+  "EO gain from scalp ordinal entropy": {
+    "n": 20,
+    "estimate": -0.003437337554348235,
+    "interval": [
+      -0.015296047646977758,
+      0.0046896502507935145
+    ]
+  },
+  "EC gain from scalp ordinal entropy": {
+    "n": 20,
+    "estimate": -4.55977172296106e-05,
+    "interval": [
+      -0.021150496452844923,
+      0.01883344742809711
+    ]
+  }
+}

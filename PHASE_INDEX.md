@@ -315,3 +315,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 307 | [Does simply counting sign changes capture the state dependence?](notes/PHASE_307_SEDATION_CROSSINGS.md) |
 | 308 | [Are frontal and posterior patterns related beyond what a time shift preserves?](notes/PHASE_308_MOTIF_ALIGNMENT.md) |
 | 309 | [Can ordinary eye opening alter scalp complexity in awake people?](notes/PHASE_309_EYE_OPENING.md) |
+| 310 | [Does scalp temporal complexity add state information beyond the eye channel?](notes/PHASE_310_STATE_BEYOND_EYE.md) |
