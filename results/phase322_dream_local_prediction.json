@@ -1,0 +1,18 @@
+{
+  "oudiette held-out gain over stage and ocular features": {
+    "n": 62,
+    "estimate": 5.337938359184744e-06,
+    "interval": [
+      -0.002772848305234324,
+      0.0029424083260840193
+    ]
+  },
+  "zhang held-out gain over stage and ocular features": {
+    "n": 28,
+    "estimate": -0.0017743852694731127,
+    "interval": [
+      -0.007129517467795235,
+      0.0033798611040353576
+    ]
+  }
+}
