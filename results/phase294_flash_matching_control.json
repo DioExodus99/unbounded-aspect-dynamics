@@ -1,0 +1,34 @@
+{
+  "lab congruent error change": {
+    "n": 21,
+    "estimate": 0.009523809523809525,
+    "interval": [
+      -0.005952380952380955,
+      0.025
+    ]
+  },
+  "lab fission change beyond matching control": {
+    "n": 21,
+    "estimate": 0.3464285714285714,
+    "interval": [
+      0.2583333333333333,
+      0.4416666666666667
+    ]
+  },
+  "online congruent error change": {
+    "n": 21,
+    "estimate": -0.023809523809523808,
+    "interval": [
+      -0.05833333333333335,
+      0.004761904761904766
+    ]
+  },
+  "online fission change beyond matching control": {
+    "n": 21,
+    "estimate": 0.375,
+    "interval": [
+      0.2714285714285714,
+      0.4869047619047619
+    ]
+  }
+}
