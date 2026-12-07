@@ -1,0 +1,6 @@
+{
+  "Observational output agreement fraction": 1.0,
+  "Causal circuit: fraction of outputs changed by forcing A to zero": 0.5,
+  "Hidden-copy circuit: fraction changed after same intervention": 0.0,
+  "Observational joint MI in either (bits)": 1.0
+}

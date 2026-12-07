@@ -229,3 +229,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 221 | [Can a pair perform a joint computation while its two inputs are uncorrelated?](notes/PHASE_221_UNCORRELATED_PAIR.md) |
 | 222 | [Can the same signals lose all predictive value at the wrong lag?](notes/PHASE_222_LAG_SPECIFICITY.md) |
 | 223 | [Can equal total signal power produce different joint behavior?](notes/PHASE_223_EQUAL_ENERGY.md) |
+| 224 | [Can identical observed joint information conceal different causal mechanisms?](notes/PHASE_224_CAUSAL_EQUIVALENCE.md) |
