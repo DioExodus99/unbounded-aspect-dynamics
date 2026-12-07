@@ -99,3 +99,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 91 | [Cortical activity around a perceptual switch](notes/PHASE_91_SWITCH_ACTIVITY.md) |
 | 92 | [Do the same cortical sites respond across images?](notes/PHASE_92_CROSS_IMAGE_SITES.md) |
 | 93 | [Feedback and feedforward signals during stable perception](notes/PHASE_93_FEEDBACK.md) |
+| 94 | [Does proximity to a report explain the directional signal?](notes/PHASE_94_SWITCH_PROXIMITY.md) |

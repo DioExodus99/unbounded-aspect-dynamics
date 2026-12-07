@@ -1,0 +1,7 @@
+# Phase 94 — Does proximity to a report explain the directional signal?
+
+Preferred percepts can last longer, so a sample from a preferred period could be farther from a report. We used the authors’ separate rank tables constructed after matching the temporal distance to the nearest button press. We repeated the Phase 93 participant-weighted temporal–occipital contrast at the original rank threshold and at a stricter upper/lower 1% cutoff. [Matched analysis, Supplementary Figure 4C–D](https://doi.org/10.1038/s41467-021-26544-w)
+
+At the original cutoff the cube’s preferred-feedback excess was +1.55 percentage points (person-bootstrap interval −0.11 to +3.07) and its nonpreferred-feedforward excess was +6.32 (+2.04 to +11.96). The corresponding face–vase estimates were +0.79 (−0.68 to +2.69) and +1.76 (−0.70 to +5.71). At the stricter cutoff the cube’s nonpreferred excess fell to +2.60 (−0.11 to +6.63). Participants and pair counts were unchanged. The cube feedforward result survived matching at the original cutoff. Its precision depended on how large an effect a pair needed to qualify. Timing the samples away from the keypress addresses one potential bias and leaves causality unresolved.
+
+Run `python reproducibility/phase94_switch_proximity.py /path/to/data` from the repository root. [Calculation](../reproducibility/phase94_switch_proximity.py) · [Numerical results](../results/phase94_switch_proximity.json)

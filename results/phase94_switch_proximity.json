@@ -1,0 +1,138 @@
+{
+  "Cube": {
+    "975": {
+      "people": 9,
+      "pairs": 2654,
+      "max_person_share_pairs": 0.5486058779201206,
+      "counts_pref_feedback_pref_forward_nonpref_feedback_nonpref_forward": [
+        112,
+        42,
+        55,
+        468
+      ],
+      "preferred_feedback_excess": {
+        "n": 9,
+        "mean": 0.01547887802761097,
+        "participant_bootstrap95": [
+          -0.0010817810988376288,
+          0.03072907964355332
+        ]
+      },
+      "nonpreferred_forward_excess": {
+        "n": 9,
+        "mean": 0.06319979430359547,
+        "participant_bootstrap95": [
+          0.020377682069933532,
+          0.11958437537933153
+        ]
+      },
+      "pooled_preferred_excess": 0.02637528259231349,
+      "pooled_nonpreferred_excess": 0.15561416729464958,
+      "people_with_positive_excess": [
+        5,
+        8
+      ]
+    },
+    "990": {
+      "people": 9,
+      "pairs": 2654,
+      "max_person_share_pairs": 0.5486058779201206,
+      "counts_pref_feedback_pref_forward_nonpref_feedback_nonpref_forward": [
+        35,
+        13,
+        23,
+        279
+      ],
+      "preferred_feedback_excess": {
+        "n": 9,
+        "mean": 0.002575502344020863,
+        "participant_bootstrap95": [
+          -0.006082206545169508,
+          0.010119619963369953
+        ]
+      },
+      "nonpreferred_forward_excess": {
+        "n": 9,
+        "mean": 0.025984249668460198,
+        "participant_bootstrap95": [
+          -0.001103445165945165,
+          0.066278677462888
+        ]
+      },
+      "pooled_preferred_excess": 0.008289374529012811,
+      "pooled_nonpreferred_excess": 0.09645817633760362,
+      "people_with_positive_excess": [
+        4,
+        4
+      ]
+    }
+  },
+  "FaceVase": {
+    "975": {
+      "people": 9,
+      "pairs": 2654,
+      "max_person_share_pairs": 0.5486058779201206,
+      "counts_pref_feedback_pref_forward_nonpref_feedback_nonpref_forward": [
+        64,
+        29,
+        123,
+        371
+      ],
+      "preferred_feedback_excess": {
+        "n": 9,
+        "mean": 0.007903586558557319,
+        "participant_bootstrap95": [
+          -0.006777423356370724,
+          0.026945993009589483
+        ]
+      },
+      "nonpreferred_forward_excess": {
+        "n": 9,
+        "mean": 0.017573398823398825,
+        "participant_bootstrap95": [
+          -0.006971500721500721,
+          0.05710331335331335
+        ]
+      },
+      "pooled_preferred_excess": 0.013187641296156745,
+      "pooled_nonpreferred_excess": 0.0934438583270535,
+      "people_with_positive_excess": [
+        4,
+        3
+      ]
+    },
+    "990": {
+      "people": 9,
+      "pairs": 2654,
+      "max_person_share_pairs": 0.5486058779201206,
+      "counts_pref_feedback_pref_forward_nonpref_feedback_nonpref_forward": [
+        28,
+        9,
+        72,
+        215
+      ],
+      "preferred_feedback_excess": {
+        "n": 9,
+        "mean": 0.0045437330159552375,
+        "participant_bootstrap95": [
+          -0.003724747474747474,
+          0.014065255731922398
+        ]
+      },
+      "nonpreferred_forward_excess": {
+        "n": 9,
+        "mean": 0.001987486198012515,
+        "participant_bootstrap95": [
+          -0.02146591225538594,
+          0.030407963138226284
+        ]
+      },
+      "pooled_preferred_excess": 0.007159005275056519,
+      "pooled_nonpreferred_excess": 0.05388093443858327,
+      "people_with_positive_excess": [
+        4,
+        3
+      ]
+    }
+  }
+}
