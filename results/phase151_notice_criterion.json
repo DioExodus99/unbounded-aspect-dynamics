@@ -1,0 +1,20 @@
+{
+  "Hit probability": {
+    "n": 844,
+    "estimate": 0.7227488151658767,
+    "interval": [
+      0.6915911432562492,
+      0.7518879955475992
+    ]
+  },
+  "False-alarm probability": {
+    "n": 417,
+    "estimate": 0.11031175059952038,
+    "interval": [
+      0.08372739143383348,
+      0.14401029175276725
+    ]
+  },
+  "Equal-variance detection d-prime": 1.8101791568220387,
+  "Decision criterion c": 0.3148493206799166
+}
