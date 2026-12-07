@@ -1,0 +1,18 @@
+{
+  "Eyes closed minus open occipital alpha fraction": {
+    "n": 20,
+    "estimate": 0.23870501041299996,
+    "interval": [
+      0.15508858467932501,
+      0.32266707700366254
+    ]
+  },
+  "Eyes closed minus open frontal alpha fraction": {
+    "n": 20,
+    "estimate": 0.159127867822,
+    "interval": [
+      0.08574482760058748,
+      0.2427868290208875
+    ]
+  }
+}

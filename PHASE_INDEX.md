@@ -179,3 +179,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 171 | [Does behavioral nonadditivity travel to a different experiment?](notes/PHASE_171_BEHAVIOR_TRANSFER.md) |
 | 172 | [Can correct discrimination and informative confidence dissociate mathematically?](notes/PHASE_172_METACOGNITIVE_NULL.md) |
 | 173 | [Which recordings actually enter the state test?](notes/PHASE_173_RESTING_EEG_INVENTORY.md) |
+| 174 | [Does closing the eyes change a candidate marker during wakefulness?](notes/PHASE_174_EYES_ALPHA.md) |
