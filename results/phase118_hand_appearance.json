@@ -1,0 +1,18 @@
+{
+  "Visual hallucination item S4, timing effect": {
+    "n": 352,
+    "estimate": 0.9431818181818182,
+    "interval": [
+      0.7869318181818182,
+      1.1022727272727273
+    ]
+  },
+  "Ownership minus visual item, timing effects": {
+    "n": 352,
+    "estimate": 0.71875,
+    "interval": [
+      0.55390625,
+      0.8863636363636364
+    ]
+  }
+}
