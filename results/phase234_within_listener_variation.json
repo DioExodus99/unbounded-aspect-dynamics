@@ -1,0 +1,10 @@
+{
+  "Talker 1 minimum individual target fraction": 0.0,
+  "Talker 1 maximum individual target fraction": 1.0,
+  "Talker 1 listeners with both target and non-target responses": 14,
+  "Talker 1 listeners examined": 19,
+  "Talker 2 minimum individual target fraction": 0.3333333333333333,
+  "Talker 2 maximum individual target fraction": 1.0,
+  "Talker 2 listeners with both target and non-target responses": 8,
+  "Talker 2 listeners examined": 9
+}
