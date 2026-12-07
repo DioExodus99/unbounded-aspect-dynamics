@@ -269,3 +269,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 261 | [Does reversing the polarity of one step abolish the timing effect?](notes/PHASE_261_STEP_POLARITY.md) |
 | 262 | [Do the two component polarities affect synchrony reports nonadditively?](notes/PHASE_262_POLARITY_FACTORIAL.md) |
 | 263 | [Can a direction-blind timing model predict a new observer?](notes/PHASE_263_STEP_SIGNED_MODEL.md) |
+| 264 | [Can observers report the order even when event polarity changes?](notes/PHASE_264_ORDER_REVERSAL.md) |
