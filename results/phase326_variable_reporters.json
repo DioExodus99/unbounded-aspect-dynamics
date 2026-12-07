@@ -1,0 +1,20 @@
+{
+  "oudiette variable reporters": 18,
+  "oudiette timing gain among variable reporters": {
+    "n": 18,
+    "estimate": 0.004371165794772185,
+    "interval": [
+      -0.0008200089985709273,
+      0.00877888795463838
+    ]
+  },
+  "zhang variable reporters": 25,
+  "zhang timing gain among variable reporters": {
+    "n": 25,
+    "estimate": -0.001029053121009224,
+    "interval": [
+      -0.002976287076355557,
+      0.0008670102410117839
+    ]
+  }
+}
