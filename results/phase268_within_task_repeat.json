@@ -1,0 +1,11 @@
+{
+  "Rank correlation across alternating within-cell repeats": 0.7065994945288229,
+  "Mean absolute split discrepancy": {
+    "n": 8,
+    "estimate": 0.08437500000000003,
+    "interval": [
+      0.03750000000000005,
+      0.12812500000000004
+    ]
+  }
+}
