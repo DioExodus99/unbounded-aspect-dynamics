@@ -1,0 +1,18 @@
+{
+  "Fission visual-leading minus auditory-leading illusion at 100 ms": {
+    "n": 21,
+    "estimate": -0.07023809523809524,
+    "interval": [
+      -0.12738095238095237,
+      -0.0119047619047619
+    ]
+  },
+  "Fusion visual-leading minus auditory-leading illusion at 100 ms": {
+    "n": 21,
+    "estimate": 0.01547619047619048,
+    "interval": [
+      -0.019047619047619046,
+      0.05122023809523822
+    ]
+  }
+}

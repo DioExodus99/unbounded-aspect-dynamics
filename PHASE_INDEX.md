@@ -297,3 +297,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 289 | [Do current cue location and signed delay improve prediction in new observers?](notes/PHASE_289_MOTION_HELDOUT.md) |
 | 290 | [Can a second beep make one flash look like two, and does timing matter?](notes/PHASE_290_FLASH_FISSION.md) |
 | 291 | [Does timing influence the reverse illusion of seeing two flashes as one?](notes/PHASE_291_FLASH_FUSION.md) |
+| 292 | [Does it matter which sense leads the flash-count illusion?](notes/PHASE_292_FLASH_DIRECTION.md) |
