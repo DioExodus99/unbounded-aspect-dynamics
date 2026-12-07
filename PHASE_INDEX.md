@@ -320,3 +320,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 312 | [Does phrase parsing improve on the number of local sign changes?](notes/PHASE_312_STATE_PHRASE_GAIN.md) |
 | 313 | [Do short recordings stay equally stationary across waking and sedation?](notes/PHASE_313_WITHIN_SEGMENT.md) |
 | 314 | [Does a participant with higher waking complexity also rank higher under sedation?](notes/PHASE_314_STATE_RANK.md) |
+| 315 | [How often does the state-related entropy change run in the same direction across people?](notes/PHASE_315_INDIVIDUAL_STATE.md) |
