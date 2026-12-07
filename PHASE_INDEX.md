@@ -274,3 +274,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 266 | [Does a higher confidence in physical order coincide with faster responses?](notes/PHASE_266_ORDER_TIME.md) |
 | 267 | [Do people with steeper order judgments also have sharper synchrony judgments?](notes/PHASE_267_PERSON_TASK_TRANSFER.md) |
 | 268 | [Is zero-lag timing sensitivity repeatable within the step experiment?](notes/PHASE_268_WITHIN_TASK_REPEAT.md) |
+| 269 | [Can two opposite phases of a periodic stimulus both appear synchronous?](notes/PHASE_269_OPPOSITE_PHASE.md) |
