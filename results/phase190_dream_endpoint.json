@@ -1,0 +1,18 @@
+{
+  "recalled details interaction gain": {
+    "n": 62,
+    "estimate": -0.0007085332191027215,
+    "interval": [
+      -0.0012673172782197947,
+      -0.00033336542347354775
+    ]
+  },
+  "any affirmed experience interaction gain": {
+    "n": 62,
+    "estimate": -0.0004636215792094923,
+    "interval": [
+      -0.0013888989418138463,
+      0.00033432531608917643
+    ]
+  }
+}

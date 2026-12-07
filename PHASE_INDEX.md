@@ -195,3 +195,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 187 | [Do two locations help predict a reported experience beyond one location?](notes/PHASE_187_TWO_SITES_DREAM.md) |
 | 188 | [Does frontal-by-posterior interaction improve dream recall prediction?](notes/PHASE_188_DREAM_PRODUCT.md) |
 | 189 | [Does the same two-site rule work when the lab changes?](notes/PHASE_189_DREAM_PRODUCT_TRANSFER.md) |
+| 190 | [Does the interaction depend on remembering detail versus endorsing any experience?](notes/PHASE_190_DREAM_ENDPOINT.md) |
