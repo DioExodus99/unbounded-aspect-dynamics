@@ -1,0 +1,29 @@
+{
+  "observers": 18,
+  "readings": [
+    "exact word accuracy",
+    "letter-case accuracy"
+  ],
+  "unrelated": [
+    0.2628610875522222,
+    0.6768264945388889
+  ],
+  "related": [
+    0.45130287416666665,
+    0.6785687069111112
+  ],
+  "unrelated_sphere": [
+    0.3442414867507474,
+    0.8863683891822733,
+    -0.3095946986917852
+  ],
+  "related_sphere": [
+    0.5423890385898013,
+    0.8155237859680052,
+    -0.20182934706836464
+  ],
+  "group_mean_separation_deg": 13.57766017149865,
+  "group_mean_off_constant_b_deg": 0.12005352337757359,
+  "group_mean_off_constant_Y_deg": 7.781203348347075,
+  "median_observer_off_constant_b_deg": 2.2475405064863514
+}

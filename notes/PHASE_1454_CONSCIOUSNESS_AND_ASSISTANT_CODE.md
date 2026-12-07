@@ -10,6 +10,18 @@ The flash example shows why a right answer needs interpretation. At matched disp
 
 There is also evidence against treating a convenient observable as the underlying mechanism. A 10-Hz scalp phase measure failed to improve held-out predictions over task variables and EEG power in 24 development participants. Metabolic and electrical measurements in one human clinical dataset were separated by a median of one day. Those data cannot identify a moment-by-moment energy interaction that generates awareness. In a separate clinical study, 60 of 241 people without observable command following showed a task response on EEG or fMRI, while only 43 of 112 people who visibly followed commands showed the brain-based task response. Either measurement alone can miss evidence. A preregistered comparison of two prominent consciousness theories also challenged predictions of both. The available evidence cannot select one necessary and sufficient physical mechanism. [UAD phase analysis](PHASE_48_DEVELOPMENT_ALPHA.md) · [Energy analysis](PHASE_349_METABOLISM_AND_EEG.md) · [Bodien et al.](https://doi.org/10.1056/NEJMoa2400645) · [Cogitate Consortium](https://doi.org/10.1038/s41586-025-08888-1)
 
+## Applying the new circle equation to human reports
+
+Joe's principle, **“the equation is the answer,”** lets us ask what stays the same while a person's two readings change. Let $a$ be exact word identification and $b$ letter-case accuracy. At the declared scale of one full probability unit, every pair with second reading $k$ lies on
+
+$$
+\boxed{X^2+Y^2+Z^2=1,\qquad Y+kZ=k,\qquad Z<1.}
+$$
+
+Recomputing experiment 3 from the 18 observer records, the group-mean DNE pair changed from $(0.26286,0.67683)$ with an unrelated clue to $(0.45130,0.67857)$ with a related clue. Set $k=0.67683$ using the unrounded baseline internally. The two mean points are **13.58° apart**. Yet the second point is just **0.12° from the circle that preserves the original case accuracy**. This follows by comparing the two spherical latitudes about the circle's normal $(0,1,k)/\sqrt{1+k^2}$. A circle holding spherical $Y$ fixed misses that mean endpoint by 7.78°.
+
+The 0.12° figure applies to the group means. The median observer's distance from their own constant-case circle was **2.25°**. Individual deviations can cancel in a group average. The two conditions used different trials, so their separation describes two measured points and leaves the intervening path unknown. The mathematical result is selective change in the readings. The measured angles have no units of subjective experience. [Recomputed values](../results/assistant_comparison/human_circle.json) · [Calculation](../reproducibility/assistant_comparison/human_circle.py) · [Circle derivation](sphere_relations/PHASE_1452.md)
+
 ## Same cards, same answers, two ways to produce them
 
 We gave the assistant in this conversation one untimed sheet containing 16 new cards. On each card it reported the side of the amber stroke and whether that stroke rose or fell from left to right. The sheet comprised eight pairs of identical stroke geometries with the colors swapped. The assistant knew the design. Its answers and the image were committed before the seed or score was read. A separate Python program then read the same image. It located exact amber pixels, compared their horizontal center with the middle of the card, and used the sign of their horizontal–vertical covariance to obtain the tilt. [Frozen session answers and protocol](https://github.com/DioExodus99/unbounded-aspect-dynamics/commit/eb07acd2e5df3cfd4eaa9cc554ac39d09f8155bf) · [Pixel reader](../reproducibility/assistant_comparison/score.py)
@@ -54,4 +66,5 @@ With Python 3 and Pillow 13, run the command below from the repository root. It 
 
 ```sh
 python reproducibility/assistant_comparison/score.py
+python reproducibility/assistant_comparison/human_circle.py
 ```
