@@ -1,0 +1,26 @@
+{
+  "Subjective minus objective, detection (ms)": {
+    "n": 20,
+    "estimate": -1.1840000000000004,
+    "interval": [
+      -4.891845625,
+      2.26839375
+    ]
+  },
+  "Subjective minus objective, case (ms)": {
+    "n": 20,
+    "estimate": -1.91845,
+    "interval": [
+      -6.032663124999999,
+      2.457659375000002
+    ]
+  },
+  "Case minus detection in threshold gap (ms)": {
+    "n": 20,
+    "estimate": -0.7344499999999999,
+    "interval": [
+      -4.839494374999999,
+      3.638088125
+    ]
+  }
+}

@@ -116,3 +116,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 108 | [Does success uniquely determine reported clarity?](notes/PHASE_108_CORRECT_CLARITY.md) |
 | 109 | [How much does physical contrast shift the detection threshold?](notes/PHASE_109_MASK_CONTRAST.md) |
 | 110 | [Does the chosen interval bias minimum-visibility guesses?](notes/PHASE_110_INTERVAL_BIAS.md) |
+| 111 | [Does the requested discrimination change the gap between fitted thresholds?](notes/PHASE_111_TASK_THRESHOLD_GAP.md) |
