@@ -1,0 +1,18 @@
+{
+  "O1 minus Fp1 alpha gradient, content minus no content": {
+    "n": 23,
+    "estimate": -0.007661914846118007,
+    "interval": [
+      -0.024884654394671316,
+      0.00988874402179867
+    ]
+  },
+  "O1 alpha fraction, content minus no content": {
+    "n": 23,
+    "estimate": 0.017898674414975845,
+    "interval": [
+      -0.008456134782837736,
+      0.050206994523156495
+    ]
+  }
+}
