@@ -227,3 +227,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 219 | [Can synergy be hidden by simultaneous redundancy?](notes/PHASE_219_CANCELLATION.md) |
 | 220 | [Can perfect synchrony arise without direct communication?](notes/PHASE_220_COMMON_DRIVE.md) |
 | 221 | [Can a pair perform a joint computation while its two inputs are uncorrelated?](notes/PHASE_221_UNCORRELATED_PAIR.md) |
+| 222 | [Can the same signals lose all predictive value at the wrong lag?](notes/PHASE_222_LAG_SPECIFICITY.md) |
