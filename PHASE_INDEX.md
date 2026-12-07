@@ -341,3 +341,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 333 | [Could reduced fusion be explained as generally slower answers?](notes/PHASE_333_SPEECH_RESPONSE_TIME.md) |
 | 334 | [Are prior findings about one syllable selective enough to generalize to words?](notes/PHASE_334_WORD_FUSION.md) |
 | 335 | [Is the site-by-content dissociation supported by a direct interaction test?](notes/PHASE_335_SITE_CONTENT_INTERACTION.md) |
+| 336 | [Which visual benefits survive when the fusion measure is reduced?](notes/PHASE_336_INTACT_SPEECH_BENEFITS.md) |
