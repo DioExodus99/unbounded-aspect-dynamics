@@ -1,0 +1,18 @@
+{
+  "High minus low contrast in detection, objective threshold (ms)": {
+    "n": 20,
+    "estimate": -10.028450000000001,
+    "interval": [
+      -12.64269,
+      -7.601593749999996
+    ]
+  },
+  "High minus low contrast in detection, subjective threshold (ms)": {
+    "n": 20,
+    "estimate": -9.711450000000001,
+    "interval": [
+      -13.107544999999996,
+      -6.54415125
+    ]
+  }
+}
