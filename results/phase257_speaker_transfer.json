@@ -1,0 +1,8 @@
+{
+  "M.J. mean absolute error across 9 cells (percentage points)": 12.972222222222221,
+  "M.J. mean signed prediction error": 12.972222222222221,
+  "P.B. mean absolute error across 9 cells (percentage points)": 6.0,
+  "P.B. mean signed prediction error": 3.622222222222222,
+  "L.J. mean absolute error across 9 cells (percentage points)": 16.594444444444445,
+  "L.J. mean signed prediction error": -16.594444444444445
+}
