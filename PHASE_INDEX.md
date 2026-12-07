@@ -358,3 +358,303 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 350 | [How much of a glimpse can our equations lose?](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md) |
 | 351 | [What did the first artificial networks do, and what does a digital fly respond to?](notes/PHASE_351_DIGITAL_FLY.md) |
 | 352 | [Which EEG events can be linked to the original visibility reports?](notes/PHASE_352_BEHAVIOR_EEG_ALIGNMENT.md) |
+| 353 | [How was CIFAR image 6816 classified?](notes/assistant_human/PHASE_353.md) |
+| 354 | [How was CIFAR image 1334 classified?](notes/assistant_human/PHASE_354.md) |
+| 355 | [How was CIFAR image 8633 classified?](notes/assistant_human/PHASE_355.md) |
+| 356 | [How was CIFAR image 4919 classified?](notes/assistant_human/PHASE_356.md) |
+| 357 | [How was CIFAR image 2506 classified?](notes/assistant_human/PHASE_357.md) |
+| 358 | [How was CIFAR image 5969 classified?](notes/assistant_human/PHASE_358.md) |
+| 359 | [How was CIFAR image 9378 classified?](notes/assistant_human/PHASE_359.md) |
+| 360 | [How was CIFAR image 3906 classified?](notes/assistant_human/PHASE_360.md) |
+| 361 | [How was CIFAR image 5069 classified?](notes/assistant_human/PHASE_361.md) |
+| 362 | [How was CIFAR image 4964 classified?](notes/assistant_human/PHASE_362.md) |
+| 363 | [How was CIFAR image 6721 classified?](notes/assistant_human/PHASE_363.md) |
+| 364 | [How was CIFAR image 9325 classified?](notes/assistant_human/PHASE_364.md) |
+| 365 | [How was CIFAR image 4209 classified?](notes/assistant_human/PHASE_365.md) |
+| 366 | [How was CIFAR image 8258 classified?](notes/assistant_human/PHASE_366.md) |
+| 367 | [How was CIFAR image 1535 classified?](notes/assistant_human/PHASE_367.md) |
+| 368 | [How was CIFAR image 1905 classified?](notes/assistant_human/PHASE_368.md) |
+| 369 | [How was CIFAR image 7807 classified?](notes/assistant_human/PHASE_369.md) |
+| 370 | [How was CIFAR image 6381 classified?](notes/assistant_human/PHASE_370.md) |
+| 371 | [How was CIFAR image 4485 classified?](notes/assistant_human/PHASE_371.md) |
+| 372 | [How was CIFAR image 6748 classified?](notes/assistant_human/PHASE_372.md) |
+| 373 | [How was CIFAR image 9509 classified?](notes/assistant_human/PHASE_373.md) |
+| 374 | [How was CIFAR image 832 classified?](notes/assistant_human/PHASE_374.md) |
+| 375 | [How was CIFAR image 9229 classified?](notes/assistant_human/PHASE_375.md) |
+| 376 | [How was CIFAR image 1437 classified?](notes/assistant_human/PHASE_376.md) |
+| 377 | [How was CIFAR image 6755 classified?](notes/assistant_human/PHASE_377.md) |
+| 378 | [How was CIFAR image 3928 classified?](notes/assistant_human/PHASE_378.md) |
+| 379 | [How was CIFAR image 6880 classified?](notes/assistant_human/PHASE_379.md) |
+| 380 | [How was CIFAR image 3769 classified?](notes/assistant_human/PHASE_380.md) |
+| 381 | [How was CIFAR image 4108 classified?](notes/assistant_human/PHASE_381.md) |
+| 382 | [How was CIFAR image 9056 classified?](notes/assistant_human/PHASE_382.md) |
+| 383 | [How was CIFAR image 8667 classified?](notes/assistant_human/PHASE_383.md) |
+| 384 | [How was CIFAR image 897 classified?](notes/assistant_human/PHASE_384.md) |
+| 385 | [How was CIFAR image 55 classified?](notes/assistant_human/PHASE_385.md) |
+| 386 | [How was CIFAR image 6916 classified?](notes/assistant_human/PHASE_386.md) |
+| 387 | [How was CIFAR image 6174 classified?](notes/assistant_human/PHASE_387.md) |
+| 388 | [How was CIFAR image 499 classified?](notes/assistant_human/PHASE_388.md) |
+| 389 | [How was CIFAR image 8174 classified?](notes/assistant_human/PHASE_389.md) |
+| 390 | [How was CIFAR image 6015 classified?](notes/assistant_human/PHASE_390.md) |
+| 391 | [How was CIFAR image 1622 classified?](notes/assistant_human/PHASE_391.md) |
+| 392 | [How was CIFAR image 9476 classified?](notes/assistant_human/PHASE_392.md) |
+| 393 | [How was CIFAR image 9481 classified?](notes/assistant_human/PHASE_393.md) |
+| 394 | [How was CIFAR image 9847 classified?](notes/assistant_human/PHASE_394.md) |
+| 395 | [How was CIFAR image 7389 classified?](notes/assistant_human/PHASE_395.md) |
+| 396 | [How was CIFAR image 9924 classified?](notes/assistant_human/PHASE_396.md) |
+| 397 | [How was CIFAR image 903 classified?](notes/assistant_human/PHASE_397.md) |
+| 398 | [How was CIFAR image 521 classified?](notes/assistant_human/PHASE_398.md) |
+| 399 | [How was CIFAR image 9455 classified?](notes/assistant_human/PHASE_399.md) |
+| 400 | [How was CIFAR image 3658 classified?](notes/assistant_human/PHASE_400.md) |
+| 401 | [How was CIFAR image 7059 classified?](notes/assistant_human/PHASE_401.md) |
+| 402 | [How was CIFAR image 7999 classified?](notes/assistant_human/PHASE_402.md) |
+| 403 | [How was CIFAR image 5217 classified?](notes/assistant_human/PHASE_403.md) |
+| 404 | [How was CIFAR image 3490 classified?](notes/assistant_human/PHASE_404.md) |
+| 405 | [How was CIFAR image 6594 classified?](notes/assistant_human/PHASE_405.md) |
+| 406 | [How was CIFAR image 4181 classified?](notes/assistant_human/PHASE_406.md) |
+| 407 | [How was CIFAR image 154 classified?](notes/assistant_human/PHASE_407.md) |
+| 408 | [How was CIFAR image 2078 classified?](notes/assistant_human/PHASE_408.md) |
+| 409 | [How was CIFAR image 6900 classified?](notes/assistant_human/PHASE_409.md) |
+| 410 | [How was CIFAR image 5172 classified?](notes/assistant_human/PHASE_410.md) |
+| 411 | [How was CIFAR image 9176 classified?](notes/assistant_human/PHASE_411.md) |
+| 412 | [How was CIFAR image 4615 classified?](notes/assistant_human/PHASE_412.md) |
+| 413 | [Did the assistant supply the first-ranked completion “chalk”?](notes/assistant_human/PHASE_413.md) |
+| 414 | [Did the assistant supply the first-ranked completion “do”?](notes/assistant_human/PHASE_414.md) |
+| 415 | [Did the assistant supply the first-ranked completion “beach”?](notes/assistant_human/PHASE_415.md) |
+| 416 | [Did the assistant supply the first-ranked completion “sick”?](notes/assistant_human/PHASE_416.md) |
+| 417 | [Did the assistant supply the first-ranked completion “model”?](notes/assistant_human/PHASE_417.md) |
+| 418 | [Did the assistant supply the first-ranked completion “glasses”?](notes/assistant_human/PHASE_418.md) |
+| 419 | [Did the assistant supply the first-ranked completion “seeds”?](notes/assistant_human/PHASE_419.md) |
+| 420 | [Did the assistant supply the first-ranked completion “tan”?](notes/assistant_human/PHASE_420.md) |
+| 421 | [Did the assistant supply the first-ranked completion “fit”?](notes/assistant_human/PHASE_421.md) |
+| 422 | [Did the assistant supply the first-ranked completion “udder”?](notes/assistant_human/PHASE_422.md) |
+| 423 | [Did the assistant supply the first-ranked completion “moat”?](notes/assistant_human/PHASE_423.md) |
+| 424 | [Did the assistant supply the first-ranked completion “tube”?](notes/assistant_human/PHASE_424.md) |
+| 425 | [Did the assistant supply the first-ranked completion “eat”?](notes/assistant_human/PHASE_425.md) |
+| 426 | [Did the assistant supply the first-ranked completion “rich”?](notes/assistant_human/PHASE_426.md) |
+| 427 | [Did the assistant supply the first-ranked completion “well”?](notes/assistant_human/PHASE_427.md) |
+| 428 | [Did the assistant supply the first-ranked completion “plane”?](notes/assistant_human/PHASE_428.md) |
+| 429 | [Did the assistant supply the first-ranked completion “soil”?](notes/assistant_human/PHASE_429.md) |
+| 430 | [Did the assistant supply the first-ranked completion “out”?](notes/assistant_human/PHASE_430.md) |
+| 431 | [Did the assistant supply the first-ranked completion “looked”?](notes/assistant_human/PHASE_431.md) |
+| 432 | [Did the assistant supply the first-ranked completion “ears”?](notes/assistant_human/PHASE_432.md) |
+| 433 | [Did the assistant supply the first-ranked completion “teeth”?](notes/assistant_human/PHASE_433.md) |
+| 434 | [Did the assistant supply the first-ranked completion “instructions”?](notes/assistant_human/PHASE_434.md) |
+| 435 | [Did the assistant supply the first-ranked completion “soda”?](notes/assistant_human/PHASE_435.md) |
+| 436 | [Did the assistant supply the first-ranked completion “tire”?](notes/assistant_human/PHASE_436.md) |
+| 437 | [Did the assistant supply the first-ranked completion “keys”?](notes/assistant_human/PHASE_437.md) |
+| 438 | [Did the assistant supply the first-ranked completion “hit”?](notes/assistant_human/PHASE_438.md) |
+| 439 | [Did the assistant supply the first-ranked completion “rest”?](notes/assistant_human/PHASE_439.md) |
+| 440 | [Did the assistant supply the first-ranked completion “leash”?](notes/assistant_human/PHASE_440.md) |
+| 441 | [Did the assistant supply the first-ranked completion “laugh”?](notes/assistant_human/PHASE_441.md) |
+| 442 | [Did the assistant supply the first-ranked completion “girls”?](notes/assistant_human/PHASE_442.md) |
+| 443 | [Did the assistant supply the first-ranked completion “beach”?](notes/assistant_human/PHASE_443.md) |
+| 444 | [Did the assistant supply the first-ranked completion “ignition”?](notes/assistant_human/PHASE_444.md) |
+| 445 | [Did the assistant supply the first-ranked completion “sign”?](notes/assistant_human/PHASE_445.md) |
+| 446 | [Did the assistant supply the first-ranked completion “rut”?](notes/assistant_human/PHASE_446.md) |
+| 447 | [Did the assistant supply the first-ranked completion “dog”?](notes/assistant_human/PHASE_447.md) |
+| 448 | [Did the assistant supply the first-ranked completion “cow”?](notes/assistant_human/PHASE_448.md) |
+| 449 | [Did the assistant supply the first-ranked completion “fit”?](notes/assistant_human/PHASE_449.md) |
+| 450 | [Did the assistant supply the first-ranked completion “done”?](notes/assistant_human/PHASE_450.md) |
+| 451 | [Did the assistant supply the first-ranked completion “boar”?](notes/assistant_human/PHASE_451.md) |
+| 452 | [Did the assistant supply the first-ranked completion “buck”?](notes/assistant_human/PHASE_452.md) |
+| 453 | [Did the assistant supply the first-ranked completion “fight”?](notes/assistant_human/PHASE_453.md) |
+| 454 | [Did the assistant supply the first-ranked completion “teeth”?](notes/assistant_human/PHASE_454.md) |
+| 455 | [Did the assistant supply the first-ranked completion “prince”?](notes/assistant_human/PHASE_455.md) |
+| 456 | [Did the assistant supply the first-ranked completion “fate”?](notes/assistant_human/PHASE_456.md) |
+| 457 | [Did the assistant supply the first-ranked completion “cried”?](notes/assistant_human/PHASE_457.md) |
+| 458 | [Did the assistant supply the first-ranked completion “gross”?](notes/assistant_human/PHASE_458.md) |
+| 459 | [Did the assistant supply the first-ranked completion “bucket”?](notes/assistant_human/PHASE_459.md) |
+| 460 | [Did the assistant supply the first-ranked completion “zip”?](notes/assistant_human/PHASE_460.md) |
+| 461 | [Did the assistant supply the first-ranked completion “guitar”?](notes/assistant_human/PHASE_461.md) |
+| 462 | [Did the assistant supply the first-ranked completion “look”?](notes/assistant_human/PHASE_462.md) |
+| 463 | [Did the assistant supply the first-ranked completion “chatterbox”?](notes/assistant_human/PHASE_463.md) |
+| 464 | [Did the assistant supply the first-ranked completion “stupid”?](notes/assistant_human/PHASE_464.md) |
+| 465 | [Did the assistant supply the first-ranked completion “crash”?](notes/assistant_human/PHASE_465.md) |
+| 466 | [Did the assistant supply the first-ranked completion “bait”?](notes/assistant_human/PHASE_466.md) |
+| 467 | [Did the assistant supply the first-ranked completion “move”?](notes/assistant_human/PHASE_467.md) |
+| 468 | [Did the assistant supply the first-ranked completion “size”?](notes/assistant_human/PHASE_468.md) |
+| 469 | [Did the assistant supply the first-ranked completion “cry”?](notes/assistant_human/PHASE_469.md) |
+| 470 | [Did the assistant supply the first-ranked completion “pig”?](notes/assistant_human/PHASE_470.md) |
+| 471 | [Did the assistant supply the first-ranked completion “job”?](notes/assistant_human/PHASE_471.md) |
+| 472 | [Did the assistant supply the first-ranked completion “bed”?](notes/assistant_human/PHASE_472.md) |
+| 473 | [What follows from all A are B and some B are C?](notes/assistant_human/PHASE_473.md) |
+| 474 | [What follows from no A are B and all C are B?](notes/assistant_human/PHASE_474.md) |
+| 475 | [What follows from no A are B and some B are C?](notes/assistant_human/PHASE_475.md) |
+| 476 | [What follows from no A are B and some B are not C?](notes/assistant_human/PHASE_476.md) |
+| 477 | [What follows from some A are not B and no C are B?](notes/assistant_human/PHASE_477.md) |
+| 478 | [What follows from all B are A and some C are B?](notes/assistant_human/PHASE_478.md) |
+| 479 | [What follows from all A are B and some B are not C?](notes/assistant_human/PHASE_479.md) |
+| 480 | [What follows from some A are not B and all B are C?](notes/assistant_human/PHASE_480.md) |
+| 481 | [What follows from all A are B and some C are not B?](notes/assistant_human/PHASE_481.md) |
+| 482 | [What follows from no B are A and some C are not B?](notes/assistant_human/PHASE_482.md) |
+| 483 | [What follows from some A are B and no C are B?](notes/assistant_human/PHASE_483.md) |
+| 484 | [What follows from some B are not A and all C are B?](notes/assistant_human/PHASE_484.md) |
+| 485 | [What follows from some A are not B and some B are C?](notes/assistant_human/PHASE_485.md) |
+| 486 | [What follows from all A are B and no B are C?](notes/assistant_human/PHASE_486.md) |
+| 487 | [What follows from all A are B and all C are B?](notes/assistant_human/PHASE_487.md) |
+| 488 | [What follows from some A are not B and no B are C?](notes/assistant_human/PHASE_488.md) |
+| 489 | [What follows from some B are not A and no B are C?](notes/assistant_human/PHASE_489.md) |
+| 490 | [What follows from some A are B and some C are B?](notes/assistant_human/PHASE_490.md) |
+| 491 | [What follows from some B are A and no B are C?](notes/assistant_human/PHASE_491.md) |
+| 492 | [What follows from no A are B and no C are B?](notes/assistant_human/PHASE_492.md) |
+| 493 | [What follows from some B are A and no C are B?](notes/assistant_human/PHASE_493.md) |
+| 494 | [What follows from some A are B and all C are B?](notes/assistant_human/PHASE_494.md) |
+| 495 | [What follows from some B are A and some C are not B?](notes/assistant_human/PHASE_495.md) |
+| 496 | [What follows from no B are A and all B are C?](notes/assistant_human/PHASE_496.md) |
+| 497 | [What follows from some A are B and all B are C?](notes/assistant_human/PHASE_497.md) |
+| 498 | [What follows from no B are A and no B are C?](notes/assistant_human/PHASE_498.md) |
+| 499 | [What follows from some A are B and some B are C?](notes/assistant_human/PHASE_499.md) |
+| 500 | [What follows from all B are A and all C are B?](notes/assistant_human/PHASE_500.md) |
+| 501 | [What follows from no B are A and all C are B?](notes/assistant_human/PHASE_501.md) |
+| 502 | [What follows from some B are not A and some C are B?](notes/assistant_human/PHASE_502.md) |
+| 503 | [What follows from all B are A and no B are C?](notes/assistant_human/PHASE_503.md) |
+| 504 | [What follows from some A are B and some B are not C?](notes/assistant_human/PHASE_504.md) |
+| 505 | [What follows from all A are B and no C are B?](notes/assistant_human/PHASE_505.md) |
+| 506 | [What follows from some B are not A and some B are not C?](notes/assistant_human/PHASE_506.md) |
+| 507 | [What follows from some A are not B and all C are B?](notes/assistant_human/PHASE_507.md) |
+| 508 | [What follows from some B are not A and all B are C?](notes/assistant_human/PHASE_508.md) |
+| 509 | [What follows from some B are A and all B are C?](notes/assistant_human/PHASE_509.md) |
+| 510 | [What follows from no B are A and some B are C?](notes/assistant_human/PHASE_510.md) |
+| 511 | [What follows from no B are A and some C are B?](notes/assistant_human/PHASE_511.md) |
+| 512 | [What follows from some A are not B and some C are B?](notes/assistant_human/PHASE_512.md) |
+| 513 | [What follows from all B are A and some C are not B?](notes/assistant_human/PHASE_513.md) |
+| 514 | [What follows from some B are not A and no C are B?](notes/assistant_human/PHASE_514.md) |
+| 515 | [What follows from some A are not B and some C are not B?](notes/assistant_human/PHASE_515.md) |
+| 516 | [What follows from all B are A and some B are not C?](notes/assistant_human/PHASE_516.md) |
+| 517 | [What follows from some B are A and some B are C?](notes/assistant_human/PHASE_517.md) |
+| 518 | [What follows from all B are A and no C are B?](notes/assistant_human/PHASE_518.md) |
+| 519 | [What follows from no A are B and some C are not B?](notes/assistant_human/PHASE_519.md) |
+| 520 | [What follows from no A are B and all B are C?](notes/assistant_human/PHASE_520.md) |
+| 521 | [What follows from some B are A and some B are not C?](notes/assistant_human/PHASE_521.md) |
+| 522 | [What follows from some B are A and some C are B?](notes/assistant_human/PHASE_522.md) |
+| 523 | [What follows from some A are B and some C are not B?](notes/assistant_human/PHASE_523.md) |
+| 524 | [What follows from all B are A and some B are C?](notes/assistant_human/PHASE_524.md) |
+| 525 | [What follows from all A are B and all B are C?](notes/assistant_human/PHASE_525.md) |
+| 526 | [What follows from some A are not B and some B are not C?](notes/assistant_human/PHASE_526.md) |
+| 527 | [What follows from no A are B and no B are C?](notes/assistant_human/PHASE_527.md) |
+| 528 | [What follows from some B are A and all C are B?](notes/assistant_human/PHASE_528.md) |
+| 529 | [What follows from no B are A and no C are B?](notes/assistant_human/PHASE_529.md) |
+| 530 | [What follows from all A are B and some C are B?](notes/assistant_human/PHASE_530.md) |
+| 531 | [What follows from some B are not A and some B are C?](notes/assistant_human/PHASE_531.md) |
+| 532 | [What follows from no A are B and some C are B?](notes/assistant_human/PHASE_532.md) |
+| 533 | [Which lottery did people choose on problem 3747?](notes/assistant_human/PHASE_533.md) |
+| 534 | [Which lottery did people choose on problem 4855?](notes/assistant_human/PHASE_534.md) |
+| 535 | [Which lottery did people choose on problem 3989?](notes/assistant_human/PHASE_535.md) |
+| 536 | [Which lottery did people choose on problem 6592?](notes/assistant_human/PHASE_536.md) |
+| 537 | [Which lottery did people choose on problem 5151?](notes/assistant_human/PHASE_537.md) |
+| 538 | [Which lottery did people choose on problem 4999?](notes/assistant_human/PHASE_538.md) |
+| 539 | [Which lottery did people choose on problem 5900?](notes/assistant_human/PHASE_539.md) |
+| 540 | [Which lottery did people choose on problem 2234?](notes/assistant_human/PHASE_540.md) |
+| 541 | [Which lottery did people choose on problem 6263?](notes/assistant_human/PHASE_541.md) |
+| 542 | [Which lottery did people choose on problem 2552?](notes/assistant_human/PHASE_542.md) |
+| 543 | [Which lottery did people choose on problem 3741?](notes/assistant_human/PHASE_543.md) |
+| 544 | [Which lottery did people choose on problem 2247?](notes/assistant_human/PHASE_544.md) |
+| 545 | [Which lottery did people choose on problem 1745?](notes/assistant_human/PHASE_545.md) |
+| 546 | [Which lottery did people choose on problem 2309?](notes/assistant_human/PHASE_546.md) |
+| 547 | [Which lottery did people choose on problem 5661?](notes/assistant_human/PHASE_547.md) |
+| 548 | [Which lottery did people choose on problem 4754?](notes/assistant_human/PHASE_548.md) |
+| 549 | [Which lottery did people choose on problem 5994?](notes/assistant_human/PHASE_549.md) |
+| 550 | [Which lottery did people choose on problem 4245?](notes/assistant_human/PHASE_550.md) |
+| 551 | [Which lottery did people choose on problem 2278?](notes/assistant_human/PHASE_551.md) |
+| 552 | [Which lottery did people choose on problem 4620?](notes/assistant_human/PHASE_552.md) |
+| 553 | [Which lottery did people choose on problem 561?](notes/assistant_human/PHASE_553.md) |
+| 554 | [Which lottery did people choose on problem 42?](notes/assistant_human/PHASE_554.md) |
+| 555 | [Which lottery did people choose on problem 1971?](notes/assistant_human/PHASE_555.md) |
+| 556 | [Which lottery did people choose on problem 774?](notes/assistant_human/PHASE_556.md) |
+| 557 | [Which lottery did people choose on problem 5135?](notes/assistant_human/PHASE_557.md) |
+| 558 | [Which lottery did people choose on problem 3440?](notes/assistant_human/PHASE_558.md) |
+| 559 | [Which lottery did people choose on problem 1077?](notes/assistant_human/PHASE_559.md) |
+| 560 | [Which lottery did people choose on problem 4736?](notes/assistant_human/PHASE_560.md) |
+| 561 | [Which lottery did people choose on problem 4270?](notes/assistant_human/PHASE_561.md) |
+| 562 | [Which lottery did people choose on problem 4652?](notes/assistant_human/PHASE_562.md) |
+| 563 | [Which lottery did people choose on problem 4845?](notes/assistant_human/PHASE_563.md) |
+| 564 | [Which lottery did people choose on problem 422?](notes/assistant_human/PHASE_564.md) |
+| 565 | [Which lottery did people choose on problem 4169?](notes/assistant_human/PHASE_565.md) |
+| 566 | [Which lottery did people choose on problem 3475?](notes/assistant_human/PHASE_566.md) |
+| 567 | [Which lottery did people choose on problem 1216?](notes/assistant_human/PHASE_567.md) |
+| 568 | [Which lottery did people choose on problem 1556?](notes/assistant_human/PHASE_568.md) |
+| 569 | [Which lottery did people choose on problem 1808?](notes/assistant_human/PHASE_569.md) |
+| 570 | [Which lottery did people choose on problem 5571?](notes/assistant_human/PHASE_570.md) |
+| 571 | [Which lottery did people choose on problem 4504?](notes/assistant_human/PHASE_571.md) |
+| 572 | [Which lottery did people choose on problem 1923?](notes/assistant_human/PHASE_572.md) |
+| 573 | [Which lottery did people choose on problem 4738?](notes/assistant_human/PHASE_573.md) |
+| 574 | [Which lottery did people choose on problem 1916?](notes/assistant_human/PHASE_574.md) |
+| 575 | [Which lottery did people choose on problem 2440?](notes/assistant_human/PHASE_575.md) |
+| 576 | [Which lottery did people choose on problem 3108?](notes/assistant_human/PHASE_576.md) |
+| 577 | [Which lottery did people choose on problem 2156?](notes/assistant_human/PHASE_577.md) |
+| 578 | [Which lottery did people choose on problem 3980?](notes/assistant_human/PHASE_578.md) |
+| 579 | [Which lottery did people choose on problem 3751?](notes/assistant_human/PHASE_579.md) |
+| 580 | [Which lottery did people choose on problem 6259?](notes/assistant_human/PHASE_580.md) |
+| 581 | [Which lottery did people choose on problem 3792?](notes/assistant_human/PHASE_581.md) |
+| 582 | [Which lottery did people choose on problem 5168?](notes/assistant_human/PHASE_582.md) |
+| 583 | [Which lottery did people choose on problem 156?](notes/assistant_human/PHASE_583.md) |
+| 584 | [Which lottery did people choose on problem 5560?](notes/assistant_human/PHASE_584.md) |
+| 585 | [Which lottery did people choose on problem 583?](notes/assistant_human/PHASE_585.md) |
+| 586 | [Which lottery did people choose on problem 5047?](notes/assistant_human/PHASE_586.md) |
+| 587 | [Which lottery did people choose on problem 4009?](notes/assistant_human/PHASE_587.md) |
+| 588 | [Which lottery did people choose on problem 3657?](notes/assistant_human/PHASE_588.md) |
+| 589 | [Which lottery did people choose on problem 1162?](notes/assistant_human/PHASE_589.md) |
+| 590 | [Which lottery did people choose on problem 1110?](notes/assistant_human/PHASE_590.md) |
+| 591 | [Which lottery did people choose on problem 1023?](notes/assistant_human/PHASE_591.md) |
+| 592 | [Which lottery did people choose on problem 1559?](notes/assistant_human/PHASE_592.md) |
+| 593 | [How easy did people find “brown” to imagine?](notes/assistant_human/PHASE_593.md) |
+| 594 | [How easy did people find “send” to imagine?](notes/assistant_human/PHASE_594.md) |
+| 595 | [How easy did people find “kidney” to imagine?](notes/assistant_human/PHASE_595.md) |
+| 596 | [How easy did people find “manner” to imagine?](notes/assistant_human/PHASE_596.md) |
+| 597 | [How easy did people find “industrial” to imagine?](notes/assistant_human/PHASE_597.md) |
+| 598 | [How easy did people find “cautious” to imagine?](notes/assistant_human/PHASE_598.md) |
+| 599 | [How easy did people find “tour” to imagine?](notes/assistant_human/PHASE_599.md) |
+| 600 | [How easy did people find “lipstick” to imagine?](notes/assistant_human/PHASE_600.md) |
+| 601 | [How easy did people find “burial” to imagine?](notes/assistant_human/PHASE_601.md) |
+| 602 | [How easy did people find “experiment” to imagine?](notes/assistant_human/PHASE_602.md) |
+| 603 | [How easy did people find “common” to imagine?](notes/assistant_human/PHASE_603.md) |
+| 604 | [How easy did people find “applied” to imagine?](notes/assistant_human/PHASE_604.md) |
+| 605 | [How easy did people find “peddle” to imagine?](notes/assistant_human/PHASE_605.md) |
+| 606 | [How easy did people find “trout” to imagine?](notes/assistant_human/PHASE_606.md) |
+| 607 | [How easy did people find “deluge” to imagine?](notes/assistant_human/PHASE_607.md) |
+| 608 | [How easy did people find “amaze” to imagine?](notes/assistant_human/PHASE_608.md) |
+| 609 | [How easy did people find “hour” to imagine?](notes/assistant_human/PHASE_609.md) |
+| 610 | [How easy did people find “practice” to imagine?](notes/assistant_human/PHASE_610.md) |
+| 611 | [How easy did people find “terrifying” to imagine?](notes/assistant_human/PHASE_611.md) |
+| 612 | [How easy did people find “black” to imagine?](notes/assistant_human/PHASE_612.md) |
+| 613 | [How easy did people find “set” to imagine?](notes/assistant_human/PHASE_613.md) |
+| 614 | [How easy did people find “swimming” to imagine?](notes/assistant_human/PHASE_614.md) |
+| 615 | [How easy did people find “cottage” to imagine?](notes/assistant_human/PHASE_615.md) |
+| 616 | [How easy did people find “vanity” to imagine?](notes/assistant_human/PHASE_616.md) |
+| 617 | [How easy did people find “dread” to imagine?](notes/assistant_human/PHASE_617.md) |
+| 618 | [How easy did people find “archaeology” to imagine?](notes/assistant_human/PHASE_618.md) |
+| 619 | [How easy did people find “electronic” to imagine?](notes/assistant_human/PHASE_619.md) |
+| 620 | [How easy did people find “quantum” to imagine?](notes/assistant_human/PHASE_620.md) |
+| 621 | [How easy did people find “armoury” to imagine?](notes/assistant_human/PHASE_621.md) |
+| 622 | [How easy did people find “hint” to imagine?](notes/assistant_human/PHASE_622.md) |
+| 623 | [How easy did people find “kidnap” to imagine?](notes/assistant_human/PHASE_623.md) |
+| 624 | [How easy did people find “clean” to imagine?](notes/assistant_human/PHASE_624.md) |
+| 625 | [How easy did people find “goldfish” to imagine?](notes/assistant_human/PHASE_625.md) |
+| 626 | [How easy did people find “interesting” to imagine?](notes/assistant_human/PHASE_626.md) |
+| 627 | [How easy did people find “champion” to imagine?](notes/assistant_human/PHASE_627.md) |
+| 628 | [How easy did people find “dock” to imagine?](notes/assistant_human/PHASE_628.md) |
+| 629 | [How easy did people find “fight” to imagine?](notes/assistant_human/PHASE_629.md) |
+| 630 | [How easy did people find “diabetes” to imagine?](notes/assistant_human/PHASE_630.md) |
+| 631 | [How easy did people find “discovery” to imagine?](notes/assistant_human/PHASE_631.md) |
+| 632 | [How easy did people find “erode” to imagine?](notes/assistant_human/PHASE_632.md) |
+| 633 | [How easy did people find “surprise” to imagine?](notes/assistant_human/PHASE_633.md) |
+| 634 | [How easy did people find “tread” to imagine?](notes/assistant_human/PHASE_634.md) |
+| 635 | [How easy did people find “jumble” to imagine?](notes/assistant_human/PHASE_635.md) |
+| 636 | [How easy did people find “garden” to imagine?](notes/assistant_human/PHASE_636.md) |
+| 637 | [How easy did people find “legend” to imagine?](notes/assistant_human/PHASE_637.md) |
+| 638 | [How easy did people find “tiny” to imagine?](notes/assistant_human/PHASE_638.md) |
+| 639 | [How easy did people find “coffin” to imagine?](notes/assistant_human/PHASE_639.md) |
+| 640 | [How easy did people find “cheque” to imagine?](notes/assistant_human/PHASE_640.md) |
+| 641 | [How easy did people find “rank” to imagine?](notes/assistant_human/PHASE_641.md) |
+| 642 | [How easy did people find “cellar” to imagine?](notes/assistant_human/PHASE_642.md) |
+| 643 | [How easy did people find “monkey” to imagine?](notes/assistant_human/PHASE_643.md) |
+| 644 | [How easy did people find “banal” to imagine?](notes/assistant_human/PHASE_644.md) |
+| 645 | [How easy did people find “malicious” to imagine?](notes/assistant_human/PHASE_645.md) |
+| 646 | [How easy did people find “trellis” to imagine?](notes/assistant_human/PHASE_646.md) |
+| 647 | [How easy did people find “chew” to imagine?](notes/assistant_human/PHASE_647.md) |
+| 648 | [How easy did people find “scary” to imagine?](notes/assistant_human/PHASE_648.md) |
+| 649 | [How easy did people find “melon” to imagine?](notes/assistant_human/PHASE_649.md) |
+| 650 | [How easy did people find “residue” to imagine?](notes/assistant_human/PHASE_650.md) |
+| 651 | [How easy did people find “duke” to imagine?](notes/assistant_human/PHASE_651.md) |
+| 652 | [How easy did people find “physician” to imagine?](notes/assistant_human/PHASE_652.md) |

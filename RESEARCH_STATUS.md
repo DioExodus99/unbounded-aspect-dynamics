@@ -1,6 +1,10 @@
 # Research status and claim boundaries
 
-## Current status through Phase 350
+## Current status through Phase 652
+
+A single assistant’s frozen answers were scored on 300 items drawn from five public human datasets. Agreement varied by task and stimulus. The 300 comparisons measure outputs. A separate human analysis relates reported glimpses to word detection and letter-case judgments. The evidence leaves the proposed biological origin of subjective experience open. [Synthesis and limitations](notes/ASSISTANT_HUMAN_353_652.md) · [Observed responses](results/assistant_human/assistant_responses.tsv)
+
+## Status through Phase 350
 
 The same set of reports yielded 77.5% with at least a glimpse and 49.9% with at least some identifiable detail. What counts as a positive result therefore depends on which report distinctions the model retains. The analysis supplies no answer to whether mathematics can explain subjective experience itself. [Equations and behavioral data](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md)
 

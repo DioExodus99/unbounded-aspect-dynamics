@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 353–652, comparing an assistant’s answers with human responses
+
+Across 300 items, one assistant matched the most frequent sentence ending 49 times in 60 and chose the majority lottery option 53 times in 60. On one image it answered “frog” while all 50 human observers answered “cat.” A separate cross-tabulation of 6,079 masked-word trials connects human decisions with what people reported seeing. [Analysis and all 300 phases](notes/ASSISTANT_HUMAN_353_652.md) · [Item-level data](results/assistant_human/comparisons.tsv)
+
 ## Phase 352, linking EEG events to behavioral reports
 
 In 22 development recordings from ds005273, 12,960 EEG trial outcomes agreed with the behavioral logs after matching on stimuli and timing. All 731 matched code-58 trials lacked a valid visibility report. [Paired audit and participant 27](notes/PHASE_352_BEHAVIOR_EEG_ALIGNMENT.md)
