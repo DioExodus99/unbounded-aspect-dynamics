@@ -220,3 +220,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 212 | [Is sustained content activity distributed across every responsive posterior site?](notes/PHASE_212_SUSTAINED_SUBSET.md) |
 | 213 | [Does perception require the predicted prefrontal onset-and-offset waveform?](notes/PHASE_213_OFFSET_IGNITION.md) |
 | 214 | [Does every feature stay decodable for as long as its object is present?](notes/PHASE_214_FEATURE_MAINTENANCE.md) |
+| 215 | [Is sustained posterior gamma-phase synchrony necessary in the tested visual task?](notes/PHASE_215_GAMMA_SYNCHRONY.md) |
