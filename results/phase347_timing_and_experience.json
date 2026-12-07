@@ -1,0 +1,18 @@
+{
+  "DNE left: lab change (percentage points)": {
+    "n": 21,
+    "estimate": 35.5952380952381,
+    "interval": [
+      27.380952380952383,
+      44.404761904761905
+    ]
+  },
+  "DNE right: online change (percentage points)": {
+    "n": 21,
+    "estimate": 35.11904761904762,
+    "interval": [
+      26.544642857142858,
+      44.761904761904766
+    ]
+  }
+}

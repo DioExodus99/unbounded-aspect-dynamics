@@ -1,6 +1,10 @@
 # Research status and claim boundaries
 
-## Current status through Phase 247
+## Current status through Phase 347
+
+Changing the timing between a sound and a visual event changes reported content in multiple tasks. Published cortical interventions add evidence for a role of the left posterior superior temporal sulcus in a particular speech illusion. A tested pairwise EEG timing statistic showed mixed held-out results for dream recall. The studies leave the origin of subjective experience open. [Evidence, alternatives and next discriminating test](notes/PHASE_347_TIMING_AND_EXPERIENCE.md) · [Reproduction guide](reproducibility/TIMING_SERIES.md)
+
+## Status through Phase 247
 
 The [current synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) documents raw EEG and behavioral reanalyses, comparisons of published fMRI maps, and exact counterexamples. Changing visible speech cues changed reports of the same recorded sound. A proposed two-channel interaction failed to improve prediction in the primary held-out EEG comparisons. The causal mechanism of subjective experience remains open. The [phase index](PHASE_INDEX.md) and [reproduction guide](reproducibility/ACTION_SERIES.md) link the complete calculations.
 

@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 248–347, what does timing change about experience?
+
+The [Phase 347 synthesis](notes/PHASE_347_TIMING_AND_EXPERIENCE.md) follows the timing hypothesis from hearing syllables and counting flashes to cortical perturbation, learning and dream recall. Published condition means, original response files and original EEG have distinct roles in the analysis. [All phases](PHASE_INDEX.md) · [Reproduce the 100 calculations](reproducibility/TIMING_SERIES.md)
+
 ## Phases 148–247, is consciousness synergy in action?
 
 The [Phase 247 synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) tests Joe Lewis’s hypothesis against changes in perceived speech, state-dependent brain networks and predictions of dream reports. Each of the 100 phases includes its calculation, result, and limits. [Phase index](PHASE_INDEX.md) · [Reproduce the series](reproducibility/ACTION_SERIES.md)
