@@ -240,3 +240,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 232 | [Does the identity of the visible syllable matter beyond the presence of a face?](notes/PHASE_232_VISEME_SELECTIVITY.md) |
 | 233 | [Does stricter scoring erase the shift in reported syllable?](notes/PHASE_233_RESPONSE_CODING.md) |
 | 234 | [Does every listener always give the same answer to the classic pairing?](notes/PHASE_234_WITHIN_LISTENER_VARIATION.md) |
+| 235 | [Does the visual effect require late exposure to the task?](notes/PHASE_235_EXPOSURE_ORDER.md) |

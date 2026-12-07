@@ -1,0 +1,50 @@
+{
+  "Talker 1 first mixed block, ga-minus-ba": {
+    "n": 19,
+    "estimate": 0.2570175438596491,
+    "interval": [
+      0.09649122807017545,
+      0.4456140350877193
+    ]
+  },
+  "Talker 1 last mixed block, ga-minus-ba": {
+    "n": 13,
+    "estimate": 0.25,
+    "interval": [
+      0.0959935897435898,
+      0.41666666666666663
+    ]
+  },
+  "Talker 1 change in visual effect, paired eligible listeners": {
+    "n": 13,
+    "estimate": 0.0282051282051282,
+    "interval": [
+      -0.14102564102564102,
+      0.2128525641025642
+    ]
+  },
+  "Talker 2 first mixed block, ga-minus-ba": {
+    "n": 9,
+    "estimate": 0.700949975949976,
+    "interval": [
+      0.5629599567099567,
+      0.8352693602693603
+    ]
+  },
+  "Talker 2 last mixed block, ga-minus-ba": {
+    "n": 9,
+    "estimate": 0.4828924162257495,
+    "interval": [
+      0.2768694885361551,
+      0.6754850088183422
+    ]
+  },
+  "Talker 2 change in visual effect, paired eligible listeners": {
+    "n": 9,
+    "estimate": -0.21805755972422636,
+    "interval": [
+      -0.3646900553150553,
+      -0.09627475148308474
+    ]
+  }
+}
