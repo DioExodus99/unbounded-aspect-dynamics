@@ -1,0 +1,16 @@
+{
+  "source": "https://doi.org/10.1038/s41586-024-07763-9",
+  "source_panel": "Figure 2c, 50 Hz computational activation",
+  "counting_unit": "cell type",
+  "cell_types": 106,
+  "true_positive": 10,
+  "false_positive": 1,
+  "false_negative": 4,
+  "true_negative": 91,
+  "accuracy": 0.9528301886792453,
+  "always_predict_no_extension_accuracy": 0.8679245283018868,
+  "positive_predictive_value": 0.9090909090909091,
+  "sensitivity": 0.7142857142857143,
+  "specificity": 0.9891304347826086,
+  "balanced_accuracy": 0.8517080745341614
+}

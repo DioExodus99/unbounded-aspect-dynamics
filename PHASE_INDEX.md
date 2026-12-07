@@ -356,3 +356,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 348 | [Do neurons and their energy supply have to peak together?](notes/PHASE_348_ENERGY_TIMING.md) |
 | 349 | [Do glucose uptake and EEG together tell us more about responsiveness?](notes/PHASE_349_METABOLISM_AND_EEG.md) |
 | 350 | [How much of a glimpse can our equations lose?](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md) |
+| 351 | [What did the first artificial networks do, and what does a digital fly respond to?](notes/PHASE_351_DIGITAL_FLY.md) |

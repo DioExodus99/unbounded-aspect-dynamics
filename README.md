@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 351, from early neural networks to the digital fly
+
+A fly brain model identified 10 of the 14 tested cell types whose activation produced a feeding movement. The phase traces the early neural machines, compares predictions with living flies and examines how later simulations turn neural signals into visible movement. [Historical sources, experimental comparison and calculation](notes/PHASE_351_DIGITAL_FLY.md)
+
 ## Phase 350, what changes when a glimpse is scored as unseen?
 
 In 6,079 masked-word trials, the fraction counted as seen shifted by 27.6 percentage points when the same reports were required to contain identifiable detail. The calculation also shows how to compare the angular size of a target across viewing distances. [Measurement, equations and limits](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md)
