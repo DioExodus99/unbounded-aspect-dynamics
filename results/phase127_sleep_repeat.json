@@ -1,0 +1,12 @@
+{
+  "People with repeated observations within stage": 193,
+  "Eligible person-stage cells": 323,
+  "Fraction of repeated stages showing both reports, averaged by person": {
+    "n": 193,
+    "estimate": 0.3812607944732297,
+    "interval": [
+      0.32511873920552675,
+      0.4421416234887738
+    ]
+  }
+}
