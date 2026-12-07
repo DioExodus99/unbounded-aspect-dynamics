@@ -190,3 +190,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 182 | [Does measured timing improve an additive power model?](notes/PHASE_182_SEDATION_COUPLING.md) |
 | 183 | [Does temporal coupling help once eye activity is available?](notes/PHASE_183_OCULAR_CONTROL.md) |
 | 184 | [Does a spectral classifier depend on the waking baseline?](notes/PHASE_184_STATE_BASELINE.md) |
+| 185 | [Can the order of sedation episodes alter a proposed marker?](notes/PHASE_185_EPISODE_ORDER.md) |

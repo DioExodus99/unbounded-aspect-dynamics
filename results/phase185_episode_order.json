@@ -1,0 +1,12 @@
+{
+  "Third minus first run, O1 spectral entropy": {
+    "n": 13,
+    "estimate": -0.08717710723076923,
+    "interval": [
+      -0.19114540478653844,
+      0.01912936373826931
+    ]
+  },
+  "People with any archived sedation run": 20,
+  "With both first and third runs": 13
+}
