@@ -1,0 +1,18 @@
+{
+  "zhang to oudiette two-change interaction gain": {
+    "n": 62,
+    "estimate": -0.0002351236116974742,
+    "interval": [
+      -0.0007675377906696699,
+      0.00030321014593791246
+    ]
+  },
+  "oudiette to zhang two-change interaction gain": {
+    "n": 28,
+    "estimate": 0.0022835220565587087,
+    "interval": [
+      -0.002187413739928414,
+      0.007247945809244947
+    ]
+  }
+}
