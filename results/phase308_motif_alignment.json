@@ -1,0 +1,18 @@
+{
+  "SED minus eyes closed, raw joint motif information (bits)": {
+    "n": 20,
+    "estimate": 0.07869197678576663,
+    "interval": [
+      -0.02302500925999352,
+      0.18939217282254778
+    ]
+  },
+  "SED minus eyes closed after shift correction (bits)": {
+    "n": 20,
+    "estimate": -0.0034182081629699932,
+    "interval": [
+      -0.0637616715660346,
+      0.049517782025231424
+    ]
+  }
+}

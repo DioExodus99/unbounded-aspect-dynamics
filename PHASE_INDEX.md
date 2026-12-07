@@ -313,3 +313,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 305 | [Does an information-compression measure give a state contrast on the same waveforms?](notes/PHASE_305_SEDATION_PHRASES.md) |
 | 306 | [Does preserving the power spectrum explain the phrase-count difference?](notes/PHASE_306_SPECTRAL_SURROGATE.md) |
 | 307 | [Does simply counting sign changes capture the state dependence?](notes/PHASE_307_SEDATION_CROSSINGS.md) |
+| 308 | [Are frontal and posterior patterns related beyond what a time shift preserves?](notes/PHASE_308_MOTIF_ALIGNMENT.md) |
