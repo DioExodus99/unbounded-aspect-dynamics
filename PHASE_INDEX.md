@@ -242,3 +242,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 234 | [Does every listener always give the same answer to the classic pairing?](notes/PHASE_234_WITHIN_LISTENER_VARIATION.md) |
 | 235 | [Does the visual effect require late exposure to the task?](notes/PHASE_235_EXPOSURE_ORDER.md) |
 | 236 | [Does the face effect persist with the exact acoustic exemplar held fixed?](notes/PHASE_236_MATCHED_VOICE_EXEMPLAR.md) |
+| 237 | [Can switching between the measured unimodal response rates explain the combined rate?](notes/PHASE_237_UNIMODAL_MIXTURE.md) |

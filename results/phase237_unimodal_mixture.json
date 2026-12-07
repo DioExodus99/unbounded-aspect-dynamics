@@ -1,0 +1,22 @@
+{
+  "Talker 1 mean AV minus estimated mixture upper bound": {
+    "n": 19,
+    "estimate": -0.10085470085470086,
+    "interval": [
+      -0.2748545509071825,
+      0.09028077672814525
+    ]
+  },
+  "Talker 1 listeners above estimated upper bound": 5,
+  "Talker 1 eligible listeners": 19,
+  "Talker 2 mean AV minus estimated mixture upper bound": {
+    "n": 9,
+    "estimate": 0.1882716049382716,
+    "interval": [
+      0.058641975308641965,
+      0.3117283950617284
+    ]
+  },
+  "Talker 2 listeners above estimated upper bound": 7,
+  "Talker 2 eligible listeners": 9
+}
