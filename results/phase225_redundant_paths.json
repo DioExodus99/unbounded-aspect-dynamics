@@ -1,0 +1,8 @@
+{
+  "backup (OR) output with one intact path": 1,
+  "backup (OR) output with neither path": 0,
+  "backup (OR) two-input intervention contrast": -1,
+  "joint requirement (AND) output with one intact path": 0,
+  "joint requirement (AND) output with neither path": 0,
+  "joint requirement (AND) two-input intervention contrast": 1
+}
