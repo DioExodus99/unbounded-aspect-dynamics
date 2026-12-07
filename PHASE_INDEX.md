@@ -330,3 +330,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 322 | [Can local EEG order predict recalled detail in observers the model has never seen?](notes/PHASE_322_DREAM_LOCAL_PREDICTION.md) |
 | 323 | [Does simultaneous motif dependence add predictive information beyond both local signals?](notes/PHASE_323_DREAM_JOINT_PREDICTION.md) |
 | 324 | [Which travels farther between laboratories, local patterns or their timing relationship?](notes/PHASE_324_DREAM_MOTIF_TRANSFER.md) |
+| 325 | [Can changing the definition of a positive report change the predicted benefit?](notes/PHASE_325_DREAM_TARGET_DEFINITION.md) |

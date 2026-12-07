@@ -1,0 +1,20 @@
+{
+  "detailed positive records": 214,
+  "detailed added timing gain": {
+    "n": 62,
+    "estimate": 0.0010406089120596495,
+    "interval": [
+      -0.0009453470629975822,
+      0.0031105127313243264
+    ]
+  },
+  "any affirmed experience positive records": 228,
+  "any affirmed experience added timing gain": {
+    "n": 62,
+    "estimate": -7.609099520934542e-05,
+    "interval": [
+      -0.0003211946840019046,
+      0.00016084808522486523
+    ]
+  }
+}
