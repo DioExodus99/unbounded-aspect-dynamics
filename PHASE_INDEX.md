@@ -148,3 +148,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 140 | [Do focal brainstem lesions constrain where arousal is supported?](notes/PHASE_140_BRAINSTEM_LESION.md) |
 | 141 | [Can central thalamic stimulation change behavior within the same person?](notes/PHASE_141_THALAMUS_CROSSOVER.md) |
 | 142 | [How often did brain-based command following appear without a bedside response?](notes/PHASE_142_COVERT_COMMAND.md) |
+| 143 | [How informative is a negative brain-based command test?](notes/PHASE_143_COMMAND_NEGATIVE.md) |
