@@ -1,0 +1,10 @@
+{
+  "Gain from temporal alignment after eye-channel adjustment": {
+    "n": 20,
+    "estimate": -0.006256166838946119,
+    "interval": [
+      -0.014517917046371063,
+      -0.0006786339907642136
+    ]
+  }
+}

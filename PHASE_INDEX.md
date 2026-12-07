@@ -188,3 +188,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 180 | [Do alpha envelopes rise and fall together at the scale of seconds?](notes/PHASE_180_ENVELOPE_TIMING.md) |
 | 181 | [Is the state interaction reproducible in new participants?](notes/PHASE_181_SEDATION_INTERACTION.md) |
 | 182 | [Does measured timing improve an additive power model?](notes/PHASE_182_SEDATION_COUPLING.md) |
+| 183 | [Does temporal coupling help once eye activity is available?](notes/PHASE_183_OCULAR_CONTROL.md) |
