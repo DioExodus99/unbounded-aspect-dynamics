@@ -1,0 +1,18 @@
+{
+  "Posterior SED minus eyes closed, phrases per 500 binary samples": {
+    "n": 20,
+    "estimate": -9.345833333333335,
+    "interval": [
+      -13.283437500000002,
+      -5.458333333333334
+    ]
+  },
+  "Frontal SED minus eyes closed": {
+    "n": 20,
+    "estimate": -2.416666666666668,
+    "interval": [
+      -6.9465625000000015,
+      1.7752083333333315
+    ]
+  }
+}
