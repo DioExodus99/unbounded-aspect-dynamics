@@ -1,0 +1,7 @@
+{
+  "Bayes factor favoring no decoding increase, iEEG face vs object": 19400.0,
+  "Bayes factor favoring no decoding increase, MEG face vs object": 3.05,
+  "Bayes factor favoring no decoding increase, iEEG face orientation": 1205,
+  "Bayes factor favoring no decoding increase, MEG face orientation": 3.26,
+  "Listed comparisons favoring no increase": 4
+}
