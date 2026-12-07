@@ -145,3 +145,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 137 | [What can an uninterpretable awakening tell us about experience?](notes/PHASE_137_SEDATION_BOUNDS.md) |
 | 138 | [How does arousability select whose experience enters an interview?](notes/PHASE_138_ANESTHETIC_SELECTION.md) |
 | 139 | [Does a cortical perturbation give information when behavior is limited?](notes/PHASE_139_COMPLEXITY_CAPACITY.md) |
+| 140 | [Do focal brainstem lesions constrain where arousal is supported?](notes/PHASE_140_BRAINSTEM_LESION.md) |
