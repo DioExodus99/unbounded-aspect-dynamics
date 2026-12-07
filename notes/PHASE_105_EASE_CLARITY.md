@@ -2,7 +2,7 @@
 
 Could greater clarity simply reflect how easy a memory judgment seems?
 
-Compare the last-versus-first serial-position effect on ratings of clarity and on ratings of ease, within observer, across separate task blocks. Both scales increase from 1 to 4.
+Compare the last-versus-first serial-position effect on ratings of clarity and on ratings of ease, within observer, across separate task blocks. Both scales increase from 1 to 4. In the ease block participants saw black placeholders and judged how easily they could have recalled a color at the probed position. The clarity block used actual colors.
 
 | Measurement | Result | Units averaged | Descriptive 95% interval |
 |---|---:|---:|---:|

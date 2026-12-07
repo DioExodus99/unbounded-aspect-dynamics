@@ -13,6 +13,6 @@ A negative shift means the high-contrast condition reached the fitted criterion 
 
 Different criteria define the two thresholds. A shift in fitted threshold is not a neural latency.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase109_mask_contrast.py /path/to/data`. [Calculation](../reproducibility/phase109_mask_contrast.py) · [Full numerical result](../results/phase109_mask_contrast.json)

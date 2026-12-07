@@ -12,6 +12,6 @@ A positive contrast links reported clarity to successful discrimination even at 
 
 Trial difficulty, response confidence and the wording of the rating can still contribute.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase107_matched_visibility.py /path/to/data`. [Calculation](../reproducibility/phase107_matched_visibility.py) · [Full numerical result](../results/phase107_matched_visibility.json)

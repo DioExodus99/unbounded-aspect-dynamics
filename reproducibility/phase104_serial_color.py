@@ -7,7 +7,13 @@ from perspective_stats import run
 
 def compute(root):
     d=color(root,3).query("task=='color'")
-    return {f"Last minus first hue error, set size {s} (degrees)":contrast(d[d.setsize==s],"target","error_deg",s,1) for s in (3,5)}
+    out={}
+    for size in (3,5):
+        all_trials=d[d.setsize==size]
+        label=f"Last minus first hue error, set size {size} (degrees)"
+        out[label]=contrast(all_trials,"target","error_deg",size,1)
+        out[label+" excluding practice"]=contrast(all_trials[all_trials.block==4],"target","error_deg",size,1)
+    return out
 
 
 if __name__ == "__main__":

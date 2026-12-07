@@ -152,3 +152,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 144 | [Does covert command following predict later function in acute injury?](notes/PHASE_144_ACUTE_FOLLOWUP.md) |
 | 145 | [Can a sham-controlled intervention change observable signs?](notes/PHASE_145_CORTICAL_CROSSOVER.md) |
 | 146 | [Can changing a cortical site change the reported color of the scene?](notes/PHASE_146_CAUSAL_COLOR.md) |
+| 147 | [What changes a perspective, and what makes one possible?](notes/PHASE_147_PERSPECTIVE.md) |

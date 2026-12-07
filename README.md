@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 98–147, what changes a perspective and what makes one possible?
+
+The [Phase 147 synthesis](notes/PHASE_147_PERSPECTIVE.md) follows two questions from a remembered hue to a silent patient's ability to follow commands. It combines analyses of color matching, visibility ratings, body ownership, sleep reports and EEG with evidence from lesions and stimulation. Each phase links its data or published counts, calculation and result. [Phase index](PHASE_INDEX.md) · [Reproduce the 50 phases](reproducibility/PERSPECTIVE_SERIES.md)
+
 ## Phases 83–97, from ions to reported experience
 
 The [Phase 97 synthesis](notes/PHASE_97_CONTENT_AND_TIMING.md) follows a signal from modeled ion currents to human reports of changing visual perception. It compares repeated-session behavior, intracranial recordings, and held-out EEG predictions during rivalry and physical replay. The red-apple example distinguishes identifying a color from the experience of seeing it. [Individual reports and calculations](PHASE_INDEX.md)

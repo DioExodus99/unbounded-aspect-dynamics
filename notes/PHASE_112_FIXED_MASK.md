@@ -15,6 +15,6 @@ A fixed block checks the baseline independently of selecting trials by a visibil
 
 There is no visibility response in this block. Low accuracy cannot establish absence of experience.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase112_fixed_mask.py /path/to/data`. [Calculation](../reproducibility/phase112_fixed_mask.py) · [Full numerical result](../results/phase112_fixed_mask.json)

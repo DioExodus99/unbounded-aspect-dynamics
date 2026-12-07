@@ -14,6 +14,6 @@ The difference of gaps tests whether task demands change the alignment of two ot
 
 Task instructions and stimulus structure covary. This cannot isolate a change in experience from a change in decision demands.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase111_task_threshold_gap.py /path/to/data`. [Calculation](../reproducibility/phase111_task_threshold_gap.py) · [Full numerical result](../results/phase111_task_threshold_gap.json)

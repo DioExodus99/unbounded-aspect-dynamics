@@ -14,6 +14,6 @@ An imbalance identifies a choice tendency that accuracy alone hides.
 
 This conditional comparison cannot tell whether bias enters at perception, memory or selection.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase110_interval_bias.py /path/to/data`. [Calculation](../reproducibility/phase110_interval_bias.py) · [Full numerical result](../results/phase110_interval_bias.json)

@@ -7,12 +7,28 @@
       -6.896753998846837
     ]
   },
+  "Last minus first hue error, set size 3 (degrees) excluding practice": {
+    "n": 32,
+    "estimate": -11.888541666666669,
+    "interval": [
+      -16.15625,
+      -7.536276041666666
+    ]
+  },
   "Last minus first hue error, set size 5 (degrees)": {
     "n": 32,
     "estimate": -26.376058085899313,
     "interval": [
       -33.107539215237054,
       -19.476195959723235
+    ]
+  },
+  "Last minus first hue error, set size 5 (degrees) excluding practice": {
+    "n": 32,
+    "estimate": -26.2,
+    "interval": [
+      -33.04177083333334,
+      -19.10309895833333
     ]
   }
 }

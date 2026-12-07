@@ -15,6 +15,6 @@ The distribution shows how many successful trials would be collapsed into one ca
 
 The distribution mixes physical settings and the two tasks. Correct guessing contributes at short delays.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase108_correct_clarity.py /path/to/data`. [Calculation](../reproducibility/phase108_correct_clarity.py) · [Full numerical result](../results/phase108_correct_clarity.json)

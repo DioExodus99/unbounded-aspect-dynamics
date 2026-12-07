@@ -15,6 +15,6 @@ Two-choice guessing can produce correct answers. The meaningful comparison is th
 
 Conditioning on the lowest rating selects trials after the fact. Accuracy above chance on these trials alone cannot establish unconscious perception.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase106_lowest_visibility.py /path/to/data`. [Calculation](../reproducibility/phase106_lowest_visibility.py) · [Full numerical result](../results/phase106_lowest_visibility.json)

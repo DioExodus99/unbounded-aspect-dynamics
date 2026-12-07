@@ -12,6 +12,6 @@ Positive improvement means adding ratings improved forecasts of decisions across
 
 Predictions concern correct responses. This is within-study transfer, with overlapping training folds and descriptive intervals.
 
-[Kiefer and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
+[Kiefer, Frühauf and Kammer, original article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547206/) · [Original files](https://osf.io/bgezw/)
 
 Run `python reproducibility/phase113_mask_transfer.py /path/to/data`. [Calculation](../reproducibility/phase113_mask_transfer.py) · [Full numerical result](../results/phase113_mask_transfer.json)
