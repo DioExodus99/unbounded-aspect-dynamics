@@ -81,3 +81,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 73 | [Cued and silent sleep windows](notes/PHASE_73_SLEEP_WINDOWS.md) |
 | 74 | [Word decisions while asleep](notes/PHASE_74_WORD_DECISIONS.md) |
 | 75 | [Item memory after a live decision](notes/PHASE_75_ITEM_MEMORY.md) |
+| 76 | [Atypical EEG before a response](notes/PHASE_76_EEG_ANOMALY.md) |
