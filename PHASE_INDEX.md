@@ -250,3 +250,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 242 | [How do missing reports and mistaken recollection change the sedation inference?](notes/PHASE_242_SEDATION_REPORT_BOUNDS.md) |
 | 243 | [When do a process theory and a no-extra-property account make identical predictions?](notes/PHASE_243_OBSERVABLE_EQUIVALENCE.md) |
 | 244 | [Can a probability interaction in reports arise from an additive internal mechanism?](notes/PHASE_244_RESPONSE_SCALE.md) |
+| 245 | [Which timing experiment could distinguish joint action from an ordinary local effect?](notes/PHASE_245_INTERACTION_INTERVENTION.md) |
