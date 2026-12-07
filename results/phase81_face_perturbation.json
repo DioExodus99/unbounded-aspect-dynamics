@@ -1,0 +1,40 @@
+{
+  "case_trials_changed_then_examined": {
+    "selected_right_site": [
+      7,
+      7
+    ],
+    "same_site_sham": [
+      0,
+      4
+    ],
+    "nearby_site": [
+      0,
+      3
+    ]
+  },
+  "case_fraction_difference_selected_minus_sham": 1.0,
+  "case_series_people": {
+    "right": {
+      "people_reporting_face_change": 5,
+      "people_examined": 5,
+      "fraction": 1.0,
+      "exact95": [
+        0.47817624989501856,
+        1.0
+      ]
+    },
+    "left": {
+      "people_reporting_face_change": 0,
+      "people_examined": 5,
+      "fraction": 0.0,
+      "exact95": [
+        0.0,
+        0.5218237501049814
+      ]
+    }
+  },
+  "overlapping_people": 1,
+  "distinct_people_across_reports": 10,
+  "hemisphere_table_two_sided_fisher_p": 0.007936507936507938
+}
