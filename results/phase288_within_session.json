@@ -1,0 +1,18 @@
+{
+  "simultaneity late minus early timing effect": {
+    "n": 21,
+    "estimate": -0.04265873015873018,
+    "interval": [
+      -0.07738095238095241,
+      -0.011904761904761921
+    ]
+  },
+  "motion late minus early timing effect": {
+    "n": 19,
+    "estimate": -0.03837719298245615,
+    "interval": [
+      -0.14583333333333334,
+      0.05485197368421063
+    ]
+  }
+}
