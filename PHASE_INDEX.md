@@ -125,3 +125,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 117 | [Do the people with the largest ownership changes also show the largest position changes?](notes/PHASE_117_OWNERSHIP_DRIFT.md) |
 | 118 | [Is the ownership effect specific relative to an appearance judgment?](notes/PHASE_118_HAND_APPEARANCE.md) |
 | 119 | [Does the order of the two stroking sessions matter?](notes/PHASE_119_HAND_ORDER.md) |
+| 120 | [Does a timing effect survive equal stated expectations?](notes/PHASE_120_HAND_EXPECTATION.md) |

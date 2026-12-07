@@ -1,0 +1,26 @@
+{
+  "Ownership timing effect when stated expectations are equal": {
+    "n": 101,
+    "estimate": 1.495049504950495,
+    "interval": [
+      1.108910891089109,
+      1.8613861386138615
+    ]
+  },
+  "Ownership timing effect when synchrony expected stronger": {
+    "n": 217,
+    "estimate": 1.7649769585253456,
+    "interval": [
+      1.5023041474654377,
+      2.0276497695852536
+    ]
+  },
+  "Ownership timing effect when asynchrony expected stronger": {
+    "n": 33,
+    "estimate": 1.5151515151515151,
+    "interval": [
+      0.9696969696969697,
+      2.090909090909091
+    ]
+  }
+}
