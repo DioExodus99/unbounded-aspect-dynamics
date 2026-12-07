@@ -309,3 +309,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 301 | [Does the near-to-far flash effect depend on one influential observer?](notes/PHASE_301_FLASH_INFLUENCE.md) |
 | 302 | [Does a timing-dependent error survive at an intermediate separation?](notes/PHASE_302_INTERMEDIATE_FLASH.md) |
 | 303 | [Do the short sequences of neural voltage changes become more ordered under sedation?](notes/PHASE_303_SEDATION_PATTERNS.md) |
+| 304 | [Does the apparent neural complexity change depend on the time scale sampled?](notes/PHASE_304_PATTERN_SPACING.md) |

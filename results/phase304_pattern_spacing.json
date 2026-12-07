@@ -1,0 +1,18 @@
+{
+  "SED minus eyes closed, ordinal entropy at 50 ms spacing": {
+    "n": 20,
+    "estimate": 0.00019937842259166728,
+    "interval": [
+      -0.02777505008674061,
+      0.024162098411161247
+    ]
+  },
+  "Between-state difference in 50-minus-10 ms entropy": {
+    "n": 20,
+    "estimate": -0.016334026572349992,
+    "interval": [
+      -0.04156743612973268,
+      0.00784151988619272
+    ]
+  }
+}
