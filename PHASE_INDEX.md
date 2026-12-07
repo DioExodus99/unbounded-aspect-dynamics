@@ -139,3 +139,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 131 | [Is the report association spatially specific for alpha power?](notes/PHASE_131_POSTERIOR_FRONT.md) |
 | 132 | [Does the approach to awakening carry a different slow-power signal?](notes/PHASE_132_SLEEP_TIMECOURSE.md) |
 | 133 | [Does scalp activity improve report prediction beyond stage and eye activity in a new observer?](notes/PHASE_133_SLEEP_HOLDOUT.md) |
+| 134 | [Does waking-like thought differ from hypnagogic imagery in the same study?](notes/PHASE_134_HYPNAGOGIC_CONTENT.md) |

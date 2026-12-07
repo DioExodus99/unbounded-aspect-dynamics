@@ -1,0 +1,12 @@
+{
+  "Eligible coded content reports": 214,
+  "Hypnagogic reports": 54,
+  "O1 alpha fraction, hypnagogic minus other content": {
+    "n": 18,
+    "estimate": 0.037777380824074065,
+    "interval": [
+      -0.057862505403009294,
+      0.13104978958703703
+    ]
+  }
+}
