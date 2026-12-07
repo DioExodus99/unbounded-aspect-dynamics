@@ -1,0 +1,800 @@
+{
+  "eeg_development_totals": {
+    "experimental_markers": 13182,
+    "code58": 738,
+    "no_outcome": 0,
+    "multiple_outcomes": 2,
+    "mixed_localizer_and_experimental": 1,
+    "present_seen": 3993,
+    "present_unseen": 4301,
+    "absent_seen": 262,
+    "absent_unseen": 3886
+  },
+  "paired_totals": {
+    "behavioral_trials": 13177,
+    "matched": 12960,
+    "tag_agreements": 12960,
+    "both_58": 731,
+    "both_58_behavioral_task_error": 731,
+    "both_58_without_binary_seen": 731,
+    "valid_report_agreements": 12229,
+    "valid_report_code_59": 4214,
+    "valid_report_with_task_error": 55,
+    "valid_report_code_56": 3829,
+    "valid_report_code_55": 3937,
+    "valid_report_code_57": 249,
+    "unmatched_experimental_eeg": 222,
+    "unmatched_blocks": 4
+  },
+  "by_record": {
+    "sub-10": {
+      "experimental_markers": 600,
+      "code58": 1,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 248,
+      "present_unseen": 151,
+      "absent_seen": 7,
+      "absent_unseen": 193,
+      "behavioral_file_prefix": "001",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 1,
+        "both_58_behavioral_task_error": 1,
+        "both_58_without_binary_seen": 1,
+        "valid_report_agreements": 599,
+        "valid_report_code_59": 151,
+        "valid_report_with_task_error": 0,
+        "valid_report_code_56": 193,
+        "valid_report_code_55": 248,
+        "valid_report_code_57": 7,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.5": 399
+        },
+        "largest_accepted_within_block_offset_range_ms": 10.0
+      }
+    },
+    "sub-11": {
+      "experimental_markers": 600,
+      "code58": 0,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 45,
+      "present_unseen": 355,
+      "absent_seen": 6,
+      "absent_unseen": 194,
+      "behavioral_file_prefix": "002",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 0,
+        "both_58_behavioral_task_error": 0,
+        "both_58_without_binary_seen": 0,
+        "valid_report_agreements": 600,
+        "valid_report_code_56": 194,
+        "valid_report_with_task_error": 0,
+        "valid_report_code_59": 355,
+        "valid_report_code_55": 45,
+        "valid_report_code_57": 6,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.0": 400
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-12": {
+      "experimental_markers": 600,
+      "code58": 105,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 187,
+      "present_unseen": 145,
+      "absent_seen": 10,
+      "absent_unseen": 153,
+      "behavioral_file_prefix": "12",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 105,
+        "both_58_behavioral_task_error": 105,
+        "both_58_without_binary_seen": 105,
+        "valid_report_agreements": 495,
+        "valid_report_code_59": 145,
+        "valid_report_with_task_error": 1,
+        "valid_report_code_55": 187,
+        "valid_report_code_56": 153,
+        "valid_report_code_57": 10,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "2.5": 332
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-13": {
+      "experimental_markers": 600,
+      "code58": 3,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 166,
+      "present_unseen": 231,
+      "absent_seen": 3,
+      "absent_unseen": 197,
+      "behavioral_file_prefix": "13",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 3,
+        "both_58_behavioral_task_error": 3,
+        "both_58_without_binary_seen": 3,
+        "valid_report_agreements": 597,
+        "valid_report_code_59": 231,
+        "valid_report_with_task_error": 1,
+        "valid_report_code_56": 197,
+        "valid_report_code_55": 166,
+        "valid_report_code_57": 3,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "4.5": 159,
+          "5.0": 238
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-14": {
+      "experimental_markers": 600,
+      "code58": 0,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 177,
+      "present_unseen": 223,
+      "absent_seen": 9,
+      "absent_unseen": 191,
+      "behavioral_file_prefix": "14",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 0,
+        "both_58_behavioral_task_error": 0,
+        "both_58_without_binary_seen": 0,
+        "valid_report_agreements": 600,
+        "valid_report_code_59": 223,
+        "valid_report_with_task_error": 1,
+        "valid_report_code_56": 191,
+        "valid_report_code_55": 177,
+        "valid_report_code_57": 9,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "2.5": 80,
+          "3.0": 320
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0
+      }
+    },
+    "sub-15": {
+      "experimental_markers": 600,
+      "code58": 0,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 246,
+      "present_unseen": 154,
+      "absent_seen": 7,
+      "absent_unseen": 193,
+      "behavioral_file_prefix": "15",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 0,
+        "both_58_behavioral_task_error": 0,
+        "both_58_without_binary_seen": 0,
+        "valid_report_agreements": 600,
+        "valid_report_code_59": 154,
+        "valid_report_with_task_error": 2,
+        "valid_report_code_55": 246,
+        "valid_report_code_56": 193,
+        "valid_report_code_57": 7,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "2.5": 80,
+          "3.0": 320
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0
+      }
+    },
+    "sub-16": {
+      "experimental_markers": 600,
+      "code58": 3,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 150,
+      "present_unseen": 248,
+      "absent_seen": 26,
+      "absent_unseen": 173,
+      "behavioral_file_prefix": "16",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 3,
+        "both_58_behavioral_task_error": 3,
+        "both_58_without_binary_seen": 3,
+        "valid_report_agreements": 597,
+        "valid_report_code_56": 173,
+        "valid_report_with_task_error": 2,
+        "valid_report_code_55": 150,
+        "valid_report_code_57": 26,
+        "valid_report_code_59": 248,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.0": 160,
+          "3.5": 80,
+          "4.0": 158
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-18": {
+      "experimental_markers": 600,
+      "code58": 4,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 262,
+      "present_unseen": 136,
+      "absent_seen": 61,
+      "absent_unseen": 137,
+      "behavioral_file_prefix": "18",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 4,
+        "both_58_behavioral_task_error": 4,
+        "both_58_without_binary_seen": 4,
+        "valid_report_agreements": 596,
+        "valid_report_code_56": 137,
+        "valid_report_with_task_error": 2,
+        "valid_report_code_55": 262,
+        "valid_report_code_57": 61,
+        "valid_report_code_59": 136,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.0": 318,
+          "3.5": 80
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-19": {
+      "experimental_markers": 600,
+      "code58": 9,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 192,
+      "present_unseen": 201,
+      "absent_seen": 16,
+      "absent_unseen": 182,
+      "behavioral_file_prefix": "19",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 9,
+        "both_58_behavioral_task_error": 9,
+        "both_58_without_binary_seen": 9,
+        "valid_report_agreements": 591,
+        "valid_report_code_59": 201,
+        "valid_report_with_task_error": 4,
+        "valid_report_code_56": 182,
+        "valid_report_code_55": 192,
+        "valid_report_code_57": 16,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "4.0": 79,
+          "4.5": 78,
+          "5.0": 158,
+          "5.5": 78
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0
+      }
+    },
+    "sub-20": {
+      "experimental_markers": 600,
+      "code58": 1,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 240,
+      "present_unseen": 159,
+      "absent_seen": 5,
+      "absent_unseen": 195,
+      "behavioral_file_prefix": "20",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 1,
+        "both_58_behavioral_task_error": 1,
+        "both_58_without_binary_seen": 1,
+        "valid_report_agreements": 599,
+        "valid_report_code_59": 159,
+        "valid_report_with_task_error": 3,
+        "valid_report_code_55": 240,
+        "valid_report_code_56": 195,
+        "valid_report_code_57": 5,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.5": 399
+        },
+        "largest_accepted_within_block_offset_range_ms": 10.0
+      }
+    },
+    "sub-21": {
+      "experimental_markers": 600,
+      "code58": 0,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 103,
+      "present_unseen": 297,
+      "absent_seen": 1,
+      "absent_unseen": 199,
+      "behavioral_file_prefix": "21",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 0,
+        "both_58_behavioral_task_error": 0,
+        "both_58_without_binary_seen": 0,
+        "valid_report_agreements": 600,
+        "valid_report_code_59": 297,
+        "valid_report_with_task_error": 0,
+        "valid_report_code_56": 199,
+        "valid_report_code_55": 103,
+        "valid_report_code_57": 1,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.5": 240,
+          "4.0": 160
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-22": {
+      "experimental_markers": 600,
+      "code58": 2,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 223,
+      "present_unseen": 175,
+      "absent_seen": 14,
+      "absent_unseen": 186,
+      "behavioral_file_prefix": "22",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 2,
+        "both_58_behavioral_task_error": 2,
+        "both_58_without_binary_seen": 2,
+        "valid_report_agreements": 598,
+        "valid_report_code_56": 186,
+        "valid_report_with_task_error": 0,
+        "valid_report_code_59": 175,
+        "valid_report_code_55": 223,
+        "valid_report_code_57": 14,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.0": 398
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-23": {
+      "experimental_markers": 600,
+      "code58": 0,
+      "no_outcome": 0,
+      "multiple_outcomes": 1,
+      "mixed_localizer_and_experimental": 1,
+      "present_seen": 242,
+      "present_unseen": 158,
+      "absent_seen": 7,
+      "absent_unseen": 192,
+      "behavioral_file_prefix": "23",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 540,
+        "tag_agreements": 540,
+        "both_58": 0,
+        "both_58_behavioral_task_error": 0,
+        "both_58_without_binary_seen": 0,
+        "valid_report_agreements": 540,
+        "valid_report_code_56": 173,
+        "valid_report_with_task_error": 2,
+        "valid_report_code_59": 142,
+        "valid_report_code_55": 218,
+        "valid_report_code_57": 7,
+        "unmatched_blocks": 1,
+        "unmatched_experimental_eeg": 60,
+        "valid_present_contrast_values": {
+          "2.5": 360
+        },
+        "largest_accepted_within_block_offset_range_ms": 7.0
+      }
+    },
+    "sub-24": {
+      "experimental_markers": 600,
+      "code58": 1,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 196,
+      "present_unseen": 203,
+      "absent_seen": 0,
+      "absent_unseen": 200,
+      "behavioral_file_prefix": "24",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 1,
+        "both_58_behavioral_task_error": 1,
+        "both_58_without_binary_seen": 1,
+        "valid_report_agreements": 599,
+        "valid_report_code_59": 203,
+        "valid_report_with_task_error": 1,
+        "valid_report_code_56": 200,
+        "valid_report_code_55": 196,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.0": 399
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-25": {
+      "experimental_markers": 600,
+      "code58": 15,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 267,
+      "present_unseen": 123,
+      "absent_seen": 6,
+      "absent_unseen": 189,
+      "behavioral_file_prefix": "25",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 15,
+        "both_58_behavioral_task_error": 15,
+        "both_58_without_binary_seen": 15,
+        "valid_report_agreements": 585,
+        "valid_report_code_56": 189,
+        "valid_report_with_task_error": 0,
+        "valid_report_code_59": 123,
+        "valid_report_code_55": 267,
+        "valid_report_code_57": 6,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.5": 390
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0
+      }
+    },
+    "sub-26": {
+      "experimental_markers": 600,
+      "code58": 575,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 11,
+      "present_unseen": 7,
+      "absent_seen": 3,
+      "absent_unseen": 4,
+      "behavioral_file_prefix": "26",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 575,
+        "both_58_behavioral_task_error": 575,
+        "both_58_without_binary_seen": 575,
+        "valid_report_with_task_error": 23,
+        "valid_report_agreements": 25,
+        "valid_report_code_59": 7,
+        "valid_report_code_55": 11,
+        "valid_report_code_56": 4,
+        "valid_report_code_57": 3,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.0": 18
+        },
+        "largest_accepted_within_block_offset_range_ms": 7.0
+      }
+    },
+    "sub-27": {
+      "experimental_markers": 607,
+      "code58": 3,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 140,
+      "present_unseen": 262,
+      "absent_seen": 14,
+      "absent_unseen": 188,
+      "behavioral_file_prefix": "27",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 3,
+        "both_58_behavioral_task_error": 3,
+        "both_58_without_binary_seen": 3,
+        "valid_report_agreements": 597,
+        "valid_report_code_55": 136,
+        "valid_report_with_task_error": 5,
+        "valid_report_code_56": 186,
+        "valid_report_code_57": 14,
+        "valid_report_code_59": 261,
+        "unmatched_experimental_eeg": 7,
+        "valid_present_contrast_values": {
+          "3.0": 397
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0,
+        "block_windows": [
+          {
+            "session": 1,
+            "block": 1,
+            "first_eeg_trial_one_based": 68,
+            "offset_range_ms": 8.0
+          },
+          {
+            "session": 1,
+            "block": 2,
+            "first_eeg_trial_one_based": 128,
+            "offset_range_ms": 8.0
+          },
+          {
+            "session": 2,
+            "block": 1,
+            "first_eeg_trial_one_based": 188,
+            "offset_range_ms": 9.0
+          },
+          {
+            "session": 2,
+            "block": 2,
+            "first_eeg_trial_one_based": 248,
+            "offset_range_ms": 9.0
+          },
+          {
+            "session": 3,
+            "block": 2,
+            "first_eeg_trial_one_based": 368,
+            "offset_range_ms": 8.0
+          },
+          {
+            "session": 3,
+            "block": 3,
+            "first_eeg_trial_one_based": 428,
+            "offset_range_ms": 8.0
+          },
+          {
+            "session": 4,
+            "block": 2,
+            "first_eeg_trial_one_based": 548,
+            "offset_range_ms": 8.0
+          },
+          {
+            "session": 4,
+            "block": 3,
+            "first_eeg_trial_one_based": 608,
+            "offset_range_ms": 8.0
+          },
+          {
+            "session": 5,
+            "block": 2,
+            "first_eeg_trial_one_based": 728,
+            "offset_range_ms": 8.0
+          },
+          {
+            "session": 5,
+            "block": 3,
+            "first_eeg_trial_one_based": 788,
+            "offset_range_ms": 8.0
+          }
+        ],
+        "unmatched_experimental_eeg_ordinals_one_based": [
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67
+        ]
+      },
+      "localizer_markers": 240,
+      "bids_vs_brainvision_stimulus_codes_and_samples_identical": true
+    },
+    "sub-28": {
+      "experimental_markers": 600,
+      "code58": 2,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 141,
+      "present_unseen": 258,
+      "absent_seen": 2,
+      "absent_unseen": 197,
+      "behavioral_file_prefix": "28",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 2,
+        "both_58_behavioral_task_error": 2,
+        "both_58_without_binary_seen": 2,
+        "valid_report_agreements": 598,
+        "valid_report_code_59": 258,
+        "valid_report_with_task_error": 0,
+        "valid_report_code_56": 197,
+        "valid_report_code_55": 141,
+        "valid_report_code_57": 2,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "2.5": 80,
+          "3.0": 319
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-29": {
+      "experimental_markers": 600,
+      "code58": 0,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 211,
+      "present_unseen": 189,
+      "absent_seen": 22,
+      "absent_unseen": 178,
+      "behavioral_file_prefix": "29",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 0,
+        "both_58_behavioral_task_error": 0,
+        "both_58_without_binary_seen": 0,
+        "valid_report_agreements": 600,
+        "valid_report_code_59": 189,
+        "valid_report_with_task_error": 2,
+        "valid_report_code_55": 211,
+        "valid_report_code_56": 178,
+        "valid_report_code_57": 22,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.0": 320,
+          "3.5": 80
+        },
+        "largest_accepted_within_block_offset_range_ms": 8.0
+      }
+    },
+    "sub-30": {
+      "experimental_markers": 600,
+      "code58": 0,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 286,
+      "present_unseen": 114,
+      "absent_seen": 3,
+      "absent_unseen": 197,
+      "behavioral_file_prefix": "30",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 0,
+        "both_58_behavioral_task_error": 0,
+        "both_58_without_binary_seen": 0,
+        "valid_report_agreements": 600,
+        "valid_report_code_59": 114,
+        "valid_report_with_task_error": 0,
+        "valid_report_code_55": 286,
+        "valid_report_code_56": 197,
+        "valid_report_code_57": 3,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.5": 320,
+          "4.0": 80
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0
+      }
+    },
+    "sub-31": {
+      "experimental_markers": 575,
+      "code58": 13,
+      "no_outcome": 0,
+      "multiple_outcomes": 1,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 113,
+      "present_unseen": 260,
+      "absent_seen": 15,
+      "absent_unseen": 173,
+      "behavioral_file_prefix": "31",
+      "alignment": {
+        "behavioral_trials": 577,
+        "matched": 420,
+        "tag_agreements": 420,
+        "both_58": 6,
+        "both_58_behavioral_task_error": 6,
+        "both_58_without_binary_seen": 6,
+        "valid_report_agreements": 414,
+        "valid_report_code_59": 190,
+        "valid_report_with_task_error": 2,
+        "valid_report_code_56": 137,
+        "valid_report_code_55": 85,
+        "unmatched_blocks": 3,
+        "valid_report_code_57": 2,
+        "unmatched_experimental_eeg": 155,
+        "valid_present_contrast_values": {
+          "3.0": 275
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0
+      }
+    },
+    "sub-32": {
+      "experimental_markers": 600,
+      "code58": 1,
+      "no_outcome": 0,
+      "multiple_outcomes": 0,
+      "mixed_localizer_and_experimental": 0,
+      "present_seen": 147,
+      "present_unseen": 252,
+      "absent_seen": 25,
+      "absent_unseen": 175,
+      "behavioral_file_prefix": "32",
+      "alignment": {
+        "behavioral_trials": 600,
+        "matched": 600,
+        "tag_agreements": 600,
+        "both_58": 1,
+        "both_58_behavioral_task_error": 1,
+        "both_58_without_binary_seen": 1,
+        "valid_report_agreements": 599,
+        "valid_report_code_59": 252,
+        "valid_report_with_task_error": 4,
+        "valid_report_code_56": 175,
+        "valid_report_code_55": 147,
+        "valid_report_code_57": 25,
+        "unmatched_experimental_eeg": 0,
+        "valid_present_contrast_values": {
+          "3.5": 399
+        },
+        "largest_accepted_within_block_offset_range_ms": 9.0
+      }
+    }
+  }
+}

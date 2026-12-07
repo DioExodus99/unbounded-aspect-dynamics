@@ -1,5 +1,7 @@
 # Phase 41 — Development-set event integrity and the next biological test
 
+**Follow-up.** Phase 352 resolved code 58 as an invalid response, verified participant 27’s ten experimental blocks and reconciled the development marker counts. [Read the paired behavioral and EEG audit](PHASE_352_BEHAVIOR_EEG_ALIGNMENT.md)
+
 **Date:** 2026-12-05  
 **Status:** completed public **human experimental-event metadata audit** (22 participants); synthetic executable verification inherited from Phase 40; **no real EEG waveform modeling**. This is a discovery-preparation report, not a consciousness result or publication.
 

@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phase 352, linking EEG events to behavioral reports
+
+In 22 development recordings from ds005273, 12,960 EEG trial outcomes agreed with the behavioral logs after matching on stimuli and timing. All 731 matched code-58 trials lacked a valid visibility report. [Paired audit and participant 27](notes/PHASE_352_BEHAVIOR_EEG_ALIGNMENT.md)
+
 ## Phase 351, from early neural networks to the digital fly
 
 A fly brain model identified 10 of the 14 tested cell types whose activation produced a feeding movement. The phase traces the early neural machines, compares predictions with living flies and examines how later simulations turn neural signals into visible movement. [Historical sources, experimental comparison and calculation](notes/PHASE_351_DIGITAL_FLY.md)

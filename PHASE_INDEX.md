@@ -357,3 +357,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 349 | [Do glucose uptake and EEG together tell us more about responsiveness?](notes/PHASE_349_METABOLISM_AND_EEG.md) |
 | 350 | [How much of a glimpse can our equations lose?](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md) |
 | 351 | [What did the first artificial networks do, and what does a digital fly respond to?](notes/PHASE_351_DIGITAL_FLY.md) |
+| 352 | [Which EEG events can be linked to the original visibility reports?](notes/PHASE_352_BEHAVIOR_EEG_ALIGNMENT.md) |
