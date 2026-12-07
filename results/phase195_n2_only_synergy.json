@@ -1,0 +1,12 @@
+{
+  "N2 content reports": 68,
+  "N2 eligible reports": 105,
+  "Within-N2 held-out gain": {
+    "n": 25,
+    "estimate": -0.009649601916171393,
+    "interval": [
+      -0.018909349481193306,
+      -0.0014784183152227043
+    ]
+  }
+}
