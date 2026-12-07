@@ -332,3 +332,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 324 | [Which travels farther between laboratories, local patterns or their timing relationship?](notes/PHASE_324_DREAM_MOTIF_TRANSFER.md) |
 | 325 | [Can changing the definition of a positive report change the predicted benefit?](notes/PHASE_325_DREAM_TARGET_DEFINITION.md) |
 | 326 | [How much do people who never change their report contribute to prediction scores?](notes/PHASE_326_VARIABLE_REPORTERS.md) |
+| 327 | [Does a result change when rare and common dream reports count equally?](notes/PHASE_327_RECALL_BALANCING.md) |

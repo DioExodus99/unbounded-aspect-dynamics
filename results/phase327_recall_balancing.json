@@ -1,0 +1,34 @@
+{
+  "oudiette per-person class-balanced phrase gain": {
+    "n": 18,
+    "estimate": 0.0012149015974595929,
+    "interval": [
+      -0.00526203954691108,
+      0.00761031173156328
+    ]
+  },
+  "oudiette balanced minus ordinary gain in same people": {
+    "n": 18,
+    "estimate": -4.095400123550738e-05,
+    "interval": [
+      -0.0030667394010311395,
+      0.0030397498461495315
+    ]
+  },
+  "zhang per-person class-balanced phrase gain": {
+    "n": 25,
+    "estimate": 0.0034572471843492356,
+    "interval": [
+      -0.004571248961454923,
+      0.011290991579090274
+    ]
+  },
+  "zhang balanced minus ordinary gain in same people": {
+    "n": 25,
+    "estimate": 0.0014631104055026342,
+    "interval": [
+      -0.005176676722986878,
+      0.0075825485954566
+    ]
+  }
+}
