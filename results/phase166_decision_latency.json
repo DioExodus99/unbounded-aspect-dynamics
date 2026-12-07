@@ -1,0 +1,10 @@
+{
+  "Fast minus slower accuracy at the same confidence": {
+    "n": 24,
+    "estimate": 0.08209981419218566,
+    "interval": [
+      0.04242582502683088,
+      0.12052384067049667
+    ]
+  }
+}
