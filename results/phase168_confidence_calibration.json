@@ -1,0 +1,26 @@
+{
+  "motion predicted minus observed correct fraction": {
+    "n": 24,
+    "estimate": 0.015019289983958026,
+    "interval": [
+      -0.009176328331799153,
+      0.03889352090611848
+    ]
+  },
+  "energy predicted minus observed correct fraction": {
+    "n": 56,
+    "estimate": 0.07710917582282176,
+    "interval": [
+      0.06123946245447271,
+      0.09251262112082877
+    ]
+  },
+  "category predicted minus observed correct fraction": {
+    "n": 11,
+    "estimate": 0.031088664421997734,
+    "interval": [
+      -0.013400761083052763,
+      0.08060895412457908
+    ]
+  }
+}
