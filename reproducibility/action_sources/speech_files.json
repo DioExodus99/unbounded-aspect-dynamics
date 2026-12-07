@@ -1,0 +1,1076 @@
+[
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s4-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753825",
+  "sha256": "8d13850a744657dfbe7cfa58faee1dd767935c95321a76a389252e1ef48aac99"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s4-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753828",
+  "sha256": "ac030f0578c62d19895dfaf0ee40c833729394bb0985f3e0a0c8a1c6687e234b"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s4-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753834",
+  "sha256": "c47a52cca2e63560b841fefbed28fae9e9f2228c0e148bfee65545fe3f471b28"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s4-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753831",
+  "sha256": "03bf1cc79c233f8537a7f7465c47bfa6b0bbf7623ba38c7323ae89f11412342c"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s4-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753837",
+  "sha256": "343439652510240b02456aa962ed9a49f81d8216441d3467b2449b471e033263"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s4-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753840",
+  "sha256": "f6dd07adb46f834fa933f1232ad7a09ec8966a8a9b3b93cdf7fb1d1e31dd97d1"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s5-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753843",
+  "sha256": "ef2648bb1bff45817f87b4e3ad4d3fe8fb6ac5334feba0e75af033b9611e7f61"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s5-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753846",
+  "sha256": "a0f40fb7bc9a0255f691e13374752f99dd041ddc78b69438aafb8c08886d0134"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s5-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753852",
+  "sha256": "90d4e16a0bb9e14332c0b576177d930de09570c8ce72505329bc0d294abb5677"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s5-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753849",
+  "sha256": "cadffb7c18079632c4f1ad08e6f12c4141769fad0bdabc8137597365d8b3e760"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s5-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753855",
+  "sha256": "c82a9a6a125cd07e9baf7e377ae40eafe67160ec032c713f003dc7154b7a54aa"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s5-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753858",
+  "sha256": "befff4e4d9e0c87306e014fbcc1ac76e8d04a176032a42b3b208505040cf3b8b"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s6-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753861",
+  "sha256": "7e242913f26ecfb301d00fc77448691a0cd0469d147cf3883f32a8b9abdccc05"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s6-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753864",
+  "sha256": "0f930584001cc22aa0019485cc5276b046ce9202f7d8c5b8932c4468b2cd42c6"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s6-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753867",
+  "sha256": "faf9fbbc8d9fbc8c143ee40299abb80c301624fe3a06248dbecdf9d169bd114c"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s6-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753870",
+  "sha256": "af7a49c5502e1c5bdc49fd246f789c14535e6381765c7b27a3f7b8ce3592c4fe"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s6-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753873",
+  "sha256": "17a992fdde92cfe681c90a8fbae6f3a1b65e97c96c2afd000270b613697525da"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s6-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753876",
+  "sha256": "903553b3f71cf34758d8c1c47395f606b579dd9192f52148131b86f2750fcda7"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s7-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753879",
+  "sha256": "a4a46c08b2fd7483e09ed7770863f8d9fa705ae71ef57a422d49be2ed771e33c"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s7-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753882",
+  "sha256": "c2e93eb3231bc3c1e200637e16da54d4127e46ec70affd826640b22fa0f03862"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s7-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753885",
+  "sha256": "38cf3236fd3a132e05a1d4d57067cb0a1854e6fa7239016c5a96d92be12b7d56"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s7-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753888",
+  "sha256": "4cbafe1450af6ee61f7c700edf5bfba6057b4ab1fbab7a55c111ca8cb62f5ccd"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s7-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753891",
+  "sha256": "a597928c07d3918a41b5c8af032a695fa2da1cb46e4eb98d7c2527e2a2d23b4d"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s7-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753894",
+  "sha256": "59e36c258d8f43400022d4f63ffc5eea1bdeb9da09d54c65e84bfce4ec2d94b6"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s8-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753897",
+  "sha256": "1ec570f9525ffe2b453d1517739805731a3ab73783a2c79b39d7895675cd27d4"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s8-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753900",
+  "sha256": "7bf3d3c4b7337a70c0787926d25da248c5989692128c5d1e54ab1e875c130396"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s8-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753903",
+  "sha256": "5052b7e702780d82e318e5743e1c1205e901397d7f32102b84eb9e5ebc4a721d"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s8-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753906",
+  "sha256": "3f164c6944c7297484094f13504cff4e8f0f39669f0659fe8809b94f74a89c35"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s8-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753909",
+  "sha256": "bdf6cb4257f1e6428d80de2bf1fb9ab825caf9c81731fc1a9fe872d16e86c219"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s8-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753912",
+  "sha256": "273cc52a88a27a111b7200deb65a5c5b1d550fb70a7349a22bee5c5773ddb8e8"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s9-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753915",
+  "sha256": "095e41319e5b6f1a11240caa5848d22ed4bb060c03db9709b191a5bda1cc0406"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s9-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753918",
+  "sha256": "08d18d2fb4163f97cd020a14f22e65c87c45a4017e1fc3f8e1e345197d867520"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s9-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753921",
+  "sha256": "692df15253a91172b719c5cf7258f26c70108aa20b3fbff3e38f87a252a5d656"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s9-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753924",
+  "sha256": "96461a23c870452b556de2b757ef2a31f549d9f91c29bd368cea83b527d42d0d"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s9-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753927",
+  "sha256": "4dff84b0c24ef0485a54ac677a82287ed6ce676186c1a38c6a1cff77f50cb981"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s9-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753930",
+  "sha256": "ad472f15327bb0855ebe0556bffc37448dc18d60a9d511b5231dfa831977d4d6"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s10-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753933",
+  "sha256": "7b2817631cf4bead3a415cf898ede8a3711e06ace6ac04760f83a59e45095a40"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s10-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753936",
+  "sha256": "0ec61023259887add2c13f2f1b955093e0b46970469170121967f5350ca3ea50"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s10-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753939",
+  "sha256": "1f5cc44cab85c62364bc41ca1c9fcc646bbf5fb5444f9c7d3927dce0224c2105"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s10-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753942",
+  "sha256": "785564c449bd9497d6467b5e1f083aad75caf8d1faee16ecac11ca228e5cce55"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s10-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753945",
+  "sha256": "833048f4aa74210256db480e66405b5f4d7719f4fcd9a07dd262a03af7654cfa"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s10-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753948",
+  "sha256": "28745a37b4f5011148bf95a4898e4a201dd82afcbc0052927ee196d37196762e"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s11-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753951",
+  "sha256": "f37822b2b13032eda13a1719108aa8d44c83749bc16f308b039fb8145ad08d10"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s11-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753954",
+  "sha256": "8be389dfd0cb486400d8e0b97e4d30591200a4a4cf1335b57c0a6887267f5c5f"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s11Redo-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753957",
+  "sha256": "3c9505a5cab1b209f094d80f45d3393fca2a8b7d8e6d691da5a655cfe8d88347"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s11Redo-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753960",
+  "sha256": "9aa8fe2d3e347750a768d844a549dd9b17f64b67af2f15d1be2d3bccab694aaa"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s11Redo-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753963",
+  "sha256": "55b70fce1bf207075b1856f0cfcb63a2f63be0326b5245ced18cb64449a732c5"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s11Redo-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753966",
+  "sha256": "6f980c9c1b692309d02d062063180f247347480858e44201003827a441d86791"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s11Redo-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753969",
+  "sha256": "93a52c778216d9549572a45866bd01e5dbbbc79a4fc18cdda158905089ceb680"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s12-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753972",
+  "sha256": "20ff713ebe5c04b958ef739f482f5ba2bada3cc90438781b66d8bec2b00c6ba6"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s12-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753975",
+  "sha256": "83705006cc927996cec10f936a31e50ed965410115af1869a818aee371812d75"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s12-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753978",
+  "sha256": "fb2dcea851c42dcbb9a008a8d3a32d48780c6a1a25bd5b2dbc599d0bc22d4f0e"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s12-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753981",
+  "sha256": "7b9f9f2ccd32299a5774240d00bf44aaa98ebcdf0c3dd72db56c262d96ab1e94"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s12-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21753984",
+  "sha256": "0d2daa0b10f93f96b029583b16968add4afbe8eb46786dc8100e1f18c09768dd"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s12-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21753987",
+  "sha256": "db98b0a83e8522e22d0e99b381d39e51fa22f4c54226db9132356c8544e5d36d"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s13-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21753990",
+  "sha256": "53cc654dbf51d572ee6ab64bd2b8dc576a604860a1cb1b1410c4b0c23400c2be"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s13-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21753993",
+  "sha256": "350309c9d92ae573c977ea8df5f6b475f1daeb23eee4f589854e52aa43f16cae"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s13-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21753996",
+  "sha256": "493d824fed9a158b9e975e555fff5587c1119ea255fb4a385ab022d2abc358a4"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s13-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21753999",
+  "sha256": "5a01645c89164c2149e7fd33db15666713869b31ee4793ee5617aea22fd7d953"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s13-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754002",
+  "sha256": "2ad7ca6636948e0aa17e0f9e7c0989ada203e8f48749d48215777e337c635247"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s13-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754005",
+  "sha256": "ea8636086ae5199e77a5f0f742752f226bef38ea137b1729a64e59c2da1ccd15"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s14b-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754008",
+  "sha256": "523e05a91ead00591aae309916f3ea30706361911eb48f2ff5fe13f50c5d5002"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s14b-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754011",
+  "sha256": "8515a1f0962f95bd72b037bc7b3d8ceb806b54d8ebcc448bf30f1fa02a847b5b"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s14b-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754014",
+  "sha256": "80a305070c67e8b5bf85e523cd265625802f75dce4cc3a546a9e4fc8688c4101"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s14-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754017",
+  "sha256": "68e8acbb767f4bf84ba9d8563d886ad7265203880cddc2c4c740d3c85af3ae08"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s14-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754020",
+  "sha256": "548cb24ea458a6d1979c26cd27fe499491423c7bb48bc5934907ceb40eb4c105"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s14-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754023",
+  "sha256": "6c3efc3d61650b70a5308a4c9d8de66029e2aa19ed2c3632463533aa0272f4f4"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s14-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754026",
+  "sha256": "a25855e87d223800b0b52d37f8e805788702123e9040c5e8209555eaf01546f2"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s15-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754029",
+  "sha256": "233c9d03773f7d9bf3fef45496a5c54a812442fa3d0f99da292cd0ea0bfabcca"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s15-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754032",
+  "sha256": "a30fa92ac2f083ca05ad84b18d6d59e275a72703619d136c7d86868f919a49ff"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s15-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754035",
+  "sha256": "ee83ce6b614661e98dc44f732b64e246d83e42ec3b2dae8f86eb38e9a86fa59d"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s15-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754038",
+  "sha256": "8c38fafcaddf743ecf44b09247644f4366b9b27c488fa3be81b8e4e2b5dcfd17"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s15-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754041",
+  "sha256": "a5dd3ee3be86175d27b16b2c15e3e0a98470469e1c82d1f1edbbf401e68a2517"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s15-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754044",
+  "sha256": "b8004a30ce112a13c967ee9f5895bff2e047a5a047d43c6f7acfb96f0675c384"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s16-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754047",
+  "sha256": "ed1e5a7b222c90b67eae5ceaedf76eb9a4b225c88f7b48fa65bdec9dfef80ff4"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s16-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754050",
+  "sha256": "bad96ef8bb54be2c01beafa8e85265225261bede9dafc81a36de40937b37885b"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s16-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754053",
+  "sha256": "ddc96699beb91658c091a43d793da44a9c9f4e69938f4b3b412d03fa51fe0fea"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s16-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754056",
+  "sha256": "ac3ef354d829b6c78924879c6bd859b4bbd20495a2bea51953ae1ca8f510e869"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s16-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754059",
+  "sha256": "79e162791018e25a06b33ceb211c6ae194de6722b7865f29c0ea3f8ae358d419"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s16-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754062",
+  "sha256": "0ae88c78aa07b308c3b60762e934d0a986a176d6876d42186aed7361bcee73d4"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s17-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754065",
+  "sha256": "f2e0e9943b38f66d2c1b224842323124ef215942fc7609379ecf335eec8293d9"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s17-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754068",
+  "sha256": "d7dd9b5ba2da61d1b0ed589903db6721a477d86c7957e23b05f10eb892be94d3"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s17-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754071",
+  "sha256": "a0a639ad5aeb9a5d8b112b46d38b42907ee7738355375beae59d26d5bf1dbe93"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s17-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754074",
+  "sha256": "dd05febe342c86e6230e9e1bba9e4361fe00fb398954b5aa26b7fd5afb507049"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s17-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754077",
+  "sha256": "6e25645f40b48967960ed89b9d1ef1cbb52fe1edb92b8b120dc9b46f5e464d58"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s17-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754080",
+  "sha256": "62d71b1cc0afaa49f82a94eb499f8ed24673f0fa25f9f20130ee77c3f17a83a3"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s18-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754083",
+  "sha256": "7a9c9dcf2330db8369fa056cb7f5cc1c20b07c00854714c57a6231f5ed91477b"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s18-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754086",
+  "sha256": "6b83c547a7bddaf15fc1a3d4c9c978fcda8806459f89b9fb1f76630e1bce7fcf"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s18-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754089",
+  "sha256": "8ecca5c2b11f51da5798ace51b0dbc709776ed15df508a787f2c0e8500e0f0c8"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s18-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754092",
+  "sha256": "ed713d7b5e535fbaae658ef5d12a83335c330a820f5fb778dbbab7ea5a510f17"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s18-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754095",
+  "sha256": "48734abc3513879cf5dce4fcfd441c18aaf3e33bbb003f813fd0753335eac9b1"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s18-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754098",
+  "sha256": "2e238c5de630177d8da48cea8c4f1ab8d7bd35cf5dd5fafa85f233b8b94bd722"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s19-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754101",
+  "sha256": "524a7bb82055d33620b553af4a986c055fdbc33a13d11eb34fb184801f85fa36"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s19-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754104",
+  "sha256": "b67ef507b5b8f75480e09a980e5d6cad2184fd87a0a946d697670b37335bdd3c"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s19-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754110",
+  "sha256": "19a77e33497379e5621c4446015f445f1b4efad86d85be4fadb3ed1b3b2e85d8"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s19-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754113",
+  "sha256": "39a5db5a3c51c6c4f10949649b94a9c90fea1301298dc7d99f541cf65c5d7d3c"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s19-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754116",
+  "sha256": "7f95be42bf604bedf9424be8f73ea3effddcd0bd2e4dff20a1a8cafd8a24ab09"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk2-s19-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754119",
+  "sha256": "bfd2999825f9b342d66ef706c4164f8667fe1bac1ccca844a63b187f1b2914e4"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s1-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754125",
+  "sha256": "97959537bdb8094a6d4f04f940040bb2aba93d2016b8c259b289f9e058482048"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s1-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754122",
+  "sha256": "33c7bdb3c4477f4eeb5049022a3c952c81715956395c39023982a9da85a87b99"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s1-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754128",
+  "sha256": "7079a7687b7f1a35dc5411101ea4179704d506a2009bd4e4c5af8bf52317f266"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s1-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754131",
+  "sha256": "893dee9e09574df7e9581315284eb5a770d14e3851f923af6887d02e83b2270e"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s1-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754134",
+  "sha256": "0a93c8aabb9a17a431f5fc08f7af7c9b57a5cb59229384403536be2fd778d223"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s1-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754137",
+  "sha256": "f81fec36e23a1def637b6d0cbd4dd488feaae6053e57853d2808a65b691c2ce0"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s2-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754140",
+  "sha256": "346fd8cd2b8a88990d5e1d814b91a294c9b2b96cd6b0d18a4ec798b4e45f98b6"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s2-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754143",
+  "sha256": "a0fc2cd8a5851547a073a1703fd7ad74c1c42659afa83866a5eaa47008795b2d"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s2-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754146",
+  "sha256": "580d5b0c218f54f2637768cad91645648c9604021c4737b11da20431eea562d7"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s2-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754149",
+  "sha256": "318e585032292faad53073f22bf193a62c73c6704c238089ec94e261bf193d80"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s2-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754152",
+  "sha256": "cc2daf79ecb42ddf4171fbc9c27f0b007e586abf4756ddf752f76b310147a69a"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s2-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754155",
+  "sha256": "aa704c78d8430bf296377c438181b1add539f82c1761e151d0306b6e445bf8d3"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s3-block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754158",
+  "sha256": "6c0b7a901b858df0ca3161e1ef3562a0b5502a488f889816bc5b030ea6e27cea"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s3-block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754161",
+  "sha256": "1bd60faa914a37ab231621bef5cc6745aa57b4de4f49a2ab17d8c3276edb1151"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s3-block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754164",
+  "sha256": "a49725205c4ce8d47364fe4bac9ae0d0a61c39a6ceb06aaf4481b7c0e562dd4b"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s3-block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754167",
+  "sha256": "90e074146de5be83a7bf7c01b138498fdb3122d685adbee93b7d07ab440611e7"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s3-block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754170",
+  "sha256": "761d398746775483990d82753ef41a91f2d356269f550c541a5fb1a1799244fc"
+ },
+ {
+  "experiment": 1,
+  "name": "11868150_mcgk-s3-block2.5.log",
+  "url": "https://ndownloader.figshare.com/files/21754173",
+  "sha256": "bc6f7cd6a3b1474d2fc4d01b9928ca51a9c7dd3f20ce554823176c2c91cc3607"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s1-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754779",
+  "sha256": "5f0e9163bde21b60879f5808d8ef7ace0854663e32c408b235862101064a168e"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s1-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754782",
+  "sha256": "7f965e2283a70c3f4ec396ef362d493712ca3f209697966aa8ee4066888c1e09"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s1-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754785",
+  "sha256": "17b400aa2d4f59d79c30e5c16daacf5f4b524e70e276f3c9f1f1a68938dd50d9"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s1-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754788",
+  "sha256": "d5f52cc7d1628d7d196b7138fcd3ed4de3a928b66f3f6028db698faf2458ff3e"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s1-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754791",
+  "sha256": "a4e190ab2f3c09b9de8436eac882f3e24f513240b197593fdc0a775de46db091"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s2-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754794",
+  "sha256": "6d9957b9ec117162fcd3009312266461388041a28f60639aedbadb7665ae536b"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s2-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754797",
+  "sha256": "9994eba48bfdda6250b3255018689ed5490af8a9b8adee6234b3d313cfc45b04"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s2-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754800",
+  "sha256": "6bd57edf545afdf6b819e54f514674f1a14b3887899274b018812c866059054d"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s2-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754803",
+  "sha256": "bca1ef2f8d1c961b917b795cddaca9730ed85d9f22962e499880b8e2ad3fc190"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s2-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754806",
+  "sha256": "b82b3859a247f032fd1e459aed3d10504cb84d66dd0bc17dfb22495363881f13"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s3-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754809",
+  "sha256": "39868b58ac46597449cb964756107b99f39db0be2624a077076b8e10a20782f5"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s3-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754812",
+  "sha256": "2226a27977ef65071b3d70f70a9148cbe1dc834dd9dabdd002761080520e8c54"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s3-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754815",
+  "sha256": "546e05ac0145a9bb963175f6ce02e94838d26b175bebf754bf0cd584692db896"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s3-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754818",
+  "sha256": "435ff883462b8818afa195cd74f77ae266f3914cef3b2f1f1c02a9fdf7ed78a0"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s3-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754821",
+  "sha256": "2004f5b5ea9e123c323cdb93331ba19a87f6e73ccb60ff2a0b4e73f5149792c2"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s4-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754824",
+  "sha256": "e98ae9e0696ce7271197b2c355605f1570f2fe5fde4d1762328214b273d48507"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s4-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754827",
+  "sha256": "a9178412bb194a5dbea1c999527b4fa7b383442529b9c83c59af483e747470e3"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s4-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754830",
+  "sha256": "3bb4706a4130dcb6418e77beb8ad5a6b188e6603508b49ff9371c32bbbb96d2c"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s4-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754833",
+  "sha256": "8b73c3589f01204f020f05588f92f5faa9d258d2cc3702417391630dafec2190"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s4-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754836",
+  "sha256": "962a2b69133d6c32c2435d840085c0548a7a5d1d268db9c61e4e0d66af8b25ef"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s5-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754839",
+  "sha256": "6dcbf2327c440a400206ef853ac938f921268fa694093ef7076e9c7be06169c6"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s5-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754842",
+  "sha256": "0559143ec32d442306474b6f0d815bd6d260a2bb6d78d28835fbd52b3a9015ac"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s5-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754845",
+  "sha256": "fef02608d4cea10bf1ab5ea587ee9fa27634f0441fb6895246197f20868dc9e1"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s5-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754848",
+  "sha256": "692792314ed3c40692f416fbd57851d5d38a1b62f32003e6474884b25e4c9013"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s5-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754851",
+  "sha256": "ac3f0e001e3a4a0e996fff10758341da19d4b21482742995f26289b01e963711"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s6-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754854",
+  "sha256": "b42daad3fc6439dd08d6938cd7efd8e44945baeabf40c8a0cfc064240499d369"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s6-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754857",
+  "sha256": "3e69396642b685c3d78ed3f4d0ffd7995fe1cc9ac6b02e7ec7ba5c2ff28a1a42"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s6-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754860",
+  "sha256": "9d8849755d85880087cbb87304420bb3abe072b319c6d00a0ce77d36d43102e3"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s6-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754863",
+  "sha256": "7cab501ab1d59b528bdc5ad71ae274a78f618a8dbca345e9f0b21735256b7be5"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s6-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754866",
+  "sha256": "85113f20856ee3df6fd0764d969a35842309d8c90f5740fde24500f270f7b6c5"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s7-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754869",
+  "sha256": "fa18959615a27044f75ead058b9726116398dfbdfab8932ce1b48567d57f8d22"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s7-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754872",
+  "sha256": "c047e341641186a6c0e45fe676136db350e994726a3928dab03f837261fef1ab"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s7-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754875",
+  "sha256": "3a3a7f37be21c14f528fc70fb57184334081938389597348b3982615b19a7e29"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s7-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754878",
+  "sha256": "9caa6477060bb63ca983b7c1f27bf9e2770c5b0699585c4f53b84d7446d7ee4b"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s7-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754881",
+  "sha256": "a6afbf05e7d5c4002a619c41a46f393b28e7fdea23283345805f949b49a5e07b"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s7r-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754884",
+  "sha256": "7efc22bcb97f5912724ee7b991ba705f738b0e34accac44cc125cf0142056d4f"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s8-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754887",
+  "sha256": "3b53157b81266246052945f9249f8b732c22fc0042af2d800818075e86e885c4"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s8-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754890",
+  "sha256": "38183ddace897a7ca3c9ed91b3a1d41557b8d7dfdfd62076e76c14c0d19f785b"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s8-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754893",
+  "sha256": "28f7398bd2bbae2654eab3a13de523ee75b408c2a2efe57d9f1e03f2d2613842"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s8-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754896",
+  "sha256": "81018ead80de38de837de3ef9bccafb34cf096f9d8dc0c86edb0e772ab408d4d"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s8-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754899",
+  "sha256": "3c0fb0e2db609dee364f43b773713159af4e3ba914a02016a39c80949b81300f"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s9-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754902",
+  "sha256": "e903fd84007dcf5e646e74573e81418689b579a90c4bc8824508ab5952989c4f"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s9-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754905",
+  "sha256": "a899a99cd497a21fb07922642ae3eb86121f7e9c66f659d1ec0f36664f9ad66d"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s9-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754908",
+  "sha256": "3e4ebae6bef1ebe9a52c183567fed721fc44ead7e9e140ac9a743aebcdcfc5f7"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s9-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754911",
+  "sha256": "7a57b0aa3061e7de487419fb09261ade17a33724f012f838883cd709544b21d7"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s9-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754914",
+  "sha256": "198a03fbeb6c879b5d8155892fafb372ebdbc96909b793965a253504e70cf2b2"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s10-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754917",
+  "sha256": "9c5e0db82d8d9653504ffabc1511fd1cd8589af22ae49c18c1f93b62f1d7f8f8"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s10-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754920",
+  "sha256": "326da20d1446cfac144c4d13c968b3a52572893816b224ebe1453e86bdfb5999"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s10-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754923",
+  "sha256": "1f13fc9668ff14ff4f200090344b9abdb16bac641f8b4771f613a16364f4cef6"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s10-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754926",
+  "sha256": "c814553463fcb4af2a6647de020be2d23d8f721fc39211cd2ea5bdecc88e7553"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s10-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754929",
+  "sha256": "edf42420cef060cf35e892cb6821d4f83d22c13c338693380fb4ff0a7d9477f7"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s11-3r-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754932",
+  "sha256": "d2f7cb08519e349ce4ca074fbf16146e8e34b99752f344f496d87c4517bc6468"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s11-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754935",
+  "sha256": "8354bd347c6f6177ce2845c5b4f87ade5c11bb26677f534c7979a298a9397d51"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s11-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754938",
+  "sha256": "8f3ab4a3cb3bfd8b2ea875d532763bd235648388b40c0cc7d5d4d436965b2451"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s11-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754941",
+  "sha256": "56cfcc55ccd2892b46899ebc846db2996851fabc876ad78b2f24ab9f20cc107e"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s11-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754944",
+  "sha256": "d771e7bf45d4d3845794514e0518c9a05d27da8081fc47378d0cd02e9f6fa8e4"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s11-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754947",
+  "sha256": "2901e462ccfd0d14d78d8a0ef75b328318463f5184aa9409327838ebcf2a2abe"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s12b4r-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754950",
+  "sha256": "ae36fcf746d1f56e2f1f64e2e7f4940e0c0274db55dc45f94babb4c7667d8e2a"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s12-Block1.log",
+  "url": "https://ndownloader.figshare.com/files/21754953",
+  "sha256": "e29fe68f5762e47cd75e0d1d4f0208ecaa0bfd0be69d8c3a82e4b16ae3cf4b6a"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s12-Block2.1.log",
+  "url": "https://ndownloader.figshare.com/files/21754956",
+  "sha256": "96d314e21e8c4925f43b2d647e502c8dc4a6c74c08a5fc93ea753e6d34041d30"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s12-Block2.2.log",
+  "url": "https://ndownloader.figshare.com/files/21754959",
+  "sha256": "f41c95063672a93d53fc0bc9082c58163f687fa4f094eddaaddaa3b242f3190c"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s12-Block2.3.log",
+  "url": "https://ndownloader.figshare.com/files/21754962",
+  "sha256": "c1afca76979e379d473a8c551013ef300c92337ea6b42f116bbe74ca3d6c1ac0"
+ },
+ {
+  "experiment": 2,
+  "name": "11868357_mcgk2-2s12-Block2.4.log",
+  "url": "https://ndownloader.figshare.com/files/21754965",
+  "sha256": "453f0fce79ad353f7b2ec0e29d5bf7450a4cea9fc9dd1202900f99e370b7f403"
+ }
+]

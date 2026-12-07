@@ -1,0 +1,54 @@
+{
+  "Talker 1 listeners": 19,
+  "Talker 1 scored trials across all conditions": 6156,
+  "Talker 1 d/t/th with ga mouth": {
+    "n": 19,
+    "estimate": 0.30760233918128654,
+    "interval": [
+      0.1649122807017544,
+      0.4666666666666666
+    ]
+  },
+  "Talker 1 d/t/th with ba mouth": {
+    "n": 19,
+    "estimate": 0.010526315789473684,
+    "interval": [
+      0.0,
+      0.021052631578947368
+    ]
+  },
+  "Talker 1 paired difference": {
+    "n": 19,
+    "estimate": 0.2970760233918128,
+    "interval": [
+      0.16023391812865495,
+      0.44912280701754387
+    ]
+  },
+  "Talker 2 listeners": 9,
+  "Talker 2 scored trials across all conditions": 3564,
+  "Talker 2 d/t/th with ga mouth": {
+    "n": 9,
+    "estimate": 0.6203703703703703,
+    "interval": [
+      0.4722222222222222,
+      0.7777777777777778
+    ]
+  },
+  "Talker 2 d/t/th with ba mouth": {
+    "n": 9,
+    "estimate": 0.0617283950617284,
+    "interval": [
+      0.027777777777777776,
+      0.10185185185185185
+    ]
+  },
+  "Talker 2 paired difference": {
+    "n": 9,
+    "estimate": 0.558641975308642,
+    "interval": [
+      0.39814814814814814,
+      0.7314814814814814
+    ]
+  }
+}
