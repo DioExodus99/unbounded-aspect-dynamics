@@ -1,0 +1,18 @@
+{
+  "Experiment 1: six minus one item (rating points)": {
+    "n": 27,
+    "estimate": -0.8159044379246386,
+    "interval": [
+      -0.9852951298635569,
+      -0.6508336793125168
+    ]
+  },
+  "Experiment 2: six minus one item (rating points)": {
+    "n": 32,
+    "estimate": -1.1116131470695958,
+    "interval": [
+      -1.291935378820424,
+      -0.9402137051259077
+    ]
+  }
+}

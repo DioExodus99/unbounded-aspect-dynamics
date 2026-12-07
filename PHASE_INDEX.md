@@ -107,3 +107,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 99 | [Does adding more colors reduce precision?](notes/PHASE_99_COLOR_LOAD.md) |
 | 100 | [Does additional viewing time recover color detail?](notes/PHASE_100_COLOR_TIME.md) |
 | 101 | [When does more time help most?](notes/PHASE_101_TIME_BY_LOAD.md) |
+| 102 | [Does remembered clarity follow memory load in a second sample?](notes/PHASE_102_CLARITY_TRANSFER.md) |
