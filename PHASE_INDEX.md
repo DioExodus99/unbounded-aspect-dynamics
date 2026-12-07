@@ -117,3 +117,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 109 | [How much does physical contrast shift the detection threshold?](notes/PHASE_109_MASK_CONTRAST.md) |
 | 110 | [Does the chosen interval bias minimum-visibility guesses?](notes/PHASE_110_INTERVAL_BIAS.md) |
 | 111 | [Does the requested discrimination change the gap between fitted thresholds?](notes/PHASE_111_TASK_THRESHOLD_GAP.md) |
+| 112 | [What happens at the independently fixed shortest mask delay?](notes/PHASE_112_FIXED_MASK.md) |

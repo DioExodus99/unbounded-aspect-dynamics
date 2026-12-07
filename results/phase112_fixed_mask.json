@@ -1,0 +1,13 @@
+{
+  "Archived interval (integer ms)": 6,
+  "Fixed-delay trials": 1000,
+  "Mean balanced two-interval accuracy": {
+    "n": 20,
+    "estimate": 0.5625409323882431,
+    "interval": [
+      0.5412222826106459,
+      0.5837482197217416
+    ]
+  },
+  "Chance": 0.5
+}
