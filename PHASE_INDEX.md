@@ -264,3 +264,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 256 | [Do auditory and visual speaking styles combine additively for every talker?](notes/PHASE_256_SPEAKER_INTERACTION.md) |
 | 257 | [Do cues from one talker transfer across the others without a baseline adjustment?](notes/PHASE_257_SPEAKER_TRANSFER.md) |
 | 258 | [Can a physical offset change a simultaneity report with the two events retained?](notes/PHASE_258_STEP_OFFSET.md) |
+| 259 | [At equal offset magnitude does the direction of delay change the answer?](notes/PHASE_259_STEP_ASYMMETRY.md) |

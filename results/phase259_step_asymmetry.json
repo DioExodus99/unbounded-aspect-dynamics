@@ -1,0 +1,10 @@
+{
+  "Negative-lag minus positive-lag simultaneous fraction, matched magnitudes": {
+    "n": 8,
+    "estimate": 0.5375000000000001,
+    "interval": [
+      0.43020833333333336,
+      0.640625
+    ]
+  }
+}
