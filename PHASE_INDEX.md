@@ -268,3 +268,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 260 | [Is the most frequently experienced synchrony at the physical zero?](notes/PHASE_260_STEP_PEAK.md) |
 | 261 | [Does reversing the polarity of one step abolish the timing effect?](notes/PHASE_261_STEP_POLARITY.md) |
 | 262 | [Do the two component polarities affect synchrony reports nonadditively?](notes/PHASE_262_POLARITY_FACTORIAL.md) |
+| 263 | [Can a direction-blind timing model predict a new observer?](notes/PHASE_263_STEP_SIGNED_MODEL.md) |
