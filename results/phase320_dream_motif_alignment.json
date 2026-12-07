@@ -1,0 +1,34 @@
+{
+  "oudiette raw motif information contrast (bits)": {
+    "n": 13,
+    "estimate": 0.011433933451979485,
+    "interval": [
+      -0.0247999053429474,
+      0.05644942324712575
+    ]
+  },
+  "oudiette shift-corrected contrast (bits)": {
+    "n": 13,
+    "estimate": 0.011573274064107946,
+    "interval": [
+      -0.024616683527871656,
+      0.0556154436827769
+    ]
+  },
+  "zhang raw motif information contrast (bits)": {
+    "n": 23,
+    "estimate": 0.0423934871513886,
+    "interval": [
+      -0.025811596110502932,
+      0.12071029847177002
+    ]
+  },
+  "zhang shift-corrected contrast (bits)": {
+    "n": 23,
+    "estimate": 0.0459532714986035,
+    "interval": [
+      -0.020052578242431108,
+      0.12208598651151024
+    ]
+  }
+}

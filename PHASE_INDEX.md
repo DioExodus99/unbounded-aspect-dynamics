@@ -325,3 +325,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 317 | [Is posterior temporal disorder higher before a detailed dream report?](notes/PHASE_317_DREAM_MOTIF_ENTROPY.md) |
 | 318 | [Does coarser temporal sampling change the dream-recall association?](notes/PHASE_318_DREAM_TIME_SCALE.md) |
 | 319 | [Can posterior phrase novelty distinguish recall after matching person and sleep stage?](notes/PHASE_319_DREAM_PHRASES.md) |
+| 320 | [Does coordinated front-to-back motif timing track recalled content?](notes/PHASE_320_DREAM_MOTIF_ALIGNMENT.md) |
