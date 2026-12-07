@@ -1,0 +1,19 @@
+{
+  "N3 affirmative report rate averaged by person": {
+    "n": 70,
+    "estimate": 0.6402936430102171,
+    "interval": [
+      0.5456213028689736,
+      0.7387077664399092
+    ]
+  },
+  "N3 affirmative episodes": 178,
+  "N3 minus N2 within-person report fraction": {
+    "n": 47,
+    "estimate": -0.12998188551039228,
+    "interval": [
+      -0.24466088456150045,
+      -0.018172850804734034
+    ]
+  }
+}
