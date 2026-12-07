@@ -1,0 +1,10 @@
+{
+  "Central-by-occipital product gain over its own main effects": {
+    "n": 28,
+    "estimate": -0.0004295417377813741,
+    "interval": [
+      -0.005011838004455071,
+      0.00348900987179194
+    ]
+  }
+}

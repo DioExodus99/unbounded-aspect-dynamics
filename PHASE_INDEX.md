@@ -199,3 +199,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 191 | [Does the relative change across regions predict anything beyond their levels?](notes/PHASE_191_DREAM_TIME_CHANGE.md) |
 | 192 | [Do changes at the two sites interact over time?](notes/PHASE_192_JOINT_CHANGE.md) |
 | 193 | [Does breaking trial pairing remove the apparent interaction?](notes/PHASE_193_PAIR_SHUFFLE.md) |
+| 194 | [Is an apparent interaction tied specifically to occipital and frontal sites?](notes/PHASE_194_CENTRAL_CONTROL.md) |
