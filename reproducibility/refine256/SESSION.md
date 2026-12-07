@@ -1,0 +1,3 @@
+# Current-session reference-frame test
+
+The assistant saw the full table of 60 3-D configurations grouped by scene, including all coordinates and signed right, up and forward axes. It gave L/R, U/D and F/B for the target relative to each origin. It knew the world-rotation and observer-roll relationships and used them when reasoning about the triplets. All answers were saved before consulting any scorer or the seed. The seed commitment is 694650a37e93bfc6f96b5ecd6ea01f0dbc4034aff3a70cffc0acb5c693b39336. The only assistant evidence here is one untimed response set on 20 shared geometries. The separate unused seed suffix for program checks is /holdout.
