@@ -203,3 +203,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 195 | [Does the result hold within N2 without a stage contrast?](notes/PHASE_195_N2_ONLY_SYNERGY.md) |
 | 196 | [Does a signal interaction distinguish kinds of experience among affirmative reports?](notes/PHASE_196_IMAGERY_SYNERGY.md) |
 | 197 | [Is there a portable time-dependent interaction across both sleep laboratories?](notes/PHASE_197_TEMPORAL_TRANSFER.md) |
+| 198 | [Do synergistic and redundant interactions rank the same brain connections highly?](notes/PHASE_198_WORKSPACE_EDGE_RANKS.md) |
