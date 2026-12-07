@@ -1,0 +1,18 @@
+{
+  "Synchronous minus asynchronous ownership, rating points": {
+    "n": 353,
+    "estimate": 1.6685552407932012,
+    "interval": [
+      1.4674220963172804,
+      1.8753541076487252
+    ]
+  },
+  "Fraction reporting stronger ownership with synchrony": {
+    "n": 353,
+    "estimate": 0.6827195467422096,
+    "interval": [
+      0.6345609065155807,
+      0.7337110481586402
+    ]
+  }
+}
