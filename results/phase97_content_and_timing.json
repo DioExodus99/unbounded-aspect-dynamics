@@ -1,0 +1,91 @@
+{
+  "screen": {
+    "complete_recordings": 6,
+    "rivalry_candidate_pairs": 229,
+    "rivalry_retained_pairs": 222,
+    "replay_candidate_pairs": 222,
+    "replay_retained_pairs": 218
+  },
+  "held_out_content": {
+    "replay": {
+      "people": 6,
+      "windows": 218,
+      "brier_unordered": 0.2992276607209215,
+      "brier_ordered": 0.3096378877653512,
+      "order_gain": {
+        "n": 6,
+        "mean": -0.01041022704442976,
+        "participant_bootstrap95": [
+          -0.02237546231151503,
+          0.00038067772216146545
+        ]
+      },
+      "people_improved": 1,
+      "auc_unordered": 0.4474017201910004,
+      "auc_ordered": 0.4507099038445788
+    },
+    "rivalry": {
+      "people": 6,
+      "windows": 222,
+      "brier_unordered": 0.26865797681339226,
+      "brier_ordered": 0.2679067176957831,
+      "order_gain": {
+        "n": 6,
+        "mean": 0.0007512591176091626,
+        "participant_bootstrap95": [
+          -0.012993637333173805,
+          0.013544468767754872
+        ]
+      },
+      "people_improved": 3,
+      "auc_unordered": 0.5457968445147862,
+      "auc_ordered": 0.5535031179822076
+    }
+  },
+  "held_out_report_proximity": {
+    "replay": {
+      "people": 6,
+      "windows": 436,
+      "brier_unordered": 0.26442619028017034,
+      "brier_ordered": 0.26267277792240545,
+      "order_gain": {
+        "n": 6,
+        "mean": 0.0017534123577648923,
+        "participant_bootstrap95": [
+          -0.0013023754427359997,
+          0.005134297960111565
+        ]
+      },
+      "people_improved": 5,
+      "auc_unordered": 0.5114860259990129,
+      "auc_ordered": 0.5290049228802836
+    },
+    "rivalry": {
+      "people": 6,
+      "windows": 444,
+      "brier_unordered": 0.26372678684135636,
+      "brier_ordered": 0.2668127810630933,
+      "order_gain": {
+        "n": 6,
+        "mean": -0.00308599422173698,
+        "participant_bootstrap95": [
+          -0.006785309959754783,
+          0.0003350530075155271
+        ]
+      },
+      "people_improved": 2,
+      "auc_unordered": 0.52106399032023,
+      "auc_ordered": 0.5131286161603364
+    }
+  },
+  "dual_reading_order_gain_proximity_then_content": {
+    "replay": [
+      0.0017534123577648923,
+      -0.01041022704442976
+    ],
+    "rivalry": [
+      -0.00308599422173698,
+      0.0007512591176091626
+    ]
+  }
+}

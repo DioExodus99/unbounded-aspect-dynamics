@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 83–97, from ions to reported experience
+
+The [Phase 97 synthesis](notes/PHASE_97_CONTENT_AND_TIMING.md) follows a signal from modeled ion currents to human reports of changing visual perception. It compares repeated-session behavior, intracranial recordings, and held-out EEG predictions during rivalry and physical replay. The red-apple example distinguishes identifying a color from the experience of seeing it. [Individual reports and calculations](PHASE_INDEX.md)
+
 ## Phases 73–82, experience, action and memory
 
 The [Phase 82 synthesis](notes/PHASE_82_WHAT_CONSCIOUSNESS_IS.md) compares word decisions and later memory in sleep, visual content during a different waking task, and changes in face perception during a clinical intervention. It also computes how much the sleep data can tell us about experience under different assumptions. Each of the ten reports links to its code and numerical results. [Phase index](PHASE_INDEX.md)
