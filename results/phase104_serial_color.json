@@ -1,0 +1,18 @@
+{
+  "Last minus first hue error, set size 3 (degrees)": {
+    "n": 32,
+    "estimate": -11.263563431695992,
+    "interval": [
+      -15.389533082844576,
+      -6.896753998846837
+    ]
+  },
+  "Last minus first hue error, set size 5 (degrees)": {
+    "n": 32,
+    "estimate": -26.376058085899313,
+    "interval": [
+      -33.107539215237054,
+      -19.476195959723235
+    ]
+  }
+}

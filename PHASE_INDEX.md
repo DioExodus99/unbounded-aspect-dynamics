@@ -109,3 +109,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 101 | [When does more time help most?](notes/PHASE_101_TIME_BY_LOAD.md) |
 | 102 | [Does remembered clarity follow memory load in a second sample?](notes/PHASE_102_CLARITY_TRANSFER.md) |
 | 103 | [Can people report different clarity at the same display settings?](notes/PHASE_103_CLARITY_VARIATION.md) |
+| 104 | [Does later serial position preserve a color?](notes/PHASE_104_SERIAL_COLOR.md) |
