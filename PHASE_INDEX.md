@@ -272,3 +272,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 264 | [Can observers report the order even when event polarity changes?](notes/PHASE_264_ORDER_REVERSAL.md) |
 | 265 | [Does a zero-lag order choice measure the same quantity as a simultaneity judgment?](notes/PHASE_265_TASK_AT_ZERO.md) |
 | 266 | [Does a higher confidence in physical order coincide with faster responses?](notes/PHASE_266_ORDER_TIME.md) |
+| 267 | [Do people with steeper order judgments also have sharper synchrony judgments?](notes/PHASE_267_PERSON_TASK_TRANSFER.md) |
