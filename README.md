@@ -6,6 +6,8 @@
 
 [**Read the full research summary through Phase 1352**](notes/UAD_RESEARCH_SUMMARY_1_1352.md) for the strongest human results, the performance of the neural and assistant benchmarks, and the evidence for the consciousness hypothesis.
 
+[**Phase 1353 · The equation is the answer**](notes/PHASE_1353_SPHERICAL_DNE.md) develops a spherical relation for DNE and tests an added rotation rule against a flat prediction.
+
 ## Research fields and discoverability
 
 **Consciousness science · cognitive and computational neuroscience · EEG and brain-signal analysis · temporal neural dynamics · mathematical modeling · dynamical systems · causal inference · philosophy of mind · open science · reproducible research.**

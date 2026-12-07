@@ -1358,3 +1358,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 1350 | [Word experiment 3, observer 18 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1350.md) |
 | 1351 | [31 bar observers, experiment 3 — Do two neutral cues explain the apparent switching benefit?](notes/after_display/PHASE_1351.md) |
 | 1352 | [48 cards in one assistant session — Which answers survive in a deliberately limited assistant transcript?](notes/after_display/PHASE_1352.md) |
+| 1353 | [Spherical DNE · The equation is the answer](notes/PHASE_1353_SPHERICAL_DNE.md) |

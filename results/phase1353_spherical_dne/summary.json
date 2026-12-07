@@ -1,0 +1,162 @@
+{
+  "input": "results/after_display/word_by_observer.tsv",
+  "experiment": 3,
+  "n": 18,
+  "columns": [
+    "exact_word",
+    "letter_case"
+  ],
+  "group_means_angle_degrees_unit_scale": 13.577660171498644,
+  "unrelated_mean": [
+    0.26286108755222226,
+    0.676826494538889
+  ],
+  "related_mean": [
+    0.45130287416666665,
+    0.6785687069111112
+  ],
+  "observed_mean_change_pp": [
+    18.844178661444445,
+    0.17422123722222244
+  ],
+  "comparisons": [
+    {
+      "scale": 1.0,
+      "models": {
+        "unchanged": {
+          "pooled_rmse_pp": 14.792198148317942,
+          "feature_rmse_pp": [
+            20.421795830800814,
+            4.535251609700173
+          ],
+          "mean_predicted_change_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "flat": {
+          "pooled_rmse_pp": 6.708851437916044,
+          "feature_rmse_pp": [
+            8.333598746566114,
+            4.535251609700173
+          ],
+          "mean_predicted_change_pp": [
+            18.844178661444445,
+            0.0
+          ]
+        },
+        "sphere": {
+          "pooled_rmse_pp": 11.262232559717855,
+          "feature_rmse_pp": [
+            12.696365585809911,
+            9.616551636101157
+          ],
+          "mean_predicted_change_pp": [
+            9.696195880044407,
+            7.4619009340601545
+          ]
+        }
+      },
+      "coordinates_clipped": {
+        "flat": 0,
+        "sphere": 0
+      },
+      "median_off_circle_degrees": 7.368671037669519,
+      "mean_change_sphere_y": -0.06703356168686583,
+      "people_with_decreased_sphere_y": 16,
+      "people_sphere_beats_flat": 3
+    },
+    {
+      "scale": 0.5,
+      "models": {
+        "unchanged": {
+          "pooled_rmse_pp": 14.792198148317942,
+          "feature_rmse_pp": [
+            20.421795830800814,
+            4.535251609700173
+          ],
+          "mean_predicted_change_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "flat": {
+          "pooled_rmse_pp": 6.708851437916044,
+          "feature_rmse_pp": [
+            8.333598746566114,
+            4.535251609700173
+          ],
+          "mean_predicted_change_pp": [
+            18.844178661444445,
+            0.0
+          ]
+        },
+        "sphere": {
+          "pooled_rmse_pp": 14.297072383351908,
+          "feature_rmse_pp": [
+            19.23845471151373,
+            6.220483725775905
+          ],
+          "mean_predicted_change_pp": [
+            1.1180946117926058,
+            -4.129685946837052
+          ]
+        }
+      },
+      "coordinates_clipped": {
+        "flat": 0,
+        "sphere": 0
+      },
+      "median_off_circle_degrees": 13.017182158962743,
+      "mean_change_sphere_y": -0.12262242359675496,
+      "people_with_decreased_sphere_y": 17,
+      "people_sphere_beats_flat": 2
+    },
+    {
+      "scale": 2.0,
+      "models": {
+        "unchanged": {
+          "pooled_rmse_pp": 14.792198148317942,
+          "feature_rmse_pp": [
+            20.421795830800814,
+            4.535251609700173
+          ],
+          "mean_predicted_change_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "flat": {
+          "pooled_rmse_pp": 6.708851437916044,
+          "feature_rmse_pp": [
+            8.333598746566114,
+            4.535251609700173
+          ],
+          "mean_predicted_change_pp": [
+            18.844178661444445,
+            0.0
+          ]
+        },
+        "sphere": {
+          "pooled_rmse_pp": 7.165623830004939,
+          "feature_rmse_pp": [
+            8.584726094149648,
+            5.384682686537377
+          ],
+          "mean_predicted_change_pp": [
+            18.22536955367245,
+            2.4699690520824302
+          ]
+        }
+      },
+      "coordinates_clipped": {
+        "flat": 0,
+        "sphere": 0
+      },
+      "median_off_circle_degrees": 1.9495521250444297,
+      "mean_change_sphere_y": -0.015344277153526962,
+      "people_with_decreased_sphere_y": 13,
+      "people_sphere_beats_flat": 6
+    }
+  ]
+}
