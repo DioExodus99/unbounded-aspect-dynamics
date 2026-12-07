@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 73–82, experience, action and memory
+
+The [Phase 82 synthesis](notes/PHASE_82_WHAT_CONSCIOUSNESS_IS.md) compares word decisions and later memory in sleep, visual content during a different waking task, and changes in face perception during a clinical intervention. It also computes how much the sleep data can tell us about experience under different assumptions. Each of the ten reports links to its code and numerical results. [Phase index](PHASE_INDEX.md)
+
 ## Phase 72, dream communication and later memory
 
 The [crossed dream experiment](notes/PHASE_72_DREAM_RESPONSE_AND_MEMORY.md) pairs answers during REM sleep with later memory for the same question. It sets out competing predictions for EEG anomalies, network timing and sensory surprise, and includes a synthetic check of what the analysis can distinguish.

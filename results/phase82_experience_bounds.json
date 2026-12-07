@@ -1,0 +1,90 @@
+{
+  "conditional_performance_bounds": {
+    "healthy": {
+      "0.5": {
+        "point": 0.6378968253968254,
+        "transformed_accuracy_interval": [
+          0.4340277777777777,
+          0.8244047619047619
+        ]
+      },
+      "0.6": {
+        "point": 0.5473710317460317,
+        "transformed_accuracy_interval": [
+          0.29253472222222215,
+          0.7805059523809523
+        ]
+      },
+      "0.7": {
+        "point": 0.396494708994709,
+        "transformed_accuracy_interval": [
+          0.05671296296296294,
+          0.7073412698412698
+        ]
+      },
+      "0.8": {
+        "point": 0.09474206349206318,
+        "transformed_accuracy_interval": [
+          0,
+          0.5610119047619045
+        ]
+      }
+    },
+    "narcolepsy": {
+      "0.5": {
+        "point": 0.33247684161129043,
+        "transformed_accuracy_interval": [
+          0.14979889357702625,
+          0.4985126661175836
+        ]
+      },
+      "0.6": {
+        "point": 0.1655960520141131,
+        "transformed_accuracy_interval": [
+          0,
+          0.37314083264697956
+        ]
+      },
+      "0.7": {
+        "point": 0,
+        "transformed_accuracy_interval": [
+          0,
+          0.16418777686263947
+        ]
+      },
+      "0.8": {
+        "point": 0,
+        "transformed_accuracy_interval": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "healthy_all_items": 1741,
+  "dual_coordinates_live_correct_then_later_endorsed": {
+    "numerators": [
+      69,
+      998
+    ],
+    "direct": [
+      0.03963239517518667,
+      0.5732337736932798
+    ],
+    "encoded": [
+      0.03963239517518667,
+      1.4878548342694575
+    ]
+  },
+  "unrestricted_experience_fraction_identified_set": [
+    0,
+    1
+  ],
+  "illustrative_q_to_maximum_observable_probability_error": {
+    "0": 0.0,
+    "0.25": 0.0,
+    "0.5": 0.0,
+    "0.75": 0.0,
+    "1": 0.0
+  }
+}
