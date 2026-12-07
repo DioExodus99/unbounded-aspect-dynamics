@@ -167,3 +167,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 159 | [Can shape sensitivity survive balancing a response preference?](notes/PHASE_159_SHAPE_SENSITIVITY.md) |
 | 160 | [How much of the noticing contrast transfers between moving-object experiments?](notes/PHASE_160_NOTICING_TRANSFER.md) |
 | 161 | [Can a person be certain and mistaken about motion?](notes/PHASE_161_CERTAIN_ERRORS.md) |
+| 162 | [Is a reported guess equivalent to a random decision?](notes/PHASE_162_GUESS_MOTION.md) |

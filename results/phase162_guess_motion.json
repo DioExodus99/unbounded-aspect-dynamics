@@ -1,0 +1,12 @@
+{
+  "Accuracy in the lowest category explicitly labeled guess": {
+    "n": 23,
+    "estimate": 0.5206641179084681,
+    "interval": [
+      0.43742168157929034,
+      0.6071106637104131
+    ]
+  },
+  "Uniform binary benchmark": 0.5,
+  "Trials": 333
+}
