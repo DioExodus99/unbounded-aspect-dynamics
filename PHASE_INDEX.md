@@ -280,3 +280,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 272 | [Can the half-cycle effect be explained by pooling different starting phases?](notes/PHASE_272_PHASE_STRATA.md) |
 | 273 | [How much response information survives after folding the phase circle in half?](notes/PHASE_273_FOLDED_PHASE.md) |
 | 274 | [Does the recurring phase pattern depend on which observer supplies the curve?](notes/PHASE_274_PERIODIC_TRANSPORT.md) |
+| 275 | [Can the timing effect distinguish an integrated percept from an ability to respond?](notes/PHASE_275_PERCEPT_VS_CAPACITY.md) |
