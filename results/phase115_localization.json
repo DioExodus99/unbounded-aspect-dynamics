@@ -1,0 +1,26 @@
+{
+  "Timing effect for touch location S1": {
+    "n": 353,
+    "estimate": 1.5807365439093484,
+    "interval": [
+      1.3738668555240794,
+      1.7762039660056657
+    ]
+  },
+  "Timing effect for ownership S3": {
+    "n": 353,
+    "estimate": 1.6685552407932012,
+    "interval": [
+      1.4674220963172804,
+      1.8753541076487252
+    ]
+  },
+  "Location minus ownership timing effect": {
+    "n": 353,
+    "estimate": -0.08781869688385269,
+    "interval": [
+      -0.2720254957507082,
+      0.1048158640226629
+    ]
+  }
+}

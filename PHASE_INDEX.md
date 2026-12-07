@@ -120,3 +120,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 112 | [What happens at the independently fixed shortest mask delay?](notes/PHASE_112_FIXED_MASK.md) |
 | 113 | [Does visibility improve prediction for a held-out observer?](notes/PHASE_113_MASK_TRANSFER.md) |
 | 114 | [Can timing change whether a visible hand feels like yours?](notes/PHASE_114_OWNERSHIP.md) |
+| 115 | [Do touch localization and ownership change equally?](notes/PHASE_115_LOCALIZATION.md) |
