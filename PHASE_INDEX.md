@@ -336,3 +336,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 328 | [Does the dream timing score survive re-pairing neural records with report labels?](notes/PHASE_328_DREAM_LABEL_SHUFFLE.md) |
 | 329 | [Do eye signals show the same kind of recall association as the scalp?](notes/PHASE_329_OCULAR_COMPARATOR.md) |
 | 330 | [Can one brain statistic explain both recorded state and subsequent recollection?](notes/PHASE_330_STATE_REPORT_COORDINATES.md) |
+| 331 | [Does perturbing one cortical region change which syllable a person hears?](notes/PHASE_331_SPEECH_PERTURBATION.md) |
