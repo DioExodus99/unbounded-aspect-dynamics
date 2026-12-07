@@ -36,7 +36,9 @@ Counts are pooled. Percentages give each observer equal weight. The same scored,
 
 ## What the equations leave open
 
-A binary record cannot recover distinctions that were erased when it was created. That is an exact limit of this measurement. It gives no general proof about the limits of mathematics. Nor does reproducing the distribution of reports explain why a flash feels like anything to the observer. Whether mathematics can eventually explain subjective experience remains open.
+Joe Lewis’s position is that mathematics cannot explain what consciousness is. In the flash example, the equations describe how often people reported a glimpse. Why there was something it felt like to see the flash is a separate question.
+
+The calculation establishes one specific limit. Once a binary score merges “no impression” and “glimpse,” that score alone cannot recover which one the observer reported. This experiment leaves the broader philosophical claim untested.
 
 For future flash comparisons, record the geometry and original response categories, then show how the conclusion changes under each plausible way of scoring a glimpse. To test the proposed link to energy timing, the same trials would also need temporally aligned electrical and metabolic measurements at a resolution appropriate for the comparison. This dataset supplies behavioral reports.
 
