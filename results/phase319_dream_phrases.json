@@ -1,0 +1,34 @@
+{
+  "oudiette observed phrase-count contrast": {
+    "n": 13,
+    "estimate": 2.4038461538461537,
+    "interval": [
+      -0.3076923076923077,
+      5.404326923076925
+    ]
+  },
+  "oudiette contrast beyond Fourier surrogate": {
+    "n": 13,
+    "estimate": 0.019230769230769197,
+    "interval": [
+      -1.1025641025641026,
+      1.2887820512820525
+    ]
+  },
+  "zhang observed phrase-count contrast": {
+    "n": 23,
+    "estimate": 3.4776052449965484,
+    "interval": [
+      1.2303325569358177,
+      6.102305037957211
+    ]
+  },
+  "zhang contrast beyond Fourier surrogate": {
+    "n": 23,
+    "estimate": 0.04089026915113871,
+    "interval": [
+      -0.7946687370600413,
+      0.9045393374741203
+    ]
+  }
+}
