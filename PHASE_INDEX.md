@@ -162,3 +162,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 154 | [Do unexpected moving objects leave the same information about every feature?](notes/PHASE_154_MOVING_FEATURES.md) |
 | 155 | [Does attending to a matching color change noticing?](notes/PHASE_155_ATTENDED_COLOR.md) |
 | 156 | [Does remembering several features require treating an object as all-or-none?](notes/PHASE_156_FEATURE_BUNDLE.md) |
+| 157 | [Can the order of later questions affect what is recoverable?](notes/PHASE_157_QUESTION_ORDER.md) |
