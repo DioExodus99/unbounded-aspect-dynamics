@@ -1,0 +1,163 @@
+{
+  "source_records": 64,
+  "eligible": 57,
+  "paired": {
+    "participants": 52,
+    "MCS": 31,
+    "UWS": 21,
+    "above_threshold": {
+      "PET": {
+        "MCS_above": 25,
+        "UWS_above": 5
+      },
+      "EEG": {
+        "MCS_above": 18,
+        "UWS_above": 4
+      },
+      "either": {
+        "MCS_above": 29,
+        "UWS_above": 7
+      },
+      "both": {
+        "MCS_above": 14,
+        "UWS_above": 2
+      }
+    },
+    "held_out": {
+      "PET": {
+        "mean_Brier": 0.17229329118329412,
+        "split_repeat_range": [
+          0.16831371551198282,
+          0.1781192697842309
+        ]
+      },
+      "EEG": {
+        "mean_Brier": 0.19649854900762412,
+        "split_repeat_range": [
+          0.18895095203306633,
+          0.20532879954024222
+        ]
+      },
+      "additive": {
+        "mean_Brier": 0.16881217561680742,
+        "split_repeat_range": [
+          0.1637224833420846,
+          0.17475411050476006
+        ]
+      },
+      "additive_and_product": {
+        "mean_Brier": 0.16092376040922907,
+        "split_repeat_range": [
+          0.15485932922954243,
+          0.1656921446966608
+        ]
+      },
+      "curved_additive": {
+        "mean_Brier": 0.1781609800798305,
+        "split_repeat_range": [
+          0.16316870805028888,
+          0.19080160043132097
+        ]
+      },
+      "curved_additive_and_product": {
+        "mean_Brier": 0.1687794921323637,
+        "split_repeat_range": [
+          0.1577063450417893,
+          0.17876993038336603
+        ]
+      }
+    }
+  },
+  "absolute_separation_days": {
+    "minimum": 1,
+    "median": 1.0,
+    "maximum": 27,
+    "same_day": 0
+  },
+  "records_on_PET_cutoff": 1,
+  "inclusive_PET_cutoff_sensitivity": {
+    "PET": {
+      "MCS_above": 26,
+      "UWS_above": 5
+    },
+    "EEG": {
+      "MCS_above": 18,
+      "UWS_above": 4
+    },
+    "either": {
+      "MCS_above": 29,
+      "UWS_above": 7
+    },
+    "both": {
+      "MCS_above": 15,
+      "UWS_above": 2
+    }
+  },
+  "source_preprocessing_yes_sensitivity": {
+    "participants": 41,
+    "MCS": 25,
+    "UWS": 16,
+    "above_threshold": {
+      "PET": {
+        "MCS_above": 20,
+        "UWS_above": 4
+      },
+      "EEG": {
+        "MCS_above": 15,
+        "UWS_above": 4
+      },
+      "either": {
+        "MCS_above": 23,
+        "UWS_above": 6
+      },
+      "both": {
+        "MCS_above": 12,
+        "UWS_above": 2
+      }
+    },
+    "held_out": {
+      "PET": {
+        "mean_Brier": 0.1904024974834641,
+        "split_repeat_range": [
+          0.1862318227397391,
+          0.19508129051518389
+        ]
+      },
+      "EEG": {
+        "mean_Brier": 0.20442876717601483,
+        "split_repeat_range": [
+          0.19693420008050652,
+          0.2126367251449958
+        ]
+      },
+      "additive": {
+        "mean_Brier": 0.19143432824398715,
+        "split_repeat_range": [
+          0.18503700204754914,
+          0.19934561220948008
+        ]
+      },
+      "additive_and_product": {
+        "mean_Brier": 0.1891896475362185,
+        "split_repeat_range": [
+          0.17966907378882033,
+          0.20674051832159085
+        ]
+      },
+      "curved_additive": {
+        "mean_Brier": 0.20149445368044008,
+        "split_repeat_range": [
+          0.1895068209651468,
+          0.2455981142489051
+        ]
+      },
+      "curved_additive_and_product": {
+        "mean_Brier": 0.1986795494901699,
+        "split_repeat_range": [
+          0.18478504631721387,
+          0.22306578418433085
+        ]
+      }
+    }
+  }
+}

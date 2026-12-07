@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 348–349, how do brain cells coordinate electrical activity and energy use?
+
+Measurements in the same four mice show that neuronal ATP fell while slow-wave EEG activity rose during sleep onset. In 52 people with severe brain injury, glucose uptake and EEG supplied partly complementary information about bedside responsiveness. The human tests took place on different days. [Cellular timing](notes/PHASE_348_ENERGY_TIMING.md) · [Human data and model comparison](notes/PHASE_349_METABOLISM_AND_EEG.md)
+
 ## Phases 248–347, what does timing change about experience?
 
 The [Phase 347 synthesis](notes/PHASE_347_TIMING_AND_EXPERIENCE.md) follows the timing hypothesis from hearing syllables and counting flashes to cortical perturbation, learning and dream recall. Published condition means, original response files and original EEG have distinct roles in the analysis. [All phases](PHASE_INDEX.md) · [Reproduce the 100 calculations](reproducibility/TIMING_SERIES.md)

@@ -354,3 +354,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 346 | [Can learned response selection and changed sensory encoding give exactly the same reports?](notes/PHASE_346_LEARNING_IDENTIFIABILITY.md) |
 | 347 | [What does timing change about experience?](notes/PHASE_347_TIMING_AND_EXPERIENCE.md) |
 | 348 | [Do neurons and their energy supply have to peak together?](notes/PHASE_348_ENERGY_TIMING.md) |
+| 349 | [Do glucose uptake and EEG together tell us more about responsiveness?](notes/PHASE_349_METABOLISM_AND_EEG.md) |

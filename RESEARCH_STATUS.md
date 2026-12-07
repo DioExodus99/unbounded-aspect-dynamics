@@ -1,6 +1,10 @@
 # Research status and claim boundaries
 
-## Current status through Phase 347
+## Current status through Phase 349
+
+Direct mouse recordings support a relationship between neuronal ATP and changing electrical activity across sleep onset, with distinct time courses across metabolic, vascular and activity indicators after stimulation. Human PET and EEG modestly improved classification of bedside signs in one exploratory model. The human measurements were acquired on different days, leaving moment-to-moment coordination and its relation to subjective experience open. [Mouse measurements](notes/PHASE_348_ENERGY_TIMING.md) · [Human measurements](notes/PHASE_349_METABOLISM_AND_EEG.md)
+
+## Status through Phase 347
 
 Changing the timing between a sound and a visual event changes reported content in multiple tasks. Published cortical interventions add evidence for a role of the left posterior superior temporal sulcus in a particular speech illusion. A tested pairwise EEG timing statistic showed mixed held-out results for dream recall. The studies leave the origin of subjective experience open. [Evidence, alternatives and next discriminating test](notes/PHASE_347_TIMING_AND_EXPERIENCE.md) · [Reproduction guide](reproducibility/TIMING_SERIES.md)
 
