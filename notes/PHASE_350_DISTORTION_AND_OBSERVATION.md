@@ -38,6 +38,8 @@ Counts are pooled. Percentages give each observer equal weight. The same scored,
 
 Joe Lewis’s position is that mathematics cannot explain what consciousness is. In the flash example, the equations describe how often people reported a glimpse. Why there was something it felt like to see the flash is a separate question.
 
+Lewis proposes that neurology and research on the brain’s networks can explain consciousness by identifying the biological processes that give rise to experience. One testable part concerns what someone sees. When Schalk and colleagues stimulated color-responsive sites in one awake patient, he reported added colors while the object he viewed stayed the same. This implicates those sites in the color he experienced. How neural activity makes experience possible at all remains a further question. [Human stimulation study](https://doi.org/10.1073/pnas.1713447114) · [Phase 146 analysis](PHASE_146_CAUSAL_COLOR.md)
+
 The calculation establishes one specific limit. Once a binary score merges “no impression” and “glimpse,” that score alone cannot recover which one the observer reported. This experiment leaves the broader philosophical claim untested.
 
 For future flash comparisons, record the geometry and original response categories, then show how the conclusion changes under each plausible way of scoring a glimpse. To test the proposed link to energy timing, the same trials would also need temporally aligned electrical and metabolic measurements at a resolution appropriate for the comparison. This dataset supplies behavioral reports.
