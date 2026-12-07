@@ -1,0 +1,18 @@
+{
+  "oudiette detailed minus other, matched posterior ordinal entropy": {
+    "n": 13,
+    "estimate": 0.0077735437545128055,
+    "interval": [
+      -0.005882966832082052,
+      0.020503322932406393
+    ]
+  },
+  "zhang detailed minus other, matched posterior ordinal entropy": {
+    "n": 23,
+    "estimate": 0.01714429402509649,
+    "interval": [
+      0.0003272987983817274,
+      0.03706791328505356
+    ]
+  }
+}
