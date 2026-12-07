@@ -118,3 +118,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 110 | [Does the chosen interval bias minimum-visibility guesses?](notes/PHASE_110_INTERVAL_BIAS.md) |
 | 111 | [Does the requested discrimination change the gap between fitted thresholds?](notes/PHASE_111_TASK_THRESHOLD_GAP.md) |
 | 112 | [What happens at the independently fixed shortest mask delay?](notes/PHASE_112_FIXED_MASK.md) |
+| 113 | [Does visibility improve prediction for a held-out observer?](notes/PHASE_113_MASK_TRANSFER.md) |

@@ -1,0 +1,10 @@
+{
+  "Reduction in held-out Brier loss from adding visibility": {
+    "n": 20,
+    "estimate": 0.0037538883617553656,
+    "interval": [
+      0.001531988025641458,
+      0.005922535942194656
+    ]
+  }
+}
