@@ -1,0 +1,18 @@
+{
+  "SED minus eyes closed, posterior median-crossing fraction": {
+    "n": 20,
+    "estimate": -0.012257849031362511,
+    "interval": [
+      -0.07179337842345497,
+      0.06145770708087703
+    ]
+  },
+  "SED minus eyes closed, frontal fraction": {
+    "n": 20,
+    "estimate": 0.02008183032729166,
+    "interval": [
+      -0.03816821142296705,
+      0.08808784235126449
+    ]
+  }
+}

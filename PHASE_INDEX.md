@@ -312,3 +312,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 304 | [Does the apparent neural complexity change depend on the time scale sampled?](notes/PHASE_304_PATTERN_SPACING.md) |
 | 305 | [Does an information-compression measure give a state contrast on the same waveforms?](notes/PHASE_305_SEDATION_PHRASES.md) |
 | 306 | [Does preserving the power spectrum explain the phrase-count difference?](notes/PHASE_306_SPECTRAL_SURROGATE.md) |
+| 307 | [Does simply counting sign changes capture the state dependence?](notes/PHASE_307_SEDATION_CROSSINGS.md) |
