@@ -1,0 +1,18 @@
+{
+  "motion to energy, held-out Brier gain": {
+    "n": 56,
+    "estimate": 0.0030414221781657827,
+    "interval": [
+      0.0021411641253672744,
+      0.0039963304713181175
+    ]
+  },
+  "energy to motion, held-out Brier gain": {
+    "n": 24,
+    "estimate": 0.000820884168148329,
+    "interval": [
+      0.0002022240355146412,
+      0.0014809893152736575
+    ]
+  }
+}

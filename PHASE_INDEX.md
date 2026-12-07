@@ -176,3 +176,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 168 | [Can a single numerical confidence rating be read as a calibrated probability?](notes/PHASE_168_CONFIDENCE_CALIBRATION.md) |
 | 169 | [Does the form of the category rule change metacognitive discrimination?](notes/PHASE_169_TASK_RULE.md) |
 | 170 | [Does a confidence-by-time interaction predict accuracy in new people?](notes/PHASE_170_BEHAVIOR_SYNERGY.md) |
+| 171 | [Does behavioral nonadditivity travel to a different experiment?](notes/PHASE_171_BEHAVIOR_TRANSFER.md) |
