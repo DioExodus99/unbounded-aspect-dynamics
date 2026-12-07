@@ -1,0 +1,26 @@
+{
+  "Full phase-label information (bits)": {
+    "n": 5,
+    "estimate": 0.42098011908309074,
+    "interval": [
+      0.24115823447187562,
+      0.5884106302499463
+    ]
+  },
+  "Half-cycle-folded information (bits)": {
+    "n": 5,
+    "estimate": 0.3974791533397152,
+    "interval": [
+      0.21335642736097066,
+      0.5665507624500907
+    ]
+  },
+  "Loss under folding (bits)": {
+    "n": 5,
+    "estimate": 0.023500965743375506,
+    "interval": [
+      0.01834697007131773,
+      0.029934603884236986
+    ]
+  }
+}

@@ -278,3 +278,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 270 | [Does a two-peak timing model generalize better than a one-peak clock?](notes/PHASE_270_PERIODIC_MODEL.md) |
 | 271 | [Is the absolute starting phase sufficient to explain the relative-phase effect?](notes/PHASE_271_RELATIVE_PHASE.md) |
 | 272 | [Can the half-cycle effect be explained by pooling different starting phases?](notes/PHASE_272_PHASE_STRATA.md) |
+| 273 | [How much response information survives after folding the phase circle in half?](notes/PHASE_273_FOLDED_PHASE.md) |
