@@ -1,0 +1,10 @@
+{
+  "Held-out Brier improvement from adding the interaction": {
+    "n": 24,
+    "estimate": 2.6276654951919007e-05,
+    "interval": [
+      -0.00036349017796698973,
+      0.0004425495977378004
+    ]
+  }
+}
