@@ -1,0 +1,7 @@
+{
+  "Original nonzero regions": 24,
+  "Stricter intensity criterion": 13,
+  "Extent criterion": 18,
+  "Original vs stricter support Jaccard": 0.5416666666666666,
+  "Original vs extent support Jaccard": 0.75
+}
