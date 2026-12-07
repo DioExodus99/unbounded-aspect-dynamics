@@ -208,3 +208,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 200 | [Do the pre-anesthesia and recovery comparisons point to similar regions?](notes/PHASE_200_WORKSPACE_RECOVERY.md) |
 | 201 | [Does the spatial pattern generalize from anesthesia to chronic brain injury?](notes/PHASE_201_WORKSPACE_ETIOLOGY.md) |
 | 202 | [Does every shared change in integrated information go in the same direction?](notes/PHASE_202_WORKSPACE_BIDIRECTIONAL.md) |
+| 203 | [Is the net direction explained by connection count or by the weights?](notes/PHASE_203_WORKSPACE_WEIGHT.md) |
