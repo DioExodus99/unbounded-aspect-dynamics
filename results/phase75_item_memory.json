@@ -1,0 +1,68 @@
+{
+  "healthy": {
+    "eligible": 1741,
+    "valid_memory_code": 1741,
+    "people_with_valid_code": 21,
+    "counts_by_live_then_memory": {
+      "correct": [
+        18,
+        23,
+        15,
+        13
+      ],
+      "incorrect": [
+        3,
+        6,
+        2,
+        5
+      ],
+      "silent": [
+        420,
+        528,
+        305,
+        403
+      ]
+    },
+    "within_person_endorsement_gain_correct_minus_silent": {
+      "people": 15,
+      "mean": 0.03255690273915482,
+      "bootstrap95": [
+        -0.1102470907966068,
+        0.17212992460718338
+      ]
+    }
+  },
+  "narcolepsy": {
+    "eligible": 2166,
+    "valid_memory_code": 126,
+    "people_with_valid_code": 3,
+    "counts_by_live_then_memory": {
+      "correct": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "incorrect": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "silent": [
+        1,
+        3,
+        12,
+        98
+      ]
+    },
+    "within_person_endorsement_gain_correct_minus_silent": {
+      "people": 2,
+      "mean": 0.09601449275362318,
+      "bootstrap95": [
+        -0.057971014492753624,
+        0.25
+      ]
+    }
+  }
+}

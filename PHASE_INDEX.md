@@ -80,3 +80,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 72 | [Dream communication, network timing, anomaly and memory](notes/PHASE_72_DREAM_RESPONSE_AND_MEMORY.md) |
 | 73 | [Cued and silent sleep windows](notes/PHASE_73_SLEEP_WINDOWS.md) |
 | 74 | [Word decisions while asleep](notes/PHASE_74_WORD_DECISIONS.md) |
+| 75 | [Item memory after a live decision](notes/PHASE_75_ITEM_MEMORY.md) |
