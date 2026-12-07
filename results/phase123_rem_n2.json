@@ -1,0 +1,10 @@
+{
+  "REM minus N2, affirmative report fraction": {
+    "n": 85,
+    "estimate": 0.13485506650212534,
+    "interval": [
+      0.048149198840375315,
+      0.21403079567491334
+    ]
+  }
+}

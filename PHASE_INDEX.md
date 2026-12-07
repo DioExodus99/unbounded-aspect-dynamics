@@ -128,3 +128,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 120 | [Does a timing effect survive equal stated expectations?](notes/PHASE_120_HAND_EXPECTATION.md) |
 | 121 | [Which sleep records can count as distinct observations?](notes/PHASE_121_SLEEP_PROVENANCE.md) |
 | 122 | [How much do ambiguous reports change the apparent prevalence?](notes/PHASE_122_SLEEP_BOUNDS.md) |
+| 123 | [Are experiences reported more often after REM than N2 in the same people?](notes/PHASE_123_REM_N2.md) |
