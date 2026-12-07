@@ -177,3 +177,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 169 | [Does the form of the category rule change metacognitive discrimination?](notes/PHASE_169_TASK_RULE.md) |
 | 170 | [Does a confidence-by-time interaction predict accuracy in new people?](notes/PHASE_170_BEHAVIOR_SYNERGY.md) |
 | 171 | [Does behavioral nonadditivity travel to a different experiment?](notes/PHASE_171_BEHAVIOR_TRANSFER.md) |
+| 172 | [Can correct discrimination and informative confidence dissociate mathematically?](notes/PHASE_172_METACOGNITIVE_NULL.md) |

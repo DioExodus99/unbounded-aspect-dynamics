@@ -1,0 +1,26 @@
+{
+  "Observed confidence AUC": {
+    "n": 24,
+    "estimate": 0.6984218988510605,
+    "interval": [
+      0.6666604692238688,
+      0.7272463387819313
+    ]
+  },
+  "AUC after shuffling ratings within person": {
+    "n": 24,
+    "estimate": 0.5003510982934065,
+    "interval": [
+      0.4977742161242455,
+      0.5030519523679224
+    ]
+  },
+  "Original and shuffled decision accuracy": {
+    "n": 24,
+    "estimate": 0.7597846388458475,
+    "interval": [
+      0.7389237918419796,
+      0.7805852116319515
+    ]
+  }
+}
