@@ -344,3 +344,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 336 | [Which visual benefits survive when the fusion measure is reduced?](notes/PHASE_336_INTACT_SPEECH_BENEFITS.md) |
 | 337 | [Can repeated joint experience alter the next day’s sound-only percept?](notes/PHASE_337_LEARNED_PERCEPT.md) |
 | 338 | [Did listeners simply start giving the same syllable to unrelated sounds?](notes/PHASE_338_LEARNING_CONTROL.md) |
+| 339 | [Does the lasting change occur equally often for two exposure tokens?](notes/PHASE_339_TOKEN_DEPENDENCE.md) |
