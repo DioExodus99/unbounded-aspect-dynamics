@@ -316,3 +316,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 308 | [Are frontal and posterior patterns related beyond what a time shift preserves?](notes/PHASE_308_MOTIF_ALIGNMENT.md) |
 | 309 | [Can ordinary eye opening alter scalp complexity in awake people?](notes/PHASE_309_EYE_OPENING.md) |
 | 310 | [Does scalp temporal complexity add state information beyond the eye channel?](notes/PHASE_310_STATE_BEYOND_EYE.md) |
+| 311 | [Does paired motif timing improve state predictions once local patterns are known?](notes/PHASE_311_STATE_MOTIF_GAIN.md) |
