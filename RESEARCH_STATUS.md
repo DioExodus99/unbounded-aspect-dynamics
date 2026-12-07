@@ -1,5 +1,11 @@
 # Research status and claim boundaries
 
+## Current status through Phase 247
+
+The [current synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) documents raw EEG and behavioral reanalyses, comparisons of published fMRI maps, and exact counterexamples. Changing visible speech cues changed reports of the same recorded sound. A proposed two-channel interaction failed to improve prediction in the primary held-out EEG comparisons. The causal mechanism of subjective experience remains open. The [phase index](PHASE_INDEX.md) and [reproduction guide](reproducibility/ACTION_SERIES.md) link the complete calculations.
+
+## Historical status through Phase 45
+
 **Version:** Research status through Phase 45 (December 6, 2026). No independent peer review or completed raw human EEG waveform analysis.
 
 ## Established within mathematical models

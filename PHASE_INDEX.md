@@ -252,3 +252,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 244 | [Can a probability interaction in reports arise from an additive internal mechanism?](notes/PHASE_244_RESPONSE_SCALE.md) |
 | 245 | [Which timing experiment could distinguish joint action from an ordinary local effect?](notes/PHASE_245_INTERACTION_INTERVENTION.md) |
 | 246 | [How precise would the proposed timing contrast need to be?](notes/PHASE_246_TIMING_PRECISION.md) |
+| 247 | [Is consciousness synergy in action?](notes/PHASE_247_SYNERGY_IN_ACTION.md) |

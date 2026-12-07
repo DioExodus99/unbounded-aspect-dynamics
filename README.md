@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 148–247, is consciousness synergy in action?
+
+The [Phase 247 synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) tests Joe Lewis’s hypothesis against changes in perceived speech, state-dependent brain networks and predictions of dream reports. Each of the 100 phases includes its calculation, result, and limits. [Phase index](PHASE_INDEX.md) · [Reproduce the series](reproducibility/ACTION_SERIES.md)
+
 ## Phases 98–147, what changes a perspective and what makes one possible?
 
 The [Phase 147 synthesis](notes/PHASE_147_PERSPECTIVE.md) follows two questions from a remembered hue to a silent patient's ability to follow commands. It combines analyses of color matching, visibility ratings, body ownership, sleep reports and EEG with evidence from lesions and stimulation. Each phase links its data or published counts, calculation and result. [Phase index](PHASE_INDEX.md) · [Reproduce the 50 phases](reproducibility/PERSPECTIVE_SERIES.md)
