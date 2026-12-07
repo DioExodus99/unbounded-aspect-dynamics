@@ -1,0 +1,10 @@
+{
+  "Central minus peripheral vision-leads response, matched near-zero signed offsets": {
+    "n": 20,
+    "estimate": 0.10312500000000002,
+    "interval": [
+      0.04635416666666668,
+      0.16458333333333333
+    ]
+  }
+}
