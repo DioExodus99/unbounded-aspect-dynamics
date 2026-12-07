@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 1454
+
+The current assistant and a deterministic pixel reader produced identical reports on 16 images. This gives an exact example of the limits of inferring a private experience from agreement on a task. [Definition, human evidence and code comparison](notes/PHASE_1454_CONSCIOUSNESS_AND_ASSISTANT_CODE.md)
+
 ## Findings through Phase 1453
 
 Spherical DNE represents a constant second reading by a family of circles. A free-axis rotation transferred less accurately than a flat rigid fit in each of four human experiments. [Equations, results and noise checks](notes/SPHERICAL_DNE_1354_1453.md)

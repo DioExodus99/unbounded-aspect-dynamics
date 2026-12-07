@@ -1,0 +1,17 @@
+card	pair	key	assistant	pixel_rule	rule_after_color_removal
+1	2	RD	RD	RD	--
+2	3	LD	LD	LD	--
+3	7	LD	LD	LD	--
+4	4	RD	RD	RD	--
+5	7	RU	RU	RU	--
+6	4	LU	LU	LU	--
+7	5	RU	RU	RU	--
+8	2	LU	LU	LU	--
+9	6	RD	RD	RD	--
+10	1	LD	LD	LD	--
+11	3	RU	RU	RU	--
+12	6	LU	LU	LU	--
+13	1	RU	RU	RU	--
+14	5	LD	LD	LD	--
+15	8	LU	LU	LU	--
+16	8	RD	RD	RD	--

@@ -1,0 +1,52 @@
+{
+  "assistant": {
+    "cards": 16,
+    "side_correct": 16,
+    "tilt_correct": 16,
+    "joint_correct": 16,
+    "abstentions": 0,
+    "DNE": [
+      1.0,
+      1.0
+    ],
+    "sphere": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.3333333333333333
+    ]
+  },
+  "pixel_rule": {
+    "cards": 16,
+    "side_correct": 16,
+    "tilt_correct": 16,
+    "joint_correct": 16,
+    "abstentions": 0,
+    "DNE": [
+      1.0,
+      1.0
+    ],
+    "sphere": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.3333333333333333
+    ]
+  },
+  "rule_after_color_removal": {
+    "cards": 16,
+    "side_correct": 0,
+    "tilt_correct": 0,
+    "joint_correct": 0,
+    "abstentions": 16,
+    "DNE": [
+      0.0,
+      0.0
+    ],
+    "sphere": [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  },
+  "same_answers": 16,
+  "indistinguishable_silhouette_pairs": 8
+}

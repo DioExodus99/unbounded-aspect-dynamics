@@ -6,6 +6,8 @@
 
 [**Read the full research summary through Phase 1352**](notes/UAD_RESEARCH_SUMMARY_1_1352.md) for the strongest human results, the performance of the neural and assistant benchmarks, and the evidence for the consciousness hypothesis.
 
+[**Phase 1454 · What consciousness is, and what this assistant’s code can tell us**](notes/PHASE_1454_CONSCIOUSNESS_AND_ASSISTANT_CODE.md) compares causal human evidence, a fresh assistant test and inspectable code.
+
 [**Phases 1354–1453 · What stays the same on the DNE sphere?**](notes/SPHERICAL_DNE_1354_1453.md) compares four transfers across human experiments and derives the circles that keep a measured reading fixed.
 
 [**Phase 1353 · The equation is the answer**](notes/PHASE_1353_SPHERICAL_DNE.md) develops a spherical relation for DNE and tests an added rotation rule against a flat prediction.

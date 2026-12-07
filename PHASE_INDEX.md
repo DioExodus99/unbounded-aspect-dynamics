@@ -1459,3 +1459,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 1451 | [Bar experiment 3, observer 31](notes/sphere_relations/PHASE_1451.md) |
 | 1452 | [Which circles preserve an original reading?](notes/sphere_relations/PHASE_1452.md) |
 | 1453 | [Does a cue change the shape of the group on the sphere?](notes/sphere_relations/PHASE_1453.md) |
+| 1454 | [What consciousness is, and what this assistant’s code can tell us](notes/PHASE_1454_CONSCIOUSNESS_AND_ASSISTANT_CODE.md) |
