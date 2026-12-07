@@ -349,3 +349,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 341 | [How representative are the responses that persisted for roughly a year?](notes/PHASE_341_LEARNING_PERSISTENCE.md) |
 | 342 | [Does a timing curve learned in one lab predict synchrony judgments in another?](notes/PHASE_342_CROSS_STUDY_SYNCHRONY.md) |
 | 343 | [Can a synchrony curve predict a different reported percept without refitting?](notes/PHASE_343_CROSS_TASK_BOUNCE.md) |
+| 344 | [Does a study with both cues on every trial identify the Phase 245 interaction?](notes/PHASE_344_DESIGN_IDENTIFIABILITY.md) |

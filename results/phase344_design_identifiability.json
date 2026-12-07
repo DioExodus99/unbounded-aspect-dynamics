@@ -1,0 +1,6 @@
+{
+  "Eight-cell design matrix rank": 8,
+  "Rank with only both-present timing cells": 2,
+  "Unmeasured cell means carrying nonzero contrast weight": 6,
+  "Largest change in contrast if one missing probability shifts by 0.1": 0.1
+}
