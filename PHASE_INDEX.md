@@ -258,3 +258,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 250 | [Does stimulus agreement affect apparent simultaneity at zero delay?](notes/PHASE_250_SPEECH_CONGRUENCE.md) |
 | 251 | [Does knowing which syllable was heard give the same time window as judging synchrony?](notes/PHASE_251_TWO_SPEECH_TASKS.md) |
 | 252 | [How much apparent fusion could come from errors on one sensory channel?](notes/PHASE_252_SPEECH_UNIMODAL.md) |
+| 253 | [Does a fitted plateau capture every measurable influence of audiovisual speech?](notes/PHASE_253_PLATEAU_CRITERION.md) |
