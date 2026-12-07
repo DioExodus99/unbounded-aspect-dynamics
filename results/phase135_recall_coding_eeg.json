@@ -1,0 +1,22 @@
+{
+  "Code 0, no experience": 7,
+  "Code 1, without recall": 14,
+  "Code 2, with content": 214,
+  "O1 slow fraction for any affirmation minus no experience": {
+    "n": 6,
+    "estimate": -0.06354485419444444,
+    "interval": [
+      -0.2288663421944445,
+      0.06989698308333335
+    ]
+  },
+  "O1 slow fraction for recalled contents minus all other valid reports": {
+    "n": 13,
+    "estimate": -0.0815851398974359,
+    "interval": [
+      -0.17282895840480772,
+      0.014826999322756414
+    ]
+  },
+  "Person-stage cells containing all three codes": 1
+}
