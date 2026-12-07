@@ -180,3 +180,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 172 | [Can correct discrimination and informative confidence dissociate mathematically?](notes/PHASE_172_METACOGNITIVE_NULL.md) |
 | 173 | [Which recordings actually enter the state test?](notes/PHASE_173_RESTING_EEG_INVENTORY.md) |
 | 174 | [Does closing the eyes change a candidate marker during wakefulness?](notes/PHASE_174_EYES_ALPHA.md) |
+| 175 | [Does a transition to sedation reduce overall scalp signal amplitude?](notes/PHASE_175_STATE_AMPLITUDE.md) |

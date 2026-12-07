@@ -1,0 +1,18 @@
+{
+  "Sedation minus eyes-closed O1 amplitude (microvolts SD)": {
+    "n": 20,
+    "estimate": 18.190392802816667,
+    "interval": [
+      8.073429531854584,
+      32.433577271863335
+    ]
+  },
+  "Sedation minus eyes-closed F3 amplitude (microvolts SD)": {
+    "n": 20,
+    "estimate": 18.9294305172,
+    "interval": [
+      11.253432255445833,
+      28.54553114743042
+    ]
+  }
+}
