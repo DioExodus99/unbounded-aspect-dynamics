@@ -1258,3 +1258,103 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 1250 | [Boat outline, dog surface — texture instruction](notes/cue_conflict/PHASE_1250.md) |
 | 1251 | [Bird outline, dog surface — texture instruction](notes/cue_conflict/PHASE_1251.md) |
 | 1252 | [Bicycle outline, keyboard surface — texture instruction](notes/cue_conflict/PHASE_1252.md) |
+| 1253 | [Bar experiment 2, raw-file observer 1 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1253.md) |
+| 1254 | [Bar experiment 2, raw-file observer 2 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1254.md) |
+| 1255 | [Bar experiment 2, raw-file observer 3 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1255.md) |
+| 1256 | [Bar experiment 2, raw-file observer 4 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1256.md) |
+| 1257 | [Bar experiment 2, raw-file observer 5 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1257.md) |
+| 1258 | [Bar experiment 2, raw-file observer 6 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1258.md) |
+| 1259 | [Bar experiment 2, raw-file observer 7 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1259.md) |
+| 1260 | [Bar experiment 2, raw-file observer 8 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1260.md) |
+| 1261 | [Bar experiment 2, raw-file observer 9 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1261.md) |
+| 1262 | [Bar experiment 2, raw-file observer 10 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1262.md) |
+| 1263 | [Bar experiment 2, raw-file observer 11 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1263.md) |
+| 1264 | [Bar experiment 2, raw-file observer 12 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1264.md) |
+| 1265 | [Bar experiment 2, raw-file observer 13 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1265.md) |
+| 1266 | [Bar experiment 2, raw-file observer 14 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1266.md) |
+| 1267 | [Bar experiment 2, raw-file observer 15 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1267.md) |
+| 1268 | [Bar experiment 2, raw-file observer 16 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1268.md) |
+| 1269 | [Bar experiment 2, raw-file observer 17 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1269.md) |
+| 1270 | [Bar experiment 2, raw-file observer 18 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1270.md) |
+| 1271 | [Bar experiment 2, raw-file observer 19 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1271.md) |
+| 1272 | [Bar experiment 2, raw-file observer 20 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1272.md) |
+| 1273 | [Bar experiment 2, raw-file observer 21 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1273.md) |
+| 1274 | [Bar experiment 2, raw-file observer 22 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1274.md) |
+| 1275 | [Bar experiment 2, raw-file observer 23 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1275.md) |
+| 1276 | [Bar experiment 2, raw-file observer 24 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1276.md) |
+| 1277 | [Bar experiment 2, raw-file observer 25 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1277.md) |
+| 1278 | [Bar experiment 2, raw-file observer 26 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1278.md) |
+| 1279 | [Bar experiment 2, raw-file observer 27 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1279.md) |
+| 1280 | [Bar experiment 2, raw-file observer 28 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1280.md) |
+| 1281 | [Bar experiment 2, raw-file observer 29 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1281.md) |
+| 1282 | [Bar experiment 2, raw-file observer 30 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1282.md) |
+| 1283 | [Bar experiment 2, raw-file observer 31 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1283.md) |
+| 1284 | [Bar experiment 3, raw-file observer 1 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1284.md) |
+| 1285 | [Bar experiment 3, raw-file observer 2 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1285.md) |
+| 1286 | [Bar experiment 3, raw-file observer 3 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1286.md) |
+| 1287 | [Bar experiment 3, raw-file observer 4 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1287.md) |
+| 1288 | [Bar experiment 3, raw-file observer 5 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1288.md) |
+| 1289 | [Bar experiment 3, raw-file observer 6 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1289.md) |
+| 1290 | [Bar experiment 3, raw-file observer 7 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1290.md) |
+| 1291 | [Bar experiment 3, raw-file observer 8 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1291.md) |
+| 1292 | [Bar experiment 3, raw-file observer 9 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1292.md) |
+| 1293 | [Bar experiment 3, raw-file observer 10 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1293.md) |
+| 1294 | [Bar experiment 3, raw-file observer 11 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1294.md) |
+| 1295 | [Bar experiment 3, raw-file observer 12 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1295.md) |
+| 1296 | [Bar experiment 3, raw-file observer 13 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1296.md) |
+| 1297 | [Bar experiment 3, raw-file observer 14 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1297.md) |
+| 1298 | [Bar experiment 3, raw-file observer 15 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1298.md) |
+| 1299 | [Bar experiment 3, raw-file observer 16 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1299.md) |
+| 1300 | [Bar experiment 3, raw-file observer 17 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1300.md) |
+| 1301 | [Bar experiment 3, raw-file observer 18 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1301.md) |
+| 1302 | [Bar experiment 3, raw-file observer 19 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1302.md) |
+| 1303 | [Bar experiment 3, raw-file observer 20 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1303.md) |
+| 1304 | [Bar experiment 3, raw-file observer 21 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1304.md) |
+| 1305 | [Bar experiment 3, raw-file observer 22 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1305.md) |
+| 1306 | [Bar experiment 3, raw-file observer 23 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1306.md) |
+| 1307 | [Bar experiment 3, raw-file observer 24 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1307.md) |
+| 1308 | [Bar experiment 3, raw-file observer 25 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1308.md) |
+| 1309 | [Bar experiment 3, raw-file observer 26 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1309.md) |
+| 1310 | [Bar experiment 3, raw-file observer 27 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1310.md) |
+| 1311 | [Bar experiment 3, raw-file observer 28 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1311.md) |
+| 1312 | [Bar experiment 3, raw-file observer 29 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1312.md) |
+| 1313 | [Bar experiment 3, raw-file observer 30 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1313.md) |
+| 1314 | [Bar experiment 3, raw-file observer 31 — Recovering a different feature after the cue changes](notes/after_display/PHASE_1314.md) |
+| 1315 | [Word experiment 2, observer 1 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1315.md) |
+| 1316 | [Word experiment 2, observer 2 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1316.md) |
+| 1317 | [Word experiment 2, observer 3 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1317.md) |
+| 1318 | [Word experiment 2, observer 4 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1318.md) |
+| 1319 | [Word experiment 2, observer 5 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1319.md) |
+| 1320 | [Word experiment 2, observer 6 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1320.md) |
+| 1321 | [Word experiment 2, observer 7 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1321.md) |
+| 1322 | [Word experiment 2, observer 8 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1322.md) |
+| 1323 | [Word experiment 2, observer 9 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1323.md) |
+| 1324 | [Word experiment 2, observer 10 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1324.md) |
+| 1325 | [Word experiment 2, observer 11 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1325.md) |
+| 1326 | [Word experiment 2, observer 12 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1326.md) |
+| 1327 | [Word experiment 2, observer 13 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1327.md) |
+| 1328 | [Word experiment 2, observer 14 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1328.md) |
+| 1329 | [Word experiment 2, observer 15 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1329.md) |
+| 1330 | [Word experiment 2, observer 16 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1330.md) |
+| 1331 | [Word experiment 2, observer 17 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1331.md) |
+| 1332 | [Word experiment 2, observer 18 — What did the spoken clue change about the word and its position?](notes/after_display/PHASE_1332.md) |
+| 1333 | [Word experiment 3, observer 1 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1333.md) |
+| 1334 | [Word experiment 3, observer 2 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1334.md) |
+| 1335 | [Word experiment 3, observer 3 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1335.md) |
+| 1336 | [Word experiment 3, observer 4 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1336.md) |
+| 1337 | [Word experiment 3, observer 5 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1337.md) |
+| 1338 | [Word experiment 3, observer 6 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1338.md) |
+| 1339 | [Word experiment 3, observer 7 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1339.md) |
+| 1340 | [Word experiment 3, observer 8 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1340.md) |
+| 1341 | [Word experiment 3, observer 9 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1341.md) |
+| 1342 | [Word experiment 3, observer 10 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1342.md) |
+| 1343 | [Word experiment 3, observer 11 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1343.md) |
+| 1344 | [Word experiment 3, observer 12 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1344.md) |
+| 1345 | [Word experiment 3, observer 13 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1345.md) |
+| 1346 | [Word experiment 3, observer 14 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1346.md) |
+| 1347 | [Word experiment 3, observer 15 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1347.md) |
+| 1348 | [Word experiment 3, observer 16 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1348.md) |
+| 1349 | [Word experiment 3, observer 17 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1349.md) |
+| 1350 | [Word experiment 3, observer 18 — What did the spoken clue change about the word and its letter case?](notes/after_display/PHASE_1350.md) |
+| 1351 | [31 bar observers, experiment 3 — Do two neutral cues explain the apparent switching benefit?](notes/after_display/PHASE_1351.md) |
+| 1352 | [48 cards in one assistant session — Which answers survive in a deliberately limited assistant transcript?](notes/after_display/PHASE_1352.md) |

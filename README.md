@@ -10,6 +10,10 @@
 
 See [20 suggested GitHub repository Topics](TOPICS.md). These classifications describe the **questions, methods, and intended tests**, not evidence that a new consciousness mechanism has been discovered.
 
+## Phases 1253–1352, what can someone recover after the display disappears?
+
+After a cue switched the feature to recall, people still reported the target bar’s color and tilt above a location-guessing baseline. A separate masked-word experiment measured what a later spoken clue changed about word identification, physical detail and subjective ratings. [Findings, source-file audit and all 100 phases](notes/AFTER_DISPLAY_1253_1352.md)
+
 ## Phases 953–1252, how much does the first visual answer leave out?
 
 When a picture's outline and surface suggested different objects, the assistant initially named the outline on 79 of 100 images. Human observers named it on 77.4% of judgments. Asking for the surface produced a larger difference across the two viewing protocols. [Results, example picture and all 300 phases](notes/CUE_CONFLICT_953_1252.md)

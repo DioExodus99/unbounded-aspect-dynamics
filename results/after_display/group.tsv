@@ -1,0 +1,79 @@
+family	metric	mean	low	high	n	unit
+bars2	col_neutral_minus_switch	3.587419355	0.7128951613	6.438435484	31	color steps
+summary2	col_neutral_minus_switch	2.970714369	0.6052527897	5.419584075	31	color steps
+bars2	ori_neutral_minus_switch	2.413548387	1.369991935	3.440645161	31	orientation degrees
+summary2	ori_neutral_minus_switch	2.833516803	1.776846756	3.868619274	31	orientation degrees
+bars2	col_late_minus_switch	-1.192580645	-3.005177419	0.8000967742	31	color steps
+summary2	col_late_minus_switch	-0.9803650155	-2.304850221	0.4079812349	31	color steps
+bars2	ori_late_minus_switch	-0.7877419355	-1.419685484	-0.1832177419	31	orientation degrees
+summary2	ori_late_minus_switch	-1.163088738	-1.946566736	-0.4103751764	31	orientation degrees
+bars2	col_early_minus_switch	-1.11516129	-2.991064516	0.8558306452	31	color steps
+summary2	col_early_minus_switch	-1.319736924	-2.559858712	-0.06980144877	31	color steps
+bars2	ori_early_minus_switch	-0.2564516129	-1.312975806	0.8183870968	31	orientation degrees
+summary2	ori_early_minus_switch	-0.2933339397	-1.22334421	0.7137046257	31	orientation degrees
+bars2	col_switch_error	37.89612903	33.50376613	42.75035484	31	color steps
+bars2	ori_switch_error	28.97419355	26.57404839	31.56906452	31	orientation degrees
+bars3	col_neutral_minus_switch	4.507392473	1.746622984	7.153293011	31	color steps
+summary3	col_neutral_minus_switch	4.507392472	1.770060484	7.170077284	31	color steps
+bars3	ori_neutral_minus_switch	1.459677419	-0.4772177419	3.338088038	31	orientation degrees
+summary3	ori_neutral_minus_switch	1.45967742	-0.4428931453	3.356233199	31	orientation degrees
+bars3	col_late_minus_switch	-0.4764784946	-3.50749328	2.555813172	31	color steps
+summary3	col_late_minus_switch	-0.4764784952	-3.501444893	2.48529906	31	color steps
+bars3	ori_late_minus_switch	-0.3380376344	-2.038323253	1.451646505	31	orientation degrees
+summary3	ori_late_minus_switch	-0.3380376345	-2.059190189	1.454973117	31	orientation degrees
+bars3	col_early_minus_switch	1.618951613	-1.649915995	4.831334005	31	color steps
+summary3	col_early_minus_switch	1.618951613	-1.628444221	4.843464382	31	color steps
+bars3	ori_early_minus_switch	-0.5685483871	-1.897849462	0.8004704301	31	orientation degrees
+summary3	ori_early_minus_switch	-0.5685483871	-1.87906586	0.7923891116	31	orientation degrees
+bars3	col_same_neutral_minus_switch	3.4375	-0.9942876344	7.896001344	31	color steps
+summary3	col_same_neutral_minus_switch	3.437499999	-1.05719086	7.878561827	31	color steps
+bars3	ori_same_neutral_minus_switch	0.9462365591	-0.710500672	2.743951613	31	orientation degrees
+summary3	ori_same_neutral_minus_switch	0.9462365594	-0.6861727149	2.686155915	31	orientation degrees
+bars3	col_same_double_minus_switch	-5.276209677	-8.547799059	-1.940104167	31	color steps
+summary3	col_same_double_minus_switch	-5.276209677	-8.594321236	-1.969018816	31	color steps
+bars3	ori_same_double_minus_switch	-0.9428763441	-2.623655914	0.961827957	31	orientation degrees
+summary3	ori_same_double_minus_switch	-0.9428763432	-2.624344758	0.9502856195	31	orientation degrees
+bars3	col_switch_error	37.48185484	33.1859711	41.80856855	31	color steps
+bars3	ori_switch_error	31.68077957	28.76938844	34.67410954	31	orientation degrees
+bars3	col_switch_closest	0.7856182796	0.7483198925	0.8222446237	31	fraction
+bars3	ori_switch_closest	0.5181451613	0.4677419355	0.5675403226	31	fraction
+words2	exact_unrelated	0.1398177267	0.1020627622	0.1836136476	18	fraction
+words2	exact_related	0.3569912769	0.303126881	0.4114078446	18	fraction
+words2	exact_gain	0.2171735502	0.1724738944	0.2603903597	18	fraction
+words2	word_acc_unrelated	0.3275106761	0.2760591779	0.3808007961	18	fraction
+words2	word_acc_related	0.3569912769	0.303126881	0.4114078446	18	fraction
+words2	word_acc_gain	0.02948060073	0.0079198708	0.04954807807	18	fraction
+words2	feat_acc_unrelated	0.6925893774	0.6663559928	0.718271275	18	fraction
+words2	feat_acc_related	0.7133871615	0.6849782679	0.7415529363	18	fraction
+words2	feat_acc_gain	0.02079778412	-0.0005254544126	0.04388155651	18	fraction
+words2	rates1_unrelated	3.45645924	2.740751269	4.190427693	18	rating steps
+words2	rates1_related	3.706848225	3.007641908	4.414945549	18	rating steps
+words2	rates1_gain	0.2503889856	0.1592850246	0.3333741703	18	rating steps
+words2	rates2_unrelated	1.914590518	1.292354661	2.577024263	18	rating steps
+words2	rates2_related	2.420024758	1.797732526	3.06085635	18	rating steps
+words2	rates2_gain	0.50543424	0.3739950725	0.6359753489	18	rating steps
+words2	word_right_feature_wrong_unrelated	0.004818569717	0.00150462963	0.008755521616	18	fraction
+words2	word_right_feature_wrong_related	0.07113497346	0.05491336638	0.08833473681	18	fraction
+words2	word_right_feature_wrong_gain	0.06631640375	0.05211167465	0.08068876385	18	fraction
+words2	catch_feature_rating	2.238333264	1.494148698	3.031338643	18	rating steps
+words2	catch_word_rating	1.171818218	0.6626877531	1.766488957	18	rating steps
+words3	exact_unrelated	0.2628610876	0.2159849888	0.3108578172	18	fraction
+words3	exact_related	0.4513028742	0.4053178253	0.4966915386	18	fraction
+words3	exact_gain	0.1884417866	0.1509695027	0.223125352	18	fraction
+words3	word_acc_unrelated	0.3842871148	0.3332792603	0.4361431718	18	fraction
+words3	word_acc_related	0.4513028742	0.4053178253	0.4966915386	18	fraction
+words3	word_acc_gain	0.06701575934	0.04511243043	0.09058523284	18	fraction
+words3	feat_acc_unrelated	0.6768264945	0.6472682004	0.7068465511	18	fraction
+words3	feat_acc_related	0.6785687069	0.6519904465	0.7028132614	18	fraction
+words3	feat_acc_gain	0.001742212377	-0.01855738935	0.02386146487	18	fraction
+words3	rates1_unrelated	4.083496934	3.439573074	4.677373217	18	rating steps
+words3	rates1_related	4.278580358	3.650001475	4.880636124	18	rating steps
+words3	rates1_gain	0.1950834243	0.06785024771	0.3129187762	18	rating steps
+words3	rates2_unrelated	2.351876674	1.895123824	2.894555376	18	rating steps
+words3	rates2_related	3.263473995	2.825344971	3.732775979	18	rating steps
+words3	rates2_gain	0.9115973209	0.6936530759	1.123090948	18	rating steps
+words3	word_right_feature_wrong_unrelated	0.03990352083	0.02795201791	0.053907227	18	fraction
+words3	word_right_feature_wrong_related	0.1045801544	0.08510994454	0.1287533978	18	fraction
+words3	word_right_feature_wrong_gain	0.06467663355	0.04760185399	0.0824707194	18	fraction
+words3	catch_feature_rating	2.33642632	1.691875	2.990217445	18	rating steps
+words3	catch_word_rating	0.8505122143	0.5157175926	1.270371602	18	rating steps
