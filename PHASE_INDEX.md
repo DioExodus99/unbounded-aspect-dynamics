@@ -284,3 +284,4 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 276 | [Does sound timing change the apparent motion of two crossing objects?](notes/PHASE_276_BOUNCE_TIMING.md) |
 | 277 | [Does a temporal signal still alter motion reports in peripheral vision?](notes/PHASE_277_BOUNCE_LOCATION.md) |
 | 278 | [Does location change the timing effect over and above baseline bounce reports?](notes/PHASE_278_BOUNCE_LOCATION_INTERACTION.md) |
+| 279 | [Is there evidence of left-right spatial specificity in the motion illusion?](notes/PHASE_279_BOUNCE_SIDE.md) |

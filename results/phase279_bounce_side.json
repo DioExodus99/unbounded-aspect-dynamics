@@ -1,0 +1,10 @@
+{
+  "Left minus right timing effect on bounce reports": {
+    "n": 19,
+    "estimate": 0.035087719298245605,
+    "interval": [
+      -0.015350877192982487,
+      0.08552631578947367
+    ]
+  }
+}
