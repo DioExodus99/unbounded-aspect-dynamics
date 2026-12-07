@@ -1,0 +1,10 @@
+{
+  "Gateway parcels in the full cortical role map": 94,
+  "Broadcaster parcels in the full cortical role map": 102,
+  "decreasing unique cortical endpoints, gateway": 11,
+  "decreasing unique cortical endpoints, broadcaster": 0,
+  "decreasing unique cortical endpoints, outside": 1,
+  "increasing unique cortical endpoints, gateway": 5,
+  "increasing unique cortical endpoints, broadcaster": 5,
+  "increasing unique cortical endpoints, outside": 2
+}
