@@ -1,0 +1,13 @@
+shape	method	metric	difference	lower	upper
+nominal	DNE	accuracy	0	0	0
+nominal	DNE	online_tv	0.00139973958333	0.000911458333333	0.00188802083333
+nominal	probability_sphere	accuracy	0	0	0
+nominal	probability_sphere	online_tv	-0.000162760416667	-0.000325520833333	-3.25520833333e-05
+nominal	euclidean	accuracy	0	0	0
+nominal	euclidean	online_tv	0.0001953125	-0.000130208333333	0.000520833333333
+weaker_delayed	DNE	accuracy	-0.321875	-0.3578125	-0.2875
+weaker_delayed	DNE	online_tv	0.00492214626736	0.0042574734158	0.00565392388238
+weaker_delayed	probability_sphere	accuracy	-0.125	-0.15	-0.1
+weaker_delayed	probability_sphere	online_tv	0.000965711805556	0.000602213541667	0.00132649739583
+weaker_delayed	euclidean	accuracy	-0.13046875	-0.15703125	-0.1046875
+weaker_delayed	euclidean	online_tv	0.000755027488426	0.000312861689815	0.00118362991898

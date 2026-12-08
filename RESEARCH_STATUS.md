@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 7055
+
+On 5,120 fresh simulated histories, accounting for variable strength and timing raised probability-sphere recovery to 95.84%. A conventional likelihood model that averaged across those variations reached 97.73%. A measured algal tracer series and an exact identity counterexample distinguish tracking a tagged population from following an individual ion. [Phase 7055](notes/PHASE_7055_MATERIAL_TRACKING.md)
+
 ## Findings through Phase 7054
 
 UAD sphere math stabilized direction forecasts across angular origins. Ordinary circular statistics matched that result. Material labels distinguished simulated ion turnover, and a finite-supply model allowed both fragment growth and new assembly. Neither the biological angle measurements nor the simulations establish the material ancestry of a brain cluster or consciousness at a larger scale. [Results and tests](notes/GROWTH_5555_7054.md)
