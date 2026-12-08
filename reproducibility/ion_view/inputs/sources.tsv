@@ -1,0 +1,5 @@
+pdb	source_url	sha256_uncompressed	model_resolution_angstrom
+3WGV	https://files.rcsb.org/download/3WGV.pdb.gz	3c8804b9578e8623440e6f482afb2da3dfc6eba95b3cd61ce374a38c88fbd559	2.80
+3WGU	https://files.rcsb.org/download/3WGU.pdb.gz	2069db61ee54400fcc9a00bc33801f16333a532915e8e3a6d41a1e6522955c08	2.80
+4HQJ	https://files.rcsb.org/download/4HQJ.pdb.gz	f955e828b3807cefa4243f3d943ae9cf528b88e0e247db67e99e20200a62df1e	4.30
+8JBK	https://files.rcsb.org/download/8JBK.pdb.gz	27ddce5e336c64b6b7fda3a00898935b65ca0fe59436568d2defd27461672332	2.80

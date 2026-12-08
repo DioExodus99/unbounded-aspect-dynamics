@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 10056
+
+Three local landmark distances identified the registered sodium site in 21 of 21 non-template positions across seven pump chain models. Both UAD spheres and both ordinary metrics matched. Uniform distance scaling leaves both sphere points unchanged. This analysis measures physical surroundings, while subjective experience remains untested. [Phase 10056](notes/PHASE_10056_ION_POINT_OF_VIEW.md)
+
 ## Findings through Phase 10055
 
 A species-selective reporter identified source families above chance when their compositions differed. In matched-composition controls an independent parent marker was needed. The study also reconstructs human calcium disposition and separates joint pump movement, energetic feasibility and the limits of prediction. [Full evidence and limitations](notes/ION_ROUTES_7056_10055.md)
