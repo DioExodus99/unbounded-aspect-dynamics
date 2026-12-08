@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 3954
+
+Partners’ reported confidence distributions converged more in the joint-decision condition relative to their own isolated baselines. Arithmetic pooling gave slightly better forward forecasts than the sphere in both tasks. In the simulation, identical outputs arose with and without a directed connection. Direct bit counts and sphere angles agreed under intervention. These measurements leave the existence of a literal shared subject unresolved. [Report and 500 phased results](notes/INTERCONNECTED_PERSPECTIVES_3455_3954.md)
+
 ## Findings through Phase 3454
 
 At 16 stored observers, widening a clean associative memory from 32 to 256 bits raised exact pose recovery from 7.86% to 69.24%. The sphere-angle equation predicted source effects in 128 public attention probes. A square-root probability sphere improved one sleep-study transfer and tied the other, missing the predeclared two-direction criterion. The origin of subjective experience remains open. [Report, comparisons and 1,000 records](notes/REFINING_DNE_2455_3454.md)

@@ -1,0 +1,88 @@
+{
+  "bit_pair_comparisons": 25165824,
+  "detectors": {
+    "agreement": {
+      "fn": 60,
+      "fp": 84,
+      "tn": 84,
+      "tp": 156
+    },
+    "intervention": {
+      "fn": 0,
+      "fp": 0,
+      "tn": 168,
+      "tp": 216
+    }
+  },
+  "distinct_simulated_worlds": 2048,
+  "geometry": {
+    "agreement_classifications_matching": 384,
+    "intervention_classifications_matching": 384,
+    "max_observed_agreement_minus_expectation_abs": 0.0032501220703125,
+    "worst_angle_inverse_error": 5.551115123125783e-17
+  },
+  "human": {
+    "observe": {
+      "agreement": 0.6630208333333333,
+      "angle_deg": 17.476694346357352,
+      "angle_delta": -6.425074877454734,
+      "conditional_expected": 0.6529687499999999,
+      "gap_delta": -0.16666666666666674,
+      "gap_points": 0.4994791666666667,
+      "individual_accuracy": 0.7273437500000001,
+      "isolated_angle_deg": 23.901769223812085,
+      "isolated_gap_points": 0.6661458333333333,
+      "narrower_angle_pairs": 7,
+      "smaller_gap_pairs": 6
+    },
+    "social": {
+      "agreement": 0.6739583333333333,
+      "angle_deg": 15.589800359261401,
+      "angle_delta": -15.460105078630818,
+      "conditional_expected": 0.6655729166666666,
+      "gap_delta": -0.8312500000000002,
+      "gap_points": 0.31927083333333334,
+      "individual_accuracy": 0.7322916666666667,
+      "isolated_angle_deg": 31.04990543789222,
+      "isolated_gap_points": 1.1505208333333334,
+      "narrower_angle_pairs": 10,
+      "smaller_gap_pairs": 11,
+      "team_accuracy": 0.7671875
+    }
+  },
+  "paired_human_trials": 3840,
+  "standard_and_sphere": {
+    "observe": {
+      "flat_brier": 0.7776060956790123,
+      "flat_wins": 23,
+      "isolated_l2": 0.30113322246984175,
+      "isolated_tv": 0.2911458333333333,
+      "l2": 0.25401903171170676,
+      "l2_angle_direction_differences": 1,
+      "l2_delta": -0.047114190758135,
+      "sphere_brier": 0.7795684246635761,
+      "sphere_minus_flat": 0.0019623289845637523,
+      "sphere_wins": 13,
+      "ties": 0,
+      "tv": 0.23802083333333332,
+      "tv_angle_direction_differences": 0,
+      "tv_delta": -0.05312499999999998
+    },
+    "social": {
+      "flat_brier": 0.7769557773919754,
+      "flat_wins": 22,
+      "isolated_l2": 0.404655786173598,
+      "isolated_tv": 0.3828125,
+      "l2": 0.20034756313599575,
+      "l2_angle_direction_differences": 1,
+      "l2_delta": -0.20430822303760232,
+      "sphere_brier": 0.7775329105861086,
+      "sphere_minus_flat": 0.0005771331941331367,
+      "sphere_wins": 14,
+      "ties": 0,
+      "tv": 0.19166666666666665,
+      "tv_angle_direction_differences": 1,
+      "tv_delta": -0.19114583333333335
+    }
+  }
+}

@@ -3460,3 +3460,503 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 3452 | [Spatial perspective · scene 20, roll](notes/refine256/phases_3405_3454.md#phase-3452) |
 | 3453 | [Equation identities and a common bit permutation](notes/refine256/phases_3405_3454.md#phase-3453) |
 | 3454 | [What does an observer-specific computation establish?](notes/refine256/phases_3405_3454.md#phase-3454) |
+| 3455 | [Social task · pair 1, block 1](notes/interconnection/phases_3455_3504.md#phase-3455) |
+| 3456 | [Social task · pair 1, block 2](notes/interconnection/phases_3455_3504.md#phase-3456) |
+| 3457 | [Social task · pair 1, block 3](notes/interconnection/phases_3455_3504.md#phase-3457) |
+| 3458 | [Social task · pair 1, block 4](notes/interconnection/phases_3455_3504.md#phase-3458) |
+| 3459 | [Social task · pair 2, block 1](notes/interconnection/phases_3455_3504.md#phase-3459) |
+| 3460 | [Social task · pair 2, block 2](notes/interconnection/phases_3455_3504.md#phase-3460) |
+| 3461 | [Social task · pair 2, block 3](notes/interconnection/phases_3455_3504.md#phase-3461) |
+| 3462 | [Social task · pair 2, block 4](notes/interconnection/phases_3455_3504.md#phase-3462) |
+| 3463 | [Social task · pair 3, block 1](notes/interconnection/phases_3455_3504.md#phase-3463) |
+| 3464 | [Social task · pair 3, block 2](notes/interconnection/phases_3455_3504.md#phase-3464) |
+| 3465 | [Social task · pair 3, block 3](notes/interconnection/phases_3455_3504.md#phase-3465) |
+| 3466 | [Social task · pair 3, block 4](notes/interconnection/phases_3455_3504.md#phase-3466) |
+| 3467 | [Social task · pair 4, block 1](notes/interconnection/phases_3455_3504.md#phase-3467) |
+| 3468 | [Social task · pair 4, block 2](notes/interconnection/phases_3455_3504.md#phase-3468) |
+| 3469 | [Social task · pair 4, block 3](notes/interconnection/phases_3455_3504.md#phase-3469) |
+| 3470 | [Social task · pair 4, block 4](notes/interconnection/phases_3455_3504.md#phase-3470) |
+| 3471 | [Social task · pair 5, block 1](notes/interconnection/phases_3455_3504.md#phase-3471) |
+| 3472 | [Social task · pair 5, block 2](notes/interconnection/phases_3455_3504.md#phase-3472) |
+| 3473 | [Social task · pair 5, block 3](notes/interconnection/phases_3455_3504.md#phase-3473) |
+| 3474 | [Social task · pair 5, block 4](notes/interconnection/phases_3455_3504.md#phase-3474) |
+| 3475 | [Social task · pair 6, block 1](notes/interconnection/phases_3455_3504.md#phase-3475) |
+| 3476 | [Social task · pair 6, block 2](notes/interconnection/phases_3455_3504.md#phase-3476) |
+| 3477 | [Social task · pair 6, block 3](notes/interconnection/phases_3455_3504.md#phase-3477) |
+| 3478 | [Social task · pair 6, block 4](notes/interconnection/phases_3455_3504.md#phase-3478) |
+| 3479 | [Social task · pair 7, block 1](notes/interconnection/phases_3455_3504.md#phase-3479) |
+| 3480 | [Social task · pair 7, block 2](notes/interconnection/phases_3455_3504.md#phase-3480) |
+| 3481 | [Social task · pair 7, block 3](notes/interconnection/phases_3455_3504.md#phase-3481) |
+| 3482 | [Social task · pair 7, block 4](notes/interconnection/phases_3455_3504.md#phase-3482) |
+| 3483 | [Social task · pair 8, block 1](notes/interconnection/phases_3455_3504.md#phase-3483) |
+| 3484 | [Social task · pair 8, block 2](notes/interconnection/phases_3455_3504.md#phase-3484) |
+| 3485 | [Social task · pair 8, block 3](notes/interconnection/phases_3455_3504.md#phase-3485) |
+| 3486 | [Social task · pair 8, block 4](notes/interconnection/phases_3455_3504.md#phase-3486) |
+| 3487 | [Social task · pair 9, block 1](notes/interconnection/phases_3455_3504.md#phase-3487) |
+| 3488 | [Social task · pair 9, block 2](notes/interconnection/phases_3455_3504.md#phase-3488) |
+| 3489 | [Social task · pair 9, block 3](notes/interconnection/phases_3455_3504.md#phase-3489) |
+| 3490 | [Social task · pair 9, block 4](notes/interconnection/phases_3455_3504.md#phase-3490) |
+| 3491 | [Social task · pair 10, block 1](notes/interconnection/phases_3455_3504.md#phase-3491) |
+| 3492 | [Social task · pair 10, block 2](notes/interconnection/phases_3455_3504.md#phase-3492) |
+| 3493 | [Social task · pair 10, block 3](notes/interconnection/phases_3455_3504.md#phase-3493) |
+| 3494 | [Social task · pair 10, block 4](notes/interconnection/phases_3455_3504.md#phase-3494) |
+| 3495 | [Social task · pair 11, block 1](notes/interconnection/phases_3455_3504.md#phase-3495) |
+| 3496 | [Social task · pair 11, block 2](notes/interconnection/phases_3455_3504.md#phase-3496) |
+| 3497 | [Social task · pair 11, block 3](notes/interconnection/phases_3455_3504.md#phase-3497) |
+| 3498 | [Social task · pair 11, block 4](notes/interconnection/phases_3455_3504.md#phase-3498) |
+| 3499 | [Social task · pair 12, block 1](notes/interconnection/phases_3455_3504.md#phase-3499) |
+| 3500 | [Social task · pair 12, block 2](notes/interconnection/phases_3455_3504.md#phase-3500) |
+| 3501 | [Social task · pair 12, block 3](notes/interconnection/phases_3455_3504.md#phase-3501) |
+| 3502 | [Social task · pair 12, block 4](notes/interconnection/phases_3455_3504.md#phase-3502) |
+| 3503 | [Observe task · pair 1, block 1](notes/interconnection/phases_3455_3504.md#phase-3503) |
+| 3504 | [Observe task · pair 1, block 2](notes/interconnection/phases_3455_3504.md#phase-3504) |
+| 3505 | [Observe task · pair 1, block 3](notes/interconnection/phases_3505_3554.md#phase-3505) |
+| 3506 | [Observe task · pair 1, block 4](notes/interconnection/phases_3505_3554.md#phase-3506) |
+| 3507 | [Observe task · pair 2, block 1](notes/interconnection/phases_3505_3554.md#phase-3507) |
+| 3508 | [Observe task · pair 2, block 2](notes/interconnection/phases_3505_3554.md#phase-3508) |
+| 3509 | [Observe task · pair 2, block 3](notes/interconnection/phases_3505_3554.md#phase-3509) |
+| 3510 | [Observe task · pair 2, block 4](notes/interconnection/phases_3505_3554.md#phase-3510) |
+| 3511 | [Observe task · pair 3, block 1](notes/interconnection/phases_3505_3554.md#phase-3511) |
+| 3512 | [Observe task · pair 3, block 2](notes/interconnection/phases_3505_3554.md#phase-3512) |
+| 3513 | [Observe task · pair 3, block 3](notes/interconnection/phases_3505_3554.md#phase-3513) |
+| 3514 | [Observe task · pair 3, block 4](notes/interconnection/phases_3505_3554.md#phase-3514) |
+| 3515 | [Observe task · pair 4, block 1](notes/interconnection/phases_3505_3554.md#phase-3515) |
+| 3516 | [Observe task · pair 4, block 2](notes/interconnection/phases_3505_3554.md#phase-3516) |
+| 3517 | [Observe task · pair 4, block 3](notes/interconnection/phases_3505_3554.md#phase-3517) |
+| 3518 | [Observe task · pair 4, block 4](notes/interconnection/phases_3505_3554.md#phase-3518) |
+| 3519 | [Observe task · pair 5, block 1](notes/interconnection/phases_3505_3554.md#phase-3519) |
+| 3520 | [Observe task · pair 5, block 2](notes/interconnection/phases_3505_3554.md#phase-3520) |
+| 3521 | [Observe task · pair 5, block 3](notes/interconnection/phases_3505_3554.md#phase-3521) |
+| 3522 | [Observe task · pair 5, block 4](notes/interconnection/phases_3505_3554.md#phase-3522) |
+| 3523 | [Observe task · pair 6, block 1](notes/interconnection/phases_3505_3554.md#phase-3523) |
+| 3524 | [Observe task · pair 6, block 2](notes/interconnection/phases_3505_3554.md#phase-3524) |
+| 3525 | [Observe task · pair 6, block 3](notes/interconnection/phases_3505_3554.md#phase-3525) |
+| 3526 | [Observe task · pair 6, block 4](notes/interconnection/phases_3505_3554.md#phase-3526) |
+| 3527 | [Observe task · pair 7, block 1](notes/interconnection/phases_3505_3554.md#phase-3527) |
+| 3528 | [Observe task · pair 7, block 2](notes/interconnection/phases_3505_3554.md#phase-3528) |
+| 3529 | [Observe task · pair 7, block 3](notes/interconnection/phases_3505_3554.md#phase-3529) |
+| 3530 | [Observe task · pair 7, block 4](notes/interconnection/phases_3505_3554.md#phase-3530) |
+| 3531 | [Observe task · pair 8, block 1](notes/interconnection/phases_3505_3554.md#phase-3531) |
+| 3532 | [Observe task · pair 8, block 2](notes/interconnection/phases_3505_3554.md#phase-3532) |
+| 3533 | [Observe task · pair 8, block 3](notes/interconnection/phases_3505_3554.md#phase-3533) |
+| 3534 | [Observe task · pair 8, block 4](notes/interconnection/phases_3505_3554.md#phase-3534) |
+| 3535 | [Observe task · pair 9, block 1](notes/interconnection/phases_3505_3554.md#phase-3535) |
+| 3536 | [Observe task · pair 9, block 2](notes/interconnection/phases_3505_3554.md#phase-3536) |
+| 3537 | [Observe task · pair 9, block 3](notes/interconnection/phases_3505_3554.md#phase-3537) |
+| 3538 | [Observe task · pair 9, block 4](notes/interconnection/phases_3505_3554.md#phase-3538) |
+| 3539 | [Observe task · pair 10, block 1](notes/interconnection/phases_3505_3554.md#phase-3539) |
+| 3540 | [Observe task · pair 10, block 2](notes/interconnection/phases_3505_3554.md#phase-3540) |
+| 3541 | [Observe task · pair 10, block 3](notes/interconnection/phases_3505_3554.md#phase-3541) |
+| 3542 | [Observe task · pair 10, block 4](notes/interconnection/phases_3505_3554.md#phase-3542) |
+| 3543 | [Observe task · pair 11, block 1](notes/interconnection/phases_3505_3554.md#phase-3543) |
+| 3544 | [Observe task · pair 11, block 2](notes/interconnection/phases_3505_3554.md#phase-3544) |
+| 3545 | [Observe task · pair 11, block 3](notes/interconnection/phases_3505_3554.md#phase-3545) |
+| 3546 | [Observe task · pair 11, block 4](notes/interconnection/phases_3505_3554.md#phase-3546) |
+| 3547 | [Observe task · pair 12, block 1](notes/interconnection/phases_3505_3554.md#phase-3547) |
+| 3548 | [Observe task · pair 12, block 2](notes/interconnection/phases_3505_3554.md#phase-3548) |
+| 3549 | [Observe task · pair 12, block 3](notes/interconnection/phases_3505_3554.md#phase-3549) |
+| 3550 | [Observe task · pair 12, block 4](notes/interconnection/phases_3505_3554.md#phase-3550) |
+| 3551 | [Seed 0 · 0 shared bits, none, width 0](notes/interconnection/phases_3505_3554.md#phase-3551) |
+| 3552 | [Seed 0 · 0 shared bits, none, width 16](notes/interconnection/phases_3505_3554.md#phase-3552) |
+| 3553 | [Seed 0 · 0 shared bits, none, width 64](notes/interconnection/phases_3505_3554.md#phase-3553) |
+| 3554 | [Seed 0 · 0 shared bits, none, width 256](notes/interconnection/phases_3505_3554.md#phase-3554) |
+| 3555 | [Seed 0 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3555_3604.md#phase-3555) |
+| 3556 | [Seed 0 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3555_3604.md#phase-3556) |
+| 3557 | [Seed 0 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3555_3604.md#phase-3557) |
+| 3558 | [Seed 0 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3555_3604.md#phase-3558) |
+| 3559 | [Seed 0 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3555_3604.md#phase-3559) |
+| 3560 | [Seed 0 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3555_3604.md#phase-3560) |
+| 3561 | [Seed 0 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3555_3604.md#phase-3561) |
+| 3562 | [Seed 0 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3555_3604.md#phase-3562) |
+| 3563 | [Seed 0 · 0 shared bits, both, width 0](notes/interconnection/phases_3555_3604.md#phase-3563) |
+| 3564 | [Seed 0 · 0 shared bits, both, width 16](notes/interconnection/phases_3555_3604.md#phase-3564) |
+| 3565 | [Seed 0 · 0 shared bits, both, width 64](notes/interconnection/phases_3555_3604.md#phase-3565) |
+| 3566 | [Seed 0 · 0 shared bits, both, width 256](notes/interconnection/phases_3555_3604.md#phase-3566) |
+| 3567 | [Seed 0 · 128 shared bits, none, width 0](notes/interconnection/phases_3555_3604.md#phase-3567) |
+| 3568 | [Seed 0 · 128 shared bits, none, width 16](notes/interconnection/phases_3555_3604.md#phase-3568) |
+| 3569 | [Seed 0 · 128 shared bits, none, width 64](notes/interconnection/phases_3555_3604.md#phase-3569) |
+| 3570 | [Seed 0 · 128 shared bits, none, width 256](notes/interconnection/phases_3555_3604.md#phase-3570) |
+| 3571 | [Seed 0 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3555_3604.md#phase-3571) |
+| 3572 | [Seed 0 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3555_3604.md#phase-3572) |
+| 3573 | [Seed 0 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3555_3604.md#phase-3573) |
+| 3574 | [Seed 0 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3555_3604.md#phase-3574) |
+| 3575 | [Seed 0 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3555_3604.md#phase-3575) |
+| 3576 | [Seed 0 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3555_3604.md#phase-3576) |
+| 3577 | [Seed 0 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3555_3604.md#phase-3577) |
+| 3578 | [Seed 0 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3555_3604.md#phase-3578) |
+| 3579 | [Seed 0 · 128 shared bits, both, width 0](notes/interconnection/phases_3555_3604.md#phase-3579) |
+| 3580 | [Seed 0 · 128 shared bits, both, width 16](notes/interconnection/phases_3555_3604.md#phase-3580) |
+| 3581 | [Seed 0 · 128 shared bits, both, width 64](notes/interconnection/phases_3555_3604.md#phase-3581) |
+| 3582 | [Seed 0 · 128 shared bits, both, width 256](notes/interconnection/phases_3555_3604.md#phase-3582) |
+| 3583 | [Seed 0 · 256 shared bits, none, width 0](notes/interconnection/phases_3555_3604.md#phase-3583) |
+| 3584 | [Seed 0 · 256 shared bits, none, width 16](notes/interconnection/phases_3555_3604.md#phase-3584) |
+| 3585 | [Seed 0 · 256 shared bits, none, width 64](notes/interconnection/phases_3555_3604.md#phase-3585) |
+| 3586 | [Seed 0 · 256 shared bits, none, width 256](notes/interconnection/phases_3555_3604.md#phase-3586) |
+| 3587 | [Seed 0 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3555_3604.md#phase-3587) |
+| 3588 | [Seed 0 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3555_3604.md#phase-3588) |
+| 3589 | [Seed 0 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3555_3604.md#phase-3589) |
+| 3590 | [Seed 0 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3555_3604.md#phase-3590) |
+| 3591 | [Seed 0 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3555_3604.md#phase-3591) |
+| 3592 | [Seed 0 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3555_3604.md#phase-3592) |
+| 3593 | [Seed 0 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3555_3604.md#phase-3593) |
+| 3594 | [Seed 0 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3555_3604.md#phase-3594) |
+| 3595 | [Seed 0 · 256 shared bits, both, width 0](notes/interconnection/phases_3555_3604.md#phase-3595) |
+| 3596 | [Seed 0 · 256 shared bits, both, width 16](notes/interconnection/phases_3555_3604.md#phase-3596) |
+| 3597 | [Seed 0 · 256 shared bits, both, width 64](notes/interconnection/phases_3555_3604.md#phase-3597) |
+| 3598 | [Seed 0 · 256 shared bits, both, width 256](notes/interconnection/phases_3555_3604.md#phase-3598) |
+| 3599 | [Seed 1 · 0 shared bits, none, width 0](notes/interconnection/phases_3555_3604.md#phase-3599) |
+| 3600 | [Seed 1 · 0 shared bits, none, width 16](notes/interconnection/phases_3555_3604.md#phase-3600) |
+| 3601 | [Seed 1 · 0 shared bits, none, width 64](notes/interconnection/phases_3555_3604.md#phase-3601) |
+| 3602 | [Seed 1 · 0 shared bits, none, width 256](notes/interconnection/phases_3555_3604.md#phase-3602) |
+| 3603 | [Seed 1 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3555_3604.md#phase-3603) |
+| 3604 | [Seed 1 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3555_3604.md#phase-3604) |
+| 3605 | [Seed 1 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3605_3654.md#phase-3605) |
+| 3606 | [Seed 1 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3605_3654.md#phase-3606) |
+| 3607 | [Seed 1 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3605_3654.md#phase-3607) |
+| 3608 | [Seed 1 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3605_3654.md#phase-3608) |
+| 3609 | [Seed 1 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3605_3654.md#phase-3609) |
+| 3610 | [Seed 1 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3605_3654.md#phase-3610) |
+| 3611 | [Seed 1 · 0 shared bits, both, width 0](notes/interconnection/phases_3605_3654.md#phase-3611) |
+| 3612 | [Seed 1 · 0 shared bits, both, width 16](notes/interconnection/phases_3605_3654.md#phase-3612) |
+| 3613 | [Seed 1 · 0 shared bits, both, width 64](notes/interconnection/phases_3605_3654.md#phase-3613) |
+| 3614 | [Seed 1 · 0 shared bits, both, width 256](notes/interconnection/phases_3605_3654.md#phase-3614) |
+| 3615 | [Seed 1 · 128 shared bits, none, width 0](notes/interconnection/phases_3605_3654.md#phase-3615) |
+| 3616 | [Seed 1 · 128 shared bits, none, width 16](notes/interconnection/phases_3605_3654.md#phase-3616) |
+| 3617 | [Seed 1 · 128 shared bits, none, width 64](notes/interconnection/phases_3605_3654.md#phase-3617) |
+| 3618 | [Seed 1 · 128 shared bits, none, width 256](notes/interconnection/phases_3605_3654.md#phase-3618) |
+| 3619 | [Seed 1 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3605_3654.md#phase-3619) |
+| 3620 | [Seed 1 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3605_3654.md#phase-3620) |
+| 3621 | [Seed 1 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3605_3654.md#phase-3621) |
+| 3622 | [Seed 1 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3605_3654.md#phase-3622) |
+| 3623 | [Seed 1 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3605_3654.md#phase-3623) |
+| 3624 | [Seed 1 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3605_3654.md#phase-3624) |
+| 3625 | [Seed 1 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3605_3654.md#phase-3625) |
+| 3626 | [Seed 1 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3605_3654.md#phase-3626) |
+| 3627 | [Seed 1 · 128 shared bits, both, width 0](notes/interconnection/phases_3605_3654.md#phase-3627) |
+| 3628 | [Seed 1 · 128 shared bits, both, width 16](notes/interconnection/phases_3605_3654.md#phase-3628) |
+| 3629 | [Seed 1 · 128 shared bits, both, width 64](notes/interconnection/phases_3605_3654.md#phase-3629) |
+| 3630 | [Seed 1 · 128 shared bits, both, width 256](notes/interconnection/phases_3605_3654.md#phase-3630) |
+| 3631 | [Seed 1 · 256 shared bits, none, width 0](notes/interconnection/phases_3605_3654.md#phase-3631) |
+| 3632 | [Seed 1 · 256 shared bits, none, width 16](notes/interconnection/phases_3605_3654.md#phase-3632) |
+| 3633 | [Seed 1 · 256 shared bits, none, width 64](notes/interconnection/phases_3605_3654.md#phase-3633) |
+| 3634 | [Seed 1 · 256 shared bits, none, width 256](notes/interconnection/phases_3605_3654.md#phase-3634) |
+| 3635 | [Seed 1 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3605_3654.md#phase-3635) |
+| 3636 | [Seed 1 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3605_3654.md#phase-3636) |
+| 3637 | [Seed 1 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3605_3654.md#phase-3637) |
+| 3638 | [Seed 1 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3605_3654.md#phase-3638) |
+| 3639 | [Seed 1 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3605_3654.md#phase-3639) |
+| 3640 | [Seed 1 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3605_3654.md#phase-3640) |
+| 3641 | [Seed 1 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3605_3654.md#phase-3641) |
+| 3642 | [Seed 1 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3605_3654.md#phase-3642) |
+| 3643 | [Seed 1 · 256 shared bits, both, width 0](notes/interconnection/phases_3605_3654.md#phase-3643) |
+| 3644 | [Seed 1 · 256 shared bits, both, width 16](notes/interconnection/phases_3605_3654.md#phase-3644) |
+| 3645 | [Seed 1 · 256 shared bits, both, width 64](notes/interconnection/phases_3605_3654.md#phase-3645) |
+| 3646 | [Seed 1 · 256 shared bits, both, width 256](notes/interconnection/phases_3605_3654.md#phase-3646) |
+| 3647 | [Seed 2 · 0 shared bits, none, width 0](notes/interconnection/phases_3605_3654.md#phase-3647) |
+| 3648 | [Seed 2 · 0 shared bits, none, width 16](notes/interconnection/phases_3605_3654.md#phase-3648) |
+| 3649 | [Seed 2 · 0 shared bits, none, width 64](notes/interconnection/phases_3605_3654.md#phase-3649) |
+| 3650 | [Seed 2 · 0 shared bits, none, width 256](notes/interconnection/phases_3605_3654.md#phase-3650) |
+| 3651 | [Seed 2 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3605_3654.md#phase-3651) |
+| 3652 | [Seed 2 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3605_3654.md#phase-3652) |
+| 3653 | [Seed 2 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3605_3654.md#phase-3653) |
+| 3654 | [Seed 2 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3605_3654.md#phase-3654) |
+| 3655 | [Seed 2 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3655_3704.md#phase-3655) |
+| 3656 | [Seed 2 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3655_3704.md#phase-3656) |
+| 3657 | [Seed 2 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3655_3704.md#phase-3657) |
+| 3658 | [Seed 2 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3655_3704.md#phase-3658) |
+| 3659 | [Seed 2 · 0 shared bits, both, width 0](notes/interconnection/phases_3655_3704.md#phase-3659) |
+| 3660 | [Seed 2 · 0 shared bits, both, width 16](notes/interconnection/phases_3655_3704.md#phase-3660) |
+| 3661 | [Seed 2 · 0 shared bits, both, width 64](notes/interconnection/phases_3655_3704.md#phase-3661) |
+| 3662 | [Seed 2 · 0 shared bits, both, width 256](notes/interconnection/phases_3655_3704.md#phase-3662) |
+| 3663 | [Seed 2 · 128 shared bits, none, width 0](notes/interconnection/phases_3655_3704.md#phase-3663) |
+| 3664 | [Seed 2 · 128 shared bits, none, width 16](notes/interconnection/phases_3655_3704.md#phase-3664) |
+| 3665 | [Seed 2 · 128 shared bits, none, width 64](notes/interconnection/phases_3655_3704.md#phase-3665) |
+| 3666 | [Seed 2 · 128 shared bits, none, width 256](notes/interconnection/phases_3655_3704.md#phase-3666) |
+| 3667 | [Seed 2 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3655_3704.md#phase-3667) |
+| 3668 | [Seed 2 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3655_3704.md#phase-3668) |
+| 3669 | [Seed 2 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3655_3704.md#phase-3669) |
+| 3670 | [Seed 2 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3655_3704.md#phase-3670) |
+| 3671 | [Seed 2 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3655_3704.md#phase-3671) |
+| 3672 | [Seed 2 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3655_3704.md#phase-3672) |
+| 3673 | [Seed 2 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3655_3704.md#phase-3673) |
+| 3674 | [Seed 2 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3655_3704.md#phase-3674) |
+| 3675 | [Seed 2 · 128 shared bits, both, width 0](notes/interconnection/phases_3655_3704.md#phase-3675) |
+| 3676 | [Seed 2 · 128 shared bits, both, width 16](notes/interconnection/phases_3655_3704.md#phase-3676) |
+| 3677 | [Seed 2 · 128 shared bits, both, width 64](notes/interconnection/phases_3655_3704.md#phase-3677) |
+| 3678 | [Seed 2 · 128 shared bits, both, width 256](notes/interconnection/phases_3655_3704.md#phase-3678) |
+| 3679 | [Seed 2 · 256 shared bits, none, width 0](notes/interconnection/phases_3655_3704.md#phase-3679) |
+| 3680 | [Seed 2 · 256 shared bits, none, width 16](notes/interconnection/phases_3655_3704.md#phase-3680) |
+| 3681 | [Seed 2 · 256 shared bits, none, width 64](notes/interconnection/phases_3655_3704.md#phase-3681) |
+| 3682 | [Seed 2 · 256 shared bits, none, width 256](notes/interconnection/phases_3655_3704.md#phase-3682) |
+| 3683 | [Seed 2 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3655_3704.md#phase-3683) |
+| 3684 | [Seed 2 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3655_3704.md#phase-3684) |
+| 3685 | [Seed 2 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3655_3704.md#phase-3685) |
+| 3686 | [Seed 2 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3655_3704.md#phase-3686) |
+| 3687 | [Seed 2 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3655_3704.md#phase-3687) |
+| 3688 | [Seed 2 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3655_3704.md#phase-3688) |
+| 3689 | [Seed 2 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3655_3704.md#phase-3689) |
+| 3690 | [Seed 2 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3655_3704.md#phase-3690) |
+| 3691 | [Seed 2 · 256 shared bits, both, width 0](notes/interconnection/phases_3655_3704.md#phase-3691) |
+| 3692 | [Seed 2 · 256 shared bits, both, width 16](notes/interconnection/phases_3655_3704.md#phase-3692) |
+| 3693 | [Seed 2 · 256 shared bits, both, width 64](notes/interconnection/phases_3655_3704.md#phase-3693) |
+| 3694 | [Seed 2 · 256 shared bits, both, width 256](notes/interconnection/phases_3655_3704.md#phase-3694) |
+| 3695 | [Seed 3 · 0 shared bits, none, width 0](notes/interconnection/phases_3655_3704.md#phase-3695) |
+| 3696 | [Seed 3 · 0 shared bits, none, width 16](notes/interconnection/phases_3655_3704.md#phase-3696) |
+| 3697 | [Seed 3 · 0 shared bits, none, width 64](notes/interconnection/phases_3655_3704.md#phase-3697) |
+| 3698 | [Seed 3 · 0 shared bits, none, width 256](notes/interconnection/phases_3655_3704.md#phase-3698) |
+| 3699 | [Seed 3 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3655_3704.md#phase-3699) |
+| 3700 | [Seed 3 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3655_3704.md#phase-3700) |
+| 3701 | [Seed 3 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3655_3704.md#phase-3701) |
+| 3702 | [Seed 3 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3655_3704.md#phase-3702) |
+| 3703 | [Seed 3 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3655_3704.md#phase-3703) |
+| 3704 | [Seed 3 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3655_3704.md#phase-3704) |
+| 3705 | [Seed 3 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3705_3754.md#phase-3705) |
+| 3706 | [Seed 3 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3705_3754.md#phase-3706) |
+| 3707 | [Seed 3 · 0 shared bits, both, width 0](notes/interconnection/phases_3705_3754.md#phase-3707) |
+| 3708 | [Seed 3 · 0 shared bits, both, width 16](notes/interconnection/phases_3705_3754.md#phase-3708) |
+| 3709 | [Seed 3 · 0 shared bits, both, width 64](notes/interconnection/phases_3705_3754.md#phase-3709) |
+| 3710 | [Seed 3 · 0 shared bits, both, width 256](notes/interconnection/phases_3705_3754.md#phase-3710) |
+| 3711 | [Seed 3 · 128 shared bits, none, width 0](notes/interconnection/phases_3705_3754.md#phase-3711) |
+| 3712 | [Seed 3 · 128 shared bits, none, width 16](notes/interconnection/phases_3705_3754.md#phase-3712) |
+| 3713 | [Seed 3 · 128 shared bits, none, width 64](notes/interconnection/phases_3705_3754.md#phase-3713) |
+| 3714 | [Seed 3 · 128 shared bits, none, width 256](notes/interconnection/phases_3705_3754.md#phase-3714) |
+| 3715 | [Seed 3 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3705_3754.md#phase-3715) |
+| 3716 | [Seed 3 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3705_3754.md#phase-3716) |
+| 3717 | [Seed 3 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3705_3754.md#phase-3717) |
+| 3718 | [Seed 3 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3705_3754.md#phase-3718) |
+| 3719 | [Seed 3 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3705_3754.md#phase-3719) |
+| 3720 | [Seed 3 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3705_3754.md#phase-3720) |
+| 3721 | [Seed 3 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3705_3754.md#phase-3721) |
+| 3722 | [Seed 3 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3705_3754.md#phase-3722) |
+| 3723 | [Seed 3 · 128 shared bits, both, width 0](notes/interconnection/phases_3705_3754.md#phase-3723) |
+| 3724 | [Seed 3 · 128 shared bits, both, width 16](notes/interconnection/phases_3705_3754.md#phase-3724) |
+| 3725 | [Seed 3 · 128 shared bits, both, width 64](notes/interconnection/phases_3705_3754.md#phase-3725) |
+| 3726 | [Seed 3 · 128 shared bits, both, width 256](notes/interconnection/phases_3705_3754.md#phase-3726) |
+| 3727 | [Seed 3 · 256 shared bits, none, width 0](notes/interconnection/phases_3705_3754.md#phase-3727) |
+| 3728 | [Seed 3 · 256 shared bits, none, width 16](notes/interconnection/phases_3705_3754.md#phase-3728) |
+| 3729 | [Seed 3 · 256 shared bits, none, width 64](notes/interconnection/phases_3705_3754.md#phase-3729) |
+| 3730 | [Seed 3 · 256 shared bits, none, width 256](notes/interconnection/phases_3705_3754.md#phase-3730) |
+| 3731 | [Seed 3 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3705_3754.md#phase-3731) |
+| 3732 | [Seed 3 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3705_3754.md#phase-3732) |
+| 3733 | [Seed 3 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3705_3754.md#phase-3733) |
+| 3734 | [Seed 3 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3705_3754.md#phase-3734) |
+| 3735 | [Seed 3 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3705_3754.md#phase-3735) |
+| 3736 | [Seed 3 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3705_3754.md#phase-3736) |
+| 3737 | [Seed 3 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3705_3754.md#phase-3737) |
+| 3738 | [Seed 3 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3705_3754.md#phase-3738) |
+| 3739 | [Seed 3 · 256 shared bits, both, width 0](notes/interconnection/phases_3705_3754.md#phase-3739) |
+| 3740 | [Seed 3 · 256 shared bits, both, width 16](notes/interconnection/phases_3705_3754.md#phase-3740) |
+| 3741 | [Seed 3 · 256 shared bits, both, width 64](notes/interconnection/phases_3705_3754.md#phase-3741) |
+| 3742 | [Seed 3 · 256 shared bits, both, width 256](notes/interconnection/phases_3705_3754.md#phase-3742) |
+| 3743 | [Seed 4 · 0 shared bits, none, width 0](notes/interconnection/phases_3705_3754.md#phase-3743) |
+| 3744 | [Seed 4 · 0 shared bits, none, width 16](notes/interconnection/phases_3705_3754.md#phase-3744) |
+| 3745 | [Seed 4 · 0 shared bits, none, width 64](notes/interconnection/phases_3705_3754.md#phase-3745) |
+| 3746 | [Seed 4 · 0 shared bits, none, width 256](notes/interconnection/phases_3705_3754.md#phase-3746) |
+| 3747 | [Seed 4 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3705_3754.md#phase-3747) |
+| 3748 | [Seed 4 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3705_3754.md#phase-3748) |
+| 3749 | [Seed 4 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3705_3754.md#phase-3749) |
+| 3750 | [Seed 4 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3705_3754.md#phase-3750) |
+| 3751 | [Seed 4 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3705_3754.md#phase-3751) |
+| 3752 | [Seed 4 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3705_3754.md#phase-3752) |
+| 3753 | [Seed 4 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3705_3754.md#phase-3753) |
+| 3754 | [Seed 4 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3705_3754.md#phase-3754) |
+| 3755 | [Seed 4 · 0 shared bits, both, width 0](notes/interconnection/phases_3755_3804.md#phase-3755) |
+| 3756 | [Seed 4 · 0 shared bits, both, width 16](notes/interconnection/phases_3755_3804.md#phase-3756) |
+| 3757 | [Seed 4 · 0 shared bits, both, width 64](notes/interconnection/phases_3755_3804.md#phase-3757) |
+| 3758 | [Seed 4 · 0 shared bits, both, width 256](notes/interconnection/phases_3755_3804.md#phase-3758) |
+| 3759 | [Seed 4 · 128 shared bits, none, width 0](notes/interconnection/phases_3755_3804.md#phase-3759) |
+| 3760 | [Seed 4 · 128 shared bits, none, width 16](notes/interconnection/phases_3755_3804.md#phase-3760) |
+| 3761 | [Seed 4 · 128 shared bits, none, width 64](notes/interconnection/phases_3755_3804.md#phase-3761) |
+| 3762 | [Seed 4 · 128 shared bits, none, width 256](notes/interconnection/phases_3755_3804.md#phase-3762) |
+| 3763 | [Seed 4 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3755_3804.md#phase-3763) |
+| 3764 | [Seed 4 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3755_3804.md#phase-3764) |
+| 3765 | [Seed 4 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3755_3804.md#phase-3765) |
+| 3766 | [Seed 4 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3755_3804.md#phase-3766) |
+| 3767 | [Seed 4 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3755_3804.md#phase-3767) |
+| 3768 | [Seed 4 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3755_3804.md#phase-3768) |
+| 3769 | [Seed 4 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3755_3804.md#phase-3769) |
+| 3770 | [Seed 4 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3755_3804.md#phase-3770) |
+| 3771 | [Seed 4 · 128 shared bits, both, width 0](notes/interconnection/phases_3755_3804.md#phase-3771) |
+| 3772 | [Seed 4 · 128 shared bits, both, width 16](notes/interconnection/phases_3755_3804.md#phase-3772) |
+| 3773 | [Seed 4 · 128 shared bits, both, width 64](notes/interconnection/phases_3755_3804.md#phase-3773) |
+| 3774 | [Seed 4 · 128 shared bits, both, width 256](notes/interconnection/phases_3755_3804.md#phase-3774) |
+| 3775 | [Seed 4 · 256 shared bits, none, width 0](notes/interconnection/phases_3755_3804.md#phase-3775) |
+| 3776 | [Seed 4 · 256 shared bits, none, width 16](notes/interconnection/phases_3755_3804.md#phase-3776) |
+| 3777 | [Seed 4 · 256 shared bits, none, width 64](notes/interconnection/phases_3755_3804.md#phase-3777) |
+| 3778 | [Seed 4 · 256 shared bits, none, width 256](notes/interconnection/phases_3755_3804.md#phase-3778) |
+| 3779 | [Seed 4 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3755_3804.md#phase-3779) |
+| 3780 | [Seed 4 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3755_3804.md#phase-3780) |
+| 3781 | [Seed 4 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3755_3804.md#phase-3781) |
+| 3782 | [Seed 4 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3755_3804.md#phase-3782) |
+| 3783 | [Seed 4 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3755_3804.md#phase-3783) |
+| 3784 | [Seed 4 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3755_3804.md#phase-3784) |
+| 3785 | [Seed 4 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3755_3804.md#phase-3785) |
+| 3786 | [Seed 4 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3755_3804.md#phase-3786) |
+| 3787 | [Seed 4 · 256 shared bits, both, width 0](notes/interconnection/phases_3755_3804.md#phase-3787) |
+| 3788 | [Seed 4 · 256 shared bits, both, width 16](notes/interconnection/phases_3755_3804.md#phase-3788) |
+| 3789 | [Seed 4 · 256 shared bits, both, width 64](notes/interconnection/phases_3755_3804.md#phase-3789) |
+| 3790 | [Seed 4 · 256 shared bits, both, width 256](notes/interconnection/phases_3755_3804.md#phase-3790) |
+| 3791 | [Seed 5 · 0 shared bits, none, width 0](notes/interconnection/phases_3755_3804.md#phase-3791) |
+| 3792 | [Seed 5 · 0 shared bits, none, width 16](notes/interconnection/phases_3755_3804.md#phase-3792) |
+| 3793 | [Seed 5 · 0 shared bits, none, width 64](notes/interconnection/phases_3755_3804.md#phase-3793) |
+| 3794 | [Seed 5 · 0 shared bits, none, width 256](notes/interconnection/phases_3755_3804.md#phase-3794) |
+| 3795 | [Seed 5 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3755_3804.md#phase-3795) |
+| 3796 | [Seed 5 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3755_3804.md#phase-3796) |
+| 3797 | [Seed 5 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3755_3804.md#phase-3797) |
+| 3798 | [Seed 5 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3755_3804.md#phase-3798) |
+| 3799 | [Seed 5 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3755_3804.md#phase-3799) |
+| 3800 | [Seed 5 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3755_3804.md#phase-3800) |
+| 3801 | [Seed 5 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3755_3804.md#phase-3801) |
+| 3802 | [Seed 5 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3755_3804.md#phase-3802) |
+| 3803 | [Seed 5 · 0 shared bits, both, width 0](notes/interconnection/phases_3755_3804.md#phase-3803) |
+| 3804 | [Seed 5 · 0 shared bits, both, width 16](notes/interconnection/phases_3755_3804.md#phase-3804) |
+| 3805 | [Seed 5 · 0 shared bits, both, width 64](notes/interconnection/phases_3805_3854.md#phase-3805) |
+| 3806 | [Seed 5 · 0 shared bits, both, width 256](notes/interconnection/phases_3805_3854.md#phase-3806) |
+| 3807 | [Seed 5 · 128 shared bits, none, width 0](notes/interconnection/phases_3805_3854.md#phase-3807) |
+| 3808 | [Seed 5 · 128 shared bits, none, width 16](notes/interconnection/phases_3805_3854.md#phase-3808) |
+| 3809 | [Seed 5 · 128 shared bits, none, width 64](notes/interconnection/phases_3805_3854.md#phase-3809) |
+| 3810 | [Seed 5 · 128 shared bits, none, width 256](notes/interconnection/phases_3805_3854.md#phase-3810) |
+| 3811 | [Seed 5 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3805_3854.md#phase-3811) |
+| 3812 | [Seed 5 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3805_3854.md#phase-3812) |
+| 3813 | [Seed 5 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3805_3854.md#phase-3813) |
+| 3814 | [Seed 5 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3805_3854.md#phase-3814) |
+| 3815 | [Seed 5 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3805_3854.md#phase-3815) |
+| 3816 | [Seed 5 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3805_3854.md#phase-3816) |
+| 3817 | [Seed 5 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3805_3854.md#phase-3817) |
+| 3818 | [Seed 5 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3805_3854.md#phase-3818) |
+| 3819 | [Seed 5 · 128 shared bits, both, width 0](notes/interconnection/phases_3805_3854.md#phase-3819) |
+| 3820 | [Seed 5 · 128 shared bits, both, width 16](notes/interconnection/phases_3805_3854.md#phase-3820) |
+| 3821 | [Seed 5 · 128 shared bits, both, width 64](notes/interconnection/phases_3805_3854.md#phase-3821) |
+| 3822 | [Seed 5 · 128 shared bits, both, width 256](notes/interconnection/phases_3805_3854.md#phase-3822) |
+| 3823 | [Seed 5 · 256 shared bits, none, width 0](notes/interconnection/phases_3805_3854.md#phase-3823) |
+| 3824 | [Seed 5 · 256 shared bits, none, width 16](notes/interconnection/phases_3805_3854.md#phase-3824) |
+| 3825 | [Seed 5 · 256 shared bits, none, width 64](notes/interconnection/phases_3805_3854.md#phase-3825) |
+| 3826 | [Seed 5 · 256 shared bits, none, width 256](notes/interconnection/phases_3805_3854.md#phase-3826) |
+| 3827 | [Seed 5 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3805_3854.md#phase-3827) |
+| 3828 | [Seed 5 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3805_3854.md#phase-3828) |
+| 3829 | [Seed 5 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3805_3854.md#phase-3829) |
+| 3830 | [Seed 5 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3805_3854.md#phase-3830) |
+| 3831 | [Seed 5 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3805_3854.md#phase-3831) |
+| 3832 | [Seed 5 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3805_3854.md#phase-3832) |
+| 3833 | [Seed 5 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3805_3854.md#phase-3833) |
+| 3834 | [Seed 5 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3805_3854.md#phase-3834) |
+| 3835 | [Seed 5 · 256 shared bits, both, width 0](notes/interconnection/phases_3805_3854.md#phase-3835) |
+| 3836 | [Seed 5 · 256 shared bits, both, width 16](notes/interconnection/phases_3805_3854.md#phase-3836) |
+| 3837 | [Seed 5 · 256 shared bits, both, width 64](notes/interconnection/phases_3805_3854.md#phase-3837) |
+| 3838 | [Seed 5 · 256 shared bits, both, width 256](notes/interconnection/phases_3805_3854.md#phase-3838) |
+| 3839 | [Seed 6 · 0 shared bits, none, width 0](notes/interconnection/phases_3805_3854.md#phase-3839) |
+| 3840 | [Seed 6 · 0 shared bits, none, width 16](notes/interconnection/phases_3805_3854.md#phase-3840) |
+| 3841 | [Seed 6 · 0 shared bits, none, width 64](notes/interconnection/phases_3805_3854.md#phase-3841) |
+| 3842 | [Seed 6 · 0 shared bits, none, width 256](notes/interconnection/phases_3805_3854.md#phase-3842) |
+| 3843 | [Seed 6 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3805_3854.md#phase-3843) |
+| 3844 | [Seed 6 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3805_3854.md#phase-3844) |
+| 3845 | [Seed 6 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3805_3854.md#phase-3845) |
+| 3846 | [Seed 6 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3805_3854.md#phase-3846) |
+| 3847 | [Seed 6 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3805_3854.md#phase-3847) |
+| 3848 | [Seed 6 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3805_3854.md#phase-3848) |
+| 3849 | [Seed 6 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3805_3854.md#phase-3849) |
+| 3850 | [Seed 6 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3805_3854.md#phase-3850) |
+| 3851 | [Seed 6 · 0 shared bits, both, width 0](notes/interconnection/phases_3805_3854.md#phase-3851) |
+| 3852 | [Seed 6 · 0 shared bits, both, width 16](notes/interconnection/phases_3805_3854.md#phase-3852) |
+| 3853 | [Seed 6 · 0 shared bits, both, width 64](notes/interconnection/phases_3805_3854.md#phase-3853) |
+| 3854 | [Seed 6 · 0 shared bits, both, width 256](notes/interconnection/phases_3805_3854.md#phase-3854) |
+| 3855 | [Seed 6 · 128 shared bits, none, width 0](notes/interconnection/phases_3855_3904.md#phase-3855) |
+| 3856 | [Seed 6 · 128 shared bits, none, width 16](notes/interconnection/phases_3855_3904.md#phase-3856) |
+| 3857 | [Seed 6 · 128 shared bits, none, width 64](notes/interconnection/phases_3855_3904.md#phase-3857) |
+| 3858 | [Seed 6 · 128 shared bits, none, width 256](notes/interconnection/phases_3855_3904.md#phase-3858) |
+| 3859 | [Seed 6 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3855_3904.md#phase-3859) |
+| 3860 | [Seed 6 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3855_3904.md#phase-3860) |
+| 3861 | [Seed 6 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3855_3904.md#phase-3861) |
+| 3862 | [Seed 6 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3855_3904.md#phase-3862) |
+| 3863 | [Seed 6 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3855_3904.md#phase-3863) |
+| 3864 | [Seed 6 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3855_3904.md#phase-3864) |
+| 3865 | [Seed 6 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3855_3904.md#phase-3865) |
+| 3866 | [Seed 6 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3855_3904.md#phase-3866) |
+| 3867 | [Seed 6 · 128 shared bits, both, width 0](notes/interconnection/phases_3855_3904.md#phase-3867) |
+| 3868 | [Seed 6 · 128 shared bits, both, width 16](notes/interconnection/phases_3855_3904.md#phase-3868) |
+| 3869 | [Seed 6 · 128 shared bits, both, width 64](notes/interconnection/phases_3855_3904.md#phase-3869) |
+| 3870 | [Seed 6 · 128 shared bits, both, width 256](notes/interconnection/phases_3855_3904.md#phase-3870) |
+| 3871 | [Seed 6 · 256 shared bits, none, width 0](notes/interconnection/phases_3855_3904.md#phase-3871) |
+| 3872 | [Seed 6 · 256 shared bits, none, width 16](notes/interconnection/phases_3855_3904.md#phase-3872) |
+| 3873 | [Seed 6 · 256 shared bits, none, width 64](notes/interconnection/phases_3855_3904.md#phase-3873) |
+| 3874 | [Seed 6 · 256 shared bits, none, width 256](notes/interconnection/phases_3855_3904.md#phase-3874) |
+| 3875 | [Seed 6 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3855_3904.md#phase-3875) |
+| 3876 | [Seed 6 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3855_3904.md#phase-3876) |
+| 3877 | [Seed 6 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3855_3904.md#phase-3877) |
+| 3878 | [Seed 6 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3855_3904.md#phase-3878) |
+| 3879 | [Seed 6 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3855_3904.md#phase-3879) |
+| 3880 | [Seed 6 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3855_3904.md#phase-3880) |
+| 3881 | [Seed 6 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3855_3904.md#phase-3881) |
+| 3882 | [Seed 6 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3855_3904.md#phase-3882) |
+| 3883 | [Seed 6 · 256 shared bits, both, width 0](notes/interconnection/phases_3855_3904.md#phase-3883) |
+| 3884 | [Seed 6 · 256 shared bits, both, width 16](notes/interconnection/phases_3855_3904.md#phase-3884) |
+| 3885 | [Seed 6 · 256 shared bits, both, width 64](notes/interconnection/phases_3855_3904.md#phase-3885) |
+| 3886 | [Seed 6 · 256 shared bits, both, width 256](notes/interconnection/phases_3855_3904.md#phase-3886) |
+| 3887 | [Seed 7 · 0 shared bits, none, width 0](notes/interconnection/phases_3855_3904.md#phase-3887) |
+| 3888 | [Seed 7 · 0 shared bits, none, width 16](notes/interconnection/phases_3855_3904.md#phase-3888) |
+| 3889 | [Seed 7 · 0 shared bits, none, width 64](notes/interconnection/phases_3855_3904.md#phase-3889) |
+| 3890 | [Seed 7 · 0 shared bits, none, width 256](notes/interconnection/phases_3855_3904.md#phase-3890) |
+| 3891 | [Seed 7 · 0 shared bits, A_to_B, width 0](notes/interconnection/phases_3855_3904.md#phase-3891) |
+| 3892 | [Seed 7 · 0 shared bits, A_to_B, width 16](notes/interconnection/phases_3855_3904.md#phase-3892) |
+| 3893 | [Seed 7 · 0 shared bits, A_to_B, width 64](notes/interconnection/phases_3855_3904.md#phase-3893) |
+| 3894 | [Seed 7 · 0 shared bits, A_to_B, width 256](notes/interconnection/phases_3855_3904.md#phase-3894) |
+| 3895 | [Seed 7 · 0 shared bits, B_to_A, width 0](notes/interconnection/phases_3855_3904.md#phase-3895) |
+| 3896 | [Seed 7 · 0 shared bits, B_to_A, width 16](notes/interconnection/phases_3855_3904.md#phase-3896) |
+| 3897 | [Seed 7 · 0 shared bits, B_to_A, width 64](notes/interconnection/phases_3855_3904.md#phase-3897) |
+| 3898 | [Seed 7 · 0 shared bits, B_to_A, width 256](notes/interconnection/phases_3855_3904.md#phase-3898) |
+| 3899 | [Seed 7 · 0 shared bits, both, width 0](notes/interconnection/phases_3855_3904.md#phase-3899) |
+| 3900 | [Seed 7 · 0 shared bits, both, width 16](notes/interconnection/phases_3855_3904.md#phase-3900) |
+| 3901 | [Seed 7 · 0 shared bits, both, width 64](notes/interconnection/phases_3855_3904.md#phase-3901) |
+| 3902 | [Seed 7 · 0 shared bits, both, width 256](notes/interconnection/phases_3855_3904.md#phase-3902) |
+| 3903 | [Seed 7 · 128 shared bits, none, width 0](notes/interconnection/phases_3855_3904.md#phase-3903) |
+| 3904 | [Seed 7 · 128 shared bits, none, width 16](notes/interconnection/phases_3855_3904.md#phase-3904) |
+| 3905 | [Seed 7 · 128 shared bits, none, width 64](notes/interconnection/phases_3905_3954.md#phase-3905) |
+| 3906 | [Seed 7 · 128 shared bits, none, width 256](notes/interconnection/phases_3905_3954.md#phase-3906) |
+| 3907 | [Seed 7 · 128 shared bits, A_to_B, width 0](notes/interconnection/phases_3905_3954.md#phase-3907) |
+| 3908 | [Seed 7 · 128 shared bits, A_to_B, width 16](notes/interconnection/phases_3905_3954.md#phase-3908) |
+| 3909 | [Seed 7 · 128 shared bits, A_to_B, width 64](notes/interconnection/phases_3905_3954.md#phase-3909) |
+| 3910 | [Seed 7 · 128 shared bits, A_to_B, width 256](notes/interconnection/phases_3905_3954.md#phase-3910) |
+| 3911 | [Seed 7 · 128 shared bits, B_to_A, width 0](notes/interconnection/phases_3905_3954.md#phase-3911) |
+| 3912 | [Seed 7 · 128 shared bits, B_to_A, width 16](notes/interconnection/phases_3905_3954.md#phase-3912) |
+| 3913 | [Seed 7 · 128 shared bits, B_to_A, width 64](notes/interconnection/phases_3905_3954.md#phase-3913) |
+| 3914 | [Seed 7 · 128 shared bits, B_to_A, width 256](notes/interconnection/phases_3905_3954.md#phase-3914) |
+| 3915 | [Seed 7 · 128 shared bits, both, width 0](notes/interconnection/phases_3905_3954.md#phase-3915) |
+| 3916 | [Seed 7 · 128 shared bits, both, width 16](notes/interconnection/phases_3905_3954.md#phase-3916) |
+| 3917 | [Seed 7 · 128 shared bits, both, width 64](notes/interconnection/phases_3905_3954.md#phase-3917) |
+| 3918 | [Seed 7 · 128 shared bits, both, width 256](notes/interconnection/phases_3905_3954.md#phase-3918) |
+| 3919 | [Seed 7 · 256 shared bits, none, width 0](notes/interconnection/phases_3905_3954.md#phase-3919) |
+| 3920 | [Seed 7 · 256 shared bits, none, width 16](notes/interconnection/phases_3905_3954.md#phase-3920) |
+| 3921 | [Seed 7 · 256 shared bits, none, width 64](notes/interconnection/phases_3905_3954.md#phase-3921) |
+| 3922 | [Seed 7 · 256 shared bits, none, width 256](notes/interconnection/phases_3905_3954.md#phase-3922) |
+| 3923 | [Seed 7 · 256 shared bits, A_to_B, width 0](notes/interconnection/phases_3905_3954.md#phase-3923) |
+| 3924 | [Seed 7 · 256 shared bits, A_to_B, width 16](notes/interconnection/phases_3905_3954.md#phase-3924) |
+| 3925 | [Seed 7 · 256 shared bits, A_to_B, width 64](notes/interconnection/phases_3905_3954.md#phase-3925) |
+| 3926 | [Seed 7 · 256 shared bits, A_to_B, width 256](notes/interconnection/phases_3905_3954.md#phase-3926) |
+| 3927 | [Seed 7 · 256 shared bits, B_to_A, width 0](notes/interconnection/phases_3905_3954.md#phase-3927) |
+| 3928 | [Seed 7 · 256 shared bits, B_to_A, width 16](notes/interconnection/phases_3905_3954.md#phase-3928) |
+| 3929 | [Seed 7 · 256 shared bits, B_to_A, width 64](notes/interconnection/phases_3905_3954.md#phase-3929) |
+| 3930 | [Seed 7 · 256 shared bits, B_to_A, width 256](notes/interconnection/phases_3905_3954.md#phase-3930) |
+| 3931 | [Seed 7 · 256 shared bits, both, width 0](notes/interconnection/phases_3905_3954.md#phase-3931) |
+| 3932 | [Seed 7 · 256 shared bits, both, width 16](notes/interconnection/phases_3905_3954.md#phase-3932) |
+| 3933 | [Seed 7 · 256 shared bits, both, width 64](notes/interconnection/phases_3905_3954.md#phase-3933) |
+| 3934 | [Seed 7 · 256 shared bits, both, width 256](notes/interconnection/phases_3905_3954.md#phase-3934) |
+| 3935 | [Common input and direct communication at noise 0](notes/interconnection/phases_3905_3954.md#phase-3935) |
+| 3936 | [Common input and direct communication at noise 1/32](notes/interconnection/phases_3905_3954.md#phase-3936) |
+| 3937 | [Common input and direct communication at noise 1/16](notes/interconnection/phases_3905_3954.md#phase-3937) |
+| 3938 | [Common input and direct communication at noise 3/32](notes/interconnection/phases_3905_3954.md#phase-3938) |
+| 3939 | [Common input and direct communication at noise 1/8](notes/interconnection/phases_3905_3954.md#phase-3939) |
+| 3940 | [Common input and direct communication at noise 5/32](notes/interconnection/phases_3905_3954.md#phase-3940) |
+| 3941 | [Common input and direct communication at noise 3/16](notes/interconnection/phases_3905_3954.md#phase-3941) |
+| 3942 | [Common input and direct communication at noise 7/32](notes/interconnection/phases_3905_3954.md#phase-3942) |
+| 3943 | [Common input and direct communication at noise 1/4](notes/interconnection/phases_3905_3954.md#phase-3943) |
+| 3944 | [Common input and direct communication at noise 9/32](notes/interconnection/phases_3905_3954.md#phase-3944) |
+| 3945 | [Common input and direct communication at noise 5/16](notes/interconnection/phases_3905_3954.md#phase-3945) |
+| 3946 | [Common input and direct communication at noise 11/32](notes/interconnection/phases_3905_3954.md#phase-3946) |
+| 3947 | [Common input and direct communication at noise 3/8](notes/interconnection/phases_3905_3954.md#phase-3947) |
+| 3948 | [Common input and direct communication at noise 13/32](notes/interconnection/phases_3905_3954.md#phase-3948) |
+| 3949 | [Common input and direct communication at noise 7/16](notes/interconnection/phases_3905_3954.md#phase-3949) |
+| 3950 | [Common input and direct communication at noise 15/32](notes/interconnection/phases_3905_3954.md#phase-3950) |
+| 3951 | [Do the two angle equations agree with the bit experiment?](notes/interconnection/phases_3905_3954.md#phase-3951) |
+| 3952 | [Can agreement or intervention identify an effective connection?](notes/interconnection/phases_3905_3954.md#phase-3952) |
+| 3953 | [Did partners use confidence more similarly?](notes/interconnection/phases_3905_3954.md#phase-3953) |
+| 3954 | [Which interpretations of shared consciousness can these tests distinguish?](notes/interconnection/phases_3905_3954.md#phase-3954) |
