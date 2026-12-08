@@ -1,0 +1,7 @@
+# Follow-up after the original phase 7055 scores
+
+The nominal library recovered matched paths but lost accuracy on weaker, delayed trajectories. This post-hoc extension asks whether that loss is recoverable when the tracker can vary its assumptions. Fix the following before generating fresh counts.
+
+Train no coefficients. Enlarge the candidate library to strengths 0.25, 0.50, 0.75 and 1.00 relative to the original excursion and permit zero or one extra tick in the dispersed state. Use the original four onset times and unchanged baseline. For each of four distances or likelihood rules, select the minimum cumulative loss over all eight variants for each onset. Keep one persistent candidate and split ties equally across history classes. Calculate final exact-history recovery and false alarms on no-change paths against the original fixed library. Profiling can favor changes. Score both using the same new data.
+
+Use strengths 0.375 and 0.625 (both between grid values), crossed with zero or one extra dispersed tick. Draw 256 trials per true history and shape (5,120 simulated histories), 16 accurate compartment observations at every tick. The seeds for this follow-up start with 705501 and were not used to generate the original observations. Publish the fresh counts. This is a test within one model family, not external validation of an ion-cluster mechanism. Parameter names describe population distributions, not individually identifiable ions.
