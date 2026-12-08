@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 7054
+
+UAD sphere math stabilized direction forecasts across angular origins. Ordinary circular statistics matched that result. Material labels distinguished simulated ion turnover, and a finite-supply model allowed both fragment growth and new assembly. Neither the biological angle measurements nor the simulations establish the material ancestry of a brain cluster or consciousness at a larger scale. [Results and tests](notes/GROWTH_5555_7054.md)
+
 ## Findings through Phase 5554
 
 Matched simulations produced identical daughter ion counts from different origins. Source labeling and interventions separated fragmentation, recruitment, mixed ancestry and common drive. Local ion conditions and pulse timing changed network responses. Signed temporal ordering of scalp EEG did not improve report predictions across both cohorts and both endpoints. The origin of subjective experience remains unresolved. [Results, sources and limits](notes/IONS_ACTION_3955_5554.md)

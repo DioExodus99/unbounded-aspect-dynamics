@@ -12,3 +12,7 @@ We particularly welcome **adversarial tests**: counterexamples, replication atte
 Prioritize: data leakage, statistical confounding, behavior-vs-experience mismatch, intervention validity, representation invariance, source calibration, dataset access and code execution reproducibility.
 
 A report submitted for review is not a request to endorse the theory, and participation does not imply affiliation. Please do not contact other researchers on our behalf without their permission.
+
+## UAD phase comparisons
+
+For each new UAD phase, apply the project’s spherical relation alongside appropriate standard mathematics on the same inputs. Name the sphere map, retain the original measurements and units, and report any gain, tie, loss or information discarded by normalization. Use Who, What, Where, Why, When, How and If for each perspective.

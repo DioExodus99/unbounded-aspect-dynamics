@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[**Phases 5555–7054 · Can detached ions form another large cluster?**](notes/GROWTH_5555_7054.md) compares published axon angles, calibrated material labels, finite-supply growth and causal links between nested systems using standard and UAD sphere math.
+
 [**Phases 3955–5554 · Can a large ion grouping give rise to smaller ones?**](notes/IONS_ACTION_3955_5554.md) tests material ancestry, ion properties, local signaling and forecasts of human experience reports. Each phase includes seven perspective questions.
 
 [**Phases 3455–3954 · Can two perspectives be interconnected?**](notes/INTERCONNECTED_PERSPECTIVES_3455_3954.md) compares standard and spherical math on human confidence forecasts, shared input and directed communication.

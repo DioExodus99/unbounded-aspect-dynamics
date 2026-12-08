@@ -5560,3 +5560,1503 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 5552 | [KCl group · half-width 4 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5552) |
 | 5553 | [KCl group · half-width 4 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5553) |
 | 5554 | [KCl group · half-width 4 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5554) |
+| 5555 | [Axon direction forecast, phase 5555](results/growth/phases/5555-5604.md#phase-5555) |
+| 5556 | [Axon direction forecast, phase 5556](results/growth/phases/5555-5604.md#phase-5556) |
+| 5557 | [Axon direction forecast, phase 5557](results/growth/phases/5555-5604.md#phase-5557) |
+| 5558 | [Axon direction forecast, phase 5558](results/growth/phases/5555-5604.md#phase-5558) |
+| 5559 | [Axon direction forecast, phase 5559](results/growth/phases/5555-5604.md#phase-5559) |
+| 5560 | [Axon direction forecast, phase 5560](results/growth/phases/5555-5604.md#phase-5560) |
+| 5561 | [Axon direction forecast, phase 5561](results/growth/phases/5555-5604.md#phase-5561) |
+| 5562 | [Axon direction forecast, phase 5562](results/growth/phases/5555-5604.md#phase-5562) |
+| 5563 | [Axon direction forecast, phase 5563](results/growth/phases/5555-5604.md#phase-5563) |
+| 5564 | [Axon direction forecast, phase 5564](results/growth/phases/5555-5604.md#phase-5564) |
+| 5565 | [Axon direction forecast, phase 5565](results/growth/phases/5555-5604.md#phase-5565) |
+| 5566 | [Axon direction forecast, phase 5566](results/growth/phases/5555-5604.md#phase-5566) |
+| 5567 | [Axon direction forecast, phase 5567](results/growth/phases/5555-5604.md#phase-5567) |
+| 5568 | [Axon direction forecast, phase 5568](results/growth/phases/5555-5604.md#phase-5568) |
+| 5569 | [Axon direction forecast, phase 5569](results/growth/phases/5555-5604.md#phase-5569) |
+| 5570 | [Axon direction forecast, phase 5570](results/growth/phases/5555-5604.md#phase-5570) |
+| 5571 | [Axon direction forecast, phase 5571](results/growth/phases/5555-5604.md#phase-5571) |
+| 5572 | [Axon direction forecast, phase 5572](results/growth/phases/5555-5604.md#phase-5572) |
+| 5573 | [Axon direction forecast, phase 5573](results/growth/phases/5555-5604.md#phase-5573) |
+| 5574 | [Axon direction forecast, phase 5574](results/growth/phases/5555-5604.md#phase-5574) |
+| 5575 | [Axon direction forecast, phase 5575](results/growth/phases/5555-5604.md#phase-5575) |
+| 5576 | [Axon direction forecast, phase 5576](results/growth/phases/5555-5604.md#phase-5576) |
+| 5577 | [Axon direction forecast, phase 5577](results/growth/phases/5555-5604.md#phase-5577) |
+| 5578 | [Axon direction forecast, phase 5578](results/growth/phases/5555-5604.md#phase-5578) |
+| 5579 | [Axon direction forecast, phase 5579](results/growth/phases/5555-5604.md#phase-5579) |
+| 5580 | [Axon direction forecast, phase 5580](results/growth/phases/5555-5604.md#phase-5580) |
+| 5581 | [Axon direction forecast, phase 5581](results/growth/phases/5555-5604.md#phase-5581) |
+| 5582 | [Axon direction forecast, phase 5582](results/growth/phases/5555-5604.md#phase-5582) |
+| 5583 | [Axon direction forecast, phase 5583](results/growth/phases/5555-5604.md#phase-5583) |
+| 5584 | [Axon direction forecast, phase 5584](results/growth/phases/5555-5604.md#phase-5584) |
+| 5585 | [Axon direction forecast, phase 5585](results/growth/phases/5555-5604.md#phase-5585) |
+| 5586 | [Axon direction forecast, phase 5586](results/growth/phases/5555-5604.md#phase-5586) |
+| 5587 | [Axon direction forecast, phase 5587](results/growth/phases/5555-5604.md#phase-5587) |
+| 5588 | [Axon direction forecast, phase 5588](results/growth/phases/5555-5604.md#phase-5588) |
+| 5589 | [Axon direction forecast, phase 5589](results/growth/phases/5555-5604.md#phase-5589) |
+| 5590 | [Axon direction forecast, phase 5590](results/growth/phases/5555-5604.md#phase-5590) |
+| 5591 | [Axon direction forecast, phase 5591](results/growth/phases/5555-5604.md#phase-5591) |
+| 5592 | [Axon direction forecast, phase 5592](results/growth/phases/5555-5604.md#phase-5592) |
+| 5593 | [Axon direction forecast, phase 5593](results/growth/phases/5555-5604.md#phase-5593) |
+| 5594 | [Axon direction forecast, phase 5594](results/growth/phases/5555-5604.md#phase-5594) |
+| 5595 | [Axon direction forecast, phase 5595](results/growth/phases/5555-5604.md#phase-5595) |
+| 5596 | [Axon direction forecast, phase 5596](results/growth/phases/5555-5604.md#phase-5596) |
+| 5597 | [Axon direction forecast, phase 5597](results/growth/phases/5555-5604.md#phase-5597) |
+| 5598 | [Axon direction forecast, phase 5598](results/growth/phases/5555-5604.md#phase-5598) |
+| 5599 | [Axon direction forecast, phase 5599](results/growth/phases/5555-5604.md#phase-5599) |
+| 5600 | [Axon direction forecast, phase 5600](results/growth/phases/5555-5604.md#phase-5600) |
+| 5601 | [Axon direction forecast, phase 5601](results/growth/phases/5555-5604.md#phase-5601) |
+| 5602 | [Axon direction forecast, phase 5602](results/growth/phases/5555-5604.md#phase-5602) |
+| 5603 | [Axon direction forecast, phase 5603](results/growth/phases/5555-5604.md#phase-5603) |
+| 5604 | [Axon direction forecast, phase 5604](results/growth/phases/5555-5604.md#phase-5604) |
+| 5605 | [Axon direction forecast, phase 5605](results/growth/phases/5605-5654.md#phase-5605) |
+| 5606 | [Axon direction forecast, phase 5606](results/growth/phases/5605-5654.md#phase-5606) |
+| 5607 | [Axon direction forecast, phase 5607](results/growth/phases/5605-5654.md#phase-5607) |
+| 5608 | [Axon direction forecast, phase 5608](results/growth/phases/5605-5654.md#phase-5608) |
+| 5609 | [Axon direction forecast, phase 5609](results/growth/phases/5605-5654.md#phase-5609) |
+| 5610 | [Axon direction forecast, phase 5610](results/growth/phases/5605-5654.md#phase-5610) |
+| 5611 | [Axon direction forecast, phase 5611](results/growth/phases/5605-5654.md#phase-5611) |
+| 5612 | [Axon direction forecast, phase 5612](results/growth/phases/5605-5654.md#phase-5612) |
+| 5613 | [Axon direction forecast, phase 5613](results/growth/phases/5605-5654.md#phase-5613) |
+| 5614 | [Axon direction forecast, phase 5614](results/growth/phases/5605-5654.md#phase-5614) |
+| 5615 | [Axon direction forecast, phase 5615](results/growth/phases/5605-5654.md#phase-5615) |
+| 5616 | [Axon direction forecast, phase 5616](results/growth/phases/5605-5654.md#phase-5616) |
+| 5617 | [Axon direction forecast, phase 5617](results/growth/phases/5605-5654.md#phase-5617) |
+| 5618 | [Axon direction forecast, phase 5618](results/growth/phases/5605-5654.md#phase-5618) |
+| 5619 | [Axon direction forecast, phase 5619](results/growth/phases/5605-5654.md#phase-5619) |
+| 5620 | [Axon direction forecast, phase 5620](results/growth/phases/5605-5654.md#phase-5620) |
+| 5621 | [Axon direction forecast, phase 5621](results/growth/phases/5605-5654.md#phase-5621) |
+| 5622 | [Axon direction forecast, phase 5622](results/growth/phases/5605-5654.md#phase-5622) |
+| 5623 | [Axon direction forecast, phase 5623](results/growth/phases/5605-5654.md#phase-5623) |
+| 5624 | [Axon direction forecast, phase 5624](results/growth/phases/5605-5654.md#phase-5624) |
+| 5625 | [Axon direction forecast, phase 5625](results/growth/phases/5605-5654.md#phase-5625) |
+| 5626 | [Axon direction forecast, phase 5626](results/growth/phases/5605-5654.md#phase-5626) |
+| 5627 | [Axon direction forecast, phase 5627](results/growth/phases/5605-5654.md#phase-5627) |
+| 5628 | [Axon direction forecast, phase 5628](results/growth/phases/5605-5654.md#phase-5628) |
+| 5629 | [Axon direction forecast, phase 5629](results/growth/phases/5605-5654.md#phase-5629) |
+| 5630 | [Axon direction forecast, phase 5630](results/growth/phases/5605-5654.md#phase-5630) |
+| 5631 | [Axon direction forecast, phase 5631](results/growth/phases/5605-5654.md#phase-5631) |
+| 5632 | [Axon direction forecast, phase 5632](results/growth/phases/5605-5654.md#phase-5632) |
+| 5633 | [Axon direction forecast, phase 5633](results/growth/phases/5605-5654.md#phase-5633) |
+| 5634 | [Axon direction forecast, phase 5634](results/growth/phases/5605-5654.md#phase-5634) |
+| 5635 | [Axon direction forecast, phase 5635](results/growth/phases/5605-5654.md#phase-5635) |
+| 5636 | [Axon direction forecast, phase 5636](results/growth/phases/5605-5654.md#phase-5636) |
+| 5637 | [Axon direction forecast, phase 5637](results/growth/phases/5605-5654.md#phase-5637) |
+| 5638 | [Axon direction forecast, phase 5638](results/growth/phases/5605-5654.md#phase-5638) |
+| 5639 | [Axon direction forecast, phase 5639](results/growth/phases/5605-5654.md#phase-5639) |
+| 5640 | [Axon direction forecast, phase 5640](results/growth/phases/5605-5654.md#phase-5640) |
+| 5641 | [Axon direction forecast, phase 5641](results/growth/phases/5605-5654.md#phase-5641) |
+| 5642 | [Axon direction forecast, phase 5642](results/growth/phases/5605-5654.md#phase-5642) |
+| 5643 | [Axon direction forecast, phase 5643](results/growth/phases/5605-5654.md#phase-5643) |
+| 5644 | [Axon direction forecast, phase 5644](results/growth/phases/5605-5654.md#phase-5644) |
+| 5645 | [Axon direction forecast, phase 5645](results/growth/phases/5605-5654.md#phase-5645) |
+| 5646 | [Axon direction forecast, phase 5646](results/growth/phases/5605-5654.md#phase-5646) |
+| 5647 | [Axon direction forecast, phase 5647](results/growth/phases/5605-5654.md#phase-5647) |
+| 5648 | [Axon direction forecast, phase 5648](results/growth/phases/5605-5654.md#phase-5648) |
+| 5649 | [Axon direction forecast, phase 5649](results/growth/phases/5605-5654.md#phase-5649) |
+| 5650 | [Axon direction forecast, phase 5650](results/growth/phases/5605-5654.md#phase-5650) |
+| 5651 | [Axon direction forecast, phase 5651](results/growth/phases/5605-5654.md#phase-5651) |
+| 5652 | [Axon direction forecast, phase 5652](results/growth/phases/5605-5654.md#phase-5652) |
+| 5653 | [Axon direction forecast, phase 5653](results/growth/phases/5605-5654.md#phase-5653) |
+| 5654 | [Axon direction forecast, phase 5654](results/growth/phases/5605-5654.md#phase-5654) |
+| 5655 | [Axon direction forecast, phase 5655](results/growth/phases/5655-5704.md#phase-5655) |
+| 5656 | [Axon direction forecast, phase 5656](results/growth/phases/5655-5704.md#phase-5656) |
+| 5657 | [Axon direction forecast, phase 5657](results/growth/phases/5655-5704.md#phase-5657) |
+| 5658 | [Axon direction forecast, phase 5658](results/growth/phases/5655-5704.md#phase-5658) |
+| 5659 | [Axon direction forecast, phase 5659](results/growth/phases/5655-5704.md#phase-5659) |
+| 5660 | [Axon direction forecast, phase 5660](results/growth/phases/5655-5704.md#phase-5660) |
+| 5661 | [Axon direction forecast, phase 5661](results/growth/phases/5655-5704.md#phase-5661) |
+| 5662 | [Axon direction forecast, phase 5662](results/growth/phases/5655-5704.md#phase-5662) |
+| 5663 | [Axon direction forecast, phase 5663](results/growth/phases/5655-5704.md#phase-5663) |
+| 5664 | [Axon direction forecast, phase 5664](results/growth/phases/5655-5704.md#phase-5664) |
+| 5665 | [Axon direction forecast, phase 5665](results/growth/phases/5655-5704.md#phase-5665) |
+| 5666 | [Axon direction forecast, phase 5666](results/growth/phases/5655-5704.md#phase-5666) |
+| 5667 | [Axon direction forecast, phase 5667](results/growth/phases/5655-5704.md#phase-5667) |
+| 5668 | [Axon direction forecast, phase 5668](results/growth/phases/5655-5704.md#phase-5668) |
+| 5669 | [Axon direction forecast, phase 5669](results/growth/phases/5655-5704.md#phase-5669) |
+| 5670 | [Axon direction forecast, phase 5670](results/growth/phases/5655-5704.md#phase-5670) |
+| 5671 | [Axon direction forecast, phase 5671](results/growth/phases/5655-5704.md#phase-5671) |
+| 5672 | [Axon direction forecast, phase 5672](results/growth/phases/5655-5704.md#phase-5672) |
+| 5673 | [Axon direction forecast, phase 5673](results/growth/phases/5655-5704.md#phase-5673) |
+| 5674 | [Axon direction forecast, phase 5674](results/growth/phases/5655-5704.md#phase-5674) |
+| 5675 | [Axon direction forecast, phase 5675](results/growth/phases/5655-5704.md#phase-5675) |
+| 5676 | [Axon direction forecast, phase 5676](results/growth/phases/5655-5704.md#phase-5676) |
+| 5677 | [Axon direction forecast, phase 5677](results/growth/phases/5655-5704.md#phase-5677) |
+| 5678 | [Axon direction forecast, phase 5678](results/growth/phases/5655-5704.md#phase-5678) |
+| 5679 | [Axon direction forecast, phase 5679](results/growth/phases/5655-5704.md#phase-5679) |
+| 5680 | [Axon direction forecast, phase 5680](results/growth/phases/5655-5704.md#phase-5680) |
+| 5681 | [Axon direction forecast, phase 5681](results/growth/phases/5655-5704.md#phase-5681) |
+| 5682 | [Axon direction forecast, phase 5682](results/growth/phases/5655-5704.md#phase-5682) |
+| 5683 | [Axon direction forecast, phase 5683](results/growth/phases/5655-5704.md#phase-5683) |
+| 5684 | [Axon direction forecast, phase 5684](results/growth/phases/5655-5704.md#phase-5684) |
+| 5685 | [Axon direction forecast, phase 5685](results/growth/phases/5655-5704.md#phase-5685) |
+| 5686 | [Axon direction forecast, phase 5686](results/growth/phases/5655-5704.md#phase-5686) |
+| 5687 | [Axon direction forecast, phase 5687](results/growth/phases/5655-5704.md#phase-5687) |
+| 5688 | [Axon direction forecast, phase 5688](results/growth/phases/5655-5704.md#phase-5688) |
+| 5689 | [Axon direction forecast, phase 5689](results/growth/phases/5655-5704.md#phase-5689) |
+| 5690 | [Axon direction forecast, phase 5690](results/growth/phases/5655-5704.md#phase-5690) |
+| 5691 | [Axon direction forecast, phase 5691](results/growth/phases/5655-5704.md#phase-5691) |
+| 5692 | [Axon direction forecast, phase 5692](results/growth/phases/5655-5704.md#phase-5692) |
+| 5693 | [Axon direction forecast, phase 5693](results/growth/phases/5655-5704.md#phase-5693) |
+| 5694 | [Axon direction forecast, phase 5694](results/growth/phases/5655-5704.md#phase-5694) |
+| 5695 | [Axon direction forecast, phase 5695](results/growth/phases/5655-5704.md#phase-5695) |
+| 5696 | [Axon direction forecast, phase 5696](results/growth/phases/5655-5704.md#phase-5696) |
+| 5697 | [Axon direction forecast, phase 5697](results/growth/phases/5655-5704.md#phase-5697) |
+| 5698 | [Axon direction forecast, phase 5698](results/growth/phases/5655-5704.md#phase-5698) |
+| 5699 | [Angle-origin control, phase 5699](results/growth/phases/5655-5704.md#phase-5699) |
+| 5700 | [Angle-origin control, phase 5700](results/growth/phases/5655-5704.md#phase-5700) |
+| 5701 | [Angle-origin control, phase 5701](results/growth/phases/5655-5704.md#phase-5701) |
+| 5702 | [Angle-origin control, phase 5702](results/growth/phases/5655-5704.md#phase-5702) |
+| 5703 | [Angle-origin control, phase 5703](results/growth/phases/5655-5704.md#phase-5703) |
+| 5704 | [Angle-origin control, phase 5704](results/growth/phases/5655-5704.md#phase-5704) |
+| 5705 | [Angle-origin control, phase 5705](results/growth/phases/5705-5754.md#phase-5705) |
+| 5706 | [Angle-origin control, phase 5706](results/growth/phases/5705-5754.md#phase-5706) |
+| 5707 | [Angle-origin control, phase 5707](results/growth/phases/5705-5754.md#phase-5707) |
+| 5708 | [Angle-origin control, phase 5708](results/growth/phases/5705-5754.md#phase-5708) |
+| 5709 | [Angle-origin control, phase 5709](results/growth/phases/5705-5754.md#phase-5709) |
+| 5710 | [Angle-origin control, phase 5710](results/growth/phases/5705-5754.md#phase-5710) |
+| 5711 | [Angle-origin control, phase 5711](results/growth/phases/5705-5754.md#phase-5711) |
+| 5712 | [Angle-origin control, phase 5712](results/growth/phases/5705-5754.md#phase-5712) |
+| 5713 | [Angle-origin control, phase 5713](results/growth/phases/5705-5754.md#phase-5713) |
+| 5714 | [Angle-origin control, phase 5714](results/growth/phases/5705-5754.md#phase-5714) |
+| 5715 | [Angle-origin control, phase 5715](results/growth/phases/5705-5754.md#phase-5715) |
+| 5716 | [Angle-origin control, phase 5716](results/growth/phases/5705-5754.md#phase-5716) |
+| 5717 | [Angle-origin control, phase 5717](results/growth/phases/5705-5754.md#phase-5717) |
+| 5718 | [Angle-origin control, phase 5718](results/growth/phases/5705-5754.md#phase-5718) |
+| 5719 | [Angle-origin control, phase 5719](results/growth/phases/5705-5754.md#phase-5719) |
+| 5720 | [Angle-origin control, phase 5720](results/growth/phases/5705-5754.md#phase-5720) |
+| 5721 | [Angle-origin control, phase 5721](results/growth/phases/5705-5754.md#phase-5721) |
+| 5722 | [Angle-origin control, phase 5722](results/growth/phases/5705-5754.md#phase-5722) |
+| 5723 | [Angle-origin control, phase 5723](results/growth/phases/5705-5754.md#phase-5723) |
+| 5724 | [Angle-origin control, phase 5724](results/growth/phases/5705-5754.md#phase-5724) |
+| 5725 | [Angle-origin control, phase 5725](results/growth/phases/5705-5754.md#phase-5725) |
+| 5726 | [Angle-origin control, phase 5726](results/growth/phases/5705-5754.md#phase-5726) |
+| 5727 | [Angle-origin control, phase 5727](results/growth/phases/5705-5754.md#phase-5727) |
+| 5728 | [Angle-origin control, phase 5728](results/growth/phases/5705-5754.md#phase-5728) |
+| 5729 | [Angle-origin control, phase 5729](results/growth/phases/5705-5754.md#phase-5729) |
+| 5730 | [Angle-origin control, phase 5730](results/growth/phases/5705-5754.md#phase-5730) |
+| 5731 | [Angle-origin control, phase 5731](results/growth/phases/5705-5754.md#phase-5731) |
+| 5732 | [Angle-origin control, phase 5732](results/growth/phases/5705-5754.md#phase-5732) |
+| 5733 | [Angle-origin control, phase 5733](results/growth/phases/5705-5754.md#phase-5733) |
+| 5734 | [Angle-origin control, phase 5734](results/growth/phases/5705-5754.md#phase-5734) |
+| 5735 | [Angle-origin control, phase 5735](results/growth/phases/5705-5754.md#phase-5735) |
+| 5736 | [Angle-origin control, phase 5736](results/growth/phases/5705-5754.md#phase-5736) |
+| 5737 | [Angle-origin control, phase 5737](results/growth/phases/5705-5754.md#phase-5737) |
+| 5738 | [Angle-origin control, phase 5738](results/growth/phases/5705-5754.md#phase-5738) |
+| 5739 | [Angle-origin control, phase 5739](results/growth/phases/5705-5754.md#phase-5739) |
+| 5740 | [Angle-origin control, phase 5740](results/growth/phases/5705-5754.md#phase-5740) |
+| 5741 | [Angle-origin control, phase 5741](results/growth/phases/5705-5754.md#phase-5741) |
+| 5742 | [Angle-origin control, phase 5742](results/growth/phases/5705-5754.md#phase-5742) |
+| 5743 | [Angle-origin control, phase 5743](results/growth/phases/5705-5754.md#phase-5743) |
+| 5744 | [Angle-origin control, phase 5744](results/growth/phases/5705-5754.md#phase-5744) |
+| 5745 | [Angle-origin control, phase 5745](results/growth/phases/5705-5754.md#phase-5745) |
+| 5746 | [Angle-origin control, phase 5746](results/growth/phases/5705-5754.md#phase-5746) |
+| 5747 | [Angle-origin control, phase 5747](results/growth/phases/5705-5754.md#phase-5747) |
+| 5748 | [Angle-origin control, phase 5748](results/growth/phases/5705-5754.md#phase-5748) |
+| 5749 | [Angle-origin control, phase 5749](results/growth/phases/5705-5754.md#phase-5749) |
+| 5750 | [Angle-origin control, phase 5750](results/growth/phases/5705-5754.md#phase-5750) |
+| 5751 | [Angle-origin control, phase 5751](results/growth/phases/5705-5754.md#phase-5751) |
+| 5752 | [Angle-origin control, phase 5752](results/growth/phases/5705-5754.md#phase-5752) |
+| 5753 | [Angle-origin control, phase 5753](results/growth/phases/5705-5754.md#phase-5753) |
+| 5754 | [Angle-origin control, phase 5754](results/growth/phases/5705-5754.md#phase-5754) |
+| 5755 | [Angle-origin control, phase 5755](results/growth/phases/5755-5804.md#phase-5755) |
+| 5756 | [Angle-origin control, phase 5756](results/growth/phases/5755-5804.md#phase-5756) |
+| 5757 | [Angle-origin control, phase 5757](results/growth/phases/5755-5804.md#phase-5757) |
+| 5758 | [Angle-origin control, phase 5758](results/growth/phases/5755-5804.md#phase-5758) |
+| 5759 | [Angle-origin control, phase 5759](results/growth/phases/5755-5804.md#phase-5759) |
+| 5760 | [Angle-origin control, phase 5760](results/growth/phases/5755-5804.md#phase-5760) |
+| 5761 | [Angle-origin control, phase 5761](results/growth/phases/5755-5804.md#phase-5761) |
+| 5762 | [Angle-origin control, phase 5762](results/growth/phases/5755-5804.md#phase-5762) |
+| 5763 | [Angle-origin control, phase 5763](results/growth/phases/5755-5804.md#phase-5763) |
+| 5764 | [Angle-origin control, phase 5764](results/growth/phases/5755-5804.md#phase-5764) |
+| 5765 | [Angle-origin control, phase 5765](results/growth/phases/5755-5804.md#phase-5765) |
+| 5766 | [Angle-origin control, phase 5766](results/growth/phases/5755-5804.md#phase-5766) |
+| 5767 | [Angle-origin control, phase 5767](results/growth/phases/5755-5804.md#phase-5767) |
+| 5768 | [Angle-origin control, phase 5768](results/growth/phases/5755-5804.md#phase-5768) |
+| 5769 | [Angle-origin control, phase 5769](results/growth/phases/5755-5804.md#phase-5769) |
+| 5770 | [Angle-origin control, phase 5770](results/growth/phases/5755-5804.md#phase-5770) |
+| 5771 | [Angle-origin control, phase 5771](results/growth/phases/5755-5804.md#phase-5771) |
+| 5772 | [Angle-origin control, phase 5772](results/growth/phases/5755-5804.md#phase-5772) |
+| 5773 | [Angle-origin control, phase 5773](results/growth/phases/5755-5804.md#phase-5773) |
+| 5774 | [Angle-origin control, phase 5774](results/growth/phases/5755-5804.md#phase-5774) |
+| 5775 | [Angle-origin control, phase 5775](results/growth/phases/5755-5804.md#phase-5775) |
+| 5776 | [Angle-origin control, phase 5776](results/growth/phases/5755-5804.md#phase-5776) |
+| 5777 | [Angle-origin control, phase 5777](results/growth/phases/5755-5804.md#phase-5777) |
+| 5778 | [Angle-origin control, phase 5778](results/growth/phases/5755-5804.md#phase-5778) |
+| 5779 | [Angle-origin control, phase 5779](results/growth/phases/5755-5804.md#phase-5779) |
+| 5780 | [Angle-origin control, phase 5780](results/growth/phases/5755-5804.md#phase-5780) |
+| 5781 | [Angle-origin control, phase 5781](results/growth/phases/5755-5804.md#phase-5781) |
+| 5782 | [Angle-origin control, phase 5782](results/growth/phases/5755-5804.md#phase-5782) |
+| 5783 | [Angle-origin control, phase 5783](results/growth/phases/5755-5804.md#phase-5783) |
+| 5784 | [Angle-origin control, phase 5784](results/growth/phases/5755-5804.md#phase-5784) |
+| 5785 | [Angle-origin control, phase 5785](results/growth/phases/5755-5804.md#phase-5785) |
+| 5786 | [Angle-origin control, phase 5786](results/growth/phases/5755-5804.md#phase-5786) |
+| 5787 | [Angle-origin control, phase 5787](results/growth/phases/5755-5804.md#phase-5787) |
+| 5788 | [Angle-origin control, phase 5788](results/growth/phases/5755-5804.md#phase-5788) |
+| 5789 | [Angle-origin control, phase 5789](results/growth/phases/5755-5804.md#phase-5789) |
+| 5790 | [Angle-origin control, phase 5790](results/growth/phases/5755-5804.md#phase-5790) |
+| 5791 | [Angle-origin control, phase 5791](results/growth/phases/5755-5804.md#phase-5791) |
+| 5792 | [Angle-origin control, phase 5792](results/growth/phases/5755-5804.md#phase-5792) |
+| 5793 | [Angle-origin control, phase 5793](results/growth/phases/5755-5804.md#phase-5793) |
+| 5794 | [Angle-origin control, phase 5794](results/growth/phases/5755-5804.md#phase-5794) |
+| 5795 | [Angle-origin control, phase 5795](results/growth/phases/5755-5804.md#phase-5795) |
+| 5796 | [Angle-origin control, phase 5796](results/growth/phases/5755-5804.md#phase-5796) |
+| 5797 | [Angle-origin control, phase 5797](results/growth/phases/5755-5804.md#phase-5797) |
+| 5798 | [Angle-origin control, phase 5798](results/growth/phases/5755-5804.md#phase-5798) |
+| 5799 | [Angle-origin control, phase 5799](results/growth/phases/5755-5804.md#phase-5799) |
+| 5800 | [Angle-origin control, phase 5800](results/growth/phases/5755-5804.md#phase-5800) |
+| 5801 | [Angle-origin control, phase 5801](results/growth/phases/5755-5804.md#phase-5801) |
+| 5802 | [Angle-origin control, phase 5802](results/growth/phases/5755-5804.md#phase-5802) |
+| 5803 | [Angle-origin control, phase 5803](results/growth/phases/5755-5804.md#phase-5803) |
+| 5804 | [Angle-origin control, phase 5804](results/growth/phases/5755-5804.md#phase-5804) |
+| 5805 | [Angle-origin control, phase 5805](results/growth/phases/5805-5854.md#phase-5805) |
+| 5806 | [Angle-origin control, phase 5806](results/growth/phases/5805-5854.md#phase-5806) |
+| 5807 | [Angle-origin control, phase 5807](results/growth/phases/5805-5854.md#phase-5807) |
+| 5808 | [Angle-origin control, phase 5808](results/growth/phases/5805-5854.md#phase-5808) |
+| 5809 | [Angle-origin control, phase 5809](results/growth/phases/5805-5854.md#phase-5809) |
+| 5810 | [Angle-origin control, phase 5810](results/growth/phases/5805-5854.md#phase-5810) |
+| 5811 | [Angle-origin control, phase 5811](results/growth/phases/5805-5854.md#phase-5811) |
+| 5812 | [Angle-origin control, phase 5812](results/growth/phases/5805-5854.md#phase-5812) |
+| 5813 | [Angle-origin control, phase 5813](results/growth/phases/5805-5854.md#phase-5813) |
+| 5814 | [Angle-origin control, phase 5814](results/growth/phases/5805-5854.md#phase-5814) |
+| 5815 | [Angle-origin control, phase 5815](results/growth/phases/5805-5854.md#phase-5815) |
+| 5816 | [Angle-origin control, phase 5816](results/growth/phases/5805-5854.md#phase-5816) |
+| 5817 | [Angle-origin control, phase 5817](results/growth/phases/5805-5854.md#phase-5817) |
+| 5818 | [Angle-origin control, phase 5818](results/growth/phases/5805-5854.md#phase-5818) |
+| 5819 | [Ion ancestry tracer, phase 5819](results/growth/phases/5805-5854.md#phase-5819) |
+| 5820 | [Ion ancestry tracer, phase 5820](results/growth/phases/5805-5854.md#phase-5820) |
+| 5821 | [Ion ancestry tracer, phase 5821](results/growth/phases/5805-5854.md#phase-5821) |
+| 5822 | [Ion ancestry tracer, phase 5822](results/growth/phases/5805-5854.md#phase-5822) |
+| 5823 | [Ion ancestry tracer, phase 5823](results/growth/phases/5805-5854.md#phase-5823) |
+| 5824 | [Ion ancestry tracer, phase 5824](results/growth/phases/5805-5854.md#phase-5824) |
+| 5825 | [Ion ancestry tracer, phase 5825](results/growth/phases/5805-5854.md#phase-5825) |
+| 5826 | [Ion ancestry tracer, phase 5826](results/growth/phases/5805-5854.md#phase-5826) |
+| 5827 | [Ion ancestry tracer, phase 5827](results/growth/phases/5805-5854.md#phase-5827) |
+| 5828 | [Ion ancestry tracer, phase 5828](results/growth/phases/5805-5854.md#phase-5828) |
+| 5829 | [Ion ancestry tracer, phase 5829](results/growth/phases/5805-5854.md#phase-5829) |
+| 5830 | [Ion ancestry tracer, phase 5830](results/growth/phases/5805-5854.md#phase-5830) |
+| 5831 | [Ion ancestry tracer, phase 5831](results/growth/phases/5805-5854.md#phase-5831) |
+| 5832 | [Ion ancestry tracer, phase 5832](results/growth/phases/5805-5854.md#phase-5832) |
+| 5833 | [Ion ancestry tracer, phase 5833](results/growth/phases/5805-5854.md#phase-5833) |
+| 5834 | [Ion ancestry tracer, phase 5834](results/growth/phases/5805-5854.md#phase-5834) |
+| 5835 | [Ion ancestry tracer, phase 5835](results/growth/phases/5805-5854.md#phase-5835) |
+| 5836 | [Ion ancestry tracer, phase 5836](results/growth/phases/5805-5854.md#phase-5836) |
+| 5837 | [Ion ancestry tracer, phase 5837](results/growth/phases/5805-5854.md#phase-5837) |
+| 5838 | [Ion ancestry tracer, phase 5838](results/growth/phases/5805-5854.md#phase-5838) |
+| 5839 | [Ion ancestry tracer, phase 5839](results/growth/phases/5805-5854.md#phase-5839) |
+| 5840 | [Ion ancestry tracer, phase 5840](results/growth/phases/5805-5854.md#phase-5840) |
+| 5841 | [Ion ancestry tracer, phase 5841](results/growth/phases/5805-5854.md#phase-5841) |
+| 5842 | [Ion ancestry tracer, phase 5842](results/growth/phases/5805-5854.md#phase-5842) |
+| 5843 | [Ion ancestry tracer, phase 5843](results/growth/phases/5805-5854.md#phase-5843) |
+| 5844 | [Ion ancestry tracer, phase 5844](results/growth/phases/5805-5854.md#phase-5844) |
+| 5845 | [Ion ancestry tracer, phase 5845](results/growth/phases/5805-5854.md#phase-5845) |
+| 5846 | [Ion ancestry tracer, phase 5846](results/growth/phases/5805-5854.md#phase-5846) |
+| 5847 | [Ion ancestry tracer, phase 5847](results/growth/phases/5805-5854.md#phase-5847) |
+| 5848 | [Ion ancestry tracer, phase 5848](results/growth/phases/5805-5854.md#phase-5848) |
+| 5849 | [Ion ancestry tracer, phase 5849](results/growth/phases/5805-5854.md#phase-5849) |
+| 5850 | [Ion ancestry tracer, phase 5850](results/growth/phases/5805-5854.md#phase-5850) |
+| 5851 | [Ion ancestry tracer, phase 5851](results/growth/phases/5805-5854.md#phase-5851) |
+| 5852 | [Ion ancestry tracer, phase 5852](results/growth/phases/5805-5854.md#phase-5852) |
+| 5853 | [Ion ancestry tracer, phase 5853](results/growth/phases/5805-5854.md#phase-5853) |
+| 5854 | [Ion ancestry tracer, phase 5854](results/growth/phases/5805-5854.md#phase-5854) |
+| 5855 | [Ion ancestry tracer, phase 5855](results/growth/phases/5855-5904.md#phase-5855) |
+| 5856 | [Ion ancestry tracer, phase 5856](results/growth/phases/5855-5904.md#phase-5856) |
+| 5857 | [Ion ancestry tracer, phase 5857](results/growth/phases/5855-5904.md#phase-5857) |
+| 5858 | [Ion ancestry tracer, phase 5858](results/growth/phases/5855-5904.md#phase-5858) |
+| 5859 | [Ion ancestry tracer, phase 5859](results/growth/phases/5855-5904.md#phase-5859) |
+| 5860 | [Ion ancestry tracer, phase 5860](results/growth/phases/5855-5904.md#phase-5860) |
+| 5861 | [Ion ancestry tracer, phase 5861](results/growth/phases/5855-5904.md#phase-5861) |
+| 5862 | [Ion ancestry tracer, phase 5862](results/growth/phases/5855-5904.md#phase-5862) |
+| 5863 | [Ion ancestry tracer, phase 5863](results/growth/phases/5855-5904.md#phase-5863) |
+| 5864 | [Ion ancestry tracer, phase 5864](results/growth/phases/5855-5904.md#phase-5864) |
+| 5865 | [Ion ancestry tracer, phase 5865](results/growth/phases/5855-5904.md#phase-5865) |
+| 5866 | [Ion ancestry tracer, phase 5866](results/growth/phases/5855-5904.md#phase-5866) |
+| 5867 | [Ion ancestry tracer, phase 5867](results/growth/phases/5855-5904.md#phase-5867) |
+| 5868 | [Ion ancestry tracer, phase 5868](results/growth/phases/5855-5904.md#phase-5868) |
+| 5869 | [Ion ancestry tracer, phase 5869](results/growth/phases/5855-5904.md#phase-5869) |
+| 5870 | [Ion ancestry tracer, phase 5870](results/growth/phases/5855-5904.md#phase-5870) |
+| 5871 | [Ion ancestry tracer, phase 5871](results/growth/phases/5855-5904.md#phase-5871) |
+| 5872 | [Ion ancestry tracer, phase 5872](results/growth/phases/5855-5904.md#phase-5872) |
+| 5873 | [Ion ancestry tracer, phase 5873](results/growth/phases/5855-5904.md#phase-5873) |
+| 5874 | [Ion ancestry tracer, phase 5874](results/growth/phases/5855-5904.md#phase-5874) |
+| 5875 | [Ion ancestry tracer, phase 5875](results/growth/phases/5855-5904.md#phase-5875) |
+| 5876 | [Ion ancestry tracer, phase 5876](results/growth/phases/5855-5904.md#phase-5876) |
+| 5877 | [Ion ancestry tracer, phase 5877](results/growth/phases/5855-5904.md#phase-5877) |
+| 5878 | [Ion ancestry tracer, phase 5878](results/growth/phases/5855-5904.md#phase-5878) |
+| 5879 | [Ion ancestry tracer, phase 5879](results/growth/phases/5855-5904.md#phase-5879) |
+| 5880 | [Ion ancestry tracer, phase 5880](results/growth/phases/5855-5904.md#phase-5880) |
+| 5881 | [Ion ancestry tracer, phase 5881](results/growth/phases/5855-5904.md#phase-5881) |
+| 5882 | [Ion ancestry tracer, phase 5882](results/growth/phases/5855-5904.md#phase-5882) |
+| 5883 | [Ion ancestry tracer, phase 5883](results/growth/phases/5855-5904.md#phase-5883) |
+| 5884 | [Ion ancestry tracer, phase 5884](results/growth/phases/5855-5904.md#phase-5884) |
+| 5885 | [Ion ancestry tracer, phase 5885](results/growth/phases/5855-5904.md#phase-5885) |
+| 5886 | [Ion ancestry tracer, phase 5886](results/growth/phases/5855-5904.md#phase-5886) |
+| 5887 | [Ion ancestry tracer, phase 5887](results/growth/phases/5855-5904.md#phase-5887) |
+| 5888 | [Ion ancestry tracer, phase 5888](results/growth/phases/5855-5904.md#phase-5888) |
+| 5889 | [Ion ancestry tracer, phase 5889](results/growth/phases/5855-5904.md#phase-5889) |
+| 5890 | [Ion ancestry tracer, phase 5890](results/growth/phases/5855-5904.md#phase-5890) |
+| 5891 | [Ion ancestry tracer, phase 5891](results/growth/phases/5855-5904.md#phase-5891) |
+| 5892 | [Ion ancestry tracer, phase 5892](results/growth/phases/5855-5904.md#phase-5892) |
+| 5893 | [Ion ancestry tracer, phase 5893](results/growth/phases/5855-5904.md#phase-5893) |
+| 5894 | [Ion ancestry tracer, phase 5894](results/growth/phases/5855-5904.md#phase-5894) |
+| 5895 | [Ion ancestry tracer, phase 5895](results/growth/phases/5855-5904.md#phase-5895) |
+| 5896 | [Ion ancestry tracer, phase 5896](results/growth/phases/5855-5904.md#phase-5896) |
+| 5897 | [Ion ancestry tracer, phase 5897](results/growth/phases/5855-5904.md#phase-5897) |
+| 5898 | [Ion ancestry tracer, phase 5898](results/growth/phases/5855-5904.md#phase-5898) |
+| 5899 | [Ion ancestry tracer, phase 5899](results/growth/phases/5855-5904.md#phase-5899) |
+| 5900 | [Ion ancestry tracer, phase 5900](results/growth/phases/5855-5904.md#phase-5900) |
+| 5901 | [Ion ancestry tracer, phase 5901](results/growth/phases/5855-5904.md#phase-5901) |
+| 5902 | [Ion ancestry tracer, phase 5902](results/growth/phases/5855-5904.md#phase-5902) |
+| 5903 | [Ion ancestry tracer, phase 5903](results/growth/phases/5855-5904.md#phase-5903) |
+| 5904 | [Ion ancestry tracer, phase 5904](results/growth/phases/5855-5904.md#phase-5904) |
+| 5905 | [Ion ancestry tracer, phase 5905](results/growth/phases/5905-5954.md#phase-5905) |
+| 5906 | [Ion ancestry tracer, phase 5906](results/growth/phases/5905-5954.md#phase-5906) |
+| 5907 | [Ion ancestry tracer, phase 5907](results/growth/phases/5905-5954.md#phase-5907) |
+| 5908 | [Ion ancestry tracer, phase 5908](results/growth/phases/5905-5954.md#phase-5908) |
+| 5909 | [Ion ancestry tracer, phase 5909](results/growth/phases/5905-5954.md#phase-5909) |
+| 5910 | [Ion ancestry tracer, phase 5910](results/growth/phases/5905-5954.md#phase-5910) |
+| 5911 | [Ion ancestry tracer, phase 5911](results/growth/phases/5905-5954.md#phase-5911) |
+| 5912 | [Ion ancestry tracer, phase 5912](results/growth/phases/5905-5954.md#phase-5912) |
+| 5913 | [Ion ancestry tracer, phase 5913](results/growth/phases/5905-5954.md#phase-5913) |
+| 5914 | [Ion ancestry tracer, phase 5914](results/growth/phases/5905-5954.md#phase-5914) |
+| 5915 | [Ion ancestry tracer, phase 5915](results/growth/phases/5905-5954.md#phase-5915) |
+| 5916 | [Ion ancestry tracer, phase 5916](results/growth/phases/5905-5954.md#phase-5916) |
+| 5917 | [Ion ancestry tracer, phase 5917](results/growth/phases/5905-5954.md#phase-5917) |
+| 5918 | [Ion ancestry tracer, phase 5918](results/growth/phases/5905-5954.md#phase-5918) |
+| 5919 | [Ion ancestry tracer, phase 5919](results/growth/phases/5905-5954.md#phase-5919) |
+| 5920 | [Ion ancestry tracer, phase 5920](results/growth/phases/5905-5954.md#phase-5920) |
+| 5921 | [Ion ancestry tracer, phase 5921](results/growth/phases/5905-5954.md#phase-5921) |
+| 5922 | [Ion ancestry tracer, phase 5922](results/growth/phases/5905-5954.md#phase-5922) |
+| 5923 | [Ion ancestry tracer, phase 5923](results/growth/phases/5905-5954.md#phase-5923) |
+| 5924 | [Ion ancestry tracer, phase 5924](results/growth/phases/5905-5954.md#phase-5924) |
+| 5925 | [Ion ancestry tracer, phase 5925](results/growth/phases/5905-5954.md#phase-5925) |
+| 5926 | [Ion ancestry tracer, phase 5926](results/growth/phases/5905-5954.md#phase-5926) |
+| 5927 | [Ion ancestry tracer, phase 5927](results/growth/phases/5905-5954.md#phase-5927) |
+| 5928 | [Ion ancestry tracer, phase 5928](results/growth/phases/5905-5954.md#phase-5928) |
+| 5929 | [Ion ancestry tracer, phase 5929](results/growth/phases/5905-5954.md#phase-5929) |
+| 5930 | [Ion ancestry tracer, phase 5930](results/growth/phases/5905-5954.md#phase-5930) |
+| 5931 | [Ion ancestry tracer, phase 5931](results/growth/phases/5905-5954.md#phase-5931) |
+| 5932 | [Ion ancestry tracer, phase 5932](results/growth/phases/5905-5954.md#phase-5932) |
+| 5933 | [Ion ancestry tracer, phase 5933](results/growth/phases/5905-5954.md#phase-5933) |
+| 5934 | [Ion ancestry tracer, phase 5934](results/growth/phases/5905-5954.md#phase-5934) |
+| 5935 | [Ion ancestry tracer, phase 5935](results/growth/phases/5905-5954.md#phase-5935) |
+| 5936 | [Ion ancestry tracer, phase 5936](results/growth/phases/5905-5954.md#phase-5936) |
+| 5937 | [Ion ancestry tracer, phase 5937](results/growth/phases/5905-5954.md#phase-5937) |
+| 5938 | [Ion ancestry tracer, phase 5938](results/growth/phases/5905-5954.md#phase-5938) |
+| 5939 | [Ion ancestry tracer, phase 5939](results/growth/phases/5905-5954.md#phase-5939) |
+| 5940 | [Ion ancestry tracer, phase 5940](results/growth/phases/5905-5954.md#phase-5940) |
+| 5941 | [Ion ancestry tracer, phase 5941](results/growth/phases/5905-5954.md#phase-5941) |
+| 5942 | [Ion ancestry tracer, phase 5942](results/growth/phases/5905-5954.md#phase-5942) |
+| 5943 | [Ion ancestry tracer, phase 5943](results/growth/phases/5905-5954.md#phase-5943) |
+| 5944 | [Ion ancestry tracer, phase 5944](results/growth/phases/5905-5954.md#phase-5944) |
+| 5945 | [Ion ancestry tracer, phase 5945](results/growth/phases/5905-5954.md#phase-5945) |
+| 5946 | [Ion ancestry tracer, phase 5946](results/growth/phases/5905-5954.md#phase-5946) |
+| 5947 | [Ion ancestry tracer, phase 5947](results/growth/phases/5905-5954.md#phase-5947) |
+| 5948 | [Ion ancestry tracer, phase 5948](results/growth/phases/5905-5954.md#phase-5948) |
+| 5949 | [Ion ancestry tracer, phase 5949](results/growth/phases/5905-5954.md#phase-5949) |
+| 5950 | [Ion ancestry tracer, phase 5950](results/growth/phases/5905-5954.md#phase-5950) |
+| 5951 | [Ion ancestry tracer, phase 5951](results/growth/phases/5905-5954.md#phase-5951) |
+| 5952 | [Ion ancestry tracer, phase 5952](results/growth/phases/5905-5954.md#phase-5952) |
+| 5953 | [Ion ancestry tracer, phase 5953](results/growth/phases/5905-5954.md#phase-5953) |
+| 5954 | [Ion ancestry tracer, phase 5954](results/growth/phases/5905-5954.md#phase-5954) |
+| 5955 | [Ion ancestry tracer, phase 5955](results/growth/phases/5955-6004.md#phase-5955) |
+| 5956 | [Ion ancestry tracer, phase 5956](results/growth/phases/5955-6004.md#phase-5956) |
+| 5957 | [Ion ancestry tracer, phase 5957](results/growth/phases/5955-6004.md#phase-5957) |
+| 5958 | [Ion ancestry tracer, phase 5958](results/growth/phases/5955-6004.md#phase-5958) |
+| 5959 | [Ion ancestry tracer, phase 5959](results/growth/phases/5955-6004.md#phase-5959) |
+| 5960 | [Ion ancestry tracer, phase 5960](results/growth/phases/5955-6004.md#phase-5960) |
+| 5961 | [Ion ancestry tracer, phase 5961](results/growth/phases/5955-6004.md#phase-5961) |
+| 5962 | [Ion ancestry tracer, phase 5962](results/growth/phases/5955-6004.md#phase-5962) |
+| 5963 | [Ion ancestry tracer, phase 5963](results/growth/phases/5955-6004.md#phase-5963) |
+| 5964 | [Ion ancestry tracer, phase 5964](results/growth/phases/5955-6004.md#phase-5964) |
+| 5965 | [Ion ancestry tracer, phase 5965](results/growth/phases/5955-6004.md#phase-5965) |
+| 5966 | [Ion ancestry tracer, phase 5966](results/growth/phases/5955-6004.md#phase-5966) |
+| 5967 | [Ion ancestry tracer, phase 5967](results/growth/phases/5955-6004.md#phase-5967) |
+| 5968 | [Ion ancestry tracer, phase 5968](results/growth/phases/5955-6004.md#phase-5968) |
+| 5969 | [Ion ancestry tracer, phase 5969](results/growth/phases/5955-6004.md#phase-5969) |
+| 5970 | [Ion ancestry tracer, phase 5970](results/growth/phases/5955-6004.md#phase-5970) |
+| 5971 | [Ion ancestry tracer, phase 5971](results/growth/phases/5955-6004.md#phase-5971) |
+| 5972 | [Ion ancestry tracer, phase 5972](results/growth/phases/5955-6004.md#phase-5972) |
+| 5973 | [Ion ancestry tracer, phase 5973](results/growth/phases/5955-6004.md#phase-5973) |
+| 5974 | [Ion ancestry tracer, phase 5974](results/growth/phases/5955-6004.md#phase-5974) |
+| 5975 | [Ion ancestry tracer, phase 5975](results/growth/phases/5955-6004.md#phase-5975) |
+| 5976 | [Ion ancestry tracer, phase 5976](results/growth/phases/5955-6004.md#phase-5976) |
+| 5977 | [Ion ancestry tracer, phase 5977](results/growth/phases/5955-6004.md#phase-5977) |
+| 5978 | [Ion ancestry tracer, phase 5978](results/growth/phases/5955-6004.md#phase-5978) |
+| 5979 | [Ion ancestry tracer, phase 5979](results/growth/phases/5955-6004.md#phase-5979) |
+| 5980 | [Ion ancestry tracer, phase 5980](results/growth/phases/5955-6004.md#phase-5980) |
+| 5981 | [Ion ancestry tracer, phase 5981](results/growth/phases/5955-6004.md#phase-5981) |
+| 5982 | [Ion ancestry tracer, phase 5982](results/growth/phases/5955-6004.md#phase-5982) |
+| 5983 | [Ion ancestry tracer, phase 5983](results/growth/phases/5955-6004.md#phase-5983) |
+| 5984 | [Ion ancestry tracer, phase 5984](results/growth/phases/5955-6004.md#phase-5984) |
+| 5985 | [Ion ancestry tracer, phase 5985](results/growth/phases/5955-6004.md#phase-5985) |
+| 5986 | [Ion ancestry tracer, phase 5986](results/growth/phases/5955-6004.md#phase-5986) |
+| 5987 | [Ion ancestry tracer, phase 5987](results/growth/phases/5955-6004.md#phase-5987) |
+| 5988 | [Ion ancestry tracer, phase 5988](results/growth/phases/5955-6004.md#phase-5988) |
+| 5989 | [Ion ancestry tracer, phase 5989](results/growth/phases/5955-6004.md#phase-5989) |
+| 5990 | [Ion ancestry tracer, phase 5990](results/growth/phases/5955-6004.md#phase-5990) |
+| 5991 | [Ion ancestry tracer, phase 5991](results/growth/phases/5955-6004.md#phase-5991) |
+| 5992 | [Ion ancestry tracer, phase 5992](results/growth/phases/5955-6004.md#phase-5992) |
+| 5993 | [Ion ancestry tracer, phase 5993](results/growth/phases/5955-6004.md#phase-5993) |
+| 5994 | [Ion ancestry tracer, phase 5994](results/growth/phases/5955-6004.md#phase-5994) |
+| 5995 | [Ion ancestry tracer, phase 5995](results/growth/phases/5955-6004.md#phase-5995) |
+| 5996 | [Ion ancestry tracer, phase 5996](results/growth/phases/5955-6004.md#phase-5996) |
+| 5997 | [Ion ancestry tracer, phase 5997](results/growth/phases/5955-6004.md#phase-5997) |
+| 5998 | [Ion ancestry tracer, phase 5998](results/growth/phases/5955-6004.md#phase-5998) |
+| 5999 | [Ion ancestry tracer, phase 5999](results/growth/phases/5955-6004.md#phase-5999) |
+| 6000 | [Ion ancestry tracer, phase 6000](results/growth/phases/5955-6004.md#phase-6000) |
+| 6001 | [Ion ancestry tracer, phase 6001](results/growth/phases/5955-6004.md#phase-6001) |
+| 6002 | [Ion ancestry tracer, phase 6002](results/growth/phases/5955-6004.md#phase-6002) |
+| 6003 | [Ion ancestry tracer, phase 6003](results/growth/phases/5955-6004.md#phase-6003) |
+| 6004 | [Ion ancestry tracer, phase 6004](results/growth/phases/5955-6004.md#phase-6004) |
+| 6005 | [Ion ancestry tracer, phase 6005](results/growth/phases/6005-6054.md#phase-6005) |
+| 6006 | [Ion ancestry tracer, phase 6006](results/growth/phases/6005-6054.md#phase-6006) |
+| 6007 | [Ion ancestry tracer, phase 6007](results/growth/phases/6005-6054.md#phase-6007) |
+| 6008 | [Ion ancestry tracer, phase 6008](results/growth/phases/6005-6054.md#phase-6008) |
+| 6009 | [Ion ancestry tracer, phase 6009](results/growth/phases/6005-6054.md#phase-6009) |
+| 6010 | [Ion ancestry tracer, phase 6010](results/growth/phases/6005-6054.md#phase-6010) |
+| 6011 | [Ion ancestry tracer, phase 6011](results/growth/phases/6005-6054.md#phase-6011) |
+| 6012 | [Ion ancestry tracer, phase 6012](results/growth/phases/6005-6054.md#phase-6012) |
+| 6013 | [Ion ancestry tracer, phase 6013](results/growth/phases/6005-6054.md#phase-6013) |
+| 6014 | [Ion ancestry tracer, phase 6014](results/growth/phases/6005-6054.md#phase-6014) |
+| 6015 | [Ion ancestry tracer, phase 6015](results/growth/phases/6005-6054.md#phase-6015) |
+| 6016 | [Ion ancestry tracer, phase 6016](results/growth/phases/6005-6054.md#phase-6016) |
+| 6017 | [Ion ancestry tracer, phase 6017](results/growth/phases/6005-6054.md#phase-6017) |
+| 6018 | [Ion ancestry tracer, phase 6018](results/growth/phases/6005-6054.md#phase-6018) |
+| 6019 | [Ion ancestry tracer, phase 6019](results/growth/phases/6005-6054.md#phase-6019) |
+| 6020 | [Ion ancestry tracer, phase 6020](results/growth/phases/6005-6054.md#phase-6020) |
+| 6021 | [Ion ancestry tracer, phase 6021](results/growth/phases/6005-6054.md#phase-6021) |
+| 6022 | [Ion ancestry tracer, phase 6022](results/growth/phases/6005-6054.md#phase-6022) |
+| 6023 | [Ion ancestry tracer, phase 6023](results/growth/phases/6005-6054.md#phase-6023) |
+| 6024 | [Ion ancestry tracer, phase 6024](results/growth/phases/6005-6054.md#phase-6024) |
+| 6025 | [Ion ancestry tracer, phase 6025](results/growth/phases/6005-6054.md#phase-6025) |
+| 6026 | [Ion ancestry tracer, phase 6026](results/growth/phases/6005-6054.md#phase-6026) |
+| 6027 | [Ion ancestry tracer, phase 6027](results/growth/phases/6005-6054.md#phase-6027) |
+| 6028 | [Ion ancestry tracer, phase 6028](results/growth/phases/6005-6054.md#phase-6028) |
+| 6029 | [Ion ancestry tracer, phase 6029](results/growth/phases/6005-6054.md#phase-6029) |
+| 6030 | [Ion ancestry tracer, phase 6030](results/growth/phases/6005-6054.md#phase-6030) |
+| 6031 | [Ion ancestry tracer, phase 6031](results/growth/phases/6005-6054.md#phase-6031) |
+| 6032 | [Ion ancestry tracer, phase 6032](results/growth/phases/6005-6054.md#phase-6032) |
+| 6033 | [Ion ancestry tracer, phase 6033](results/growth/phases/6005-6054.md#phase-6033) |
+| 6034 | [Ion ancestry tracer, phase 6034](results/growth/phases/6005-6054.md#phase-6034) |
+| 6035 | [Ion ancestry tracer, phase 6035](results/growth/phases/6005-6054.md#phase-6035) |
+| 6036 | [Ion ancestry tracer, phase 6036](results/growth/phases/6005-6054.md#phase-6036) |
+| 6037 | [Ion ancestry tracer, phase 6037](results/growth/phases/6005-6054.md#phase-6037) |
+| 6038 | [Ion ancestry tracer, phase 6038](results/growth/phases/6005-6054.md#phase-6038) |
+| 6039 | [Ion ancestry tracer, phase 6039](results/growth/phases/6005-6054.md#phase-6039) |
+| 6040 | [Ion ancestry tracer, phase 6040](results/growth/phases/6005-6054.md#phase-6040) |
+| 6041 | [Ion ancestry tracer, phase 6041](results/growth/phases/6005-6054.md#phase-6041) |
+| 6042 | [Ion ancestry tracer, phase 6042](results/growth/phases/6005-6054.md#phase-6042) |
+| 6043 | [Ion ancestry tracer, phase 6043](results/growth/phases/6005-6054.md#phase-6043) |
+| 6044 | [Ion ancestry tracer, phase 6044](results/growth/phases/6005-6054.md#phase-6044) |
+| 6045 | [Ion ancestry tracer, phase 6045](results/growth/phases/6005-6054.md#phase-6045) |
+| 6046 | [Ion ancestry tracer, phase 6046](results/growth/phases/6005-6054.md#phase-6046) |
+| 6047 | [Ion ancestry tracer, phase 6047](results/growth/phases/6005-6054.md#phase-6047) |
+| 6048 | [Ion ancestry tracer, phase 6048](results/growth/phases/6005-6054.md#phase-6048) |
+| 6049 | [Ion ancestry tracer, phase 6049](results/growth/phases/6005-6054.md#phase-6049) |
+| 6050 | [Ion ancestry tracer, phase 6050](results/growth/phases/6005-6054.md#phase-6050) |
+| 6051 | [Ion ancestry tracer, phase 6051](results/growth/phases/6005-6054.md#phase-6051) |
+| 6052 | [Ion ancestry tracer, phase 6052](results/growth/phases/6005-6054.md#phase-6052) |
+| 6053 | [Ion ancestry tracer, phase 6053](results/growth/phases/6005-6054.md#phase-6053) |
+| 6054 | [Ion ancestry tracer, phase 6054](results/growth/phases/6005-6054.md#phase-6054) |
+| 6055 | [Ion ancestry tracer, phase 6055](results/growth/phases/6055-6104.md#phase-6055) |
+| 6056 | [Ion ancestry tracer, phase 6056](results/growth/phases/6055-6104.md#phase-6056) |
+| 6057 | [Ion ancestry tracer, phase 6057](results/growth/phases/6055-6104.md#phase-6057) |
+| 6058 | [Ion ancestry tracer, phase 6058](results/growth/phases/6055-6104.md#phase-6058) |
+| 6059 | [Ion ancestry tracer, phase 6059](results/growth/phases/6055-6104.md#phase-6059) |
+| 6060 | [Ion ancestry tracer, phase 6060](results/growth/phases/6055-6104.md#phase-6060) |
+| 6061 | [Ion ancestry tracer, phase 6061](results/growth/phases/6055-6104.md#phase-6061) |
+| 6062 | [Ion ancestry tracer, phase 6062](results/growth/phases/6055-6104.md#phase-6062) |
+| 6063 | [Ion ancestry tracer, phase 6063](results/growth/phases/6055-6104.md#phase-6063) |
+| 6064 | [Ion ancestry tracer, phase 6064](results/growth/phases/6055-6104.md#phase-6064) |
+| 6065 | [Ion ancestry tracer, phase 6065](results/growth/phases/6055-6104.md#phase-6065) |
+| 6066 | [Ion ancestry tracer, phase 6066](results/growth/phases/6055-6104.md#phase-6066) |
+| 6067 | [Ion ancestry tracer, phase 6067](results/growth/phases/6055-6104.md#phase-6067) |
+| 6068 | [Ion ancestry tracer, phase 6068](results/growth/phases/6055-6104.md#phase-6068) |
+| 6069 | [Ion ancestry tracer, phase 6069](results/growth/phases/6055-6104.md#phase-6069) |
+| 6070 | [Ion ancestry tracer, phase 6070](results/growth/phases/6055-6104.md#phase-6070) |
+| 6071 | [Ion ancestry tracer, phase 6071](results/growth/phases/6055-6104.md#phase-6071) |
+| 6072 | [Ion ancestry tracer, phase 6072](results/growth/phases/6055-6104.md#phase-6072) |
+| 6073 | [Ion ancestry tracer, phase 6073](results/growth/phases/6055-6104.md#phase-6073) |
+| 6074 | [Ion ancestry tracer, phase 6074](results/growth/phases/6055-6104.md#phase-6074) |
+| 6075 | [Ion ancestry tracer, phase 6075](results/growth/phases/6055-6104.md#phase-6075) |
+| 6076 | [Ion ancestry tracer, phase 6076](results/growth/phases/6055-6104.md#phase-6076) |
+| 6077 | [Ion ancestry tracer, phase 6077](results/growth/phases/6055-6104.md#phase-6077) |
+| 6078 | [Ion ancestry tracer, phase 6078](results/growth/phases/6055-6104.md#phase-6078) |
+| 6079 | [Ion ancestry tracer, phase 6079](results/growth/phases/6055-6104.md#phase-6079) |
+| 6080 | [Ion ancestry tracer, phase 6080](results/growth/phases/6055-6104.md#phase-6080) |
+| 6081 | [Ion ancestry tracer, phase 6081](results/growth/phases/6055-6104.md#phase-6081) |
+| 6082 | [Ion ancestry tracer, phase 6082](results/growth/phases/6055-6104.md#phase-6082) |
+| 6083 | [Ion ancestry tracer, phase 6083](results/growth/phases/6055-6104.md#phase-6083) |
+| 6084 | [Ion ancestry tracer, phase 6084](results/growth/phases/6055-6104.md#phase-6084) |
+| 6085 | [Ion ancestry tracer, phase 6085](results/growth/phases/6055-6104.md#phase-6085) |
+| 6086 | [Ion ancestry tracer, phase 6086](results/growth/phases/6055-6104.md#phase-6086) |
+| 6087 | [Ion ancestry tracer, phase 6087](results/growth/phases/6055-6104.md#phase-6087) |
+| 6088 | [Ion ancestry tracer, phase 6088](results/growth/phases/6055-6104.md#phase-6088) |
+| 6089 | [Ion ancestry tracer, phase 6089](results/growth/phases/6055-6104.md#phase-6089) |
+| 6090 | [Ion ancestry tracer, phase 6090](results/growth/phases/6055-6104.md#phase-6090) |
+| 6091 | [Ion ancestry tracer, phase 6091](results/growth/phases/6055-6104.md#phase-6091) |
+| 6092 | [Ion ancestry tracer, phase 6092](results/growth/phases/6055-6104.md#phase-6092) |
+| 6093 | [Ion ancestry tracer, phase 6093](results/growth/phases/6055-6104.md#phase-6093) |
+| 6094 | [Ion ancestry tracer, phase 6094](results/growth/phases/6055-6104.md#phase-6094) |
+| 6095 | [Ion ancestry tracer, phase 6095](results/growth/phases/6055-6104.md#phase-6095) |
+| 6096 | [Ion ancestry tracer, phase 6096](results/growth/phases/6055-6104.md#phase-6096) |
+| 6097 | [Ion ancestry tracer, phase 6097](results/growth/phases/6055-6104.md#phase-6097) |
+| 6098 | [Ion ancestry tracer, phase 6098](results/growth/phases/6055-6104.md#phase-6098) |
+| 6099 | [Ion ancestry tracer, phase 6099](results/growth/phases/6055-6104.md#phase-6099) |
+| 6100 | [Ion ancestry tracer, phase 6100](results/growth/phases/6055-6104.md#phase-6100) |
+| 6101 | [Ion ancestry tracer, phase 6101](results/growth/phases/6055-6104.md#phase-6101) |
+| 6102 | [Ion ancestry tracer, phase 6102](results/growth/phases/6055-6104.md#phase-6102) |
+| 6103 | [Ion ancestry tracer, phase 6103](results/growth/phases/6055-6104.md#phase-6103) |
+| 6104 | [Ion ancestry tracer, phase 6104](results/growth/phases/6055-6104.md#phase-6104) |
+| 6105 | [Ion ancestry tracer, phase 6105](results/growth/phases/6105-6154.md#phase-6105) |
+| 6106 | [Ion ancestry tracer, phase 6106](results/growth/phases/6105-6154.md#phase-6106) |
+| 6107 | [Ion ancestry tracer, phase 6107](results/growth/phases/6105-6154.md#phase-6107) |
+| 6108 | [Ion ancestry tracer, phase 6108](results/growth/phases/6105-6154.md#phase-6108) |
+| 6109 | [Ion ancestry tracer, phase 6109](results/growth/phases/6105-6154.md#phase-6109) |
+| 6110 | [Ion ancestry tracer, phase 6110](results/growth/phases/6105-6154.md#phase-6110) |
+| 6111 | [Ion ancestry tracer, phase 6111](results/growth/phases/6105-6154.md#phase-6111) |
+| 6112 | [Ion ancestry tracer, phase 6112](results/growth/phases/6105-6154.md#phase-6112) |
+| 6113 | [Ion ancestry tracer, phase 6113](results/growth/phases/6105-6154.md#phase-6113) |
+| 6114 | [Ion ancestry tracer, phase 6114](results/growth/phases/6105-6154.md#phase-6114) |
+| 6115 | [Ion ancestry tracer, phase 6115](results/growth/phases/6105-6154.md#phase-6115) |
+| 6116 | [Ion ancestry tracer, phase 6116](results/growth/phases/6105-6154.md#phase-6116) |
+| 6117 | [Ion ancestry tracer, phase 6117](results/growth/phases/6105-6154.md#phase-6117) |
+| 6118 | [Ion ancestry tracer, phase 6118](results/growth/phases/6105-6154.md#phase-6118) |
+| 6119 | [Ion ancestry tracer, phase 6119](results/growth/phases/6105-6154.md#phase-6119) |
+| 6120 | [Ion ancestry tracer, phase 6120](results/growth/phases/6105-6154.md#phase-6120) |
+| 6121 | [Ion ancestry tracer, phase 6121](results/growth/phases/6105-6154.md#phase-6121) |
+| 6122 | [Ion ancestry tracer, phase 6122](results/growth/phases/6105-6154.md#phase-6122) |
+| 6123 | [Ion ancestry tracer, phase 6123](results/growth/phases/6105-6154.md#phase-6123) |
+| 6124 | [Ion ancestry tracer, phase 6124](results/growth/phases/6105-6154.md#phase-6124) |
+| 6125 | [Ion ancestry tracer, phase 6125](results/growth/phases/6105-6154.md#phase-6125) |
+| 6126 | [Ion ancestry tracer, phase 6126](results/growth/phases/6105-6154.md#phase-6126) |
+| 6127 | [Ion ancestry tracer, phase 6127](results/growth/phases/6105-6154.md#phase-6127) |
+| 6128 | [Ion ancestry tracer, phase 6128](results/growth/phases/6105-6154.md#phase-6128) |
+| 6129 | [Ion ancestry tracer, phase 6129](results/growth/phases/6105-6154.md#phase-6129) |
+| 6130 | [Ion ancestry tracer, phase 6130](results/growth/phases/6105-6154.md#phase-6130) |
+| 6131 | [Ion ancestry tracer, phase 6131](results/growth/phases/6105-6154.md#phase-6131) |
+| 6132 | [Ion ancestry tracer, phase 6132](results/growth/phases/6105-6154.md#phase-6132) |
+| 6133 | [Ion ancestry tracer, phase 6133](results/growth/phases/6105-6154.md#phase-6133) |
+| 6134 | [Ion ancestry tracer, phase 6134](results/growth/phases/6105-6154.md#phase-6134) |
+| 6135 | [Ion ancestry tracer, phase 6135](results/growth/phases/6105-6154.md#phase-6135) |
+| 6136 | [Ion ancestry tracer, phase 6136](results/growth/phases/6105-6154.md#phase-6136) |
+| 6137 | [Ion ancestry tracer, phase 6137](results/growth/phases/6105-6154.md#phase-6137) |
+| 6138 | [Ion ancestry tracer, phase 6138](results/growth/phases/6105-6154.md#phase-6138) |
+| 6139 | [Ion ancestry tracer, phase 6139](results/growth/phases/6105-6154.md#phase-6139) |
+| 6140 | [Ion ancestry tracer, phase 6140](results/growth/phases/6105-6154.md#phase-6140) |
+| 6141 | [Ion ancestry tracer, phase 6141](results/growth/phases/6105-6154.md#phase-6141) |
+| 6142 | [Ion ancestry tracer, phase 6142](results/growth/phases/6105-6154.md#phase-6142) |
+| 6143 | [Ion ancestry tracer, phase 6143](results/growth/phases/6105-6154.md#phase-6143) |
+| 6144 | [Ion ancestry tracer, phase 6144](results/growth/phases/6105-6154.md#phase-6144) |
+| 6145 | [Ion ancestry tracer, phase 6145](results/growth/phases/6105-6154.md#phase-6145) |
+| 6146 | [Ion ancestry tracer, phase 6146](results/growth/phases/6105-6154.md#phase-6146) |
+| 6147 | [Ion ancestry tracer, phase 6147](results/growth/phases/6105-6154.md#phase-6147) |
+| 6148 | [Ion ancestry tracer, phase 6148](results/growth/phases/6105-6154.md#phase-6148) |
+| 6149 | [Ion ancestry tracer, phase 6149](results/growth/phases/6105-6154.md#phase-6149) |
+| 6150 | [Ion ancestry tracer, phase 6150](results/growth/phases/6105-6154.md#phase-6150) |
+| 6151 | [Ion ancestry tracer, phase 6151](results/growth/phases/6105-6154.md#phase-6151) |
+| 6152 | [Ion ancestry tracer, phase 6152](results/growth/phases/6105-6154.md#phase-6152) |
+| 6153 | [Ion ancestry tracer, phase 6153](results/growth/phases/6105-6154.md#phase-6153) |
+| 6154 | [Ion ancestry tracer, phase 6154](results/growth/phases/6105-6154.md#phase-6154) |
+| 6155 | [Ion ancestry tracer, phase 6155](results/growth/phases/6155-6204.md#phase-6155) |
+| 6156 | [Ion ancestry tracer, phase 6156](results/growth/phases/6155-6204.md#phase-6156) |
+| 6157 | [Ion ancestry tracer, phase 6157](results/growth/phases/6155-6204.md#phase-6157) |
+| 6158 | [Ion ancestry tracer, phase 6158](results/growth/phases/6155-6204.md#phase-6158) |
+| 6159 | [Ion ancestry tracer, phase 6159](results/growth/phases/6155-6204.md#phase-6159) |
+| 6160 | [Ion ancestry tracer, phase 6160](results/growth/phases/6155-6204.md#phase-6160) |
+| 6161 | [Ion ancestry tracer, phase 6161](results/growth/phases/6155-6204.md#phase-6161) |
+| 6162 | [Ion ancestry tracer, phase 6162](results/growth/phases/6155-6204.md#phase-6162) |
+| 6163 | [Ion ancestry tracer, phase 6163](results/growth/phases/6155-6204.md#phase-6163) |
+| 6164 | [Ion ancestry tracer, phase 6164](results/growth/phases/6155-6204.md#phase-6164) |
+| 6165 | [Ion ancestry tracer, phase 6165](results/growth/phases/6155-6204.md#phase-6165) |
+| 6166 | [Ion ancestry tracer, phase 6166](results/growth/phases/6155-6204.md#phase-6166) |
+| 6167 | [Ion ancestry tracer, phase 6167](results/growth/phases/6155-6204.md#phase-6167) |
+| 6168 | [Ion ancestry tracer, phase 6168](results/growth/phases/6155-6204.md#phase-6168) |
+| 6169 | [Ion ancestry tracer, phase 6169](results/growth/phases/6155-6204.md#phase-6169) |
+| 6170 | [Ion ancestry tracer, phase 6170](results/growth/phases/6155-6204.md#phase-6170) |
+| 6171 | [Ion ancestry tracer, phase 6171](results/growth/phases/6155-6204.md#phase-6171) |
+| 6172 | [Ion ancestry tracer, phase 6172](results/growth/phases/6155-6204.md#phase-6172) |
+| 6173 | [Ion ancestry tracer, phase 6173](results/growth/phases/6155-6204.md#phase-6173) |
+| 6174 | [Ion ancestry tracer, phase 6174](results/growth/phases/6155-6204.md#phase-6174) |
+| 6175 | [Ion ancestry tracer, phase 6175](results/growth/phases/6155-6204.md#phase-6175) |
+| 6176 | [Ion ancestry tracer, phase 6176](results/growth/phases/6155-6204.md#phase-6176) |
+| 6177 | [Ion ancestry tracer, phase 6177](results/growth/phases/6155-6204.md#phase-6177) |
+| 6178 | [Ion ancestry tracer, phase 6178](results/growth/phases/6155-6204.md#phase-6178) |
+| 6179 | [Ion ancestry tracer, phase 6179](results/growth/phases/6155-6204.md#phase-6179) |
+| 6180 | [Ion ancestry tracer, phase 6180](results/growth/phases/6155-6204.md#phase-6180) |
+| 6181 | [Ion ancestry tracer, phase 6181](results/growth/phases/6155-6204.md#phase-6181) |
+| 6182 | [Ion ancestry tracer, phase 6182](results/growth/phases/6155-6204.md#phase-6182) |
+| 6183 | [Ion ancestry tracer, phase 6183](results/growth/phases/6155-6204.md#phase-6183) |
+| 6184 | [Ion ancestry tracer, phase 6184](results/growth/phases/6155-6204.md#phase-6184) |
+| 6185 | [Ion ancestry tracer, phase 6185](results/growth/phases/6155-6204.md#phase-6185) |
+| 6186 | [Ion ancestry tracer, phase 6186](results/growth/phases/6155-6204.md#phase-6186) |
+| 6187 | [Ion ancestry tracer, phase 6187](results/growth/phases/6155-6204.md#phase-6187) |
+| 6188 | [Ion ancestry tracer, phase 6188](results/growth/phases/6155-6204.md#phase-6188) |
+| 6189 | [Ion ancestry tracer, phase 6189](results/growth/phases/6155-6204.md#phase-6189) |
+| 6190 | [Ion ancestry tracer, phase 6190](results/growth/phases/6155-6204.md#phase-6190) |
+| 6191 | [Ion ancestry tracer, phase 6191](results/growth/phases/6155-6204.md#phase-6191) |
+| 6192 | [Ion ancestry tracer, phase 6192](results/growth/phases/6155-6204.md#phase-6192) |
+| 6193 | [Ion ancestry tracer, phase 6193](results/growth/phases/6155-6204.md#phase-6193) |
+| 6194 | [Ion ancestry tracer, phase 6194](results/growth/phases/6155-6204.md#phase-6194) |
+| 6195 | [Ion ancestry tracer, phase 6195](results/growth/phases/6155-6204.md#phase-6195) |
+| 6196 | [Ion ancestry tracer, phase 6196](results/growth/phases/6155-6204.md#phase-6196) |
+| 6197 | [Ion ancestry tracer, phase 6197](results/growth/phases/6155-6204.md#phase-6197) |
+| 6198 | [Ion ancestry tracer, phase 6198](results/growth/phases/6155-6204.md#phase-6198) |
+| 6199 | [Ion ancestry tracer, phase 6199](results/growth/phases/6155-6204.md#phase-6199) |
+| 6200 | [Ion ancestry tracer, phase 6200](results/growth/phases/6155-6204.md#phase-6200) |
+| 6201 | [Ion ancestry tracer, phase 6201](results/growth/phases/6155-6204.md#phase-6201) |
+| 6202 | [Ion ancestry tracer, phase 6202](results/growth/phases/6155-6204.md#phase-6202) |
+| 6203 | [Ion ancestry tracer, phase 6203](results/growth/phases/6155-6204.md#phase-6203) |
+| 6204 | [Ion ancestry tracer, phase 6204](results/growth/phases/6155-6204.md#phase-6204) |
+| 6205 | [Ion ancestry tracer, phase 6205](results/growth/phases/6205-6254.md#phase-6205) |
+| 6206 | [Ion ancestry tracer, phase 6206](results/growth/phases/6205-6254.md#phase-6206) |
+| 6207 | [Ion ancestry tracer, phase 6207](results/growth/phases/6205-6254.md#phase-6207) |
+| 6208 | [Ion ancestry tracer, phase 6208](results/growth/phases/6205-6254.md#phase-6208) |
+| 6209 | [Ion ancestry tracer, phase 6209](results/growth/phases/6205-6254.md#phase-6209) |
+| 6210 | [Ion ancestry tracer, phase 6210](results/growth/phases/6205-6254.md#phase-6210) |
+| 6211 | [Ion ancestry tracer, phase 6211](results/growth/phases/6205-6254.md#phase-6211) |
+| 6212 | [Ion ancestry tracer, phase 6212](results/growth/phases/6205-6254.md#phase-6212) |
+| 6213 | [Ion ancestry tracer, phase 6213](results/growth/phases/6205-6254.md#phase-6213) |
+| 6214 | [Ion ancestry tracer, phase 6214](results/growth/phases/6205-6254.md#phase-6214) |
+| 6215 | [Ion ancestry tracer, phase 6215](results/growth/phases/6205-6254.md#phase-6215) |
+| 6216 | [Ion ancestry tracer, phase 6216](results/growth/phases/6205-6254.md#phase-6216) |
+| 6217 | [Ion ancestry tracer, phase 6217](results/growth/phases/6205-6254.md#phase-6217) |
+| 6218 | [Ion ancestry tracer, phase 6218](results/growth/phases/6205-6254.md#phase-6218) |
+| 6219 | [Ion ancestry tracer, phase 6219](results/growth/phases/6205-6254.md#phase-6219) |
+| 6220 | [Ion ancestry tracer, phase 6220](results/growth/phases/6205-6254.md#phase-6220) |
+| 6221 | [Ion ancestry tracer, phase 6221](results/growth/phases/6205-6254.md#phase-6221) |
+| 6222 | [Ion ancestry tracer, phase 6222](results/growth/phases/6205-6254.md#phase-6222) |
+| 6223 | [Ion ancestry tracer, phase 6223](results/growth/phases/6205-6254.md#phase-6223) |
+| 6224 | [Ion ancestry tracer, phase 6224](results/growth/phases/6205-6254.md#phase-6224) |
+| 6225 | [Ion ancestry tracer, phase 6225](results/growth/phases/6205-6254.md#phase-6225) |
+| 6226 | [Ion ancestry tracer, phase 6226](results/growth/phases/6205-6254.md#phase-6226) |
+| 6227 | [Ion ancestry tracer, phase 6227](results/growth/phases/6205-6254.md#phase-6227) |
+| 6228 | [Ion ancestry tracer, phase 6228](results/growth/phases/6205-6254.md#phase-6228) |
+| 6229 | [Ion ancestry tracer, phase 6229](results/growth/phases/6205-6254.md#phase-6229) |
+| 6230 | [Ion ancestry tracer, phase 6230](results/growth/phases/6205-6254.md#phase-6230) |
+| 6231 | [Ion ancestry tracer, phase 6231](results/growth/phases/6205-6254.md#phase-6231) |
+| 6232 | [Ion ancestry tracer, phase 6232](results/growth/phases/6205-6254.md#phase-6232) |
+| 6233 | [Ion ancestry tracer, phase 6233](results/growth/phases/6205-6254.md#phase-6233) |
+| 6234 | [Ion ancestry tracer, phase 6234](results/growth/phases/6205-6254.md#phase-6234) |
+| 6235 | [Ion ancestry tracer, phase 6235](results/growth/phases/6205-6254.md#phase-6235) |
+| 6236 | [Ion ancestry tracer, phase 6236](results/growth/phases/6205-6254.md#phase-6236) |
+| 6237 | [Ion ancestry tracer, phase 6237](results/growth/phases/6205-6254.md#phase-6237) |
+| 6238 | [Ion ancestry tracer, phase 6238](results/growth/phases/6205-6254.md#phase-6238) |
+| 6239 | [Ion ancestry tracer, phase 6239](results/growth/phases/6205-6254.md#phase-6239) |
+| 6240 | [Ion ancestry tracer, phase 6240](results/growth/phases/6205-6254.md#phase-6240) |
+| 6241 | [Ion ancestry tracer, phase 6241](results/growth/phases/6205-6254.md#phase-6241) |
+| 6242 | [Ion ancestry tracer, phase 6242](results/growth/phases/6205-6254.md#phase-6242) |
+| 6243 | [Ion ancestry tracer, phase 6243](results/growth/phases/6205-6254.md#phase-6243) |
+| 6244 | [Ion ancestry tracer, phase 6244](results/growth/phases/6205-6254.md#phase-6244) |
+| 6245 | [Ion ancestry tracer, phase 6245](results/growth/phases/6205-6254.md#phase-6245) |
+| 6246 | [Ion ancestry tracer, phase 6246](results/growth/phases/6205-6254.md#phase-6246) |
+| 6247 | [Ion ancestry tracer, phase 6247](results/growth/phases/6205-6254.md#phase-6247) |
+| 6248 | [Ion ancestry tracer, phase 6248](results/growth/phases/6205-6254.md#phase-6248) |
+| 6249 | [Ion ancestry tracer, phase 6249](results/growth/phases/6205-6254.md#phase-6249) |
+| 6250 | [Ion ancestry tracer, phase 6250](results/growth/phases/6205-6254.md#phase-6250) |
+| 6251 | [Ion ancestry tracer, phase 6251](results/growth/phases/6205-6254.md#phase-6251) |
+| 6252 | [Ion ancestry tracer, phase 6252](results/growth/phases/6205-6254.md#phase-6252) |
+| 6253 | [Ion ancestry tracer, phase 6253](results/growth/phases/6205-6254.md#phase-6253) |
+| 6254 | [Ion ancestry tracer, phase 6254](results/growth/phases/6205-6254.md#phase-6254) |
+| 6255 | [Ion ancestry tracer, phase 6255](results/growth/phases/6255-6304.md#phase-6255) |
+| 6256 | [Ion ancestry tracer, phase 6256](results/growth/phases/6255-6304.md#phase-6256) |
+| 6257 | [Ion ancestry tracer, phase 6257](results/growth/phases/6255-6304.md#phase-6257) |
+| 6258 | [Ion ancestry tracer, phase 6258](results/growth/phases/6255-6304.md#phase-6258) |
+| 6259 | [Ion ancestry tracer, phase 6259](results/growth/phases/6255-6304.md#phase-6259) |
+| 6260 | [Ion ancestry tracer, phase 6260](results/growth/phases/6255-6304.md#phase-6260) |
+| 6261 | [Ion ancestry tracer, phase 6261](results/growth/phases/6255-6304.md#phase-6261) |
+| 6262 | [Ion ancestry tracer, phase 6262](results/growth/phases/6255-6304.md#phase-6262) |
+| 6263 | [Ion ancestry tracer, phase 6263](results/growth/phases/6255-6304.md#phase-6263) |
+| 6264 | [Ion ancestry tracer, phase 6264](results/growth/phases/6255-6304.md#phase-6264) |
+| 6265 | [Ion ancestry tracer, phase 6265](results/growth/phases/6255-6304.md#phase-6265) |
+| 6266 | [Ion ancestry tracer, phase 6266](results/growth/phases/6255-6304.md#phase-6266) |
+| 6267 | [Ion ancestry tracer, phase 6267](results/growth/phases/6255-6304.md#phase-6267) |
+| 6268 | [Ion ancestry tracer, phase 6268](results/growth/phases/6255-6304.md#phase-6268) |
+| 6269 | [Ion ancestry tracer, phase 6269](results/growth/phases/6255-6304.md#phase-6269) |
+| 6270 | [Ion ancestry tracer, phase 6270](results/growth/phases/6255-6304.md#phase-6270) |
+| 6271 | [Ion ancestry tracer, phase 6271](results/growth/phases/6255-6304.md#phase-6271) |
+| 6272 | [Ion ancestry tracer, phase 6272](results/growth/phases/6255-6304.md#phase-6272) |
+| 6273 | [Ion ancestry tracer, phase 6273](results/growth/phases/6255-6304.md#phase-6273) |
+| 6274 | [Ion ancestry tracer, phase 6274](results/growth/phases/6255-6304.md#phase-6274) |
+| 6275 | [Ion ancestry tracer, phase 6275](results/growth/phases/6255-6304.md#phase-6275) |
+| 6276 | [Ion ancestry tracer, phase 6276](results/growth/phases/6255-6304.md#phase-6276) |
+| 6277 | [Ion ancestry tracer, phase 6277](results/growth/phases/6255-6304.md#phase-6277) |
+| 6278 | [Ion ancestry tracer, phase 6278](results/growth/phases/6255-6304.md#phase-6278) |
+| 6279 | [Ion ancestry tracer, phase 6279](results/growth/phases/6255-6304.md#phase-6279) |
+| 6280 | [Ion ancestry tracer, phase 6280](results/growth/phases/6255-6304.md#phase-6280) |
+| 6281 | [Ion ancestry tracer, phase 6281](results/growth/phases/6255-6304.md#phase-6281) |
+| 6282 | [Ion ancestry tracer, phase 6282](results/growth/phases/6255-6304.md#phase-6282) |
+| 6283 | [Ion ancestry tracer, phase 6283](results/growth/phases/6255-6304.md#phase-6283) |
+| 6284 | [Ion ancestry tracer, phase 6284](results/growth/phases/6255-6304.md#phase-6284) |
+| 6285 | [Ion ancestry tracer, phase 6285](results/growth/phases/6255-6304.md#phase-6285) |
+| 6286 | [Ion ancestry tracer, phase 6286](results/growth/phases/6255-6304.md#phase-6286) |
+| 6287 | [Ion ancestry tracer, phase 6287](results/growth/phases/6255-6304.md#phase-6287) |
+| 6288 | [Ion ancestry tracer, phase 6288](results/growth/phases/6255-6304.md#phase-6288) |
+| 6289 | [Ion ancestry tracer, phase 6289](results/growth/phases/6255-6304.md#phase-6289) |
+| 6290 | [Ion ancestry tracer, phase 6290](results/growth/phases/6255-6304.md#phase-6290) |
+| 6291 | [Ion ancestry tracer, phase 6291](results/growth/phases/6255-6304.md#phase-6291) |
+| 6292 | [Ion ancestry tracer, phase 6292](results/growth/phases/6255-6304.md#phase-6292) |
+| 6293 | [Ion ancestry tracer, phase 6293](results/growth/phases/6255-6304.md#phase-6293) |
+| 6294 | [Ion ancestry tracer, phase 6294](results/growth/phases/6255-6304.md#phase-6294) |
+| 6295 | [Ion ancestry tracer, phase 6295](results/growth/phases/6255-6304.md#phase-6295) |
+| 6296 | [Ion ancestry tracer, phase 6296](results/growth/phases/6255-6304.md#phase-6296) |
+| 6297 | [Ion ancestry tracer, phase 6297](results/growth/phases/6255-6304.md#phase-6297) |
+| 6298 | [Ion ancestry tracer, phase 6298](results/growth/phases/6255-6304.md#phase-6298) |
+| 6299 | [Ion ancestry tracer, phase 6299](results/growth/phases/6255-6304.md#phase-6299) |
+| 6300 | [Ion ancestry tracer, phase 6300](results/growth/phases/6255-6304.md#phase-6300) |
+| 6301 | [Ion ancestry tracer, phase 6301](results/growth/phases/6255-6304.md#phase-6301) |
+| 6302 | [Ion ancestry tracer, phase 6302](results/growth/phases/6255-6304.md#phase-6302) |
+| 6303 | [Ion ancestry tracer, phase 6303](results/growth/phases/6255-6304.md#phase-6303) |
+| 6304 | [Ion ancestry tracer, phase 6304](results/growth/phases/6255-6304.md#phase-6304) |
+| 6305 | [Ion ancestry tracer, phase 6305](results/growth/phases/6305-6354.md#phase-6305) |
+| 6306 | [Ion ancestry tracer, phase 6306](results/growth/phases/6305-6354.md#phase-6306) |
+| 6307 | [Ion ancestry tracer, phase 6307](results/growth/phases/6305-6354.md#phase-6307) |
+| 6308 | [Ion ancestry tracer, phase 6308](results/growth/phases/6305-6354.md#phase-6308) |
+| 6309 | [Ion ancestry tracer, phase 6309](results/growth/phases/6305-6354.md#phase-6309) |
+| 6310 | [Ion ancestry tracer, phase 6310](results/growth/phases/6305-6354.md#phase-6310) |
+| 6311 | [Ion ancestry tracer, phase 6311](results/growth/phases/6305-6354.md#phase-6311) |
+| 6312 | [Ion ancestry tracer, phase 6312](results/growth/phases/6305-6354.md#phase-6312) |
+| 6313 | [Ion ancestry tracer, phase 6313](results/growth/phases/6305-6354.md#phase-6313) |
+| 6314 | [Ion ancestry tracer, phase 6314](results/growth/phases/6305-6354.md#phase-6314) |
+| 6315 | [Ion ancestry tracer, phase 6315](results/growth/phases/6305-6354.md#phase-6315) |
+| 6316 | [Ion ancestry tracer, phase 6316](results/growth/phases/6305-6354.md#phase-6316) |
+| 6317 | [Ion ancestry tracer, phase 6317](results/growth/phases/6305-6354.md#phase-6317) |
+| 6318 | [Ion ancestry tracer, phase 6318](results/growth/phases/6305-6354.md#phase-6318) |
+| 6319 | [Ion ancestry tracer, phase 6319](results/growth/phases/6305-6354.md#phase-6319) |
+| 6320 | [Ion ancestry tracer, phase 6320](results/growth/phases/6305-6354.md#phase-6320) |
+| 6321 | [Ion ancestry tracer, phase 6321](results/growth/phases/6305-6354.md#phase-6321) |
+| 6322 | [Ion ancestry tracer, phase 6322](results/growth/phases/6305-6354.md#phase-6322) |
+| 6323 | [Ion ancestry tracer, phase 6323](results/growth/phases/6305-6354.md#phase-6323) |
+| 6324 | [Ion ancestry tracer, phase 6324](results/growth/phases/6305-6354.md#phase-6324) |
+| 6325 | [Ion ancestry tracer, phase 6325](results/growth/phases/6305-6354.md#phase-6325) |
+| 6326 | [Ion ancestry tracer, phase 6326](results/growth/phases/6305-6354.md#phase-6326) |
+| 6327 | [Ion ancestry tracer, phase 6327](results/growth/phases/6305-6354.md#phase-6327) |
+| 6328 | [Ion ancestry tracer, phase 6328](results/growth/phases/6305-6354.md#phase-6328) |
+| 6329 | [Ion ancestry tracer, phase 6329](results/growth/phases/6305-6354.md#phase-6329) |
+| 6330 | [Ion ancestry tracer, phase 6330](results/growth/phases/6305-6354.md#phase-6330) |
+| 6331 | [Ion ancestry tracer, phase 6331](results/growth/phases/6305-6354.md#phase-6331) |
+| 6332 | [Ion ancestry tracer, phase 6332](results/growth/phases/6305-6354.md#phase-6332) |
+| 6333 | [Ion ancestry tracer, phase 6333](results/growth/phases/6305-6354.md#phase-6333) |
+| 6334 | [Ion ancestry tracer, phase 6334](results/growth/phases/6305-6354.md#phase-6334) |
+| 6335 | [Ion ancestry tracer, phase 6335](results/growth/phases/6305-6354.md#phase-6335) |
+| 6336 | [Ion ancestry tracer, phase 6336](results/growth/phases/6305-6354.md#phase-6336) |
+| 6337 | [Ion ancestry tracer, phase 6337](results/growth/phases/6305-6354.md#phase-6337) |
+| 6338 | [Ion ancestry tracer, phase 6338](results/growth/phases/6305-6354.md#phase-6338) |
+| 6339 | [Ion ancestry tracer, phase 6339](results/growth/phases/6305-6354.md#phase-6339) |
+| 6340 | [Ion ancestry tracer, phase 6340](results/growth/phases/6305-6354.md#phase-6340) |
+| 6341 | [Ion ancestry tracer, phase 6341](results/growth/phases/6305-6354.md#phase-6341) |
+| 6342 | [Ion ancestry tracer, phase 6342](results/growth/phases/6305-6354.md#phase-6342) |
+| 6343 | [Ion ancestry tracer, phase 6343](results/growth/phases/6305-6354.md#phase-6343) |
+| 6344 | [Ion ancestry tracer, phase 6344](results/growth/phases/6305-6354.md#phase-6344) |
+| 6345 | [Ion ancestry tracer, phase 6345](results/growth/phases/6305-6354.md#phase-6345) |
+| 6346 | [Ion ancestry tracer, phase 6346](results/growth/phases/6305-6354.md#phase-6346) |
+| 6347 | [Ion ancestry tracer, phase 6347](results/growth/phases/6305-6354.md#phase-6347) |
+| 6348 | [Ion ancestry tracer, phase 6348](results/growth/phases/6305-6354.md#phase-6348) |
+| 6349 | [Ion ancestry tracer, phase 6349](results/growth/phases/6305-6354.md#phase-6349) |
+| 6350 | [Ion ancestry tracer, phase 6350](results/growth/phases/6305-6354.md#phase-6350) |
+| 6351 | [Ion ancestry tracer, phase 6351](results/growth/phases/6305-6354.md#phase-6351) |
+| 6352 | [Ion ancestry tracer, phase 6352](results/growth/phases/6305-6354.md#phase-6352) |
+| 6353 | [Ion ancestry tracer, phase 6353](results/growth/phases/6305-6354.md#phase-6353) |
+| 6354 | [Ion ancestry tracer, phase 6354](results/growth/phases/6305-6354.md#phase-6354) |
+| 6355 | [Ion ancestry tracer, phase 6355](results/growth/phases/6355-6404.md#phase-6355) |
+| 6356 | [Ion ancestry tracer, phase 6356](results/growth/phases/6355-6404.md#phase-6356) |
+| 6357 | [Ion ancestry tracer, phase 6357](results/growth/phases/6355-6404.md#phase-6357) |
+| 6358 | [Ion ancestry tracer, phase 6358](results/growth/phases/6355-6404.md#phase-6358) |
+| 6359 | [Ion ancestry tracer, phase 6359](results/growth/phases/6355-6404.md#phase-6359) |
+| 6360 | [Ion ancestry tracer, phase 6360](results/growth/phases/6355-6404.md#phase-6360) |
+| 6361 | [Ion ancestry tracer, phase 6361](results/growth/phases/6355-6404.md#phase-6361) |
+| 6362 | [Ion ancestry tracer, phase 6362](results/growth/phases/6355-6404.md#phase-6362) |
+| 6363 | [Ion ancestry tracer, phase 6363](results/growth/phases/6355-6404.md#phase-6363) |
+| 6364 | [Ion ancestry tracer, phase 6364](results/growth/phases/6355-6404.md#phase-6364) |
+| 6365 | [Ion ancestry tracer, phase 6365](results/growth/phases/6355-6404.md#phase-6365) |
+| 6366 | [Ion ancestry tracer, phase 6366](results/growth/phases/6355-6404.md#phase-6366) |
+| 6367 | [Ion ancestry tracer, phase 6367](results/growth/phases/6355-6404.md#phase-6367) |
+| 6368 | [Ion ancestry tracer, phase 6368](results/growth/phases/6355-6404.md#phase-6368) |
+| 6369 | [Ion ancestry tracer, phase 6369](results/growth/phases/6355-6404.md#phase-6369) |
+| 6370 | [Ion ancestry tracer, phase 6370](results/growth/phases/6355-6404.md#phase-6370) |
+| 6371 | [Ion ancestry tracer, phase 6371](results/growth/phases/6355-6404.md#phase-6371) |
+| 6372 | [Ion ancestry tracer, phase 6372](results/growth/phases/6355-6404.md#phase-6372) |
+| 6373 | [Ion ancestry tracer, phase 6373](results/growth/phases/6355-6404.md#phase-6373) |
+| 6374 | [Ion ancestry tracer, phase 6374](results/growth/phases/6355-6404.md#phase-6374) |
+| 6375 | [Ion ancestry tracer, phase 6375](results/growth/phases/6355-6404.md#phase-6375) |
+| 6376 | [Ion ancestry tracer, phase 6376](results/growth/phases/6355-6404.md#phase-6376) |
+| 6377 | [Ion ancestry tracer, phase 6377](results/growth/phases/6355-6404.md#phase-6377) |
+| 6378 | [Ion ancestry tracer, phase 6378](results/growth/phases/6355-6404.md#phase-6378) |
+| 6379 | [Ion ancestry tracer, phase 6379](results/growth/phases/6355-6404.md#phase-6379) |
+| 6380 | [Ion ancestry tracer, phase 6380](results/growth/phases/6355-6404.md#phase-6380) |
+| 6381 | [Ion ancestry tracer, phase 6381](results/growth/phases/6355-6404.md#phase-6381) |
+| 6382 | [Ion ancestry tracer, phase 6382](results/growth/phases/6355-6404.md#phase-6382) |
+| 6383 | [Ion ancestry tracer, phase 6383](results/growth/phases/6355-6404.md#phase-6383) |
+| 6384 | [Ion ancestry tracer, phase 6384](results/growth/phases/6355-6404.md#phase-6384) |
+| 6385 | [Ion ancestry tracer, phase 6385](results/growth/phases/6355-6404.md#phase-6385) |
+| 6386 | [Ion ancestry tracer, phase 6386](results/growth/phases/6355-6404.md#phase-6386) |
+| 6387 | [Ion ancestry tracer, phase 6387](results/growth/phases/6355-6404.md#phase-6387) |
+| 6388 | [Ion ancestry tracer, phase 6388](results/growth/phases/6355-6404.md#phase-6388) |
+| 6389 | [Ion ancestry tracer, phase 6389](results/growth/phases/6355-6404.md#phase-6389) |
+| 6390 | [Ion ancestry tracer, phase 6390](results/growth/phases/6355-6404.md#phase-6390) |
+| 6391 | [Ion ancestry tracer, phase 6391](results/growth/phases/6355-6404.md#phase-6391) |
+| 6392 | [Ion ancestry tracer, phase 6392](results/growth/phases/6355-6404.md#phase-6392) |
+| 6393 | [Ion ancestry tracer, phase 6393](results/growth/phases/6355-6404.md#phase-6393) |
+| 6394 | [Ion ancestry tracer, phase 6394](results/growth/phases/6355-6404.md#phase-6394) |
+| 6395 | [Ion ancestry tracer, phase 6395](results/growth/phases/6355-6404.md#phase-6395) |
+| 6396 | [Ion ancestry tracer, phase 6396](results/growth/phases/6355-6404.md#phase-6396) |
+| 6397 | [Ion ancestry tracer, phase 6397](results/growth/phases/6355-6404.md#phase-6397) |
+| 6398 | [Ion ancestry tracer, phase 6398](results/growth/phases/6355-6404.md#phase-6398) |
+| 6399 | [Ion ancestry tracer, phase 6399](results/growth/phases/6355-6404.md#phase-6399) |
+| 6400 | [Ion ancestry tracer, phase 6400](results/growth/phases/6355-6404.md#phase-6400) |
+| 6401 | [Ion ancestry tracer, phase 6401](results/growth/phases/6355-6404.md#phase-6401) |
+| 6402 | [Ion ancestry tracer, phase 6402](results/growth/phases/6355-6404.md#phase-6402) |
+| 6403 | [Ion ancestry tracer, phase 6403](results/growth/phases/6355-6404.md#phase-6403) |
+| 6404 | [Ion ancestry tracer, phase 6404](results/growth/phases/6355-6404.md#phase-6404) |
+| 6405 | [Ion ancestry tracer, phase 6405](results/growth/phases/6405-6454.md#phase-6405) |
+| 6406 | [Ion ancestry tracer, phase 6406](results/growth/phases/6405-6454.md#phase-6406) |
+| 6407 | [Ion ancestry tracer, phase 6407](results/growth/phases/6405-6454.md#phase-6407) |
+| 6408 | [Ion ancestry tracer, phase 6408](results/growth/phases/6405-6454.md#phase-6408) |
+| 6409 | [Ion ancestry tracer, phase 6409](results/growth/phases/6405-6454.md#phase-6409) |
+| 6410 | [Ion ancestry tracer, phase 6410](results/growth/phases/6405-6454.md#phase-6410) |
+| 6411 | [Ion ancestry tracer, phase 6411](results/growth/phases/6405-6454.md#phase-6411) |
+| 6412 | [Ion ancestry tracer, phase 6412](results/growth/phases/6405-6454.md#phase-6412) |
+| 6413 | [Ion ancestry tracer, phase 6413](results/growth/phases/6405-6454.md#phase-6413) |
+| 6414 | [Ion ancestry tracer, phase 6414](results/growth/phases/6405-6454.md#phase-6414) |
+| 6415 | [Ion ancestry tracer, phase 6415](results/growth/phases/6405-6454.md#phase-6415) |
+| 6416 | [Ion ancestry tracer, phase 6416](results/growth/phases/6405-6454.md#phase-6416) |
+| 6417 | [Ion ancestry tracer, phase 6417](results/growth/phases/6405-6454.md#phase-6417) |
+| 6418 | [Ion ancestry tracer, phase 6418](results/growth/phases/6405-6454.md#phase-6418) |
+| 6419 | [Ion ancestry tracer, phase 6419](results/growth/phases/6405-6454.md#phase-6419) |
+| 6420 | [Ion ancestry tracer, phase 6420](results/growth/phases/6405-6454.md#phase-6420) |
+| 6421 | [Ion ancestry tracer, phase 6421](results/growth/phases/6405-6454.md#phase-6421) |
+| 6422 | [Ion ancestry tracer, phase 6422](results/growth/phases/6405-6454.md#phase-6422) |
+| 6423 | [Ion ancestry tracer, phase 6423](results/growth/phases/6405-6454.md#phase-6423) |
+| 6424 | [Ion ancestry tracer, phase 6424](results/growth/phases/6405-6454.md#phase-6424) |
+| 6425 | [Ion ancestry tracer, phase 6425](results/growth/phases/6405-6454.md#phase-6425) |
+| 6426 | [Ion ancestry tracer, phase 6426](results/growth/phases/6405-6454.md#phase-6426) |
+| 6427 | [Ion ancestry tracer, phase 6427](results/growth/phases/6405-6454.md#phase-6427) |
+| 6428 | [Ion ancestry tracer, phase 6428](results/growth/phases/6405-6454.md#phase-6428) |
+| 6429 | [Ion ancestry tracer, phase 6429](results/growth/phases/6405-6454.md#phase-6429) |
+| 6430 | [Ion ancestry tracer, phase 6430](results/growth/phases/6405-6454.md#phase-6430) |
+| 6431 | [Ion ancestry tracer, phase 6431](results/growth/phases/6405-6454.md#phase-6431) |
+| 6432 | [Ion ancestry tracer, phase 6432](results/growth/phases/6405-6454.md#phase-6432) |
+| 6433 | [Ion ancestry tracer, phase 6433](results/growth/phases/6405-6454.md#phase-6433) |
+| 6434 | [Ion ancestry tracer, phase 6434](results/growth/phases/6405-6454.md#phase-6434) |
+| 6435 | [Ion ancestry tracer, phase 6435](results/growth/phases/6405-6454.md#phase-6435) |
+| 6436 | [Ion ancestry tracer, phase 6436](results/growth/phases/6405-6454.md#phase-6436) |
+| 6437 | [Ion ancestry tracer, phase 6437](results/growth/phases/6405-6454.md#phase-6437) |
+| 6438 | [Ion ancestry tracer, phase 6438](results/growth/phases/6405-6454.md#phase-6438) |
+| 6439 | [Ion ancestry tracer, phase 6439](results/growth/phases/6405-6454.md#phase-6439) |
+| 6440 | [Ion ancestry tracer, phase 6440](results/growth/phases/6405-6454.md#phase-6440) |
+| 6441 | [Ion ancestry tracer, phase 6441](results/growth/phases/6405-6454.md#phase-6441) |
+| 6442 | [Ion ancestry tracer, phase 6442](results/growth/phases/6405-6454.md#phase-6442) |
+| 6443 | [Ion ancestry tracer, phase 6443](results/growth/phases/6405-6454.md#phase-6443) |
+| 6444 | [Ion ancestry tracer, phase 6444](results/growth/phases/6405-6454.md#phase-6444) |
+| 6445 | [Ion ancestry tracer, phase 6445](results/growth/phases/6405-6454.md#phase-6445) |
+| 6446 | [Ion ancestry tracer, phase 6446](results/growth/phases/6405-6454.md#phase-6446) |
+| 6447 | [Ion ancestry tracer, phase 6447](results/growth/phases/6405-6454.md#phase-6447) |
+| 6448 | [Ion ancestry tracer, phase 6448](results/growth/phases/6405-6454.md#phase-6448) |
+| 6449 | [Ion ancestry tracer, phase 6449](results/growth/phases/6405-6454.md#phase-6449) |
+| 6450 | [Ion ancestry tracer, phase 6450](results/growth/phases/6405-6454.md#phase-6450) |
+| 6451 | [Ion ancestry tracer, phase 6451](results/growth/phases/6405-6454.md#phase-6451) |
+| 6452 | [Ion ancestry tracer, phase 6452](results/growth/phases/6405-6454.md#phase-6452) |
+| 6453 | [Ion ancestry tracer, phase 6453](results/growth/phases/6405-6454.md#phase-6453) |
+| 6454 | [Ion ancestry tracer, phase 6454](results/growth/phases/6405-6454.md#phase-6454) |
+| 6455 | [Ion ancestry tracer, phase 6455](results/growth/phases/6455-6504.md#phase-6455) |
+| 6456 | [Ion ancestry tracer, phase 6456](results/growth/phases/6455-6504.md#phase-6456) |
+| 6457 | [Ion ancestry tracer, phase 6457](results/growth/phases/6455-6504.md#phase-6457) |
+| 6458 | [Ion ancestry tracer, phase 6458](results/growth/phases/6455-6504.md#phase-6458) |
+| 6459 | [Ion ancestry tracer, phase 6459](results/growth/phases/6455-6504.md#phase-6459) |
+| 6460 | [Ion ancestry tracer, phase 6460](results/growth/phases/6455-6504.md#phase-6460) |
+| 6461 | [Ion ancestry tracer, phase 6461](results/growth/phases/6455-6504.md#phase-6461) |
+| 6462 | [Ion ancestry tracer, phase 6462](results/growth/phases/6455-6504.md#phase-6462) |
+| 6463 | [Ion ancestry tracer, phase 6463](results/growth/phases/6455-6504.md#phase-6463) |
+| 6464 | [Ion ancestry tracer, phase 6464](results/growth/phases/6455-6504.md#phase-6464) |
+| 6465 | [Ion ancestry tracer, phase 6465](results/growth/phases/6455-6504.md#phase-6465) |
+| 6466 | [Ion ancestry tracer, phase 6466](results/growth/phases/6455-6504.md#phase-6466) |
+| 6467 | [Ion ancestry tracer, phase 6467](results/growth/phases/6455-6504.md#phase-6467) |
+| 6468 | [Ion ancestry tracer, phase 6468](results/growth/phases/6455-6504.md#phase-6468) |
+| 6469 | [Ion ancestry tracer, phase 6469](results/growth/phases/6455-6504.md#phase-6469) |
+| 6470 | [Ion ancestry tracer, phase 6470](results/growth/phases/6455-6504.md#phase-6470) |
+| 6471 | [Ion ancestry tracer, phase 6471](results/growth/phases/6455-6504.md#phase-6471) |
+| 6472 | [Ion ancestry tracer, phase 6472](results/growth/phases/6455-6504.md#phase-6472) |
+| 6473 | [Ion ancestry tracer, phase 6473](results/growth/phases/6455-6504.md#phase-6473) |
+| 6474 | [Ion ancestry tracer, phase 6474](results/growth/phases/6455-6504.md#phase-6474) |
+| 6475 | [Ion ancestry tracer, phase 6475](results/growth/phases/6455-6504.md#phase-6475) |
+| 6476 | [Ion ancestry tracer, phase 6476](results/growth/phases/6455-6504.md#phase-6476) |
+| 6477 | [Ion ancestry tracer, phase 6477](results/growth/phases/6455-6504.md#phase-6477) |
+| 6478 | [Ion ancestry tracer, phase 6478](results/growth/phases/6455-6504.md#phase-6478) |
+| 6479 | [Ion ancestry tracer, phase 6479](results/growth/phases/6455-6504.md#phase-6479) |
+| 6480 | [Ion ancestry tracer, phase 6480](results/growth/phases/6455-6504.md#phase-6480) |
+| 6481 | [Ion ancestry tracer, phase 6481](results/growth/phases/6455-6504.md#phase-6481) |
+| 6482 | [Ion ancestry tracer, phase 6482](results/growth/phases/6455-6504.md#phase-6482) |
+| 6483 | [Ion ancestry tracer, phase 6483](results/growth/phases/6455-6504.md#phase-6483) |
+| 6484 | [Ion ancestry tracer, phase 6484](results/growth/phases/6455-6504.md#phase-6484) |
+| 6485 | [Ion ancestry tracer, phase 6485](results/growth/phases/6455-6504.md#phase-6485) |
+| 6486 | [Ion ancestry tracer, phase 6486](results/growth/phases/6455-6504.md#phase-6486) |
+| 6487 | [Ion ancestry tracer, phase 6487](results/growth/phases/6455-6504.md#phase-6487) |
+| 6488 | [Ion ancestry tracer, phase 6488](results/growth/phases/6455-6504.md#phase-6488) |
+| 6489 | [Ion ancestry tracer, phase 6489](results/growth/phases/6455-6504.md#phase-6489) |
+| 6490 | [Ion ancestry tracer, phase 6490](results/growth/phases/6455-6504.md#phase-6490) |
+| 6491 | [Ion ancestry tracer, phase 6491](results/growth/phases/6455-6504.md#phase-6491) |
+| 6492 | [Ion ancestry tracer, phase 6492](results/growth/phases/6455-6504.md#phase-6492) |
+| 6493 | [Ion ancestry tracer, phase 6493](results/growth/phases/6455-6504.md#phase-6493) |
+| 6494 | [Ion ancestry tracer, phase 6494](results/growth/phases/6455-6504.md#phase-6494) |
+| 6495 | [Ion ancestry tracer, phase 6495](results/growth/phases/6455-6504.md#phase-6495) |
+| 6496 | [Ion ancestry tracer, phase 6496](results/growth/phases/6455-6504.md#phase-6496) |
+| 6497 | [Ion ancestry tracer, phase 6497](results/growth/phases/6455-6504.md#phase-6497) |
+| 6498 | [Ion ancestry tracer, phase 6498](results/growth/phases/6455-6504.md#phase-6498) |
+| 6499 | [Ion ancestry tracer, phase 6499](results/growth/phases/6455-6504.md#phase-6499) |
+| 6500 | [Ion ancestry tracer, phase 6500](results/growth/phases/6455-6504.md#phase-6500) |
+| 6501 | [Ion ancestry tracer, phase 6501](results/growth/phases/6455-6504.md#phase-6501) |
+| 6502 | [Ion ancestry tracer, phase 6502](results/growth/phases/6455-6504.md#phase-6502) |
+| 6503 | [Ion ancestry tracer, phase 6503](results/growth/phases/6455-6504.md#phase-6503) |
+| 6504 | [Ion ancestry tracer, phase 6504](results/growth/phases/6455-6504.md#phase-6504) |
+| 6505 | [Ion ancestry tracer, phase 6505](results/growth/phases/6505-6554.md#phase-6505) |
+| 6506 | [Ion ancestry tracer, phase 6506](results/growth/phases/6505-6554.md#phase-6506) |
+| 6507 | [Ion ancestry tracer, phase 6507](results/growth/phases/6505-6554.md#phase-6507) |
+| 6508 | [Ion ancestry tracer, phase 6508](results/growth/phases/6505-6554.md#phase-6508) |
+| 6509 | [Ion ancestry tracer, phase 6509](results/growth/phases/6505-6554.md#phase-6509) |
+| 6510 | [Ion ancestry tracer, phase 6510](results/growth/phases/6505-6554.md#phase-6510) |
+| 6511 | [Ion ancestry tracer, phase 6511](results/growth/phases/6505-6554.md#phase-6511) |
+| 6512 | [Ion ancestry tracer, phase 6512](results/growth/phases/6505-6554.md#phase-6512) |
+| 6513 | [Ion ancestry tracer, phase 6513](results/growth/phases/6505-6554.md#phase-6513) |
+| 6514 | [Ion ancestry tracer, phase 6514](results/growth/phases/6505-6554.md#phase-6514) |
+| 6515 | [Ion ancestry tracer, phase 6515](results/growth/phases/6505-6554.md#phase-6515) |
+| 6516 | [Ion ancestry tracer, phase 6516](results/growth/phases/6505-6554.md#phase-6516) |
+| 6517 | [Ion ancestry tracer, phase 6517](results/growth/phases/6505-6554.md#phase-6517) |
+| 6518 | [Ion ancestry tracer, phase 6518](results/growth/phases/6505-6554.md#phase-6518) |
+| 6519 | [Ion ancestry tracer, phase 6519](results/growth/phases/6505-6554.md#phase-6519) |
+| 6520 | [Ion ancestry tracer, phase 6520](results/growth/phases/6505-6554.md#phase-6520) |
+| 6521 | [Ion ancestry tracer, phase 6521](results/growth/phases/6505-6554.md#phase-6521) |
+| 6522 | [Ion ancestry tracer, phase 6522](results/growth/phases/6505-6554.md#phase-6522) |
+| 6523 | [Ion ancestry tracer, phase 6523](results/growth/phases/6505-6554.md#phase-6523) |
+| 6524 | [Ion ancestry tracer, phase 6524](results/growth/phases/6505-6554.md#phase-6524) |
+| 6525 | [Ion ancestry tracer, phase 6525](results/growth/phases/6505-6554.md#phase-6525) |
+| 6526 | [Ion ancestry tracer, phase 6526](results/growth/phases/6505-6554.md#phase-6526) |
+| 6527 | [Ion ancestry tracer, phase 6527](results/growth/phases/6505-6554.md#phase-6527) |
+| 6528 | [Ion ancestry tracer, phase 6528](results/growth/phases/6505-6554.md#phase-6528) |
+| 6529 | [Ion ancestry tracer, phase 6529](results/growth/phases/6505-6554.md#phase-6529) |
+| 6530 | [Ion ancestry tracer, phase 6530](results/growth/phases/6505-6554.md#phase-6530) |
+| 6531 | [Ion ancestry tracer, phase 6531](results/growth/phases/6505-6554.md#phase-6531) |
+| 6532 | [Ion ancestry tracer, phase 6532](results/growth/phases/6505-6554.md#phase-6532) |
+| 6533 | [Ion ancestry tracer, phase 6533](results/growth/phases/6505-6554.md#phase-6533) |
+| 6534 | [Ion ancestry tracer, phase 6534](results/growth/phases/6505-6554.md#phase-6534) |
+| 6535 | [Ion ancestry tracer, phase 6535](results/growth/phases/6505-6554.md#phase-6535) |
+| 6536 | [Ion ancestry tracer, phase 6536](results/growth/phases/6505-6554.md#phase-6536) |
+| 6537 | [Ion ancestry tracer, phase 6537](results/growth/phases/6505-6554.md#phase-6537) |
+| 6538 | [Ion ancestry tracer, phase 6538](results/growth/phases/6505-6554.md#phase-6538) |
+| 6539 | [Ion ancestry tracer, phase 6539](results/growth/phases/6505-6554.md#phase-6539) |
+| 6540 | [Ion ancestry tracer, phase 6540](results/growth/phases/6505-6554.md#phase-6540) |
+| 6541 | [Ion ancestry tracer, phase 6541](results/growth/phases/6505-6554.md#phase-6541) |
+| 6542 | [Ion ancestry tracer, phase 6542](results/growth/phases/6505-6554.md#phase-6542) |
+| 6543 | [Ion ancestry tracer, phase 6543](results/growth/phases/6505-6554.md#phase-6543) |
+| 6544 | [Ion ancestry tracer, phase 6544](results/growth/phases/6505-6554.md#phase-6544) |
+| 6545 | [Ion ancestry tracer, phase 6545](results/growth/phases/6505-6554.md#phase-6545) |
+| 6546 | [Ion ancestry tracer, phase 6546](results/growth/phases/6505-6554.md#phase-6546) |
+| 6547 | [Ion ancestry tracer, phase 6547](results/growth/phases/6505-6554.md#phase-6547) |
+| 6548 | [Ion ancestry tracer, phase 6548](results/growth/phases/6505-6554.md#phase-6548) |
+| 6549 | [Ion ancestry tracer, phase 6549](results/growth/phases/6505-6554.md#phase-6549) |
+| 6550 | [Ion ancestry tracer, phase 6550](results/growth/phases/6505-6554.md#phase-6550) |
+| 6551 | [Ion ancestry tracer, phase 6551](results/growth/phases/6505-6554.md#phase-6551) |
+| 6552 | [Ion ancestry tracer, phase 6552](results/growth/phases/6505-6554.md#phase-6552) |
+| 6553 | [Ion ancestry tracer, phase 6553](results/growth/phases/6505-6554.md#phase-6553) |
+| 6554 | [Ion ancestry tracer, phase 6554](results/growth/phases/6505-6554.md#phase-6554) |
+| 6555 | [Ion ancestry tracer, phase 6555](results/growth/phases/6555-6604.md#phase-6555) |
+| 6556 | [Ion ancestry tracer, phase 6556](results/growth/phases/6555-6604.md#phase-6556) |
+| 6557 | [Ion ancestry tracer, phase 6557](results/growth/phases/6555-6604.md#phase-6557) |
+| 6558 | [Ion ancestry tracer, phase 6558](results/growth/phases/6555-6604.md#phase-6558) |
+| 6559 | [Ion ancestry tracer, phase 6559](results/growth/phases/6555-6604.md#phase-6559) |
+| 6560 | [Ion ancestry tracer, phase 6560](results/growth/phases/6555-6604.md#phase-6560) |
+| 6561 | [Ion ancestry tracer, phase 6561](results/growth/phases/6555-6604.md#phase-6561) |
+| 6562 | [Ion ancestry tracer, phase 6562](results/growth/phases/6555-6604.md#phase-6562) |
+| 6563 | [Ion ancestry tracer, phase 6563](results/growth/phases/6555-6604.md#phase-6563) |
+| 6564 | [Ion ancestry tracer, phase 6564](results/growth/phases/6555-6604.md#phase-6564) |
+| 6565 | [Ion ancestry tracer, phase 6565](results/growth/phases/6555-6604.md#phase-6565) |
+| 6566 | [Ion ancestry tracer, phase 6566](results/growth/phases/6555-6604.md#phase-6566) |
+| 6567 | [Ion ancestry tracer, phase 6567](results/growth/phases/6555-6604.md#phase-6567) |
+| 6568 | [Ion ancestry tracer, phase 6568](results/growth/phases/6555-6604.md#phase-6568) |
+| 6569 | [Ion ancestry tracer, phase 6569](results/growth/phases/6555-6604.md#phase-6569) |
+| 6570 | [Ion ancestry tracer, phase 6570](results/growth/phases/6555-6604.md#phase-6570) |
+| 6571 | [Ion ancestry tracer, phase 6571](results/growth/phases/6555-6604.md#phase-6571) |
+| 6572 | [Ion ancestry tracer, phase 6572](results/growth/phases/6555-6604.md#phase-6572) |
+| 6573 | [Ion ancestry tracer, phase 6573](results/growth/phases/6555-6604.md#phase-6573) |
+| 6574 | [Ion ancestry tracer, phase 6574](results/growth/phases/6555-6604.md#phase-6574) |
+| 6575 | [Ion ancestry tracer, phase 6575](results/growth/phases/6555-6604.md#phase-6575) |
+| 6576 | [Ion ancestry tracer, phase 6576](results/growth/phases/6555-6604.md#phase-6576) |
+| 6577 | [Ion ancestry tracer, phase 6577](results/growth/phases/6555-6604.md#phase-6577) |
+| 6578 | [Ion ancestry tracer, phase 6578](results/growth/phases/6555-6604.md#phase-6578) |
+| 6579 | [Ion ancestry tracer, phase 6579](results/growth/phases/6555-6604.md#phase-6579) |
+| 6580 | [Ion ancestry tracer, phase 6580](results/growth/phases/6555-6604.md#phase-6580) |
+| 6581 | [Ion ancestry tracer, phase 6581](results/growth/phases/6555-6604.md#phase-6581) |
+| 6582 | [Ion ancestry tracer, phase 6582](results/growth/phases/6555-6604.md#phase-6582) |
+| 6583 | [Ion ancestry tracer, phase 6583](results/growth/phases/6555-6604.md#phase-6583) |
+| 6584 | [Ion ancestry tracer, phase 6584](results/growth/phases/6555-6604.md#phase-6584) |
+| 6585 | [Ion ancestry tracer, phase 6585](results/growth/phases/6555-6604.md#phase-6585) |
+| 6586 | [Ion ancestry tracer, phase 6586](results/growth/phases/6555-6604.md#phase-6586) |
+| 6587 | [Ion ancestry tracer, phase 6587](results/growth/phases/6555-6604.md#phase-6587) |
+| 6588 | [Ion ancestry tracer, phase 6588](results/growth/phases/6555-6604.md#phase-6588) |
+| 6589 | [Ion ancestry tracer, phase 6589](results/growth/phases/6555-6604.md#phase-6589) |
+| 6590 | [Ion ancestry tracer, phase 6590](results/growth/phases/6555-6604.md#phase-6590) |
+| 6591 | [Ion ancestry tracer, phase 6591](results/growth/phases/6555-6604.md#phase-6591) |
+| 6592 | [Ion ancestry tracer, phase 6592](results/growth/phases/6555-6604.md#phase-6592) |
+| 6593 | [Ion ancestry tracer, phase 6593](results/growth/phases/6555-6604.md#phase-6593) |
+| 6594 | [Ion ancestry tracer, phase 6594](results/growth/phases/6555-6604.md#phase-6594) |
+| 6595 | [Ion ancestry tracer, phase 6595](results/growth/phases/6555-6604.md#phase-6595) |
+| 6596 | [Ion ancestry tracer, phase 6596](results/growth/phases/6555-6604.md#phase-6596) |
+| 6597 | [Ion ancestry tracer, phase 6597](results/growth/phases/6555-6604.md#phase-6597) |
+| 6598 | [Ion ancestry tracer, phase 6598](results/growth/phases/6555-6604.md#phase-6598) |
+| 6599 | [Ion ancestry tracer, phase 6599](results/growth/phases/6555-6604.md#phase-6599) |
+| 6600 | [Ion ancestry tracer, phase 6600](results/growth/phases/6555-6604.md#phase-6600) |
+| 6601 | [Ion ancestry tracer, phase 6601](results/growth/phases/6555-6604.md#phase-6601) |
+| 6602 | [Ion ancestry tracer, phase 6602](results/growth/phases/6555-6604.md#phase-6602) |
+| 6603 | [Ion ancestry tracer, phase 6603](results/growth/phases/6555-6604.md#phase-6603) |
+| 6604 | [Ion ancestry tracer, phase 6604](results/growth/phases/6555-6604.md#phase-6604) |
+| 6605 | [Ion ancestry tracer, phase 6605](results/growth/phases/6605-6654.md#phase-6605) |
+| 6606 | [Ion ancestry tracer, phase 6606](results/growth/phases/6605-6654.md#phase-6606) |
+| 6607 | [Ion ancestry tracer, phase 6607](results/growth/phases/6605-6654.md#phase-6607) |
+| 6608 | [Ion ancestry tracer, phase 6608](results/growth/phases/6605-6654.md#phase-6608) |
+| 6609 | [Ion ancestry tracer, phase 6609](results/growth/phases/6605-6654.md#phase-6609) |
+| 6610 | [Ion ancestry tracer, phase 6610](results/growth/phases/6605-6654.md#phase-6610) |
+| 6611 | [Ion ancestry tracer, phase 6611](results/growth/phases/6605-6654.md#phase-6611) |
+| 6612 | [Ion ancestry tracer, phase 6612](results/growth/phases/6605-6654.md#phase-6612) |
+| 6613 | [Ion ancestry tracer, phase 6613](results/growth/phases/6605-6654.md#phase-6613) |
+| 6614 | [Ion ancestry tracer, phase 6614](results/growth/phases/6605-6654.md#phase-6614) |
+| 6615 | [Ion ancestry tracer, phase 6615](results/growth/phases/6605-6654.md#phase-6615) |
+| 6616 | [Ion ancestry tracer, phase 6616](results/growth/phases/6605-6654.md#phase-6616) |
+| 6617 | [Ion ancestry tracer, phase 6617](results/growth/phases/6605-6654.md#phase-6617) |
+| 6618 | [Ion ancestry tracer, phase 6618](results/growth/phases/6605-6654.md#phase-6618) |
+| 6619 | [Ion ancestry tracer, phase 6619](results/growth/phases/6605-6654.md#phase-6619) |
+| 6620 | [Ion ancestry tracer, phase 6620](results/growth/phases/6605-6654.md#phase-6620) |
+| 6621 | [Ion ancestry tracer, phase 6621](results/growth/phases/6605-6654.md#phase-6621) |
+| 6622 | [Ion ancestry tracer, phase 6622](results/growth/phases/6605-6654.md#phase-6622) |
+| 6623 | [Ion ancestry tracer, phase 6623](results/growth/phases/6605-6654.md#phase-6623) |
+| 6624 | [Ion ancestry tracer, phase 6624](results/growth/phases/6605-6654.md#phase-6624) |
+| 6625 | [Ion ancestry tracer, phase 6625](results/growth/phases/6605-6654.md#phase-6625) |
+| 6626 | [Ion ancestry tracer, phase 6626](results/growth/phases/6605-6654.md#phase-6626) |
+| 6627 | [Ion ancestry tracer, phase 6627](results/growth/phases/6605-6654.md#phase-6627) |
+| 6628 | [Ion ancestry tracer, phase 6628](results/growth/phases/6605-6654.md#phase-6628) |
+| 6629 | [Ion ancestry tracer, phase 6629](results/growth/phases/6605-6654.md#phase-6629) |
+| 6630 | [Ion ancestry tracer, phase 6630](results/growth/phases/6605-6654.md#phase-6630) |
+| 6631 | [Ion ancestry tracer, phase 6631](results/growth/phases/6605-6654.md#phase-6631) |
+| 6632 | [Ion ancestry tracer, phase 6632](results/growth/phases/6605-6654.md#phase-6632) |
+| 6633 | [Ion ancestry tracer, phase 6633](results/growth/phases/6605-6654.md#phase-6633) |
+| 6634 | [Ion ancestry tracer, phase 6634](results/growth/phases/6605-6654.md#phase-6634) |
+| 6635 | [Ion ancestry tracer, phase 6635](results/growth/phases/6605-6654.md#phase-6635) |
+| 6636 | [Ion ancestry tracer, phase 6636](results/growth/phases/6605-6654.md#phase-6636) |
+| 6637 | [Ion ancestry tracer, phase 6637](results/growth/phases/6605-6654.md#phase-6637) |
+| 6638 | [Ion ancestry tracer, phase 6638](results/growth/phases/6605-6654.md#phase-6638) |
+| 6639 | [Ion ancestry tracer, phase 6639](results/growth/phases/6605-6654.md#phase-6639) |
+| 6640 | [Ion ancestry tracer, phase 6640](results/growth/phases/6605-6654.md#phase-6640) |
+| 6641 | [Ion ancestry tracer, phase 6641](results/growth/phases/6605-6654.md#phase-6641) |
+| 6642 | [Ion ancestry tracer, phase 6642](results/growth/phases/6605-6654.md#phase-6642) |
+| 6643 | [Ion ancestry tracer, phase 6643](results/growth/phases/6605-6654.md#phase-6643) |
+| 6644 | [Ion ancestry tracer, phase 6644](results/growth/phases/6605-6654.md#phase-6644) |
+| 6645 | [Ion ancestry tracer, phase 6645](results/growth/phases/6605-6654.md#phase-6645) |
+| 6646 | [Ion ancestry tracer, phase 6646](results/growth/phases/6605-6654.md#phase-6646) |
+| 6647 | [Ion ancestry tracer, phase 6647](results/growth/phases/6605-6654.md#phase-6647) |
+| 6648 | [Ion ancestry tracer, phase 6648](results/growth/phases/6605-6654.md#phase-6648) |
+| 6649 | [Ion ancestry tracer, phase 6649](results/growth/phases/6605-6654.md#phase-6649) |
+| 6650 | [Ion ancestry tracer, phase 6650](results/growth/phases/6605-6654.md#phase-6650) |
+| 6651 | [Ion ancestry tracer, phase 6651](results/growth/phases/6605-6654.md#phase-6651) |
+| 6652 | [Ion ancestry tracer, phase 6652](results/growth/phases/6605-6654.md#phase-6652) |
+| 6653 | [Ion ancestry tracer, phase 6653](results/growth/phases/6605-6654.md#phase-6653) |
+| 6654 | [Ion ancestry tracer, phase 6654](results/growth/phases/6605-6654.md#phase-6654) |
+| 6655 | [Ion ancestry tracer, phase 6655](results/growth/phases/6655-6704.md#phase-6655) |
+| 6656 | [Ion ancestry tracer, phase 6656](results/growth/phases/6655-6704.md#phase-6656) |
+| 6657 | [Ion ancestry tracer, phase 6657](results/growth/phases/6655-6704.md#phase-6657) |
+| 6658 | [Ion ancestry tracer, phase 6658](results/growth/phases/6655-6704.md#phase-6658) |
+| 6659 | [Ion ancestry tracer, phase 6659](results/growth/phases/6655-6704.md#phase-6659) |
+| 6660 | [Ion ancestry tracer, phase 6660](results/growth/phases/6655-6704.md#phase-6660) |
+| 6661 | [Ion ancestry tracer, phase 6661](results/growth/phases/6655-6704.md#phase-6661) |
+| 6662 | [Ion ancestry tracer, phase 6662](results/growth/phases/6655-6704.md#phase-6662) |
+| 6663 | [Ion ancestry tracer, phase 6663](results/growth/phases/6655-6704.md#phase-6663) |
+| 6664 | [Ion ancestry tracer, phase 6664](results/growth/phases/6655-6704.md#phase-6664) |
+| 6665 | [Ion ancestry tracer, phase 6665](results/growth/phases/6655-6704.md#phase-6665) |
+| 6666 | [Ion ancestry tracer, phase 6666](results/growth/phases/6655-6704.md#phase-6666) |
+| 6667 | [Ion ancestry tracer, phase 6667](results/growth/phases/6655-6704.md#phase-6667) |
+| 6668 | [Ion ancestry tracer, phase 6668](results/growth/phases/6655-6704.md#phase-6668) |
+| 6669 | [Ion ancestry tracer, phase 6669](results/growth/phases/6655-6704.md#phase-6669) |
+| 6670 | [Ion ancestry tracer, phase 6670](results/growth/phases/6655-6704.md#phase-6670) |
+| 6671 | [Ion ancestry tracer, phase 6671](results/growth/phases/6655-6704.md#phase-6671) |
+| 6672 | [Ion ancestry tracer, phase 6672](results/growth/phases/6655-6704.md#phase-6672) |
+| 6673 | [Ion ancestry tracer, phase 6673](results/growth/phases/6655-6704.md#phase-6673) |
+| 6674 | [Ion ancestry tracer, phase 6674](results/growth/phases/6655-6704.md#phase-6674) |
+| 6675 | [Ion ancestry tracer, phase 6675](results/growth/phases/6655-6704.md#phase-6675) |
+| 6676 | [Ion ancestry tracer, phase 6676](results/growth/phases/6655-6704.md#phase-6676) |
+| 6677 | [Ion ancestry tracer, phase 6677](results/growth/phases/6655-6704.md#phase-6677) |
+| 6678 | [Ion ancestry tracer, phase 6678](results/growth/phases/6655-6704.md#phase-6678) |
+| 6679 | [Ion ancestry tracer, phase 6679](results/growth/phases/6655-6704.md#phase-6679) |
+| 6680 | [Ion ancestry tracer, phase 6680](results/growth/phases/6655-6704.md#phase-6680) |
+| 6681 | [Ion ancestry tracer, phase 6681](results/growth/phases/6655-6704.md#phase-6681) |
+| 6682 | [Ion ancestry tracer, phase 6682](results/growth/phases/6655-6704.md#phase-6682) |
+| 6683 | [Ion ancestry tracer, phase 6683](results/growth/phases/6655-6704.md#phase-6683) |
+| 6684 | [Ion ancestry tracer, phase 6684](results/growth/phases/6655-6704.md#phase-6684) |
+| 6685 | [Ion ancestry tracer, phase 6685](results/growth/phases/6655-6704.md#phase-6685) |
+| 6686 | [Ion ancestry tracer, phase 6686](results/growth/phases/6655-6704.md#phase-6686) |
+| 6687 | [Ion ancestry tracer, phase 6687](results/growth/phases/6655-6704.md#phase-6687) |
+| 6688 | [Ion ancestry tracer, phase 6688](results/growth/phases/6655-6704.md#phase-6688) |
+| 6689 | [Ion ancestry tracer, phase 6689](results/growth/phases/6655-6704.md#phase-6689) |
+| 6690 | [Ion ancestry tracer, phase 6690](results/growth/phases/6655-6704.md#phase-6690) |
+| 6691 | [Ion ancestry tracer, phase 6691](results/growth/phases/6655-6704.md#phase-6691) |
+| 6692 | [Ion ancestry tracer, phase 6692](results/growth/phases/6655-6704.md#phase-6692) |
+| 6693 | [Ion ancestry tracer, phase 6693](results/growth/phases/6655-6704.md#phase-6693) |
+| 6694 | [Ion ancestry tracer, phase 6694](results/growth/phases/6655-6704.md#phase-6694) |
+| 6695 | [Ion ancestry tracer, phase 6695](results/growth/phases/6655-6704.md#phase-6695) |
+| 6696 | [Ion ancestry tracer, phase 6696](results/growth/phases/6655-6704.md#phase-6696) |
+| 6697 | [Ion ancestry tracer, phase 6697](results/growth/phases/6655-6704.md#phase-6697) |
+| 6698 | [Ion ancestry tracer, phase 6698](results/growth/phases/6655-6704.md#phase-6698) |
+| 6699 | [Ion ancestry tracer, phase 6699](results/growth/phases/6655-6704.md#phase-6699) |
+| 6700 | [Ion ancestry tracer, phase 6700](results/growth/phases/6655-6704.md#phase-6700) |
+| 6701 | [Ion ancestry tracer, phase 6701](results/growth/phases/6655-6704.md#phase-6701) |
+| 6702 | [Ion ancestry tracer, phase 6702](results/growth/phases/6655-6704.md#phase-6702) |
+| 6703 | [Ion ancestry tracer, phase 6703](results/growth/phases/6655-6704.md#phase-6703) |
+| 6704 | [Ion ancestry tracer, phase 6704](results/growth/phases/6655-6704.md#phase-6704) |
+| 6705 | [Ion ancestry tracer, phase 6705](results/growth/phases/6705-6754.md#phase-6705) |
+| 6706 | [Ion ancestry tracer, phase 6706](results/growth/phases/6705-6754.md#phase-6706) |
+| 6707 | [Ion ancestry tracer, phase 6707](results/growth/phases/6705-6754.md#phase-6707) |
+| 6708 | [Ion ancestry tracer, phase 6708](results/growth/phases/6705-6754.md#phase-6708) |
+| 6709 | [Ion ancestry tracer, phase 6709](results/growth/phases/6705-6754.md#phase-6709) |
+| 6710 | [Ion ancestry tracer, phase 6710](results/growth/phases/6705-6754.md#phase-6710) |
+| 6711 | [Ion ancestry tracer, phase 6711](results/growth/phases/6705-6754.md#phase-6711) |
+| 6712 | [Ion ancestry tracer, phase 6712](results/growth/phases/6705-6754.md#phase-6712) |
+| 6713 | [Ion ancestry tracer, phase 6713](results/growth/phases/6705-6754.md#phase-6713) |
+| 6714 | [Ion ancestry tracer, phase 6714](results/growth/phases/6705-6754.md#phase-6714) |
+| 6715 | [Ion ancestry tracer, phase 6715](results/growth/phases/6705-6754.md#phase-6715) |
+| 6716 | [Ion ancestry tracer, phase 6716](results/growth/phases/6705-6754.md#phase-6716) |
+| 6717 | [Ion ancestry tracer, phase 6717](results/growth/phases/6705-6754.md#phase-6717) |
+| 6718 | [Ion ancestry tracer, phase 6718](results/growth/phases/6705-6754.md#phase-6718) |
+| 6719 | [Ion ancestry tracer, phase 6719](results/growth/phases/6705-6754.md#phase-6719) |
+| 6720 | [Ion ancestry tracer, phase 6720](results/growth/phases/6705-6754.md#phase-6720) |
+| 6721 | [Ion ancestry tracer, phase 6721](results/growth/phases/6705-6754.md#phase-6721) |
+| 6722 | [Ion ancestry tracer, phase 6722](results/growth/phases/6705-6754.md#phase-6722) |
+| 6723 | [Ion ancestry tracer, phase 6723](results/growth/phases/6705-6754.md#phase-6723) |
+| 6724 | [Ion ancestry tracer, phase 6724](results/growth/phases/6705-6754.md#phase-6724) |
+| 6725 | [Ion ancestry tracer, phase 6725](results/growth/phases/6705-6754.md#phase-6725) |
+| 6726 | [Ion ancestry tracer, phase 6726](results/growth/phases/6705-6754.md#phase-6726) |
+| 6727 | [Ion ancestry tracer, phase 6727](results/growth/phases/6705-6754.md#phase-6727) |
+| 6728 | [Ion ancestry tracer, phase 6728](results/growth/phases/6705-6754.md#phase-6728) |
+| 6729 | [Ion ancestry tracer, phase 6729](results/growth/phases/6705-6754.md#phase-6729) |
+| 6730 | [Ion ancestry tracer, phase 6730](results/growth/phases/6705-6754.md#phase-6730) |
+| 6731 | [Ion ancestry tracer, phase 6731](results/growth/phases/6705-6754.md#phase-6731) |
+| 6732 | [Ion ancestry tracer, phase 6732](results/growth/phases/6705-6754.md#phase-6732) |
+| 6733 | [Ion ancestry tracer, phase 6733](results/growth/phases/6705-6754.md#phase-6733) |
+| 6734 | [Ion ancestry tracer, phase 6734](results/growth/phases/6705-6754.md#phase-6734) |
+| 6735 | [Ion ancestry tracer, phase 6735](results/growth/phases/6705-6754.md#phase-6735) |
+| 6736 | [Ion ancestry tracer, phase 6736](results/growth/phases/6705-6754.md#phase-6736) |
+| 6737 | [Ion ancestry tracer, phase 6737](results/growth/phases/6705-6754.md#phase-6737) |
+| 6738 | [Ion ancestry tracer, phase 6738](results/growth/phases/6705-6754.md#phase-6738) |
+| 6739 | [Ion ancestry tracer, phase 6739](results/growth/phases/6705-6754.md#phase-6739) |
+| 6740 | [Ion ancestry tracer, phase 6740](results/growth/phases/6705-6754.md#phase-6740) |
+| 6741 | [Ion ancestry tracer, phase 6741](results/growth/phases/6705-6754.md#phase-6741) |
+| 6742 | [Ion ancestry tracer, phase 6742](results/growth/phases/6705-6754.md#phase-6742) |
+| 6743 | [Ion ancestry tracer, phase 6743](results/growth/phases/6705-6754.md#phase-6743) |
+| 6744 | [Ion ancestry tracer, phase 6744](results/growth/phases/6705-6754.md#phase-6744) |
+| 6745 | [Ion ancestry tracer, phase 6745](results/growth/phases/6705-6754.md#phase-6745) |
+| 6746 | [Ion ancestry tracer, phase 6746](results/growth/phases/6705-6754.md#phase-6746) |
+| 6747 | [Ion ancestry tracer, phase 6747](results/growth/phases/6705-6754.md#phase-6747) |
+| 6748 | [Ion ancestry tracer, phase 6748](results/growth/phases/6705-6754.md#phase-6748) |
+| 6749 | [Ion ancestry tracer, phase 6749](results/growth/phases/6705-6754.md#phase-6749) |
+| 6750 | [Ion ancestry tracer, phase 6750](results/growth/phases/6705-6754.md#phase-6750) |
+| 6751 | [Ion ancestry tracer, phase 6751](results/growth/phases/6705-6754.md#phase-6751) |
+| 6752 | [Ion ancestry tracer, phase 6752](results/growth/phases/6705-6754.md#phase-6752) |
+| 6753 | [Ion ancestry tracer, phase 6753](results/growth/phases/6705-6754.md#phase-6753) |
+| 6754 | [Ion ancestry tracer, phase 6754](results/growth/phases/6705-6754.md#phase-6754) |
+| 6755 | [Ion ancestry tracer, phase 6755](results/growth/phases/6755-6804.md#phase-6755) |
+| 6756 | [Ion ancestry tracer, phase 6756](results/growth/phases/6755-6804.md#phase-6756) |
+| 6757 | [Ion ancestry tracer, phase 6757](results/growth/phases/6755-6804.md#phase-6757) |
+| 6758 | [Ion ancestry tracer, phase 6758](results/growth/phases/6755-6804.md#phase-6758) |
+| 6759 | [Ion ancestry tracer, phase 6759](results/growth/phases/6755-6804.md#phase-6759) |
+| 6760 | [Ion ancestry tracer, phase 6760](results/growth/phases/6755-6804.md#phase-6760) |
+| 6761 | [Ion ancestry tracer, phase 6761](results/growth/phases/6755-6804.md#phase-6761) |
+| 6762 | [Ion ancestry tracer, phase 6762](results/growth/phases/6755-6804.md#phase-6762) |
+| 6763 | [Ion ancestry tracer, phase 6763](results/growth/phases/6755-6804.md#phase-6763) |
+| 6764 | [Ion ancestry tracer, phase 6764](results/growth/phases/6755-6804.md#phase-6764) |
+| 6765 | [Ion ancestry tracer, phase 6765](results/growth/phases/6755-6804.md#phase-6765) |
+| 6766 | [Ion ancestry tracer, phase 6766](results/growth/phases/6755-6804.md#phase-6766) |
+| 6767 | [Ion ancestry tracer, phase 6767](results/growth/phases/6755-6804.md#phase-6767) |
+| 6768 | [Ion ancestry tracer, phase 6768](results/growth/phases/6755-6804.md#phase-6768) |
+| 6769 | [Ion ancestry tracer, phase 6769](results/growth/phases/6755-6804.md#phase-6769) |
+| 6770 | [Ion ancestry tracer, phase 6770](results/growth/phases/6755-6804.md#phase-6770) |
+| 6771 | [Ion ancestry tracer, phase 6771](results/growth/phases/6755-6804.md#phase-6771) |
+| 6772 | [Ion ancestry tracer, phase 6772](results/growth/phases/6755-6804.md#phase-6772) |
+| 6773 | [Ion ancestry tracer, phase 6773](results/growth/phases/6755-6804.md#phase-6773) |
+| 6774 | [Ion ancestry tracer, phase 6774](results/growth/phases/6755-6804.md#phase-6774) |
+| 6775 | [Ion ancestry tracer, phase 6775](results/growth/phases/6755-6804.md#phase-6775) |
+| 6776 | [Ion ancestry tracer, phase 6776](results/growth/phases/6755-6804.md#phase-6776) |
+| 6777 | [Ion ancestry tracer, phase 6777](results/growth/phases/6755-6804.md#phase-6777) |
+| 6778 | [Ion ancestry tracer, phase 6778](results/growth/phases/6755-6804.md#phase-6778) |
+| 6779 | [Exact error and sphere bound, phase 6779](results/growth/phases/6755-6804.md#phase-6779) |
+| 6780 | [Exact error and sphere bound, phase 6780](results/growth/phases/6755-6804.md#phase-6780) |
+| 6781 | [Exact error and sphere bound, phase 6781](results/growth/phases/6755-6804.md#phase-6781) |
+| 6782 | [Exact error and sphere bound, phase 6782](results/growth/phases/6755-6804.md#phase-6782) |
+| 6783 | [Exact error and sphere bound, phase 6783](results/growth/phases/6755-6804.md#phase-6783) |
+| 6784 | [Exact error and sphere bound, phase 6784](results/growth/phases/6755-6804.md#phase-6784) |
+| 6785 | [Exact error and sphere bound, phase 6785](results/growth/phases/6755-6804.md#phase-6785) |
+| 6786 | [Exact error and sphere bound, phase 6786](results/growth/phases/6755-6804.md#phase-6786) |
+| 6787 | [Exact error and sphere bound, phase 6787](results/growth/phases/6755-6804.md#phase-6787) |
+| 6788 | [Exact error and sphere bound, phase 6788](results/growth/phases/6755-6804.md#phase-6788) |
+| 6789 | [Exact error and sphere bound, phase 6789](results/growth/phases/6755-6804.md#phase-6789) |
+| 6790 | [Exact error and sphere bound, phase 6790](results/growth/phases/6755-6804.md#phase-6790) |
+| 6791 | [Exact error and sphere bound, phase 6791](results/growth/phases/6755-6804.md#phase-6791) |
+| 6792 | [Exact error and sphere bound, phase 6792](results/growth/phases/6755-6804.md#phase-6792) |
+| 6793 | [Exact error and sphere bound, phase 6793](results/growth/phases/6755-6804.md#phase-6793) |
+| 6794 | [Exact error and sphere bound, phase 6794](results/growth/phases/6755-6804.md#phase-6794) |
+| 6795 | [Exact error and sphere bound, phase 6795](results/growth/phases/6755-6804.md#phase-6795) |
+| 6796 | [Exact error and sphere bound, phase 6796](results/growth/phases/6755-6804.md#phase-6796) |
+| 6797 | [Exact error and sphere bound, phase 6797](results/growth/phases/6755-6804.md#phase-6797) |
+| 6798 | [Exact error and sphere bound, phase 6798](results/growth/phases/6755-6804.md#phase-6798) |
+| 6799 | [Exact error and sphere bound, phase 6799](results/growth/phases/6755-6804.md#phase-6799) |
+| 6800 | [Exact error and sphere bound, phase 6800](results/growth/phases/6755-6804.md#phase-6800) |
+| 6801 | [Exact error and sphere bound, phase 6801](results/growth/phases/6755-6804.md#phase-6801) |
+| 6802 | [Exact error and sphere bound, phase 6802](results/growth/phases/6755-6804.md#phase-6802) |
+| 6803 | [Exact error and sphere bound, phase 6803](results/growth/phases/6755-6804.md#phase-6803) |
+| 6804 | [Exact error and sphere bound, phase 6804](results/growth/phases/6755-6804.md#phase-6804) |
+| 6805 | [Exact error and sphere bound, phase 6805](results/growth/phases/6805-6854.md#phase-6805) |
+| 6806 | [Exact error and sphere bound, phase 6806](results/growth/phases/6805-6854.md#phase-6806) |
+| 6807 | [Exact error and sphere bound, phase 6807](results/growth/phases/6805-6854.md#phase-6807) |
+| 6808 | [Exact error and sphere bound, phase 6808](results/growth/phases/6805-6854.md#phase-6808) |
+| 6809 | [Exact error and sphere bound, phase 6809](results/growth/phases/6805-6854.md#phase-6809) |
+| 6810 | [Exact error and sphere bound, phase 6810](results/growth/phases/6805-6854.md#phase-6810) |
+| 6811 | [Exact error and sphere bound, phase 6811](results/growth/phases/6805-6854.md#phase-6811) |
+| 6812 | [Exact error and sphere bound, phase 6812](results/growth/phases/6805-6854.md#phase-6812) |
+| 6813 | [Exact error and sphere bound, phase 6813](results/growth/phases/6805-6854.md#phase-6813) |
+| 6814 | [Exact error and sphere bound, phase 6814](results/growth/phases/6805-6854.md#phase-6814) |
+| 6815 | [Exact error and sphere bound, phase 6815](results/growth/phases/6805-6854.md#phase-6815) |
+| 6816 | [Exact error and sphere bound, phase 6816](results/growth/phases/6805-6854.md#phase-6816) |
+| 6817 | [Exact error and sphere bound, phase 6817](results/growth/phases/6805-6854.md#phase-6817) |
+| 6818 | [Exact error and sphere bound, phase 6818](results/growth/phases/6805-6854.md#phase-6818) |
+| 6819 | [Exact error and sphere bound, phase 6819](results/growth/phases/6805-6854.md#phase-6819) |
+| 6820 | [Exact error and sphere bound, phase 6820](results/growth/phases/6805-6854.md#phase-6820) |
+| 6821 | [Exact error and sphere bound, phase 6821](results/growth/phases/6805-6854.md#phase-6821) |
+| 6822 | [Exact error and sphere bound, phase 6822](results/growth/phases/6805-6854.md#phase-6822) |
+| 6823 | [Exact error and sphere bound, phase 6823](results/growth/phases/6805-6854.md#phase-6823) |
+| 6824 | [Exact error and sphere bound, phase 6824](results/growth/phases/6805-6854.md#phase-6824) |
+| 6825 | [Exact error and sphere bound, phase 6825](results/growth/phases/6805-6854.md#phase-6825) |
+| 6826 | [Exact error and sphere bound, phase 6826](results/growth/phases/6805-6854.md#phase-6826) |
+| 6827 | [Exact error and sphere bound, phase 6827](results/growth/phases/6805-6854.md#phase-6827) |
+| 6828 | [Exact error and sphere bound, phase 6828](results/growth/phases/6805-6854.md#phase-6828) |
+| 6829 | [Exact error and sphere bound, phase 6829](results/growth/phases/6805-6854.md#phase-6829) |
+| 6830 | [Exact error and sphere bound, phase 6830](results/growth/phases/6805-6854.md#phase-6830) |
+| 6831 | [Exact error and sphere bound, phase 6831](results/growth/phases/6805-6854.md#phase-6831) |
+| 6832 | [Exact error and sphere bound, phase 6832](results/growth/phases/6805-6854.md#phase-6832) |
+| 6833 | [Exact error and sphere bound, phase 6833](results/growth/phases/6805-6854.md#phase-6833) |
+| 6834 | [Exact error and sphere bound, phase 6834](results/growth/phases/6805-6854.md#phase-6834) |
+| 6835 | [Exact error and sphere bound, phase 6835](results/growth/phases/6805-6854.md#phase-6835) |
+| 6836 | [Exact error and sphere bound, phase 6836](results/growth/phases/6805-6854.md#phase-6836) |
+| 6837 | [Exact error and sphere bound, phase 6837](results/growth/phases/6805-6854.md#phase-6837) |
+| 6838 | [Exact error and sphere bound, phase 6838](results/growth/phases/6805-6854.md#phase-6838) |
+| 6839 | [Exact error and sphere bound, phase 6839](results/growth/phases/6805-6854.md#phase-6839) |
+| 6840 | [Exact error and sphere bound, phase 6840](results/growth/phases/6805-6854.md#phase-6840) |
+| 6841 | [Exact error and sphere bound, phase 6841](results/growth/phases/6805-6854.md#phase-6841) |
+| 6842 | [Exact error and sphere bound, phase 6842](results/growth/phases/6805-6854.md#phase-6842) |
+| 6843 | [Exact error and sphere bound, phase 6843](results/growth/phases/6805-6854.md#phase-6843) |
+| 6844 | [Exact error and sphere bound, phase 6844](results/growth/phases/6805-6854.md#phase-6844) |
+| 6845 | [Exact error and sphere bound, phase 6845](results/growth/phases/6805-6854.md#phase-6845) |
+| 6846 | [Exact error and sphere bound, phase 6846](results/growth/phases/6805-6854.md#phase-6846) |
+| 6847 | [Exact error and sphere bound, phase 6847](results/growth/phases/6805-6854.md#phase-6847) |
+| 6848 | [Exact error and sphere bound, phase 6848](results/growth/phases/6805-6854.md#phase-6848) |
+| 6849 | [Exact error and sphere bound, phase 6849](results/growth/phases/6805-6854.md#phase-6849) |
+| 6850 | [Exact error and sphere bound, phase 6850](results/growth/phases/6805-6854.md#phase-6850) |
+| 6851 | [Exact error and sphere bound, phase 6851](results/growth/phases/6805-6854.md#phase-6851) |
+| 6852 | [Exact error and sphere bound, phase 6852](results/growth/phases/6805-6854.md#phase-6852) |
+| 6853 | [Exact error and sphere bound, phase 6853](results/growth/phases/6805-6854.md#phase-6853) |
+| 6854 | [Exact error and sphere bound, phase 6854](results/growth/phases/6805-6854.md#phase-6854) |
+| 6855 | [Exact error and sphere bound, phase 6855](results/growth/phases/6855-6904.md#phase-6855) |
+| 6856 | [Exact error and sphere bound, phase 6856](results/growth/phases/6855-6904.md#phase-6856) |
+| 6857 | [Exact error and sphere bound, phase 6857](results/growth/phases/6855-6904.md#phase-6857) |
+| 6858 | [Exact error and sphere bound, phase 6858](results/growth/phases/6855-6904.md#phase-6858) |
+| 6859 | [Exact error and sphere bound, phase 6859](results/growth/phases/6855-6904.md#phase-6859) |
+| 6860 | [Exact error and sphere bound, phase 6860](results/growth/phases/6855-6904.md#phase-6860) |
+| 6861 | [Exact error and sphere bound, phase 6861](results/growth/phases/6855-6904.md#phase-6861) |
+| 6862 | [Exact error and sphere bound, phase 6862](results/growth/phases/6855-6904.md#phase-6862) |
+| 6863 | [Exact error and sphere bound, phase 6863](results/growth/phases/6855-6904.md#phase-6863) |
+| 6864 | [Exact error and sphere bound, phase 6864](results/growth/phases/6855-6904.md#phase-6864) |
+| 6865 | [Exact error and sphere bound, phase 6865](results/growth/phases/6855-6904.md#phase-6865) |
+| 6866 | [Exact error and sphere bound, phase 6866](results/growth/phases/6855-6904.md#phase-6866) |
+| 6867 | [Exact error and sphere bound, phase 6867](results/growth/phases/6855-6904.md#phase-6867) |
+| 6868 | [Exact error and sphere bound, phase 6868](results/growth/phases/6855-6904.md#phase-6868) |
+| 6869 | [Exact error and sphere bound, phase 6869](results/growth/phases/6855-6904.md#phase-6869) |
+| 6870 | [Exact error and sphere bound, phase 6870](results/growth/phases/6855-6904.md#phase-6870) |
+| 6871 | [Exact error and sphere bound, phase 6871](results/growth/phases/6855-6904.md#phase-6871) |
+| 6872 | [Exact error and sphere bound, phase 6872](results/growth/phases/6855-6904.md#phase-6872) |
+| 6873 | [Exact error and sphere bound, phase 6873](results/growth/phases/6855-6904.md#phase-6873) |
+| 6874 | [Exact error and sphere bound, phase 6874](results/growth/phases/6855-6904.md#phase-6874) |
+| 6875 | [Exact error and sphere bound, phase 6875](results/growth/phases/6855-6904.md#phase-6875) |
+| 6876 | [Exact error and sphere bound, phase 6876](results/growth/phases/6855-6904.md#phase-6876) |
+| 6877 | [Exact error and sphere bound, phase 6877](results/growth/phases/6855-6904.md#phase-6877) |
+| 6878 | [Exact error and sphere bound, phase 6878](results/growth/phases/6855-6904.md#phase-6878) |
+| 6879 | [Exact error and sphere bound, phase 6879](results/growth/phases/6855-6904.md#phase-6879) |
+| 6880 | [Exact error and sphere bound, phase 6880](results/growth/phases/6855-6904.md#phase-6880) |
+| 6881 | [Exact error and sphere bound, phase 6881](results/growth/phases/6855-6904.md#phase-6881) |
+| 6882 | [Exact error and sphere bound, phase 6882](results/growth/phases/6855-6904.md#phase-6882) |
+| 6883 | [Exact error and sphere bound, phase 6883](results/growth/phases/6855-6904.md#phase-6883) |
+| 6884 | [Exact error and sphere bound, phase 6884](results/growth/phases/6855-6904.md#phase-6884) |
+| 6885 | [Exact error and sphere bound, phase 6885](results/growth/phases/6855-6904.md#phase-6885) |
+| 6886 | [Exact error and sphere bound, phase 6886](results/growth/phases/6855-6904.md#phase-6886) |
+| 6887 | [Exact error and sphere bound, phase 6887](results/growth/phases/6855-6904.md#phase-6887) |
+| 6888 | [Exact error and sphere bound, phase 6888](results/growth/phases/6855-6904.md#phase-6888) |
+| 6889 | [Exact error and sphere bound, phase 6889](results/growth/phases/6855-6904.md#phase-6889) |
+| 6890 | [Exact error and sphere bound, phase 6890](results/growth/phases/6855-6904.md#phase-6890) |
+| 6891 | [Exact error and sphere bound, phase 6891](results/growth/phases/6855-6904.md#phase-6891) |
+| 6892 | [Exact error and sphere bound, phase 6892](results/growth/phases/6855-6904.md#phase-6892) |
+| 6893 | [Exact error and sphere bound, phase 6893](results/growth/phases/6855-6904.md#phase-6893) |
+| 6894 | [Exact error and sphere bound, phase 6894](results/growth/phases/6855-6904.md#phase-6894) |
+| 6895 | [Exact error and sphere bound, phase 6895](results/growth/phases/6855-6904.md#phase-6895) |
+| 6896 | [Exact error and sphere bound, phase 6896](results/growth/phases/6855-6904.md#phase-6896) |
+| 6897 | [Exact error and sphere bound, phase 6897](results/growth/phases/6855-6904.md#phase-6897) |
+| 6898 | [Exact error and sphere bound, phase 6898](results/growth/phases/6855-6904.md#phase-6898) |
+| 6899 | [Exact error and sphere bound, phase 6899](results/growth/phases/6855-6904.md#phase-6899) |
+| 6900 | [Exact error and sphere bound, phase 6900](results/growth/phases/6855-6904.md#phase-6900) |
+| 6901 | [Exact error and sphere bound, phase 6901](results/growth/phases/6855-6904.md#phase-6901) |
+| 6902 | [Exact error and sphere bound, phase 6902](results/growth/phases/6855-6904.md#phase-6902) |
+| 6903 | [Exact error and sphere bound, phase 6903](results/growth/phases/6855-6904.md#phase-6903) |
+| 6904 | [Exact error and sphere bound, phase 6904](results/growth/phases/6855-6904.md#phase-6904) |
+| 6905 | [Exact error and sphere bound, phase 6905](results/growth/phases/6905-6954.md#phase-6905) |
+| 6906 | [Exact error and sphere bound, phase 6906](results/growth/phases/6905-6954.md#phase-6906) |
+| 6907 | [Exact error and sphere bound, phase 6907](results/growth/phases/6905-6954.md#phase-6907) |
+| 6908 | [Exact error and sphere bound, phase 6908](results/growth/phases/6905-6954.md#phase-6908) |
+| 6909 | [Exact error and sphere bound, phase 6909](results/growth/phases/6905-6954.md#phase-6909) |
+| 6910 | [Exact error and sphere bound, phase 6910](results/growth/phases/6905-6954.md#phase-6910) |
+| 6911 | [Exact error and sphere bound, phase 6911](results/growth/phases/6905-6954.md#phase-6911) |
+| 6912 | [Exact error and sphere bound, phase 6912](results/growth/phases/6905-6954.md#phase-6912) |
+| 6913 | [Exact error and sphere bound, phase 6913](results/growth/phases/6905-6954.md#phase-6913) |
+| 6914 | [Exact error and sphere bound, phase 6914](results/growth/phases/6905-6954.md#phase-6914) |
+| 6915 | [Exact error and sphere bound, phase 6915](results/growth/phases/6905-6954.md#phase-6915) |
+| 6916 | [Exact error and sphere bound, phase 6916](results/growth/phases/6905-6954.md#phase-6916) |
+| 6917 | [Exact error and sphere bound, phase 6917](results/growth/phases/6905-6954.md#phase-6917) |
+| 6918 | [Exact error and sphere bound, phase 6918](results/growth/phases/6905-6954.md#phase-6918) |
+| 6919 | [Exact error and sphere bound, phase 6919](results/growth/phases/6905-6954.md#phase-6919) |
+| 6920 | [Exact error and sphere bound, phase 6920](results/growth/phases/6905-6954.md#phase-6920) |
+| 6921 | [Exact error and sphere bound, phase 6921](results/growth/phases/6905-6954.md#phase-6921) |
+| 6922 | [Exact error and sphere bound, phase 6922](results/growth/phases/6905-6954.md#phase-6922) |
+| 6923 | [Exact error and sphere bound, phase 6923](results/growth/phases/6905-6954.md#phase-6923) |
+| 6924 | [Exact error and sphere bound, phase 6924](results/growth/phases/6905-6954.md#phase-6924) |
+| 6925 | [Exact error and sphere bound, phase 6925](results/growth/phases/6905-6954.md#phase-6925) |
+| 6926 | [Exact error and sphere bound, phase 6926](results/growth/phases/6905-6954.md#phase-6926) |
+| 6927 | [Exact error and sphere bound, phase 6927](results/growth/phases/6905-6954.md#phase-6927) |
+| 6928 | [Exact error and sphere bound, phase 6928](results/growth/phases/6905-6954.md#phase-6928) |
+| 6929 | [Exact error and sphere bound, phase 6929](results/growth/phases/6905-6954.md#phase-6929) |
+| 6930 | [Exact error and sphere bound, phase 6930](results/growth/phases/6905-6954.md#phase-6930) |
+| 6931 | [Exact error and sphere bound, phase 6931](results/growth/phases/6905-6954.md#phase-6931) |
+| 6932 | [Exact error and sphere bound, phase 6932](results/growth/phases/6905-6954.md#phase-6932) |
+| 6933 | [Exact error and sphere bound, phase 6933](results/growth/phases/6905-6954.md#phase-6933) |
+| 6934 | [Exact error and sphere bound, phase 6934](results/growth/phases/6905-6954.md#phase-6934) |
+| 6935 | [Exact error and sphere bound, phase 6935](results/growth/phases/6905-6954.md#phase-6935) |
+| 6936 | [Exact error and sphere bound, phase 6936](results/growth/phases/6905-6954.md#phase-6936) |
+| 6937 | [Exact error and sphere bound, phase 6937](results/growth/phases/6905-6954.md#phase-6937) |
+| 6938 | [Exact error and sphere bound, phase 6938](results/growth/phases/6905-6954.md#phase-6938) |
+| 6939 | [Exact error and sphere bound, phase 6939](results/growth/phases/6905-6954.md#phase-6939) |
+| 6940 | [Exact error and sphere bound, phase 6940](results/growth/phases/6905-6954.md#phase-6940) |
+| 6941 | [Exact error and sphere bound, phase 6941](results/growth/phases/6905-6954.md#phase-6941) |
+| 6942 | [Exact error and sphere bound, phase 6942](results/growth/phases/6905-6954.md#phase-6942) |
+| 6943 | [Exact error and sphere bound, phase 6943](results/growth/phases/6905-6954.md#phase-6943) |
+| 6944 | [Exact error and sphere bound, phase 6944](results/growth/phases/6905-6954.md#phase-6944) |
+| 6945 | [Exact error and sphere bound, phase 6945](results/growth/phases/6905-6954.md#phase-6945) |
+| 6946 | [Exact error and sphere bound, phase 6946](results/growth/phases/6905-6954.md#phase-6946) |
+| 6947 | [Exact error and sphere bound, phase 6947](results/growth/phases/6905-6954.md#phase-6947) |
+| 6948 | [Exact error and sphere bound, phase 6948](results/growth/phases/6905-6954.md#phase-6948) |
+| 6949 | [Exact error and sphere bound, phase 6949](results/growth/phases/6905-6954.md#phase-6949) |
+| 6950 | [Exact error and sphere bound, phase 6950](results/growth/phases/6905-6954.md#phase-6950) |
+| 6951 | [Exact error and sphere bound, phase 6951](results/growth/phases/6905-6954.md#phase-6951) |
+| 6952 | [Exact error and sphere bound, phase 6952](results/growth/phases/6905-6954.md#phase-6952) |
+| 6953 | [Exact error and sphere bound, phase 6953](results/growth/phases/6905-6954.md#phase-6953) |
+| 6954 | [Exact error and sphere bound, phase 6954](results/growth/phases/6905-6954.md#phase-6954) |
+| 6955 | [Exact error and sphere bound, phase 6955](results/growth/phases/6955-7004.md#phase-6955) |
+| 6956 | [Exact error and sphere bound, phase 6956](results/growth/phases/6955-7004.md#phase-6956) |
+| 6957 | [Exact error and sphere bound, phase 6957](results/growth/phases/6955-7004.md#phase-6957) |
+| 6958 | [Exact error and sphere bound, phase 6958](results/growth/phases/6955-7004.md#phase-6958) |
+| 6959 | [Exact error and sphere bound, phase 6959](results/growth/phases/6955-7004.md#phase-6959) |
+| 6960 | [Exact error and sphere bound, phase 6960](results/growth/phases/6955-7004.md#phase-6960) |
+| 6961 | [Exact error and sphere bound, phase 6961](results/growth/phases/6955-7004.md#phase-6961) |
+| 6962 | [Exact error and sphere bound, phase 6962](results/growth/phases/6955-7004.md#phase-6962) |
+| 6963 | [Exact error and sphere bound, phase 6963](results/growth/phases/6955-7004.md#phase-6963) |
+| 6964 | [Exact error and sphere bound, phase 6964](results/growth/phases/6955-7004.md#phase-6964) |
+| 6965 | [Exact error and sphere bound, phase 6965](results/growth/phases/6955-7004.md#phase-6965) |
+| 6966 | [Exact error and sphere bound, phase 6966](results/growth/phases/6955-7004.md#phase-6966) |
+| 6967 | [Exact error and sphere bound, phase 6967](results/growth/phases/6955-7004.md#phase-6967) |
+| 6968 | [Exact error and sphere bound, phase 6968](results/growth/phases/6955-7004.md#phase-6968) |
+| 6969 | [Exact error and sphere bound, phase 6969](results/growth/phases/6955-7004.md#phase-6969) |
+| 6970 | [Exact error and sphere bound, phase 6970](results/growth/phases/6955-7004.md#phase-6970) |
+| 6971 | [Exact error and sphere bound, phase 6971](results/growth/phases/6955-7004.md#phase-6971) |
+| 6972 | [Exact error and sphere bound, phase 6972](results/growth/phases/6955-7004.md#phase-6972) |
+| 6973 | [Exact error and sphere bound, phase 6973](results/growth/phases/6955-7004.md#phase-6973) |
+| 6974 | [Exact error and sphere bound, phase 6974](results/growth/phases/6955-7004.md#phase-6974) |
+| 6975 | [Exact error and sphere bound, phase 6975](results/growth/phases/6955-7004.md#phase-6975) |
+| 6976 | [Exact error and sphere bound, phase 6976](results/growth/phases/6955-7004.md#phase-6976) |
+| 6977 | [Exact error and sphere bound, phase 6977](results/growth/phases/6955-7004.md#phase-6977) |
+| 6978 | [Exact error and sphere bound, phase 6978](results/growth/phases/6955-7004.md#phase-6978) |
+| 6979 | [Exact error and sphere bound, phase 6979](results/growth/phases/6955-7004.md#phase-6979) |
+| 6980 | [Exact error and sphere bound, phase 6980](results/growth/phases/6955-7004.md#phase-6980) |
+| 6981 | [Exact error and sphere bound, phase 6981](results/growth/phases/6955-7004.md#phase-6981) |
+| 6982 | [Exact error and sphere bound, phase 6982](results/growth/phases/6955-7004.md#phase-6982) |
+| 6983 | [Exact error and sphere bound, phase 6983](results/growth/phases/6955-7004.md#phase-6983) |
+| 6984 | [Exact error and sphere bound, phase 6984](results/growth/phases/6955-7004.md#phase-6984) |
+| 6985 | [Exact error and sphere bound, phase 6985](results/growth/phases/6955-7004.md#phase-6985) |
+| 6986 | [Exact error and sphere bound, phase 6986](results/growth/phases/6955-7004.md#phase-6986) |
+| 6987 | [Exact error and sphere bound, phase 6987](results/growth/phases/6955-7004.md#phase-6987) |
+| 6988 | [Exact error and sphere bound, phase 6988](results/growth/phases/6955-7004.md#phase-6988) |
+| 6989 | [Exact error and sphere bound, phase 6989](results/growth/phases/6955-7004.md#phase-6989) |
+| 6990 | [Exact error and sphere bound, phase 6990](results/growth/phases/6955-7004.md#phase-6990) |
+| 6991 | [Exact error and sphere bound, phase 6991](results/growth/phases/6955-7004.md#phase-6991) |
+| 6992 | [Exact error and sphere bound, phase 6992](results/growth/phases/6955-7004.md#phase-6992) |
+| 6993 | [Exact error and sphere bound, phase 6993](results/growth/phases/6955-7004.md#phase-6993) |
+| 6994 | [Exact error and sphere bound, phase 6994](results/growth/phases/6955-7004.md#phase-6994) |
+| 6995 | [Exact error and sphere bound, phase 6995](results/growth/phases/6955-7004.md#phase-6995) |
+| 6996 | [Exact error and sphere bound, phase 6996](results/growth/phases/6955-7004.md#phase-6996) |
+| 6997 | [Exact error and sphere bound, phase 6997](results/growth/phases/6955-7004.md#phase-6997) |
+| 6998 | [Exact error and sphere bound, phase 6998](results/growth/phases/6955-7004.md#phase-6998) |
+| 6999 | [Exact error and sphere bound, phase 6999](results/growth/phases/6955-7004.md#phase-6999) |
+| 7000 | [Exact error and sphere bound, phase 7000](results/growth/phases/6955-7004.md#phase-7000) |
+| 7001 | [Exact error and sphere bound, phase 7001](results/growth/phases/6955-7004.md#phase-7001) |
+| 7002 | [Exact error and sphere bound, phase 7002](results/growth/phases/6955-7004.md#phase-7002) |
+| 7003 | [Exact error and sphere bound, phase 7003](results/growth/phases/6955-7004.md#phase-7003) |
+| 7004 | [Exact error and sphere bound, phase 7004](results/growth/phases/6955-7004.md#phase-7004) |
+| 7005 | [Exact error and sphere bound, phase 7005](results/growth/phases/7005-7054.md#phase-7005) |
+| 7006 | [Exact error and sphere bound, phase 7006](results/growth/phases/7005-7054.md#phase-7006) |
+| 7007 | [Exact error and sphere bound, phase 7007](results/growth/phases/7005-7054.md#phase-7007) |
+| 7008 | [Exact error and sphere bound, phase 7008](results/growth/phases/7005-7054.md#phase-7008) |
+| 7009 | [Exact error and sphere bound, phase 7009](results/growth/phases/7005-7054.md#phase-7009) |
+| 7010 | [Exact error and sphere bound, phase 7010](results/growth/phases/7005-7054.md#phase-7010) |
+| 7011 | [Exact error and sphere bound, phase 7011](results/growth/phases/7005-7054.md#phase-7011) |
+| 7012 | [Exact error and sphere bound, phase 7012](results/growth/phases/7005-7054.md#phase-7012) |
+| 7013 | [Exact error and sphere bound, phase 7013](results/growth/phases/7005-7054.md#phase-7013) |
+| 7014 | [Exact error and sphere bound, phase 7014](results/growth/phases/7005-7054.md#phase-7014) |
+| 7015 | [Exact error and sphere bound, phase 7015](results/growth/phases/7005-7054.md#phase-7015) |
+| 7016 | [Exact error and sphere bound, phase 7016](results/growth/phases/7005-7054.md#phase-7016) |
+| 7017 | [Exact error and sphere bound, phase 7017](results/growth/phases/7005-7054.md#phase-7017) |
+| 7018 | [Exact error and sphere bound, phase 7018](results/growth/phases/7005-7054.md#phase-7018) |
+| 7019 | [Exact error and sphere bound, phase 7019](results/growth/phases/7005-7054.md#phase-7019) |
+| 7020 | [Exact error and sphere bound, phase 7020](results/growth/phases/7005-7054.md#phase-7020) |
+| 7021 | [Exact error and sphere bound, phase 7021](results/growth/phases/7005-7054.md#phase-7021) |
+| 7022 | [Exact error and sphere bound, phase 7022](results/growth/phases/7005-7054.md#phase-7022) |
+| 7023 | [Exact error and sphere bound, phase 7023](results/growth/phases/7005-7054.md#phase-7023) |
+| 7024 | [Exact error and sphere bound, phase 7024](results/growth/phases/7005-7054.md#phase-7024) |
+| 7025 | [Exact error and sphere bound, phase 7025](results/growth/phases/7005-7054.md#phase-7025) |
+| 7026 | [Exact error and sphere bound, phase 7026](results/growth/phases/7005-7054.md#phase-7026) |
+| 7027 | [Exact error and sphere bound, phase 7027](results/growth/phases/7005-7054.md#phase-7027) |
+| 7028 | [Exact error and sphere bound, phase 7028](results/growth/phases/7005-7054.md#phase-7028) |
+| 7029 | [Exact error and sphere bound, phase 7029](results/growth/phases/7005-7054.md#phase-7029) |
+| 7030 | [Exact error and sphere bound, phase 7030](results/growth/phases/7005-7054.md#phase-7030) |
+| 7031 | [Exact error and sphere bound, phase 7031](results/growth/phases/7005-7054.md#phase-7031) |
+| 7032 | [Exact error and sphere bound, phase 7032](results/growth/phases/7005-7054.md#phase-7032) |
+| 7033 | [Exact error and sphere bound, phase 7033](results/growth/phases/7005-7054.md#phase-7033) |
+| 7034 | [Exact error and sphere bound, phase 7034](results/growth/phases/7005-7054.md#phase-7034) |
+| 7035 | [Sample-depth design, phase 7035](results/growth/phases/7005-7054.md#phase-7035) |
+| 7036 | [Sample-depth design, phase 7036](results/growth/phases/7005-7054.md#phase-7036) |
+| 7037 | [Sample-depth design, phase 7037](results/growth/phases/7005-7054.md#phase-7037) |
+| 7038 | [Sample-depth design, phase 7038](results/growth/phases/7005-7054.md#phase-7038) |
+| 7039 | [Sample-depth design, phase 7039](results/growth/phases/7005-7054.md#phase-7039) |
+| 7040 | [Sample-depth design, phase 7040](results/growth/phases/7005-7054.md#phase-7040) |
+| 7041 | [Sample-depth design, phase 7041](results/growth/phases/7005-7054.md#phase-7041) |
+| 7042 | [Sample-depth design, phase 7042](results/growth/phases/7005-7054.md#phase-7042) |
+| 7043 | [Sample-depth design, phase 7043](results/growth/phases/7005-7054.md#phase-7043) |
+| 7044 | [Sample-depth design, phase 7044](results/growth/phases/7005-7054.md#phase-7044) |
+| 7045 | [Sample-depth design, phase 7045](results/growth/phases/7005-7054.md#phase-7045) |
+| 7046 | [Sample-depth design, phase 7046](results/growth/phases/7005-7054.md#phase-7046) |
+| 7047 | [Sample-depth design, phase 7047](results/growth/phases/7005-7054.md#phase-7047) |
+| 7048 | [Sample-depth design, phase 7048](results/growth/phases/7005-7054.md#phase-7048) |
+| 7049 | [Sample-depth design, phase 7049](results/growth/phases/7005-7054.md#phase-7049) |
+| 7050 | [Sample-depth design, phase 7050](results/growth/phases/7005-7054.md#phase-7050) |
+| 7051 | [Sample-depth design, phase 7051](results/growth/phases/7005-7054.md#phase-7051) |
+| 7052 | [Sample-depth design, phase 7052](results/growth/phases/7005-7054.md#phase-7052) |
+| 7053 | [Sample-depth design, phase 7053](results/growth/phases/7005-7054.md#phase-7053) |
+| 7054 | [Sample-depth design, phase 7054](results/growth/phases/7005-7054.md#phase-7054) |
