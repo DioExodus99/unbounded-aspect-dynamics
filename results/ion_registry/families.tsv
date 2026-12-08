@@ -1,0 +1,4016 @@
+family_id	published_or_assigned_name	source_record_memberships
+ASD:Ac:cations	Ac atomic cations	88
+ASD:Ag:cations	Ag atomic cations	46
+ASD:Al:cations	Al atomic cations	12
+ASD:Am:cations	Am atomic cations	94
+ASD:Ar:cations	Ar atomic cations	17
+ASD:As:cations	As atomic cations	32
+ASD:At:cations	At atomic cations	84
+ASD:Au:cations	Au atomic cations	78
+ASD:B:cations	B atomic cations	4
+ASD:Ba:cations	Ba atomic cations	55
+ASD:Be:cations	Be atomic cations	3
+ASD:Bh:cations	Bh atomic cations	95
+ASD:Bi:cations	Bi atomic cations	82
+ASD:Bk:cations	Bk atomic cations	96
+ASD:Br:cations	Br atomic cations	34
+ASD:C:cations	C atomic cations	5
+ASD:Ca:cations	Ca atomic cations	19
+ASD:Cd:cations	Cd atomic cations	47
+ASD:Ce:cations	Ce atomic cations	57
+ASD:Cf:cations	Cf atomic cations	97
+ASD:Cl:cations	Cl atomic cations	16
+ASD:Cm:cations	Cm atomic cations	95
+ASD:Co:cations	Co atomic cations	26
+ASD:Cr:cations	Cr atomic cations	23
+ASD:Cs:cations	Cs atomic cations	54
+ASD:Cu:cations	Cu atomic cations	28
+ASD:Db:cations	Db atomic cations	93
+ASD:Ds:cations	Ds atomic cations	94
+ASD:Dy:cations	Dy atomic cations	65
+ASD:Er:cations	Er atomic cations	67
+ASD:Es:cations	Es atomic cations	98
+ASD:Eu:cations	Eu atomic cations	62
+ASD:F:cations	F atomic cations	8
+ASD:Fe:cations	Fe atomic cations	25
+ASD:Fm:cations	Fm atomic cations	99
+ASD:Fr:cations	Fr atomic cations	86
+ASD:Ga:cations	Ga atomic cations	30
+ASD:Gd:cations	Gd atomic cations	63
+ASD:Ge:cations	Ge atomic cations	31
+ASD:He:cations	He atomic cations	1
+ASD:Hf:cations	Hf atomic cations	71
+ASD:Hg:cations	Hg atomic cations	79
+ASD:Ho:cations	Ho atomic cations	66
+ASD:Hs:cations	Hs atomic cations	96
+ASD:I:cations	I atomic cations	52
+ASD:In:cations	In atomic cations	48
+ASD:Ir:cations	Ir atomic cations	76
+ASD:K:cations	K atomic cations	18
+ASD:Kr:cations	Kr atomic cations	35
+ASD:La:cations	La atomic cations	56
+ASD:Li:cations	Li atomic cations	2
+ASD:Lr:cations	Lr atomic cations	102
+ASD:Lu:cations	Lu atomic cations	70
+ASD:Md:cations	Md atomic cations	100
+ASD:Mg:cations	Mg atomic cations	11
+ASD:Mn:cations	Mn atomic cations	24
+ASD:Mo:cations	Mo atomic cations	41
+ASD:Mt:cations	Mt atomic cations	94
+ASD:N:cations	N atomic cations	6
+ASD:Na:cations	Na atomic cations	10
+ASD:Nb:cations	Nb atomic cations	40
+ASD:Nd:cations	Nd atomic cations	59
+ASD:Ne:cations	Ne atomic cations	9
+ASD:Ni:cations	Ni atomic cations	27
+ASD:No:cations	No atomic cations	101
+ASD:Np:cations	Np atomic cations	92
+ASD:O:cations	O atomic cations	7
+ASD:Os:cations	Os atomic cations	75
+ASD:P:cations	P atomic cations	14
+ASD:Pa:cations	Pa atomic cations	90
+ASD:Pb:cations	Pb atomic cations	81
+ASD:Pd:cations	Pd atomic cations	45
+ASD:Pm:cations	Pm atomic cations	60
+ASD:Po:cations	Po atomic cations	83
+ASD:Pr:cations	Pr atomic cations	58
+ASD:Pt:cations	Pt atomic cations	77
+ASD:Pu:cations	Pu atomic cations	93
+ASD:Ra:cations	Ra atomic cations	87
+ASD:Rb:cations	Rb atomic cations	36
+ASD:Re:cations	Re atomic cations	74
+ASD:Rf:cations	Rf atomic cations	92
+ASD:Rh:cations	Rh atomic cations	44
+ASD:Rn:cations	Rn atomic cations	85
+ASD:Ru:cations	Ru atomic cations	43
+ASD:S:cations	S atomic cations	15
+ASD:Sb:cations	Sb atomic cations	50
+ASD:Sc:cations	Sc atomic cations	20
+ASD:Se:cations	Se atomic cations	33
+ASD:Sg:cations	Sg atomic cations	94
+ASD:Si:cations	Si atomic cations	13
+ASD:Sm:cations	Sm atomic cations	61
+ASD:Sn:cations	Sn atomic cations	49
+ASD:Sr:cations	Sr atomic cations	37
+ASD:Ta:cations	Ta atomic cations	72
+ASD:Tb:cations	Tb atomic cations	64
+ASD:Tc:cations	Tc atomic cations	42
+ASD:Te:cations	Te atomic cations	51
+ASD:Th:cations	Th atomic cations	89
+ASD:Ti:cations	Ti atomic cations	21
+ASD:Tl:cations	Tl atomic cations	80
+ASD:Tm:cations	Tm atomic cations	68
+ASD:U:cations	U atomic cations	91
+ASD:V:cations	V atomic cations	22
+ASD:W:cations	W atomic cations	73
+ASD:Xe:cations	Xe atomic cations	53
+ASD:Y:cations	Y atomic cations	38
+ASD:Yb:cations	Yb atomic cations	69
+ASD:Zn:cations	Zn atomic cations	29
+ASD:Zr:cations	Zr atomic cations	39
+CHEBI:10283	2-hydroxy fatty acid	2
+CHEBI:106304	sphingomyelin d18:1/16:0	1
+CHEBI:11230	1-acylglycerophosphocholine(1+)	1
+CHEBI:11408	2,3,4,5-tetrahydrodipicolinate(2-)	2
+CHEBI:11421	2,3-dihydrodipicolinate(2-)	1
+CHEBI:11424	2,3-dihydroxy-3-methylbutanoate	1
+CHEBI:11502	2-acylglycerophosphocholine(1+)	1
+CHEBI:11594	2-coumarate	2
+CHEBI:11596	2-hydroxyglutarate(2-)	2
+CHEBI:11805	3-hydroxyisobutyrate	1
+CHEBI:11946	4-(trimethylammonio)but-2-enoate	1
+CHEBI:12040	4-oxohex-2-enedioate	2
+CHEBI:12071	5,10-methylenetetrahydrofolate(2-)	1
+CHEBI:12113	5-hydroxypenta-2,4-diene-1,2,5-tricarboxylate(3-)	2
+CHEBI:131428	phosphatidylcholine 39:5	2
+CHEBI:131430	phosphatidylcholine 39:6	2
+CHEBI:131438	phosphatidylcholine 29:1	1
+CHEBI:131439	phosphatidylcholine 35:3	2
+CHEBI:131584	phosphatidylethanolamine 37:5 zwitterion	1
+CHEBI:131605	dicarboxylic acid monoester(1-)	6
+CHEBI:131622	steroidal acyl-CoA(4-)	50
+CHEBI:131647	androstane sulfate	1
+CHEBI:131705	2'-deoxynucleoside 3'-monophosphate(2-)	2
+CHEBI:131739	lysophosphatidylcholine (18:1/0:0)	4
+CHEBI:131741	lysophosphatidylcholine (18:3/0:0)	1
+CHEBI:131823	methylated primary amine(1+)	3
+CHEBI:131858	HETE anion	11
+CHEBI:131859	oxo-ETE anion	6
+CHEBI:131860	octadecanoid anion	51
+CHEBI:131861	HODE(1-)	5
+CHEBI:131862	HPODE(1-)	9
+CHEBI:131864	docosanoid anion	60
+CHEBI:131865	EET(1-)	5
+CHEBI:131867	hydroxydocosahexaenoate	20
+CHEBI:131868	hydroperoxydocosahexaenoate	14
+CHEBI:131869	hydroxy monounsaturated fatty acid	1
+CHEBI:131870	hydroxy monounsaturated fatty acid anion	15
+CHEBI:131871	hydroxy polyunsaturated fatty acid anion	48
+CHEBI:131872	hydroxy saturated fatty acid anion	18
+CHEBI:131873	EpETE(1-)	8
+CHEBI:131874	HEPE(1-)	11
+CHEBI:131875	hydroperoxyicosatrienoate	8
+CHEBI:131876	hydroperoxyicosapentaenoate	7
+CHEBI:131877	dihydroxyicosatetraenoate	13
+CHEBI:131878	cholanic acid anion	15
+CHEBI:131879	cholanic acid conjugate anion	20
+CHEBI:131925	elemental tungsten	1
+CHEBI:13193	hydrogen acceptor	2
+CHEBI:131982	1-icosenoyl-sn-glycero-3-phosphocholine	1
+CHEBI:131983	lysophosphatidylcholine (0:0/20:3)	1
+CHEBI:131984	lysophosphatidylcholine (22:4/0:0)	1
+CHEBI:131985	lysophosphatidylcholine (22:5/0:0)	2
+CHEBI:131986	1-docosahexaenoyl-sn-glycero-3-phosphocholine	1
+CHEBI:131987	2-docosahexaenoyl-sn-glycero-3-phosphocholine	1
+CHEBI:131988	lysophosphatidylcholine 19:0	1
+CHEBI:132019	16-HETE(1-)	2
+CHEBI:132023	S-acyl-4'-phosphopantetheine(2-)	21
+CHEBI:132040	fatty acid-taurine conjugate(1-)	14
+CHEBI:132044	Deoxymethylsphingoid base	2
+CHEBI:132046	Deoxysphingoid base	3
+CHEBI:132054	phosphatidylethanolamine O-38:7 zwitterion	1
+CHEBI:132059	sphingomyelin 43:1	1
+CHEBI:132123	1,2-benzoquinones	1
+CHEBI:132124	1,4-benzoquinones	1
+CHEBI:132127	hepoxilin A3(1-)	1
+CHEBI:132151	beta-D-4-deoxy-Delta(4)-GlcpA-(1->3)-D-GlcpNAc(1-)	1
+CHEBI:132155	hydroxynaphthoquinone	4
+CHEBI:132367	beta-D-glucuronoside(1-)	7
+CHEBI:13248	anilide	1
+CHEBI:132531	1-alkyl-2-acylglycero-3-phosphoglycerol(1-)	1
+CHEBI:132532	1-(alk-1-enyl)-2-acylglycero-3-phosphoglycerol(1-)	1
+CHEBI:132533	1-alkylglycero-3-phosphoglycerol(1-)	1
+CHEBI:132534	1-(alk-1-enyl)-glycero-3-phosphoglycerol(1-)	1
+CHEBI:132535	alkylacylglycero-3-phosphoglycerol(1-)	2
+CHEBI:132536	monoalkylglycerophosphoglycerol(1-)	2
+CHEBI:132547	lysophosphatidylcholine 18:4	1
+CHEBI:132550	lysophosphatidylcholine O-14:0	1
+CHEBI:132555	lysophosphatidylcholine P-17:0	1
+CHEBI:132570	O-(S-[2R,4R,6R]-2,4,6-trimethyl-very-long-chain fatty acyl-pantetheine-4'-phosphoryl)serine(1-) residue	1
+CHEBI:132579	phosphatidylcholine 38:8	1
+CHEBI:132580	phosphatidylcholine 40:10	1
+CHEBI:132582	phosphatidylcholine 44:12	1
+CHEBI:132586	phosphatidylcholine P-36:4	2
+CHEBI:132588	phosphatidylcholine P-36:5	1
+CHEBI:132590	phosphatidylcholine P-38:6	2
+CHEBI:132591	phosphatidylcholine P-40:5	1
+CHEBI:132672	phosphatidylethanolamine P-36:3	7
+CHEBI:132673	phosphatidylethanolamine P-36:4	2
+CHEBI:132674	phosphatidylethanolamine P-38:5	2
+CHEBI:132676	phosphatidylethanolamine P-40:5	2
+CHEBI:132701	1-(alk-1-enyl)-2-acyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	2
+CHEBI:132917	2-isopropylmalate	1
+CHEBI:132924	sulfoglycolithocholate anion	1
+CHEBI:132934	3-hydroxysebacate	1
+CHEBI:132938	ethylmalonate	1
+CHEBI:132941	2-hydroxyglutarate	2
+CHEBI:132942	quinolinate	2
+CHEBI:132943	aspartate	2
+CHEBI:132944	octadec-9-enoate	1
+CHEBI:132948	pyridoxate	2
+CHEBI:132950	tartrate	2
+CHEBI:132951	maleate	2
+CHEBI:132952	oxalate	2
+CHEBI:132953	suberate	1
+CHEBI:132954	sebacate	1
+CHEBI:132955	azelaate	1
+CHEBI:132957	N-acetylmethioninate	2
+CHEBI:132959	3-methyladipate	1
+CHEBI:132960	3-phosphoglycerate	2
+CHEBI:132966	hippurates	3
+CHEBI:133004	bisbenzylisoquinoline alkaloid	1
+CHEBI:133046	Cys-Gly disulfide dizwitterion	1
+CHEBI:133085	2-hydroxy-3-methylpentanoate	3
+CHEBI:133100	5alpha-androstane-3alpha,17beta-diol disulfate anion	1
+CHEBI:133111	5alpha-androstane-3beta,17alpha-diol disulfate anion	1
+CHEBI:133114	5alpha-androstane-3beta,17beta-diol disulfate anion	1
+CHEBI:133118	5alpha-pregnane-3beta,20alpha-diol disulfate anion	1
+CHEBI:133123	4-androstene-3beta,17beta-diol disulfate anion	1
+CHEBI:133241	omega-carboxyacyl-CoA(5-)	15
+CHEBI:133243	O-[S-(long-chain fatty acyl)pantetheine-4'-phosphoryl]serine(1-) residue	3
+CHEBI:133251	3-hydroxydicarboxylate(2-)	2
+CHEBI:133291	saturated dicarboxylic acid dianion(2-)	8
+CHEBI:133292	3-oxo fatty acid anion	13
+CHEBI:133293	O-carboxyacyl-L-carnitine(1-)	2
+CHEBI:133294	oxo dicarboxylic acid dianion	11
+CHEBI:133427	omega-ammonioaldehyde	4
+CHEBI:133445	saturated fatty acyl-L-carnitine	15
+CHEBI:133446	monounsaturated fatty acyl-L-carnitine	10
+CHEBI:133447	methyl-branched fatty acyl-L-carnitine	6
+CHEBI:133448	oxo-fatty acyl-L-carnitine	2
+CHEBI:133449	hydroxy-fatty acyl-L-carnitine	15
+CHEBI:133450	(2E)-enoyl-L-carnitine	1
+CHEBI:133466	5alpha-pregnane-3,20beta-diol disulfate anion	1
+CHEBI:133490	saturated fatty acyl-AMP(1-)	9
+CHEBI:133492	polyunsaturated dicarboxylic acid dianion	16
+CHEBI:133493	omega-(methylthio)-2-oxocarboxylate	2
+CHEBI:133494	2-(omega-methylthio)alkylmalate(2-)	2
+CHEBI:133496	3-(omega-methylthio)alkylmalate(2-)	2
+CHEBI:133498	2-(omega-methylthio)alkylmaleate(2-)	2
+CHEBI:133513	3-methylglutaconate anion	1
+CHEBI:133514	2-hydroxyoctanoate	1
+CHEBI:133525	N-acylphytosphingosine 1-phosphate(2-)	1
+CHEBI:133526	oxodocosahexaenoate	4
+CHEBI:133539	hydroxyicosatrienoate	4
+CHEBI:133543	(4Z,7E,9E,11E,13Z,15E,17S,19Z)-7,8-epoxy-17-hydroxydocosahexaenoate	1
+CHEBI:133556	oxooctadecadienoate	1
+CHEBI:133557	hydroperoxyoctadecenoate	4
+CHEBI:133558	hydroperoxyoctadecatrienoate	11
+CHEBI:133575	N-acyl-gamma-aminobutyrate	6
+CHEBI:133577	2-hydroxy-4-methylvalerate	1
+CHEBI:133585	epoxyoctadecanoate	1
+CHEBI:133586	epoxyoctadecenoate	2
+CHEBI:133629	sphingomyelin 35:1	1
+CHEBI:133631	1-palmitoyl-2-icosatrienoyl-sn-glycero-3-phosphocholine	2
+CHEBI:133633	1-stearoyl-2-icosatrienoyl-sn-glycero-3-phosphocholine	2
+CHEBI:133652	hydroperoxy(epoxy)icosatrienoate	4
+CHEBI:133653	hydroperoxy(hydroxy)icosapentaenoate	1
+CHEBI:133654	hydroxydocosapentaenoate	4
+CHEBI:133698	21-hydroxypregnenolone disulfate anion	1
+CHEBI:133700	3-(3-sulfooxyphenyl)propanoic acid anion	1
+CHEBI:133711	5alpha-androstane-3beta,17beta-diol monosulfate(1-)	1
+CHEBI:133719	hydroxyoctanoate	2
+CHEBI:133720	glycochenodeoxycholic acid sulfate anion	1
+CHEBI:133736	10-heptadecenoate	1
+CHEBI:133738	2-hydroxyhexanoate	1
+CHEBI:133748	citrate anion	4
+CHEBI:133773	pimelate	2
+CHEBI:133775	dimethylargininium(1+)	2
+CHEBI:133790	linolenate	2
+CHEBI:133791	2-hydroxybutyrates	1
+CHEBI:133792	erythronate	1
+CHEBI:133797	(7Z,10Z,13Z,15E,19Z)-17-hydroperoxydocosapentaenoate	1
+CHEBI:133798	(7Z,10Z,12E,16Z,19Z)-14-hydroperoxydocosapentaenoate	1
+CHEBI:133812	5(S),6(S)-epoxy-18-hydroxy-(7E,9E,11Z,14Z,16E)-icosapentaenoate	2
+CHEBI:133819	13-HODE(1-)	2
+CHEBI:13389	NAD	1
+CHEBI:13390	NAD(P)(+)	2
+CHEBI:133901	3-aminobutyryl-CoA(3-)	1
+CHEBI:133932	(4Z,7Z,10Z,13Z,19Z)-16,17-epoxydocosapentaenoate	1
+CHEBI:133946	thiazolidinemonocarboxylate	2
+CHEBI:133968	5'-(N(7)-methyl 5'-triphosphoguanosine)-(purine-ribonucleotide)(2-) residue	2
+CHEBI:133969	5'-(N(7)-methyl 5'-triphosphoguanosine)-(2'-O-methyl-purine-ribonucleotide)(2-) residue	2
+CHEBI:134019	hydroperoxy polyunsaturated fatty acid anion	17
+CHEBI:134056	(5Z,9E,11Z,14Z,17Z)-8-hydroperoxyicosapentaenoate	1
+CHEBI:134087	3-hydroxyanthocyanidin betaine	1
+CHEBI:134178	all-trans-4-hydroxyretinoate	1
+CHEBI:134179	volatile organic compound	1
+CHEBI:134209	aporphine alkaloid	5
+CHEBI:134249	alkanesulfonate oxoanion	20
+CHEBI:134266	phosphatidylethanolamine 37:1	2
+CHEBI:134273	phosphatidylcholine 35:1	2
+CHEBI:134298	phosphatidylcholine 12:0	1
+CHEBI:134299	phosphatidylcholine 13:0	2
+CHEBI:134348	beta-bitter acid(1-)	3
+CHEBI:134350	lipid A 4'-(2-aminoethyl diphosphate) oxoanion	1
+CHEBI:134351	lipid A 1-(2-aminoethyl diphosphate) oxoanion	1
+CHEBI:134371	2-acyl-4-prenylphloroglucinol(1-)	1
+CHEBI:134390	beta-D-Delta(4)-GlcpA-(1->4)-beta-D-Glcp-(1->4)-alpha-L-Rhap-(1->3)-D-Glcp(1-)	1
+CHEBI:134396	secondary allylic alcohol	1
+CHEBI:134400	cationic peptidyl group	32
+CHEBI:134439	phosphatidylcholine 33:0	1
+CHEBI:134487	phosphatidylcholine 31:0	3
+CHEBI:134575	phosphatidylcholine 29:0	1
+CHEBI:134585	phosphatidylcholine (15:0/18:1)	1
+CHEBI:134587	phosphatidylcholine 33:3	2
+CHEBI:134631	L-polyhomomethionine zwitterion	5
+CHEBI:134648	phosphatidylcholine 37:3	2
+CHEBI:134660	N-hydroxy-L-polyhomomethioninate	5
+CHEBI:134663	N,N-dihydroxy-L-polyhomomethioninate	5
+CHEBI:135063	glycerylphosphorylcholine	1
+CHEBI:136059	phosphatidylcholine (17:0/22:6)	1
+CHEBI:136072	phosphatidylcholine 37:2	1
+CHEBI:136091	phosphatidylcholine (18:2/22:6)	1
+CHEBI:136099	phosphatidylcholine 42:9	1
+CHEBI:136100	phosphatidylcholine (20:3/22:6)	1
+CHEBI:136108	1-acyl-2-(alk-1-enyl)-sn-glycero-3-phosphocholine	5
+CHEBI:136111	phosphatidylcholine 44:10	1
+CHEBI:136119	phosphatidylcholine (O-16:0/18:1)	1
+CHEBI:136124	lysophosphatidylcholine P-18:1	1
+CHEBI:136126	phosphatidylcholine P-32:1	1
+CHEBI:136129	phosphatidylcholine P-34:1	1
+CHEBI:136130	phosphatidylcholine P-34:3	1
+CHEBI:136131	phosphatidylcholine P-36:1	1
+CHEBI:136132	phosphatidylcholine P-40:6	2
+CHEBI:136183	N-jasmonyl-L-alpha-amino acid anion	3
+CHEBI:136184	jasmonic acid anion	4
+CHEBI:136276	N-(tetracosenoyl)heptadecasphingosine-1-phosphocholine	1
+CHEBI:136277	N-octadecenoylsphinganine-1-phosphocholine	2
+CHEBI:136288	sphingomyelin 43:2	1
+CHEBI:136376	phosphatidylcholine 35:5	3
+CHEBI:136397	(2xi)-3-deoxy-7-O-phosphonato-beta-D-threo-hept-6-ulopyranosonate	1
+CHEBI:136398	N-acetyl-alpha-neuraminyl-(2->6)-beta-D-galactoside(1-)	4
+CHEBI:136434	omega-[(methylsulfanyl)alkyl]glucosinolate	3
+CHEBI:136505	homocysteine derivative	2
+CHEBI:136524	13-HETE(1-)	1
+CHEBI:136528	dihydroxydocosahexaenoate	13
+CHEBI:136545	alpha-N-acetylneuraminyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminide(1-)	1
+CHEBI:136562	long-chain fatty acyl-AMP(1-)	5
+CHEBI:136589	N-acetyl-alpha-neuraminyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminide(1-)	1
+CHEBI:136596	4-hydroxy monocarboxylic acid anion	3
+CHEBI:136637	steroid glucosiduronic acid anion	65
+CHEBI:136682	tembetarine	2
+CHEBI:136716	N-(fatty acyl)-L-alpha-amino acid anion	32
+CHEBI:136757	long-chain (3S)-hydroxy fatty acyl-CoA(4-)	26
+CHEBI:136758	long-chain 3-oxo-fatty acyl-CoA(4-)	23
+CHEBI:136760	short-chain (3S)-hydroxy fatty acyl-CoA(4-)	2
+CHEBI:136810	12-hydroxyjasmonates	1
+CHEBI:136861	pyrrolopurine	3
+CHEBI:136881	3-carboxy-3-hydroxypropanoyl-CoA(5-)	2
+CHEBI:136896	5'-(5'-triphosphoguanosine)-(purine-ribonucleotide)(3-) residue	2
+CHEBI:136912	1,2-diacyl-sn-glycero-3-phospholipid	1
+CHEBI:136913	monoacyl-sn-glycero-3-phospholipid	1
+CHEBI:136960	ditrans,polycis-polyprenyl diphosphate(3-)	1
+CHEBI:136966	3beta-hydroxysteroid-4alpha-carboxylate	1
+CHEBI:136977	5'-(N(7)-methyl 5'-triphosphoguanosine)-(2'-O-methyl-purine-ribonucleotide)-(ribonucleotide)(3-) residue	2
+CHEBI:136978	5'-(N(7)-methyl 5'-triphosphoguanosine)-(2'-O-methyl-purine-ribonucleotide)-(2'-O-methyl-ribonucleotide)(3-) residue	2
+CHEBI:137003	C-terminal Xaa-hydroxyglycino(1-) residue	1
+CHEBI:137040	short chain fatty acyl-CoA(4-)	18
+CHEBI:137115	1-acyl-2-(alk-1-enyl)-sn-glycero-3-phosphoethanolamine zwitterion	10
+CHEBI:137127	phosphatidylcholine 44:9	1
+CHEBI:137129	PC(22:4/22:5)	1
+CHEBI:137148	lysophosphatidylcholine P-15:0	1
+CHEBI:137179	UDP-2,3-diacyl-alpha-D-glucosamine(2-)	1
+CHEBI:137180	2,3-diacyl-alpha-D-glucosaminyl 1-phosphate	2
+CHEBI:137208	phosphonocholines	1
+CHEBI:137209	glycerophosphonocholine	1
+CHEBI:137210	phosphonocholine	1
+CHEBI:137212	1,2-diacyl-sn-glycero-3-phosphonocholine	1
+CHEBI:137213	phosphonocholine 34:1	1
+CHEBI:137224	phosphatidylethanolamine 29:0	1
+CHEBI:137281	(Z)-1-(glutathione-S-yl)-2-phenylacetohydroximate	1
+CHEBI:137328	epoxy(hydroxy)icosatrienoate	7
+CHEBI:137330	trihydroxyicosatrienoate	3
+CHEBI:137342	13-hydroxy-14,15-epoxy-(5Z,8Z,11Z)-icosatrienoate	2
+CHEBI:137403	1-hexanoyl-2-acyl-sn-glycero-3-phosphocholine	1
+CHEBI:137404	5-hydroxybenzimidazole	1
+CHEBI:137419	secondary ammonium ion	50
+CHEBI:137429	N-oleoyl-1,2-diacyl-sn-glycero-3-phosphoethanolamine(1-)	1
+CHEBI:137457	9,10-epoxy-18-hydroxyoctadecanoate	2
+CHEBI:137544	bis(hydroperoxy)icosatetraenoate	3
+CHEBI:137548	hydroperoxy(hydroxy)icosatetraenoate	3
+CHEBI:137595	phosphatidylcholine 27:0	1
+CHEBI:137640	O-(hydroxyoctenoyl)carnitine	1
+CHEBI:137642	O-decatrienoylcarnitine	1
+CHEBI:137644	O-(dimethylnonanoyl)carnitine	1
+CHEBI:137647	O-(hydroxymyristoyl)carnitine	2
+CHEBI:137649	O-(carboxytridecenoyl)carnitine	1
+CHEBI:137852	phosphatidylcholine 14:0	2
+CHEBI:137867	phosphatidylethanolamine P-34:4	1
+CHEBI:137870	phosphatidylethanolamine P-35:2	1
+CHEBI:137889	lysophosphatidylcholine P-18:0	2
+CHEBI:137914	sphingomyelin 41:3	1
+CHEBI:137935	S-polyprenyl-L-cysteine zwitterion	3
+CHEBI:137967	N(6)-acyl-L-lysine residue	5
+CHEBI:137982	tertiary ammonium ion	49
+CHEBI:137983	methylated tertiary amine	3
+CHEBI:137984	methylated secondary ammonium ion	3
+CHEBI:138029	14alpha-methyl steroid	1
+CHEBI:138068	ribonucleoside 5'-diphosphate-alpha-D-glucose(2-)	6
+CHEBI:138087	O-acyl-ADP-D-ribose(2-)	19
+CHEBI:138139	2,3-bis-O-phytanyl-sn-glycerol 1-phospholipid anion	2
+CHEBI:138140	2,3-bis-O-(geranylgeranyl)-sn-glycerol 1-phospholipid anion	2
+CHEBI:138150	D-tagatopyranose 1-phosphate(2-)	1
+CHEBI:138177	4-unsubstituted 3-hydroxyanthocyanidin betaine	2
+CHEBI:138191	3'-end 3'-(N-acyl-L-alpha-aminoacyl)adenylyl(1-) residue	1
+CHEBI:138238	pyrimidine ribonucleoside 5'-monophosphate(2-)	4
+CHEBI:138261	very long-chain fatty acyl-CoA(4-)	22
+CHEBI:138276	5'-end purine ribonucleoside 5'-diphosphate(3-) residue	2
+CHEBI:138282	5'-end ribonucleotide(2-) residue	9
+CHEBI:138288	5'-end purine ribonucleotide 5'-triphosphate(4-) residue	2
+CHEBI:138344	sphingomyelin 45:4	1
+CHEBI:138397	octahydronaphthalenes	5
+CHEBI:138408	isoprostane	2
+CHEBI:138447	PC(18:2/16:1)	1
+CHEBI:138518	dialkyl phosphate(1-)	1
+CHEBI:138603	(4-alkanoyl-5-oxo-2,5-dihydrofuran-3-yl)methyl phosphate(2-)	1
+CHEBI:138609	short-chain (R)-3-hydroxy fatty acyl-CoA(4-)	3
+CHEBI:138621	[(3S,4R)-4-alkanoyl-5-oxooxolan-3-yl]methyl phosphate(2-)	1
+CHEBI:138626	N-[(3R)-12-hydroxyjasmonyl]-L-isoleucinate	1
+CHEBI:138627	N-[(3R)-jasmonyl]-L-isoleucinate	1
+CHEBI:138651	O-(S-fatty acylpantetheine-4'-phosphoryl)-L-serine(1-) residue	1
+CHEBI:138842	3alpha-hydroxy bile acid CoA thioester(4-)	5
+CHEBI:138843	3-oxo bile acid CoA thioester(4-)	8
+CHEBI:138892	Man-1-6-Ins-1-P-Cer(t20:0)(1-)	1
+CHEBI:138893	Man-1-6-Ins-1-P-Cer(d18:0)(1-)	2
+CHEBI:138894	Man-1-6-Ins-1-P-Cer(d20:0)(1-)	1
+CHEBI:138979	hemisuccinate	3
+CHEBI:139039	inositol-1-phospho-N-(2-hydroxyhexacosanoyl)phytosphingoid(1-)	1
+CHEBI:139052	inositol-1-phosphodihydroceramide(1-)	3
+CHEBI:139053	inositol-1-phosphophytoceramide(1-)	5
+CHEBI:139065	mannosylinositol-1-phosphodihydroceramide(1-)	6
+CHEBI:139066	mannosylinositol-1-phosphophytoceramide(1-)	5
+CHEBI:139067	inositol phosphomannosylinositol-1-phosphodihydroceramide(2-)	6
+CHEBI:139068	inositol phosphomannosylinositol-1-phosphophytoceramide(2-)	4
+CHEBI:139090	inositol phosphomannosylinositol-1-phospho-N-acylphytosphingosine(2-)	1
+CHEBI:139091	inositol phosphomannosylinositol-1-phospho-C20-phytoceramide(2-)	1
+CHEBI:139092	inositol phosphomannosylinositol-1-phospho-N-acylsphinganine(2-)	1
+CHEBI:139093	inositol phosphomannosylinositol-1-phospho-C20-dihydroceramide(2-)	1
+CHEBI:139147	mannose-1D-myo-inositol 1-phosphate(2-)	1
+CHEBI:139148	mannose-(1D-myo-inositol 1-phosphate)2(3-)	1
+CHEBI:139186	retinoid glucosiduronic acid anion	4
+CHEBI:139187	2-hydroxy fatty acid anion 14:0	1
+CHEBI:139188	hydroxy fatty acid anion 14:0	5
+CHEBI:139189	2-hydroxy fatty acid anion 16:0	1
+CHEBI:139190	hydroxy fatty acid anion 16:0	1
+CHEBI:139191	2-hydroxy fatty acid anion 18:0	1
+CHEBI:139192	hydroxy fatty acid anion 18:0	1
+CHEBI:139193	2-hydroxy fatty acid anion 20:0	1
+CHEBI:139194	hydroxy fatty acid anion 20:0	3
+CHEBI:139195	2-hydroxy fatty acid anion 22:0	1
+CHEBI:139196	hydroxy fatty acid anion 22:0	1
+CHEBI:139197	2-hydroxy fatty acid anion 24:0	1
+CHEBI:139198	hydroxy fatty acid anion 24:0	1
+CHEBI:139199	2-hydroxy fatty acid anion 26:0	1
+CHEBI:139200	hydroxy fatty acid anion 26:0	1
+CHEBI:139201	2-hydroxy fatty acid anion 28:0	1
+CHEBI:139202	hydroxy fatty acid anion 28:0	1
+CHEBI:139203	hydroxy fatty acid anion 24:1	1
+CHEBI:139291	chlorophyll(1-)	2
+CHEBI:139292	chlorophyllide(2-)	2
+CHEBI:139325	3-hydroxy-11Z-octadecenoylcarnitine	1
+CHEBI:139340	1,3-dihydroimidazole-2-thiones	1
+CHEBI:139357	(13)C-modified compound	2
+CHEBI:139371	aryl sulfate oxoanion	23
+CHEBI:139444	Man-1-6-Ins-1-P-Cer(d20:0)	1
+CHEBI:139509	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-[alpha-L-fucosyl-(1->3)]-N-acetyl-beta-D-glucosaminide(1-)	2
+CHEBI:139542	(14)C-modified compound	2
+CHEBI:139544	(11)C-modified compound	1
+CHEBI:139563	octadecatrienoyl-CoA(4-)	4
+CHEBI:139565	octadecadienoyl-CoA(4-)	9
+CHEBI:139567	octadecenoyl-CoA(4-)	8
+CHEBI:139572	hexadecenoyl-CoA(4-)	10
+CHEBI:139588	alpha-hydroxy ketone	1
+CHEBI:139589	retinoid anion	14
+CHEBI:139592	tertiary alpha-hydroxy ketone	1
+CHEBI:13997	citramalate(2-)	2
+CHEBI:140064	monothioglycerophosphocholine	1
+CHEBI:140065	dithioglycerophosphocholine	1
+CHEBI:140066	sn-monothiophosphatidylcholine	3
+CHEBI:140067	dithiophosphatidylcholine	1
+CHEBI:140159	D-hexose phosphate(2-)	1
+CHEBI:140161	phosphatidylcholine (20:4/16:0)	1
+CHEBI:140277	5-hydroxyanthocyanidin	10
+CHEBI:140278	5-hydroxyanthocyanin O-beta-D-glucoside	4
+CHEBI:140284	deoxyribonucleotide(1-) residue	11
+CHEBI:140307	hydroxy fatty acid ascaroside anion	33
+CHEBI:140308	alpha-N-acetylneuraminyl-(2->3)-beta-D-galactoside(1-)	1
+CHEBI:140317	phenyl sulfate oxoanion	30
+CHEBI:140325	secondary carboxamide	1
+CHEBI:140326	tertiary carboxamide	2
+CHEBI:140358	monosaccharide 1-phosphate(2-)	7
+CHEBI:140359	UDP-monosaccharide(2-)	6
+CHEBI:140373	(4Z,8E,10Z,13Z,16Z,19Z)-7-hydroxydocosahexaenoate	1
+CHEBI:140395	poly(nucleoside 5'-monophosphate) polyanion	1
+CHEBI:140403	N-acyl-1-[(1Z)-alkenyl]-sn-glycero-3-phosphoethanolamine(1-)	1
+CHEBI:140432	[(9Z)-hexadecenoyl]-sn-glycero-3-phosphocholine	2
+CHEBI:140444	linoleoyl-sn-glycero-3-phosphocholine	2
+CHEBI:140445	alpha-linolenoyl-sn-glycero-3-phosphocholine	1
+CHEBI:140446	ricinoleoyl-sn-glycero-3-phosphocholine	1
+CHEBI:140451	N-acyl-1-[(1Z)-alkenyl]-2-acyl-sn-glycero-3-phosphoethanolamine(1-)	1
+CHEBI:140480	phosphatidylcholine O-20:1	1
+CHEBI:140532	N-arachidonoyl-1,2-diacyl-sn-glycero-3-phosphoethanolamine(1-)	1
+CHEBI:140594	ethanediol derivative	1
+CHEBI:140623	Monosialyl-Gb5(1-)	3
+CHEBI:140624	disialosyl Gb5(2-)	3
+CHEBI:140663	N(2)-[(3R)-3-(acyloxy)acyl]-L-ornithine zwitterion	1
+CHEBI:140773	lysophosphatidylcholine P-16:0	1
+CHEBI:140785	R-cob(III)alamin	2
+CHEBI:140791	alpha-NeuAc-(2->6)-(alpha-NeuAc-(2->3))-beta-D-Gal-(1->3)-beta-D-GalNAc-(1->3)-alpha-D-Gal-(1->4)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer	1
+CHEBI:140794	alpha-NeuAc-(2->8)-alpha-NeuAc-(2->3)-beta-D-Gal-(1->3)-beta-D-GalNAc-(1->3)-alpha-D-Gal-(1->4)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer	3
+CHEBI:140864	PC(O-22:2/22:3)	1
+CHEBI:140865	phosphatidylcholine P-42:4	1
+CHEBI:140886	SM(d16:1/18:1)	1
+CHEBI:140968	lysophosphatidylcholine 18:3-omega-3omega-6	1
+CHEBI:140969	lysophosphatidylcholine 20:3-omega-3omega-6	2
+CHEBI:140970	lysophosphatidylcholine 20:3-omega-9	1
+CHEBI:140992	omega-hydroxy-long-chain fatty acid anion	38
+CHEBI:141004	alpha-D-galacturonosyl-(1->4)-D-galacturonate(2-)	1
+CHEBI:141052	O-(S-3-oxo-(medium-chain acyl)pantetheine-4'-phosphoryl)-L-serine(1-) residue	1
+CHEBI:141053	2-oxo-3-(phosphooxy)propyl medium-chain 3-oxoalkanoate	1
+CHEBI:141101	alpha-NeuAc-(2->3)-beta-D-Gal-(1->3)-beta-D-GalNAc-(1->3)-alpha-D-Gal-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-ceramide	3
+CHEBI:141113	beta-D-Gal3S-(1->3)-beta-D-GalNAc-(1->3)-alpha-D-Gal-(1->4)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	1
+CHEBI:141131	acyl-AMP(1-)	2
+CHEBI:141140	medium-chain fatty acyl-AMP(1-)	3
+CHEBI:141156	SO3-3beta-D-GalNAc-(1->3)-alpha-D-Gal-(1->4)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-ceramide	3
+CHEBI:141160	SO3-3beta-D-GalNAc-(1->3)-alpha-D-Gal-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-ceramide	3
+CHEBI:141169	alpha-NeuGc-(2->3)-beta-D-Gal-(1->3)-beta-D-GalNAc-(1->3)-alpha-D-Gal-(1->4)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-ceramide(1-)	3
+CHEBI:141353	3-oxoisoapionate	1
+CHEBI:141357	3-oxoisoapionate 4-phosphate(3-)	1
+CHEBI:14148	dihydrodipicolinate(2-)	1
+CHEBI:141496	4-hydroxy-L-lysine(1+)	1
+CHEBI:141502	PC(20:3/18:0)	2
+CHEBI:141503	PC(O-20:0/22:4)	1
+CHEBI:141607	N-terminal L-(Asp/Glu)3 residue	2
+CHEBI:141608	N-terminal N-acetyl-L-(Asp/Glu)3 residue	2
+CHEBI:141633	(S)-1-hydroxy-N-methylcanadine	1
+CHEBI:141697	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->6)]-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(5-)	5
+CHEBI:141711	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->6)]-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(4-)	5
+CHEBI:141724	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->6)]-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	5
+CHEBI:141743	beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	5
+CHEBI:141748	N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	5
+CHEBI:141776	alpha-D-galactosyl-(1->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:141785	alpha-D-galactosyl-(1->3)-alpha-D-galactosyl-(1->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:141790	3-hydroxybutane-1,2,3-tricarboxylate	1
+CHEBI:141804	N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:141814	N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:141817	5-hydroxy-L-lysinium residue	2
+CHEBI:141855	5'-end NTP-ribonucleotide(5-) residue	1
+CHEBI:141856	5'-end NMP-ribonucleotide(3-) residue	1
+CHEBI:141970	alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:141972	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:141982	beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:141997	hydroxy-L-argininium residue	2
+CHEBI:142007	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142013	N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142030	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142036	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:142049	beta-D-galactosyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->6)]-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:142058	F2-isoprostane	8
+CHEBI:142069	beta-D-galactosyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->6)]-N-acetyl-beta-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	5
+CHEBI:142085	alpha-N-glycoloylneuraminosyl-(2->8)-alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142097	beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:142103	alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142153	beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-(SO3)-3-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:142159	SO3-3-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:142171	3-O-sulfo-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-(3-O-sulfo)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142177	alpha-L-fucosyl-(1->3)-[beta-D-galactosyl-(1->4)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:142186	alpha-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->2)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142192	alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142198	purine 2'-deoxyribonucleoside 5'-phosphate(2-)	3
+CHEBI:142209	pyrimidine 2'-deoxyribonucleoside 5'-phosphate(2-)	3
+CHEBI:142211	alpha-N-acetyl-9-O-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142220	alpha-L-fucosyl-(1->2)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N- glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:142289	alpha-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->2)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	6
+CHEBI:142297	3-O-sulfo-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	2
+CHEBI:142327	alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:142333	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-galactosaminyl-(1->4)-[alpha-N-acetyl-9-O-acetylneuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	5
+CHEBI:142349	alpha-N-acetyl-9-O-acetylneuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	5
+CHEBI:142365	phosphatidylcholine 19:1	1
+CHEBI:142367	PC(36:7)	1
+CHEBI:142486	fluorophenol	1
+CHEBI:142512	poly[(1''->2')-ADP-alpha-D-ribose]	1
+CHEBI:142513	oxime anion	1
+CHEBI:142554	N(omega)-(ADP-D-ribosyl)-L-argininium(1-) residue	1
+CHEBI:142559	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->4)]-N-acetyl-beta-D-glucosaminyl-(1->3)-[beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	1
+CHEBI:142562	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->3)]-N-acetyl-beta-D-glucosaminyl-(1->3)-[beta-D-galactosyl-(1->4)-(alpha-L-fucosyl-(1->3))-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	2
+CHEBI:142582	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	1
+CHEBI:142584	alpha-N-acetylneuraminosyl-(2->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	2
+CHEBI:142590	3-aminoisobutanoic acid zwitterion	1
+CHEBI:142594	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[alpha-N-acetylneuraminosyl-(2->6)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	2
+CHEBI:142605	medium-chain primary fatty alcohol	1
+CHEBI:142607	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->4)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	2
+CHEBI:142626	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->4)]-[alpha-N-acetylneuraminosyl-(2->6)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	1
+CHEBI:142645	alpha-N-acetylneuraminosyl-(2->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	3
+CHEBI:142650	alpha-N-acetylneuraminosyl-(2->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-glucosaminyl-(1->3)-[beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	3
+CHEBI:142677	triazinoindole	1
+CHEBI:142687	N-acyl-(2S)-hydroxyglycinate	8
+CHEBI:142703	phosphatidylcholine (22:4/20:4)	1
+CHEBI:142724	1''-O-acetyl-ADP-D-ribose(2-)	1
+CHEBI:142805	flavonol 7-O-(6-O-malonyl-beta-D-glucoside)(1-)	3
+CHEBI:142839	enolate	17
+CHEBI:142950	beta-D-galactosyl-(1->3)-[alpha-N-acetylneuraminosyl-(2->6)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	2
+CHEBI:142964	SO3-6-O-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	2
+CHEBI:143005	ultra-long-chain fatty acid anion	29
+CHEBI:143018	ultra-long-chain fatty acyl-CoA(4-)	10
+CHEBI:143089	10-hydroxyoctadecanoate	1
+CHEBI:143133	S-succinyl-L-cysteine(2-)	1
+CHEBI:14321	glutamate(1-)	2
+CHEBI:143516	ultra-long-chain 3-oxoacyl-CoA(4-)	16
+CHEBI:143569	3beta-hydroxy-4alpha-methylsteroid-4beta-carboxylate	1
+CHEBI:143576	anthocyanidin betaine	6
+CHEBI:143797	GPI-anchor amidated amino acid carboxyl end residue(1-)	12
+CHEBI:143808	cyclic pyrimidine dinucleotide	3
+CHEBI:143813	1-radyl,2-acyl-sn-glycero-3-phospho-(1D-myo-inositol)(1-)	2
+CHEBI:143815	6-N-acetyl-alpha-D-glucosaminyl-1-(1-radyl,2-acyl-sn-glycero-3-phospho)-1D-myo-inositol(1-)	1
+CHEBI:143816	6-alpha-D-glucosaminyl-1-(1-radyl,2-acyl-sn-glycero-3-phospho)-1D-myo-inositol zwitterion	1
+CHEBI:143817	2-acyl-6-alpha-D-glucosaminyl-1-(1-radyl,2-acyl-sn-glycero-3-phospho)-1D-myo-inositol zwitterion	2
+CHEBI:143819	C-terminal amino acid residue(1-)	2
+CHEBI:143891	N-(acyl)-sphingosylphosphoethanolamine zwitterion	1
+CHEBI:143892	N-(acyl)-sphingosyl-1,3-cyclicphosphate(1-)	3
+CHEBI:143947	1-acyl-sn-glycero-2,3-cyclic phosphate(1-)	4
+CHEBI:143963	5'-end triphospho-adenosine(4-) residue	1
+CHEBI:143969	5'-end diphospho-adenosine(3-) residue	1
+CHEBI:143973	5'-end (5'-triphospho-guanosine)-adenosine(3-) residue	1
+CHEBI:143974	5'-end (N(7)-methyl 5'-triphospho-guanosine)-adenosine(2-) residue	1
+CHEBI:143976	5'-end (N(7)-methyl 5'-triphospho-guanosine)-(2'-O-methyl-adenosine)(2-) residue	1
+CHEBI:144019	5'-end phospho-(purine-ribonucleoside)(2-) residue	2
+CHEBI:144045	(omega-1)-hydroxy-long-chain fatty acid anion	2
+CHEBI:144056	5-hydroxyferulate	1
+CHEBI:144315	1-radyl-2-acyl-sn-glycerolipid	2
+CHEBI:144415	N-acetyl-alpha-neuraminosyl-(2->6)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144454	N-acetyl-alpha-neuraminosyl-(2->6)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144469	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144497	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144500	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	4
+CHEBI:144505	N-acetyl-alpha-neuraminosyl-(2->3)-N-acetyl-beta-D-galactosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144508	N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	4
+CHEBI:144644	a tetracycline zwitterion	3
+CHEBI:144645	an 11a-hydroxytetracyline zwitterion	3
+CHEBI:144653	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-alpha-D-galactosaminyl-(1->3)-[alpha-L-fucosyl-(1->2)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144693	N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	1
+CHEBI:144720	inositol-1-phospho-N-(2-hydroxy-very-long-chain fatty acyl)-4R-hydroxysphingoid base(1-)	1
+CHEBI:144801	N-acetyl-alpha-neuraminosyl-(2->8)-alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	4
+CHEBI:144812	alpha-N-glycoloylneuraminosyl-(2->8)-alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	4
+CHEBI:144853	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[alpha-D-galactosyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144878	N-acetyl-alpha-neuraminosyl-(2->6)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-[alpha-L-fucosyl-(1->3)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	3
+CHEBI:144883	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-[alpha-L-fucosyl-(1->3)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-[alpha-L-fucosyl-(1->3)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144937	N-acetyl-alpha-neuraminosyl-(2->6)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144957	N-acetyl-alpha-neuraminosyl-(2->6)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144965	N-acetyl-alpha-neuraminosyl-(2->6)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->6)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	4
+CHEBI:144974	N-acetyl-alpha-neuraminosyl-(2->8)-N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	2
+CHEBI:144980	alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:144989	alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[alpha-D-galactosyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145004	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->4)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-[alpha-L-fucosyl-(1->3)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145037	hydroperoxy fatty ester	1
+CHEBI:145073	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145079	N-acetyl-alpha-neuraminosyl-(2->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145085	N-acetyl-alpha-neuraminosyl-(2->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145129	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-[alpha-L-fucosyl-(1->3)]-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145181	1-O-(1Z-hexadecenyl)-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	3
+CHEBI:145182	1-O-(1Z-octadecenyl)-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	4
+CHEBI:145187	1-O-octadecyl-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	2
+CHEBI:145312	PC(20:2_20:4)	1
+CHEBI:145313	PC(20:4/20:2)	1
+CHEBI:145315	phosphatidylcholine 44:8	1
+CHEBI:145316	PC(22:2_22:6)	2
+CHEBI:145317	PC(22:2/22:6)	1
+CHEBI:145319	PC(22:6/22:2)	1
+CHEBI:145354	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[alpha-L-fucosyl-(1->2)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145359	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[alpha-D-galactosyl-(1->3)-(alpha-L-fucosyl-(1->2))-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145364	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-alpha-D-galactosaminyl-(1->3)-(alpha-L-fucosyl-(1->2))-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145375	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-alpha-D-galactosaminyl-(1->3)-(alpha-L-fucosyl-(1->2))-beta-D-galactosyl-(1->4)-(alpha-L-fucosyl-(1->3))-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145380	3-O-sulfo-beta-D-glucuronosyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	4
+CHEBI:145385	3-O-sulfo-beta-D-glucuronosyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	4
+CHEBI:145393	2-acyl-sn-glycero-3-phosphoglycerol(1-)	1
+CHEBI:145394	1,2-diacyl-sn-glycero-3-phosphoglycerol(1-)	3
+CHEBI:145397	1-oleoyl-2-acyl-sn-glycero-3-phosphate(2-)	9
+CHEBI:145434	oleoyl-sn-glycero-3-phosphoethanolamine zwitterion	2
+CHEBI:145470	sophoroside	1
+CHEBI:145472	beta-D-galactosyl-(1->4)-(6-sulfo)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:145497	N-acylethanolamine phosphate(2-)	2
+CHEBI:145522	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->6)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	4
+CHEBI:145556	macrodiolide	1
+CHEBI:145689	1-methyl-1-[1-oxo-1-(10H-phenothiazin-10-yl)propan-2-yl]pyrrolidinium	2
+CHEBI:145699	pyridazinium ion	1
+CHEBI:145756	lyxonate	2
+CHEBI:145809	abasic DNA-protein cross-linked residue	1
+CHEBI:145841	PC(P-18:1_22:5)	2
+CHEBI:145859	PE(P-16:0_20:3)	1
+CHEBI:145861	PE(P-18:1_18:2)	1
+CHEBI:146021	N-acetyl-alpha-neuraminyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-D-glucosaminide(1-)	1
+CHEBI:146022	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[alpha-L-fucosyl-(1->4)]-N-acetyl-beta-D-glucosaminide(1-)	1
+CHEBI:146266	pyrimido-indole	1
+CHEBI:146288	8-HPETE(1-)	2
+CHEBI:146289	9-HPETE(1-)	2
+CHEBI:146291	11-HPETE(1-)	1
+CHEBI:146293	9-HPODE(1-)	2
+CHEBI:147288	omega-hydroxy-ultra-long-chain fatty acid anion	2
+CHEBI:147334	1-phosphatidyl-1D-myo-inositol anion derivative	3
+CHEBI:147335	1-phosphatidyl-1D-myo-inositol-3-phosphate anion derivative	3
+CHEBI:147340	(2R)-2-hydroperoxy fatty acid anion	7
+CHEBI:149498	(7Z,10Z,13Z,16Z)-docosatetraenoyl derivative	2
+CHEBI:149499	(7Z,10Z,13Z,16Z,19Z)-docosapentaenoyl derivative	2
+CHEBI:149500	(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl derivative	2
+CHEBI:149502	(4Z,7Z,10Z,13Z,16Z)-docosapentaenoyl derivative	1
+CHEBI:149690	N-(fatty acyl)-L-phenylalanine(1-)	8
+CHEBI:149698	N-(fatty acyl)-L-serine(1-)	1
+CHEBI:149712	O-(atrochrysone carboxylpantetheine-4'-phosphoryl)-L-serine(1-) residue	1
+CHEBI:149713	atrochrysone carboxylate	1
+CHEBI:149714	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-[N-acetyl-alpha-neuraminosyl-(2->6)]-N-acetyl-D-glucosaminide(2-)	1
+CHEBI:149735	N-(fatty acyl)-L-asparagine(1-)	1
+CHEBI:149736	N-(fatty acyl)-L-lysine zwitterion	1
+CHEBI:149737	N-(fatty acyl)-L-methionine(1-)	2
+CHEBI:149738	N-(fatty acyl)-L-tryptophan(1-)	7
+CHEBI:149739	N-(fatty acyl)-L-tyrosine(1-)	10
+CHEBI:149740	N-(fatty acyl)-L-leucine(1-)	2
+CHEBI:149741	N-(fatty acyl)-L-isoleucine(1-)	1
+CHEBI:149742	N-(fatty acyl)-glycine(1-)	14
+CHEBI:149743	N-(fatty acyl)-L-glutamine(1-)	3
+CHEBI:150002	penturonate	1
+CHEBI:150003	arabinuronate	1
+CHEBI:150004	phosphatidylethanolamine 35:3 zwitterion	1
+CHEBI:15036	retinoate	4
+CHEBI:15243	threonate	2
+CHEBI:15245	thymidine 5'-monophosphate	1
+CHEBI:15266	triphosphate ion	6
+CHEBI:15341	beta-D-glucosiduronic acid	2
+CHEBI:15378	hydron	3
+CHEBI:15413	2',4,4',6'-tetrahydroxychalcone	1
+CHEBI:15414	S-adenosyl-L-methionine	2
+CHEBI:155837	tripeptide zwitterion	10
+CHEBI:155869	elemental scandium	1
+CHEBI:15592	3-isopropylmalate(2-)	1
+CHEBI:155920	elemental gallium	1
+CHEBI:155925	elemental yttrium	1
+CHEBI:155929	N-(2-hydroxy-very-long-chain fatty acyl)-(R)-4-hydroxysphingoid base	1
+CHEBI:155932	alpha-D-mannosyl-(1<->6)-1D-myo-inositol-1-phospho-N-(2-hydroxy-very-long-chain fatty acyl)-(R)-4-hydroxysphingoid base(1-)	1
+CHEBI:15595	malate(2-)	2
+CHEBI:155967	marilonates	1
+CHEBI:155968	pseudomonates	1
+CHEBI:15598	2-methylcitrate(3-)	1
+CHEBI:156246	Se-methylselenomethionine	2
+CHEBI:156311	trininoleoyl-monolysocardiolipin(2-)	2
+CHEBI:156461	5'-(N(7)-methyl 5'-triphosphoguanosine)-ribonucleoside(2-) residue	1
+CHEBI:156462	5'-end (N(2),N(2),N(7)-trimethyl 5'-triphosphoguanosine)-purine ribonucleoside(2-) residue	2
+CHEBI:156473	cyclobutanes	1
+CHEBI:15705	L-alpha-amino acid	7
+CHEBI:15726	1-acyl-2-linoleoyl-sn-glycero-3-phosphocholine	1
+CHEBI:15734	primary alcohol	17
+CHEBI:15748	D-glucuronate	1
+CHEBI:15756	hexadecanoic acid	1
+CHEBI:157668	carbocyclic fatty acid anion	1
+CHEBI:157669	carbocyclic fatty acyl-CoA(4-)	1
+CHEBI:157685	primary linear alkyl sulfate ester(1-)	5
+CHEBI:157757	1,2-diacyl-sn-glycero-3-phospho-(N-acyl)-serine(2-)	1
+CHEBI:157758	1-acyl-2-hydroxy-sn-glycero-3-phospho-(N-acyl)-serine(2-)	1
+CHEBI:157763	polyprenol phosphate anion	2
+CHEBI:157766	2-hydroxy-fatty acyl-CoA(4-)	10
+CHEBI:157771	hydroperoxydocosapentaenoate	8
+CHEBI:157772	epoxydocosatetraenoate	4
+CHEBI:157773	epoxydocosapentaenoate	4
+CHEBI:157774	epoxydocosahexaenoate	4
+CHEBI:15841	polypeptide	13
+CHEBI:15843	arachidonic acid	1
+CHEBI:15893	1-pyrroline-5-carboxylate	2
+CHEBI:15904	long-chain fatty acid	3
+CHEBI:16018	acyl-[acyl-carrier protein]	2
+CHEBI:16038	phosphatidylethanolamine	1
+CHEBI:16042	halide anion	5
+CHEBI:16087	isocitrate(3-)	4
+CHEBI:16092	isoquinoline	2
+CHEBI:16110	1,2-diacyl-sn-glycero-3-phosphocholine(1+)	20
+CHEBI:16158	steroid sulfate	1
+CHEBI:16180	N-acylglycine	1
+CHEBI:16247	phospholipid	2
+CHEBI:16307	anthocyanidin 3-O-beta-D-glucoside	1
+CHEBI:16366	anthocyanidin cation	5
+CHEBI:16385	organic sulfide	3
+CHEBI:16389	ubiquinones	1
+CHEBI:16454	pantothenate	1
+CHEBI:16492	nucleoside 3'-phosphate	1
+CHEBI:16512	(S)-N-methylcanadine	2
+CHEBI:16540	pyridin-2-ol	1
+CHEBI:16567	anthranilate	3
+CHEBI:16594	2,4-diaminopentanoate	1
+CHEBI:16639	4-methoxybenzoate	1
+CHEBI:16670	peptide	33
+CHEBI:166902	noradrenaline(1+)	2
+CHEBI:166904	glycosyldiradylglycerol	1
+CHEBI:166913	PC(20:4_22:6)	1
+CHEBI:166942	PC(14:0_18:1)	1
+CHEBI:166943	PC(15:0_18:2)	1
+CHEBI:166944	PC(17:0_18:2)	1
+CHEBI:166945	PC(17:0_20:4)	1
+CHEBI:166946	PC(17:0_22:6)	1
+CHEBI:166947	PC(18:2_22:6)	1
+CHEBI:167033	phosphatidylcholine P-34:2	1
+CHEBI:167045	mannosyl-alpha-1->6-inositol-1-phosphophytoceramide(1-)	2
+CHEBI:167046	mannosyl-alpha-1->6-inositol-1-phospho-N-(2-hydroxyacyl)-phytoceramide(1-)	1
+CHEBI:167047	mannosyl-alpha-1->6-inositol-1-phosphodihydroceramide(1-)	3
+CHEBI:167049	inositol phosphomannosyl-alpha-1->6-inositol-1-phospho-N-(2-hydroxyacyl)-phytoceramide(2-)	1
+CHEBI:167055	Jasmonate derivatives	9
+CHEBI:167056	polyprenol diphosphate(3-)	5
+CHEBI:167057	monolysocardiolipin(2-)	3
+CHEBI:167097	trihexosylceramide sulfate	1
+CHEBI:167104	seco-cholestane conjugate	3
+CHEBI:167105	cholestane conjugate	4
+CHEBI:167106	androstane conjugate	6
+CHEBI:167107	estrane conjugate	9
+CHEBI:167108	pregnane conjugate	1
+CHEBI:167110	polyunsaturated fatty acyl-L-carnitine	8
+CHEBI:167114	2-hydroxydicarboxylate(2-)	3
+CHEBI:167115	oxidized glycerophosphocholine zwitterion	2
+CHEBI:167116	oxidized 1-acyl-sn-glycero-3-phosphocholine zwitterion	4
+CHEBI:167119	oxidized 2-acyl-sn-glycero-3-phosphocholine zwitterion	6
+CHEBI:167120	oxidized 1-O-alkyl-2-acyl-sn-glycero-3-phosphocholine zwitterion	1
+CHEBI:167121	oxidized 2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	4
+CHEBI:167146	1-acyl-2-alpha-linolenoyl-sn-glycero-3-phosphocholine	1
+CHEBI:167147	1-alpha-linolenoyl-2-acyl-sn-glycero-3-phosphocholine	1
+CHEBI:167148	1-linoleoyl-2-acyl-sn-glycero-3-phosphocholine	1
+CHEBI:167216	phosphatidylcholine O-16:0_16:1	1
+CHEBI:167217	phosphatidylcholine O-16:0_20:4	1
+CHEBI:167218	phosphatidylcholine O-16:1_18:1	1
+CHEBI:167219	phosphatidylcholine O-18:1_16:0	1
+CHEBI:167220	phosphatidylcholine O-18:2_16:1	1
+CHEBI:167221	phosphatidylcholine O-18:2_18:3	1
+CHEBI:167224	phosphatidylethanolamine O-16:1_20:3	1
+CHEBI:167225	phosphatidylethanolamine O-16:1_20:4	1
+CHEBI:167230	phosphatidylethanolamine O-18:2_18:2	1
+CHEBI:167232	phosphatidylethanolamine O-18:2_20:4	1
+CHEBI:167246	PC(16:0_16:1)	1
+CHEBI:16728	2-acyl-sn-glycero-3-phosphocholine(1+)	14
+CHEBI:16733	D-alpha-amino acid	1
+CHEBI:167457	poly[(R)-3-hydroxyalkanoate]	3
+CHEBI:167497	1-O-(alk-1-enyl)-2-acyl-sn-glycerolipid	2
+CHEBI:167498	1-(1,2-saturated-acyl)-2-acyl-sn-glycerolipid	3
+CHEBI:167583	phosphatidylcholine 14:1_24:1	1
+CHEBI:167584	phosphatidylcholine 14:1/24:1	1
+CHEBI:167586	phosphatidylcholine 15:0_20:5	1
+CHEBI:167587	phosphatidylcholine 15:0/20:5	1
+CHEBI:167589	phosphatidylcholine 18:4_22:6	1
+CHEBI:167590	phosphatidylcholine 18:4/22:6	1
+CHEBI:167609	5'-(N(7)-methyl 5'-triphosphoguanosine)-(2'-O-methyl-ribonucleoside)(2-) residue	1
+CHEBI:167612	5'-(N(7)-methyl 5'-triphosphoguanosine)-(2'-O-methyl-ribonucleoside)-(ribonucleotide)(3-) residue	1
+CHEBI:167614	5'-(N(7)-methyl 5'-triphosphoguanosine)-(2'-O-methyl-ribonucleoside)-(2'-O-methyl-ribonucleotide)(3-) residue	1
+CHEBI:167616	5'-end ribonucleoside 5'-diphosphate(3-) residue	1
+CHEBI:167617	5'-(5'-triphosphoguanosine)-(ribonucleotide)(3-) residue	1
+CHEBI:167618	5'-end ribonucleotide 5'-triphosphate(4-) residue	1
+CHEBI:167623	5'-end (N(2),N(2),N(7)-trimethyl 5'-triphosphoguanosine)- ribonucleoside(2-) residue	1
+CHEBI:16797	1-methylnicotinamide	1
+CHEBI:16816	flavonol 3-O-beta-D-glucoside	1
+CHEBI:16849	D-fructuronate	2
+CHEBI:16961	monoacylglycerol phosphate	1
+CHEBI:16975	1-acyl-sn-glycerol 3-phosphate	1
+CHEBI:16987	1-piperideine-6-carboxylate	1
+CHEBI:170012	(R)-2-hydroxy-long-chain-fatty acyl-CoA(4-)	1
+CHEBI:17021	S-substituted glutathione	3
+CHEBI:17059	2-methylcholine	1
+CHEBI:17087	ketone	4
+CHEBI:17126	carnitine	3
+CHEBI:171656	3-methylarginine	1
+CHEBI:171668	4-O-methyl-alpha-D-glucuronoside	4
+CHEBI:17188	nucleoside 5'-monophosphate	4
+CHEBI:172876	5'-(N(7)-methyl 5'-triphosphoguanosine)-ribonucleoside-ribonucleotide(3-) residue	2
+CHEBI:172877	(N(7)-methyl 5'-triphosphoguanosine)-nucleoside(2-)	2
+CHEBI:172880	5'-(N(2),N(7)-dimethyl 5'-triphosphoguanosine)-ribonucleoside(2-) residue	1
+CHEBI:172941	C-terminal amino acid- phosphatidylethanolamine amidated glycine residue(1-)	1
+CHEBI:172942	C-terminal amino acid- phosphatidylserine amidated glycine residue(2-)	1
+CHEBI:17297	UDP-sugar	2
+CHEBI:17311	N(6),N(6),N(6)-trimethyl-L-lysine	1
+CHEBI:173117	ribonucleotide-uridine(2-) residue	2
+CHEBI:173118	ribonucleotide-ribonucleotide(2-) residue	1
+CHEBI:173425	Nicotine imine	1
+CHEBI:17387	O-acylcarnitine	245
+CHEBI:17427	3-hydroxy-L-aspartate residue	2
+CHEBI:17466	GDP-D-mannuronate	1
+CHEBI:17478	aldehyde	10
+CHEBI:17499	hydrogen donor	3
+CHEBI:17504	1-O-acyl-sn-glycero-3-phosphocholine(1+)	2
+CHEBI:17517	phosphatidylglycerol	2
+CHEBI:17544	hydrogencarbonate	1
+CHEBI:17560	2,2'-iminodipropanoate	1
+CHEBI:176338	2-N,3-O-bis[(3R)-3-hydroxyacyl]-alpha-D-glucosaminyl 1-phosphate(2-)	1
+CHEBI:176343	2,3,2',3'-tetrakis[(3R)-3-hydroxyacyl]-alpha-D-glucosaminyl-1,6-beta-D-glucosamine 1-phosphate(2-)	1
+CHEBI:17636	sphingomyelin d18:1	47
+CHEBI:176425	a lipid IVA(4-)	1
+CHEBI:176428	a Kdo-lipid IVA(5-)	1
+CHEBI:176429	a (Kdo)2-lipid IVA(6-)	1
+CHEBI:176430	a (Kdo)2-(acyl)-lipid IVA(6-)	1
+CHEBI:176431	an alpha-Kdo-(2->4)-alpha-Kdo-(2->6)-lipid A(6-)	1
+CHEBI:176542	omega-hydroxy-very-long-chain fatty acid anion	1
+CHEBI:176556	N-(fatty acyl)-L-alaninate(1-)	6
+CHEBI:176557	oxidized N-(fatty acyl)-L-alaninate(1-)	2
+CHEBI:176568	oxidized N-(fatty acyl)-gamma-aminobutyrate(1-)	2
+CHEBI:176587	oxidized eicosatetraenoyl-CoA(4-)	9
+CHEBI:176588	oxidized icosatrienoyl-CoA(4-)	4
+CHEBI:17664	alkylaminium	15
+CHEBI:176783	vitamin C	1
+CHEBI:17683	UDP-L-iduronic acid	1
+CHEBI:176838	vitamin B2	3
+CHEBI:176839	vitamin B3	1
+CHEBI:176840	vitamin B5	1
+CHEBI:176841	vitamin B7	1
+CHEBI:176842	vitamin B9	1
+CHEBI:176894	vitamin B6 phosphate anion	3
+CHEBI:176910	fatty acyl-L-carnitine	11
+CHEBI:177064	3-Hydroxypropyl-Glucosinolate	1
+CHEBI:17708	1,6-dihydroxycyclohexa-2,4-dienecarboxylate	1
+CHEBI:177275	2-Phenylpropionate	1
+CHEBI:177333	organic tetracyclic compound	1
+CHEBI:17742	4-hydroxy-2-oxoglutarate(2-)	2
+CHEBI:177898	omega-carboxy-(fatty acyl)-CoA(5-)	18
+CHEBI:17792	organohalogen compound	6
+CHEBI:178049	Prostaglandin F1(1-)	1
+CHEBI:17810	1-O-(alk-1-enyl)-2-O-acyl-sn-glycero-3-phosphocholine	44
+CHEBI:17832	1-O-(alk-1-enyl)-sn-glycero-3-phosphocholine	10
+CHEBI:17968	butyrate	1
+CHEBI:17976	ubiquinol	1
+CHEBI:17984	acyl-CoA	17
+CHEBI:18000	aralkylamine	1
+CHEBI:18059	lipid	1
+CHEBI:180686	6-Thioguanosine monophosphate(2-)	1
+CHEBI:18087	myo-inositol polyphosphate	1
+CHEBI:18100	multi-methyl-branched fatty acyl-CoA	3
+CHEBI:18102	O-octanoyl-L-carnitine	1
+CHEBI:18140	hydrogen halide	1
+CHEBI:18154	polysaccharide	1
+CHEBI:18241	2'-deoxynucleoside 5'-phosphate	1
+CHEBI:18303	phosphatidyl-L-serine	16
+CHEBI:183061	(Z)-phenyl-N-(sulfonatooxy)methanimidothioate	1
+CHEBI:18308	acrylic acid	1
+CHEBI:183084	(Z)-N-(sulfonatooxy)alkenimidothioate	1
+CHEBI:183086	(omega-1)-methyl-3-oxo-fatty acyl-CoA(4-)	4
+CHEBI:183098	(Z)-glucosinolate(1-)	6
+CHEBI:183224	Lacto-series glycosphingolipid	24
+CHEBI:183225	Neolacto-series glycosphingolipid	258
+CHEBI:18327	N-formimidoyl-L-glutamate(2-)	1
+CHEBI:183508	methyl-branched fatty acyl-CoA(4-)	38
+CHEBI:183509	branched-chain fatty acyl-CoA(4-)	1
+CHEBI:183510	2-methylacyl-CoA(4-)	4
+CHEBI:18379	nitrile	6
+CHEBI:18584	(5-L-glutamyl)-L-amino acids	1
+CHEBI:18946	delta-lactone	3
+CHEBI:189656	nornicotinium	1
+CHEBI:189667	5-methyltetrahydrofolate(2-)	1
+CHEBI:189700	2-aminomuconate	1
+CHEBI:189703	1-stearoyl-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	3
+CHEBI:189840	dicarboxylic fatty acid	1
+CHEBI:189846	dicarboxylic fatty acid dianion	1
+CHEBI:190019	6-sulfo-D-rhamnose(1-)	1
+CHEBI:190135	di-mu-sulfido-diiron	2
+CHEBI:190711	epoxy fatty acid anion	24
+CHEBI:190712	epoxy monocarboxylic acid anion	1
+CHEBI:191036	Demethylwedelolactone	1
+CHEBI:191200	medium-chain (3S)-hydroxy fatty acyl-CoA(4-)	5
+CHEBI:191201	branched-chain keto acid anion	3
+CHEBI:19168	17-oxo steroid	1
+CHEBI:19203	1H-pyrrole	1
+CHEBI:192093	tetradecadienylcarnitine	1
+CHEBI:192096	hydroxyoctadecanoylcarnitine	1
+CHEBI:192098	hydroxyoctadecadienylcarnitine	1
+CHEBI:19217	2',3'-cyclic purine nucleotide	1
+CHEBI:192708	a (Kdo)3-lipid IVA(7-)	1
+CHEBI:193024	an alpha-Kdo-(2->8)-[alpha-Kdo-(2->4)]-alpha-Kdo-(2->4)-alpha-Kdo-(2->6)-lipid IVA(8-)	1
+CHEBI:193025	an alpha-Kdo-(2->4)-alpha-Kdo-(2->4)-alpha-Kdo-(2->6)-lipid IVA(7-)	1
+CHEBI:193068	an L-alpha-D-Hep-(1->5)-[alpha-Kdo-(2->4)]-alpha-Kdo-(2->6)-lipid A(6-)	1
+CHEBI:193069	an L-alpha-D-Hep-(1->3)-L-alpha-D-Hep-(1->5)-[alpha-Kdo-(2->4)]-alpha-Kdo-(2->6)-lipid A(6-)	1
+CHEBI:193070	an L-alpha-D-Hep-(1->3)-4-O-phospho-L-alpha-D-Hep-(1->5)-[alpha-Kdo-(2->4)]-alpha-Kdo-(2->6)-lipid A(8-)	1
+CHEBI:193071	an L-alpha-D-Hep-(1->7)-L-alpha-D-Hep-(1->3)-4-O-phospho-L-alpha-D-Hep-(1->5)-[alpha-Kdo-(2->4)]-alpha-Kdo-(2->6)-lipid A(8-)	1
+CHEBI:193082	(3R)-3-\{[carboxy(hydroxy)methyl]amino\}fatty acid zwitterion(1-)	1
+CHEBI:193084	(3R)-3-isocyanyl-fatty acid anion	1
+CHEBI:193092	O-phospho-3-sulfolactate(4-)	1
+CHEBI:193112	two-alkyl ammonium ion	1
+CHEBI:193140	a 4-O-phospho-alpha-Kdo-(2->6)-lipid IVA(7-)	1
+CHEBI:193141	a lipid A(4-)	1
+CHEBI:193142	an acyl-lipid A(4-)	1
+CHEBI:193143	a lipid IVB(4-)	1
+CHEBI:193144	a lipid IIA(2-)	1
+CHEBI:193145	a lipid IIB(2-)	1
+CHEBI:193149	an acyl-alpha-Kdo-(2->4)-alpha-Kdo-(2->6)-lipid IVA(6-)	1
+CHEBI:193150	an alpha-D-Kdo-(2->4)-alpha-D-Kdo-(2->6)-lipid A 1-diphosphate(7-)	1
+CHEBI:193574	eoxin	1
+CHEBI:193594	1-(Z)-alk-1-enyl-2-lyso-sn-glycerolipid	4
+CHEBI:194104	(3R)-3-isocyanoyl-fatty acid adenylate(1-)	1
+CHEBI:194105	O-[S-((3R)-3-isocyanoyl-fatty acyl)pantetheine-4'-phosphoryl]-L-serine(1-) residue	1
+CHEBI:194106	(2E)-2-fatty-enoyladenylate(1-)	1
+CHEBI:194240	omega-methyl-medium-chain fatty acid anion	2
+CHEBI:194241	omega-hydroxy-medium-chain fatty acid anion	4
+CHEBI:194353	(9Z)-11-hydroxy-12,13-epoxyoctadecenoate(1-)	1
+CHEBI:194418	7,8-DiHODE(1-)	1
+CHEBI:194517	norreticuline(1+)	2
+CHEBI:194518	reticuline(1+)	2
+CHEBI:194520	3,5-dihydroxy-3-methylpentanoate	2
+CHEBI:194529	an (S)-cis-N-methyl-7,8,13,14-tetrahydroprotoberberine	4
+CHEBI:195277	4-deoxy-L-threo-hex-4-enopyranuronate	1
+CHEBI:195349	bile acid sulfate conjugate	1
+CHEBI:195439	2-aminopropan-1-ol(1+)	1
+CHEBI:19569	2-deoxyribose phosphate	1
+CHEBI:19573	2-enoyl-CoA	1
+CHEBI:19615	2-hydroxy-6-oxonona-2,4-dienedioate	2
+CHEBI:19733	(2,2,3-trimethyl-5-oxocyclopent-3-en-1-yl)acetate	1
+CHEBI:197342	FAHFA anion	6
+CHEBI:197425	a 3-acyl-sn-glycero-1-phospho-(1'-sn-glycerol)(1-)	4
+CHEBI:20051	3-hydroxy-5-oxohexanoate	1
+CHEBI:20060	3-hydroxy fatty acyl-CoA	3
+CHEBI:20612	5-methyltetrahydrofolate	1
+CHEBI:20706	6-aminopurines	2
+CHEBI:20857	C-glycosyl compound	3
+CHEBI:20858	C19-gibberellin	2
+CHEBI:20859	C20-gibberellin	1
+CHEBI:20873	CDP-sugar	2
+CHEBI:20954	D-galactosaminide	1
+CHEBI:20960	galactose phosphate	1
+CHEBI:20984	D-gluconate adduct	3
+CHEBI:21137	tri-mu-sulfido-mu3-sulfido-triiron	2
+CHEBI:21167	GDP-hexose	1
+CHEBI:21437	Mo-molybdopterin cofactor	12
+CHEBI:21507	N-acetyl-D-galactosaminyl group	3
+CHEBI:21524	N-acetyl-D-glucosaminyl groups	1
+CHEBI:21545	N-acetyl-L-amino acid	1
+CHEBI:21575	N-acetyl-amino acid	1
+CHEBI:21601	N-acetyl-D-hexosamine	2
+CHEBI:21619	N-acetylneuraminates	13
+CHEBI:21644	N-acyl-L-amino acid	1
+CHEBI:21650	N-acyl-L-glutamic acid	2
+CHEBI:21663	N-acylneuraminates	2
+CHEBI:21731	N-glycosyl compound	7
+CHEBI:21752	N-methyl-L-alpha-amino acid	1
+CHEBI:21760	N-methyl-amino acid	1
+CHEBI:21911	N(alpha)-methyl-L-histidines	1
+CHEBI:21949	O-butanoyl-L-carnitine	1
+CHEBI:22063	sulfoxide	7
+CHEBI:22160	acetamides	18
+CHEBI:22210	aconitate(3-)	2
+CHEBI:22260	adenosines	6
+CHEBI:22271	aflatoxin	1
+CHEBI:22278	alanine derivative	1
+CHEBI:22289	aldaric acid anion	3
+CHEBI:22299	aldonate	4
+CHEBI:22315	alkaloid	24
+CHEBI:22319	alkanesulfinate	2
+CHEBI:22327	aliphatic sulfide	1
+CHEBI:22390	alpha-D-glucoside	1
+CHEBI:22475	amino acid amide	12
+CHEBI:22478	amino alcohol	2
+CHEBI:22480	amino disaccharide	2
+CHEBI:22485	glucosamine oligosaccharide	12
+CHEBI:22493	aminobenzenesulfonate	3
+CHEBI:22494	aminobenzoate	14
+CHEBI:22506	aminoglycan	1
+CHEBI:22563	anion	7
+CHEBI:22569	anthocyanidin glucoside	9
+CHEBI:22580	anthraquinone	2
+CHEBI:22595	arabinonate	3
+CHEBI:22617	arginine derivative	2
+CHEBI:22629	arsenate ion	3
+CHEBI:22632	arsenic molecular entity	3
+CHEBI:22633	arsenite ion	3
+CHEBI:22648	arylmercury compound	2
+CHEBI:22651	ascorbate	1
+CHEBI:22654	asparagine derivative	1
+CHEBI:22661	aspartic acid derivative	2
+CHEBI:22682	azobenzenes	3
+CHEBI:22691	barbiturate anion	4
+CHEBI:22702	benzamides	6
+CHEBI:22712	benzenes	27
+CHEBI:22713	arenesulfonate oxoanion	20
+CHEBI:22715	benzimidazoles	7
+CHEBI:22718	benzoates	58
+CHEBI:22720	benzodiazepine	6
+CHEBI:22723	benzoic acids	2
+CHEBI:22726	benzophenones	5
+CHEBI:22729	benzoquinones	2
+CHEBI:22736	benzoyl-CoAs	1
+CHEBI:22743	benzyl alcohols	6
+CHEBI:22750	benzylisoquinoline alkaloid	2
+CHEBI:22754	berberine alkaloid	8
+CHEBI:22798	beta-D-glucoside	51
+CHEBI:22823	beta-alanine derivative	3
+CHEBI:228230	9-(acyloxy)-stearate(1-)	1
+CHEBI:22860	amino-acid betaine	27
+CHEBI:22888	biphenyls	2
+CHEBI:22907	bleomycin	1
+CHEBI:22909	borate ion	4
+CHEBI:22916	boron molecular entity	2
+CHEBI:229211	beta-D-glucosylsphingoid base	1
+CHEBI:22928	bromine molecular entity	1
+CHEBI:22939	butanals	1
+CHEBI:229467	D-hexose 6-phosphate(2-)	2
+CHEBI:229578	a 2-iminiocarboxylate	3
+CHEBI:229600	very long-chain (S)-3-hydroxyacyl-CoA(4-)	1
+CHEBI:229602	long-chain (R)-3-hydroxyacyl-CoA(4-)	15
+CHEBI:229603	medium-chain (R)-3-hydroxyacyl-CoA(4-)	3
+CHEBI:229604	medium-chain 3-oxoacyl-CoA(4-)	4
+CHEBI:229627	long-chain fatty acyl-L-carnitine	10
+CHEBI:229628	medium-chain fatty acyl-L-carnitine	5
+CHEBI:229629	short-chain fatty acyl-L-carnitine	4
+CHEBI:22965	butanamides	1
+CHEBI:229663	O-[S-(4-carboxy-3-alkylbut-(2E)-enoyl)-pantetheine-4'-phosphoryl]-L-serine(2-) residue	1
+CHEBI:229664	O-[S-(3-alkylbut-2-enoyl)-pantetheine-4'-phosphoryl]-L-serine(1-) residue	1
+CHEBI:229667	O-[S-(3-carboxymethyl-3-hydroxyacyl)-pantetheine-4'-phosphoryl]-L-serine(2-) residue	1
+CHEBI:229677	nonacarboxylic acid anion	1
+CHEBI:229684	fatty amide anion	6
+CHEBI:229709	N-choloyl-L-alpha-amino acid anion	6
+CHEBI:23003	carbamate ester	6
+CHEBI:23014	carbon oxide	4
+CHEBI:230456	alpha-N-acetyl-7-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	1
+CHEBI:230457	alpha-N-acetyl-8-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	1
+CHEBI:230459	alpha-N-acetyl-9-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	1
+CHEBI:230467	N-acetyl-beta-D-galactosaminyl-(1->4)-(alpha-N-acetyl-9-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3))-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	1
+CHEBI:230475	N-acetyl-7-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(3-)	1
+CHEBI:230476	N-acetyl-8-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(3-)	1
+CHEBI:230515	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetyl-7-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	1
+CHEBI:230516	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetyl-8-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	1
+CHEBI:230537	alpha-N-acetyl-7-O-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	1
+CHEBI:230538	alpha-N-acetyl-8-O-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	1
+CHEBI:23066	cephalosporin	10
+CHEBI:23073	glycopentaosylceramide	2
+CHEBI:23075	glycotetraosylceramide	3
+CHEBI:23117	chlorine molecular entity	2
+CHEBI:231266	beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-8-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	1
+CHEBI:231268	beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-9-O-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	1
+CHEBI:23133	chlorobenzoate	12
+CHEBI:231432	3-hydroxypentanoyl-CoA(4-)	2
+CHEBI:231472	cyclo(L-arginyl-tyrosyl)(+1)	1
+CHEBI:23151	chlorophenoxyacetate anion	4
+CHEBI:231692	Ac-O-9-sialylglycoconjugate anion	2
+CHEBI:231742	N(2)-[(3R)-3-hydroxyacyl]-glycinate	1
+CHEBI:231744	N(2)-[(3R)-3-(acyloxy)acyl]-glycinate	1
+CHEBI:231790	cardiolipin ketone(2-)	1
+CHEBI:231825	3-demethylubiquinone(1-)	5
+CHEBI:231837	germanium cation	2
+CHEBI:231838	yttrium cation	2
+CHEBI:231839	ruthenium cation	3
+CHEBI:231840	tin cation	2
+CHEBI:231841	lanthanum cation	2
+CHEBI:231842	europium cation	2
+CHEBI:231843	osmium cation	3
+CHEBI:231844	thallium cation	2
+CHEBI:231845	cerium cation	2
+CHEBI:231846	gadolinium cation	3
+CHEBI:231853	gold cation	2
+CHEBI:231854	caesium cation	1
+CHEBI:231855	gallium cation	1
+CHEBI:231856	scandium cation	1
+CHEBI:231929	4-hydroxypentanoyl-CoA(4-)	2
+CHEBI:231934	4-phosphopentanoyl-CoA(6-)	2
+CHEBI:231935	glycerol 1-phosphate(2-)	1
+CHEBI:231936	4-hydroxyhexanoyl-CoA(4-)	2
+CHEBI:231937	4-phosphohexanoyl-CoA(6-)	1
+CHEBI:231939	4-hydroxydecanoyl-CoA(4-)	2
+CHEBI:231940	4-phosphodecanoyl-CoA(6-)	2
+CHEBI:232045	N-acetyl-beta-D-galactosaminyl-(1->4)-[N-acetyl-alpha-neuraminyl-(2->3)]-beta-D-galactoside(1-)	1
+CHEBI:23213	choline ester	2
+CHEBI:23216	choline sulfates	2
+CHEBI:232165	ganglioside Ac-O-9-GT2(3-)	1
+CHEBI:23217	cholines	10
+CHEBI:23232	chromenes	1
+CHEBI:23237	chromium molecular entity	1
+CHEBI:232393	(R,S)-glycero-3-phospho-(3'-acyl-1'-glycerol)(1-)	2
+CHEBI:23248	cinnamate	2
+CHEBI:232628	(R,S)-2,2'-lysobisphophatidate(1-)	4
+CHEBI:23315	citraconoyl group	3
+CHEBI:23333	cob(III)alamins	1
+CHEBI:23336	cobalt cation	3
+CHEBI:233443	N-acetyl-L-alpha-amino acid anion	25
+CHEBI:233559	N-carbamoylglutamate(2-)	1
+CHEBI:23356	S-substituted coenzyme M	1
+CHEBI:23367	molecular entity	1
+CHEBI:23378	copper cation	3
+CHEBI:23389	cobalt-corrinoid heptacarboxylic acid	3
+CHEBI:23390	cobalt-corrinoid hexaamide	3
+CHEBI:23399	coumarate	3
+CHEBI:23403	coumarins	1
+CHEBI:23410	cumate	1
+CHEBI:234122	nifurstyrenate	2
+CHEBI:234269	lysophosphatidylcholine 24:6	1
+CHEBI:234319	3-hydroxy-11Z-octadecenoyl-L-carnitine	1
+CHEBI:234325	4-(1-methylpyrrolidin-2-yl)-3-oxobutanoate	1
+CHEBI:23449	cyclic peptide	3
+CHEBI:23451	cyclitol	2
+CHEBI:234527	lysophosphatidylcholine 24:2	1
+CHEBI:234553	lysophosphatidylcholine 24:3	1
+CHEBI:234565	lysophosphatidylcholine 24:4	1
+CHEBI:234566	lysophosphatidylcholine 24:5	1
+CHEBI:23466	cyclohexadienecarboxylate	1
+CHEBI:23469	cyclohexadienediol	1
+CHEBI:23480	cyclohexanols	2
+CHEBI:235441	6-[amino acid carboxyl end amidated-6-phosphoethanolamine-alpha-D-mannosyl-(1->2)-alpha-D-mannosyl-(1->6)-2-phosphoethanolamine-alpha-D-mannosyl-(1->4)-alpha-D-glucosaminyl]-1-(1-radyl,2-octadecanoyl-sn-glycero-3-phospho)-1D-myo-inositol residue	2
+CHEBI:23557	dTDP-sugar	1
+CHEBI:23665	dialkylarylamine	3
+CHEBI:23671	2,6-diaminopimelate(2-)	2
+CHEBI:23697	dichlorobenzene	5
+CHEBI:23763	pyrroline	3
+CHEBI:23765	quinolone	1
+CHEBI:23781	dihydroxyindole	2
+CHEBI:23849	diterpenoid	1
+CHEBI:23905	monoatomic anion	2
+CHEBI:23906	monoatomic cation	6
+CHEBI:23931	epoxy monocarboxylic acid	2
+CHEBI:23943	ergot alkaloid	3
+CHEBI:23956	erythrose phosphate	1
+CHEBI:23983	ethoxybenzoate	1
+CHEBI:23990	ethyl ester	8
+CHEBI:24041	flavin mononucleotide	1
+CHEBI:24059	fluorenes	1
+CHEBI:24062	fluorine molecular entity	3
+CHEBI:24070	fluorobenzoate	3
+CHEBI:24079	formamides	2
+CHEBI:24103	fructosamine	1
+CHEBI:24112	fructuronate	1
+CHEBI:24115	fuconate	2
+CHEBI:24121	fucosyl oligoglycosylceramide	3
+CHEBI:24129	furans	5
+CHEBI:24148	galactonate	2
+CHEBI:24175	galacturonate	1
+CHEBI:24265	gluconate	1
+CHEBI:24279	glucosinolate	14
+CHEBI:24297	glucuronate	1
+CHEBI:24302	glucosiduronic acid	4
+CHEBI:24315	glutamic acid derivative	1
+CHEBI:24317	L-glutamine derivative	1
+CHEBI:24329	glutarate	2
+CHEBI:24335	glutathione conjugate	1
+CHEBI:24337	glutathione derivative	2
+CHEBI:24347	glycerates	3
+CHEBI:24360	glycerophosphoglycerols	1
+CHEBI:24367	glycinamide ribonucleotide(2-)	1
+CHEBI:24373	glycine derivative	6
+CHEBI:24396	glycopeptide	1
+CHEBI:24400	glycoside	45
+CHEBI:24401	glycosinolate	1
+CHEBI:24402	glycosphingolipid	5
+CHEBI:24433	group	1
+CHEBI:24436	guanidines	6
+CHEBI:24458	guanosines	1
+CHEBI:24459	guanosyl group	1
+CHEBI:24461	gulonate	1
+CHEBI:24463	guluronates	2
+CHEBI:24471	halogen molecular entity	1
+CHEBI:24479	heme a	3
+CHEBI:24512	heptadienoate	1
+CHEBI:24521	heptenedioate	3
+CHEBI:24532	organic heterocyclic compound	1
+CHEBI:24552	hexadienedioate	2
+CHEBI:24554	hexadienoate	1
+CHEBI:24576	hexaric acid anion	7
+CHEBI:24591	hexuronate	11
+CHEBI:24599	histidine derivative	5
+CHEBI:24606	homoarginine	1
+CHEBI:24613	homodetic cyclic peptide	2
+CHEBI:24631	hydrazines	2
+CHEBI:24632	hydrocarbon	1
+CHEBI:24646	hydroquinones	2
+CHEBI:24648	hydroxamic acid anion	8
+CHEBI:24675	hydroxybenzoate	17
+CHEBI:24689	hydroxycinnamic acid	3
+CHEBI:24698	hydroxyflavone	1
+CHEBI:24709	hydroxylamines	2
+CHEBI:24711	hydroxymalonate	2
+CHEBI:24745	hydroxypyridine	2
+CHEBI:24768	iduronates	2
+CHEBI:24780	imidazoles	17
+CHEBI:24796	indolylmethylglucosinolate	6
+CHEBI:24828	indoles	19
+CHEBI:24829	indolones	2
+CHEBI:24834	inorganic anion	12
+CHEBI:24835	inorganic molecular entity	1
+CHEBI:24837	inorganic peroxide	1
+CHEBI:24844	inosines	1
+CHEBI:24860	iodine molecular entity	1
+CHEBI:24867	monoatomic ion	3
+CHEBI:24868	organic salt	1
+CHEBI:24870	ion	9
+CHEBI:24875	iron cation	2
+CHEBI:24897	isoindoles	10
+CHEBI:24899	isoleucine derivative	2
+CHEBI:24913	isoprenoid	3
+CHEBI:24921	isoquinoline alkaloid	2
+CHEBI:24922	isoquinolines	26
+CHEBI:24961	ketoaldonate	8
+CHEBI:24962	ketoaldonic acid phosphate	2
+CHEBI:24966	keto-D-gluconate	2
+CHEBI:24975	ketooctose	2
+CHEBI:24995	lactam	4
+CHEBI:24996	lactate	2
+CHEBI:25018	L-leucine derivative	1
+CHEBI:25095	L-lysine derivative	3
+CHEBI:25105	macrolide antibiotic	2
+CHEBI:25106	macrolide	5
+CHEBI:25111	magnesium porphyrin	1
+CHEBI:25115	malate	1
+CHEBI:25147	mandelate	2
+CHEBI:25155	manganese cation	3
+CHEBI:25175	mannuronates	2
+CHEBI:25193	mercuribenzoate	1
+CHEBI:25197	mercury cation	4
+CHEBI:25213	metal cation	21
+CHEBI:25216	metalloporphyrin	4
+CHEBI:25230	methionine derivative	1
+CHEBI:25235	monomethoxybenzene	1
+CHEBI:25236	methoxybenzoate	11
+CHEBI:25238	methoxybenzoic acid	3
+CHEBI:25248	methyl ester	12
+CHEBI:25268	methyl-L-methionine	1
+CHEBI:25271	methyl-branched fatty acyl-CoA	4
+CHEBI:25297	methylenetetrahydrofolic acid	1
+CHEBI:25302	methyl glycoside	2
+CHEBI:25307	methylguanosine	3
+CHEBI:25322	methylmercury compound	1
+CHEBI:25340	methylpyridines	3
+CHEBI:25345	methyltetrahydrofolate	1
+CHEBI:25357	mitomycin	1
+CHEBI:25372	molybdopterin cofactor	1
+CHEBI:25375	monoamine molecular messenger	1
+CHEBI:25381	monoalkyl phosphate	1
+CHEBI:25384	monocarboxylic acid	8
+CHEBI:25388	monohydroxybenzoate	25
+CHEBI:25392	naphthols	1
+CHEBI:25409	monoterpenoid	4
+CHEBI:25413	monounsaturated fatty acid	1
+CHEBI:25414	monoatomic monocation	30
+CHEBI:25418	morphinane alkaloid	5
+CHEBI:25430	monoatomic polycation	4
+CHEBI:25436	mycolate	21
+CHEBI:25437	mycolates	1
+CHEBI:25470	naphthalenedisulfonate	4
+CHEBI:25471	naphthalenemonosulfonate	4
+CHEBI:25477	naphthalenes	10
+CHEBI:25478	naphthalenesulfonate	3
+CHEBI:25481	naphthoquinone	1
+CHEBI:25482	naphthoate	8
+CHEBI:25483	naphthoic acid	3
+CHEBI:25506	neuraminates	2
+CHEBI:25516	nickel cation	3
+CHEBI:25519	nickel tetrapyrrole	1
+CHEBI:25523	NADP	1
+CHEBI:25526	N-glycosylnicotinamide	1
+CHEBI:25533	N-glycosylnicotinate	1
+CHEBI:25552	nitrobenzoate	2
+CHEBI:25553	nitrobenzoic acid	2
+CHEBI:25566	nitrotoluene	2
+CHEBI:25575	nonadienedioate	1
+CHEBI:25604	nucleotide-(amino alcohol)s	1
+CHEBI:25609	nucleotide-sugar	1
+CHEBI:25613	nucleotidyl group	1
+CHEBI:25626	octadecadienoate	5
+CHEBI:25637	octadienoate	1
+CHEBI:25653	octatrienoate	1
+CHEBI:25676	oligopeptide	14
+CHEBI:25696	organic anion	235
+CHEBI:25697	organic cation	483
+CHEBI:25698	ether	8
+CHEBI:25699	organic ion	3
+CHEBI:25703	organic phosphate	1
+CHEBI:25705	organochlorine insecticide	2
+CHEBI:25706	organomercury compound	1
+CHEBI:25712	organoselenium compound	3
+CHEBI:25717	organotin compound	2
+CHEBI:25741	oxide	1
+CHEBI:25754	oxo carboxylic acid	2
+CHEBI:25798	oxopentanoates	4
+CHEBI:2580	unsaturated fatty acid anion	30
+CHEBI:25810	oxopurine	2
+CHEBI:25830	p-quinones	2
+CHEBI:25841	2-acyl-1-palmitoyl-sn-glycero-3-phosphocholine	1
+CHEBI:25872	pentacyclic triterpenoid	5
+CHEBI:25895	pentaric acid anion	3
+CHEBI:25901	pentose	3
+CHEBI:25907	peptidyl group	4
+CHEBI:25958	phenanthrenediyl bissulfate	2
+CHEBI:25961	phenanthrenes	2
+CHEBI:25964	phenanthryl monosulfate	5
+CHEBI:25970	phenoxazine	2
+CHEBI:25985	phenylalanine derivative	1
+CHEBI:26004	phenylpropanoid	3
+CHEBI:26008	phenylpyruvate	2
+CHEBI:26045	phosphite ion	4
+CHEBI:26057	phosphoglycosphingolipid	3
+CHEBI:26073	phosphopantetheine	1
+CHEBI:26079	phosphoric acid derivative	4
+CHEBI:26082	phosphorus molecular entity	3
+CHEBI:26092	phthalate	2
+CHEBI:26144	piperazines	13
+CHEBI:26147	piperidine alkaloid	2
+CHEBI:26151	piperidines	10
+CHEBI:26172	poly(ribitol phosphate)s	1
+CHEBI:26185	polyprenyl glycosyl phosphate	1
+CHEBI:26188	polyketide	9
+CHEBI:26195	polyphenol	14
+CHEBI:26244	prenols	2
+CHEBI:26273	proline derivative	1
+CHEBI:26347	prostanoid	3
+CHEBI:26355	heme b	2
+CHEBI:26361	protoporphyrins	1
+CHEBI:26375	pterins	2
+CHEBI:26386	purine nucleobase	1
+CHEBI:26389	purine deoxyribonucleoside triphosphate	2
+CHEBI:26394	purine nucleoside	2
+CHEBI:26396	purine ribonucleoside diphosphate	1
+CHEBI:26398	purine ribonucleoside triphosphate	2
+CHEBI:26400	purine ribonucleotide	3
+CHEBI:26401	purines	1
+CHEBI:26406	N-substituted putrescine	3
+CHEBI:26410	pyrazoles	3
+CHEBI:26416	pyridine alkaloid	3
+CHEBI:26420	pyridinemonocarboxylic acid	2
+CHEBI:26421	pyridines	9
+CHEBI:26443	pyrimidine ribonucleoside monophosphate	2
+CHEBI:26446	pyrimidine ribonucleotide	2
+CHEBI:26452	pyrrolecarboxylate	2
+CHEBI:26455	pyrroles	2
+CHEBI:26456	pyrrolidine alkaloid	4
+CHEBI:26457	1-pyrrolinecarboxylate	5
+CHEBI:26469	quaternary nitrogen compound	4
+CHEBI:26490	quinate	2
+CHEBI:26513	quinolines	20
+CHEBI:26518	quinuclidines	1
+CHEBI:26519	radical	1
+CHEBI:26523	reactive oxygen species	2
+CHEBI:26537	retinoid	2
+CHEBI:26544	rhamnonate	1
+CHEBI:26554	ribitol phosphate	11
+CHEBI:26580	rifamycins	1
+CHEBI:26587	rutinoside	5
+CHEBI:26628	selenium molecular entity	1
+CHEBI:26629	selenoamino acid	2
+CHEBI:26640	selenomethionines	2
+CHEBI:26658	sesquiterpenoid	12
+CHEBI:26660	sesterterpenoid	3
+CHEBI:26666	short-chain fatty acid	1
+CHEBI:26706	sn-glycerol 3-phosphates	1
+CHEBI:26739	sphingolipid	1
+CHEBI:26767	steroid alkaloid	1
+CHEBI:26776	stilbenoid	3
+CHEBI:26799	styrenes	2
+CHEBI:26806	succinate	2
+CHEBI:26816	carbohydrate phosphate	3
+CHEBI:26819	sulfuric ester	3
+CHEBI:26830	sulfonium compound	18
+CHEBI:26834	sulfur-containing amino acid	1
+CHEBI:26835	sulfur molecular entity	3
+CHEBI:26873	terpenoid	3
+CHEBI:26878	tertiary alcohol	3
+CHEBI:26893	tetracyclic triterpenoid	1
+CHEBI:26895	tetracyclines	4
+CHEBI:26901	benzyltetrahydroisoquinoline	2
+CHEBI:26911	oxolane	3
+CHEBI:26912	oxolanes	3
+CHEBI:26914	tetrahydromethanopterin	1
+CHEBI:26916	tetrahydronicotinamide adenine dinucleotide	1
+CHEBI:26921	tetrahydropyridine	2
+CHEBI:26936	tetrathionate ion	3
+CHEBI:26937	monoatomic tetracation	16
+CHEBI:26945	thiamine phosphate	16
+CHEBI:26948	vitamin B1	22
+CHEBI:26961	thiophenes	3
+CHEBI:26964	thioglycerates	1
+CHEBI:26979	organic heterotricyclic compound	11
+CHEBI:27021	toluate	3
+CHEBI:27092	tricarboxylic acid trianion	63
+CHEBI:27115	trihydroxybenzoic acid	1
+CHEBI:27136	triol	1
+CHEBI:27150	trisaccharide	1
+CHEBI:27153	monoatomic trication	28
+CHEBI:27162	tryptamines	2
+CHEBI:27171	organic heterobicyclic compound	2
+CHEBI:27177	L-tyrosine derivative	2
+CHEBI:27207	univalent carboacyl group	1
+CHEBI:27216	urate(2-)	2
+CHEBI:27232	uridine 5'-phosphate	1
+CHEBI:27247	urocanate	5
+CHEBI:27306	vitamin B6	5
+CHEBI:27345	xylonate	2
+CHEBI:27346	xylonates	2
+CHEBI:27351	xylosylgalactoside	2
+CHEBI:27365	zinc ion	2
+CHEBI:27369	zwitterion	183
+CHEBI:27577	phosphoramidate ester	3
+CHEBI:27700	trans-3-enoyl-CoA	1
+CHEBI:27980	diacylglycerol 2-trimethylaminoethylphosphonate	1
+CHEBI:28034	beta-D-galactoside	2
+CHEBI:28107	2-isopropylmalate(2-)	1
+CHEBI:28654	3-methyl-2-oxovalerate	2
+CHEBI:28661	gamma-linolenic acid	1
+CHEBI:28716	palmitoleic acid	1
+CHEBI:28717	O-decanoyl-L-carnitine	1
+CHEBI:28737	digalacturonate	1
+CHEBI:28829	aminophenol	2
+CHEBI:28863	flavanones	1
+CHEBI:28867	O-propanoylcarnitine	1
+CHEBI:28868	fatty acid anion	24
+CHEBI:28872	o-toluate	1
+CHEBI:28874	phosphatidylinositol	4
+CHEBI:28881	2-acetamido-3-O-[(1R)-1-carboxylatoethyl]-2-deoxy-D-glucopyranose	1
+CHEBI:28892	ganglioside	41
+CHEBI:28894	1-O-alkyl-2-O-arachidonoyl-sn-glycero-3-phosphocholine	2
+CHEBI:28965	dicarboxylic acid dianion	292
+CHEBI:28999	N-acetyl-9-O-acetylneuraminate	1
+CHEBI:29025	N-glycoloylneuraminate	1
+CHEBI:29044	2-amino-3-(3-oxoprop-1-enyl)but-2-enedioate	1
+CHEBI:29065	N-acetyl-O-acetylneuraminate	4
+CHEBI:29067	carboxylic acid anion	103
+CHEBI:29089	1,2-diacyl-sn-glycerol 3-phosphate	1
+CHEBI:29141	2-methyl-1-hydroxybutylthiamine diphosphate	1
+CHEBI:29143	3-methyl-1-hydroxybutylthiamine diphosphate	1
+CHEBI:29239	hydride	3
+CHEBI:29256	thiol	2
+CHEBI:29258	dihydrogenphosphite	1
+CHEBI:29293	dihydrogen(.1+)	3
+CHEBI:29347	monocarboxylic acid amide	6
+CHEBI:29348	fatty amide	1
+CHEBI:29437	methylium	1
+CHEBI:29805	glycolate	1
+CHEBI:29961	L-aspartate residue	1
+CHEBI:29969	L-lysinium residue	1
+CHEBI:29987	glutamate(2-)	2
+CHEBI:29995	aspartate(2-)	2
+CHEBI:30013	L-threonine residue	4
+CHEBI:30313	lipoate	1
+CHEBI:30316	dihydrolipoate	1
+CHEBI:30408	iron-sulfur cluster	3
+CHEBI:30411	cobalamin	1
+CHEBI:30412	monoatomic dication	28
+CHEBI:30413	heme	1
+CHEBI:30528	vanadium oxoanion	8
+CHEBI:305790	thyroxine zwitterion	1
+CHEBI:30613	glucarate(2-)	1
+CHEBI:30762	salicylate	1
+CHEBI:3084	bethanechol	2
+CHEBI:30848	urate(1-)	6
+CHEBI:30867	dihydroorotate	1
+CHEBI:30904	homoisocitrate(3-)	1
+CHEBI:30909	1-alkyl-sn-glycero-3-phosphocholine	10
+CHEBI:30929	2,3-dihydroxybutanedioate	3
+CHEBI:3098	bile acid	1
+CHEBI:31577	ethylenediamine derivative	1
+CHEBI:32373	4-coumarate	1
+CHEBI:32439	alaninate	2
+CHEBI:32440	alaninium	2
+CHEBI:32456	cysteinate(1-)	2
+CHEBI:32457	cysteinate(2-)	2
+CHEBI:32458	cysteinium	2
+CHEBI:32461	cysteinate residue	2
+CHEBI:32471	aspartate residue	2
+CHEBI:32484	glutamate residue	2
+CHEBI:32504	phenylalaninate	2
+CHEBI:32505	phenylalaninium	2
+CHEBI:32529	histidinate(1-)	2
+CHEBI:32530	histidinate(2-)	2
+CHEBI:32531	histidinium(1+)	2
+CHEBI:32532	histidinium(2+)	2
+CHEBI:32536	histidinium residue	2
+CHEBI:32563	lysinate	2
+CHEBI:32564	lysinium(1+)	2
+CHEBI:32565	lysinium(2+)	2
+CHEBI:32579	lysinium residue	2
+CHEBI:32612	isoleucinate	2
+CHEBI:32613	isoleucinium	2
+CHEBI:32627	leucinate	2
+CHEBI:32628	leucinium	2
+CHEBI:32644	methioninate	2
+CHEBI:32646	methioninium	2
+CHEBI:32660	asparaginate	2
+CHEBI:32661	asparaginium	2
+CHEBI:32678	glutaminate	2
+CHEBI:32679	glutaminium	2
+CHEBI:32695	argininate	2
+CHEBI:32696	argininium(1+)	3
+CHEBI:32697	argininium(2+)	2
+CHEBI:32699	argininium residue	3
+CHEBI:32727	tryptophanate	2
+CHEBI:32728	tryptophanium	2
+CHEBI:32729	tryptophanyl radical cation	2
+CHEBI:32734	tryptophanyl radical cation residue	2
+CHEBI:32752	selenocysteinate(1-)	2
+CHEBI:32753	selenocysteinate(2-)	2
+CHEBI:32754	selenocysteinium	2
+CHEBI:32758	selenocysteinate residue	2
+CHEBI:32784	tyrosinate(1-)	2
+CHEBI:32785	tyrosinate(2-)	2
+CHEBI:32786	tyrosinium	2
+CHEBI:32787	tyrosinyl radical cation	2
+CHEBI:32790	tyrosinate residue	2
+CHEBI:32792	tyrosinyl radical cation residue	2
+CHEBI:32804	4-hydroxymandelate	2
+CHEBI:32832	threoninate	2
+CHEBI:32833	threoninium	2
+CHEBI:32845	serinate	2
+CHEBI:32846	serinium	2
+CHEBI:32859	valinate	2
+CHEBI:32860	valinium	2
+CHEBI:32863	secondary amine	1
+CHEBI:32871	prolinate	2
+CHEBI:32872	prolinium	2
+CHEBI:32876	tertiary amine	9
+CHEBI:32877	primary amine	4
+CHEBI:32952	amine	3
+CHEBI:32955	epoxide	6
+CHEBI:32964	ornithinate	1
+CHEBI:33173	benzimidazolide	1
+CHEBI:33184	long-chain fatty acyl-CoA	1
+CHEBI:33238	monoatomic entity	1
+CHEBI:33240	coordination entity	2
+CHEBI:33246	inorganic group	3
+CHEBI:33247	organic group	1
+CHEBI:33248	hydrocarbyl group	1
+CHEBI:33249	organyl group	3
+CHEBI:33251	monoatomic hydrogen	2
+CHEBI:33252	atomic nucleus	3
+CHEBI:33253	nucleon	1
+CHEBI:33255	alkylmercury compound	2
+CHEBI:33260	elemental hydrogen	2
+CHEBI:33261	organosulfur compound	3
+CHEBI:33263	diatomic oxygen	4
+CHEBI:33264	monoatomic oxygen	3
+CHEBI:33265	triatomic oxygen	1
+CHEBI:33266	diatomic nitrogen	4
+CHEBI:33268	monoatomic nitrogen	2
+CHEBI:33273	polyatomic anion	4
+CHEBI:33285	heteroorganic entity	2
+CHEBI:33299	alkaline earth molecular entity	1
+CHEBI:33302	pnictogen molecular entity	1
+CHEBI:33304	chalcogen molecular entity	1
+CHEBI:33305	tellurium molecular entity	1
+CHEBI:33308	carboxylic ester	51
+CHEBI:33315	monoatomic helium	3
+CHEBI:33316	helium(2+)	2
+CHEBI:33327	silicon oxide	4
+CHEBI:33329	silicon hydride	6
+CHEBI:33405	hydracid	3
+CHEBI:33406	organoarsenic compound	2
+CHEBI:33411	monoatomic sulfur	2
+CHEBI:33412	diatomic sulfur	3
+CHEBI:33413	triatomic sulfur	3
+CHEBI:33414	tetraatomic sulfur	2
+CHEBI:33419	monoatomic carbon	4
+CHEBI:33420	diatomic carbon	3
+CHEBI:33422	monoatomic pentacation	5
+CHEBI:33423	monoatomic hexacation	5
+CHEBI:33429	monoatomic monoanion	15
+CHEBI:33432	monoatomic chlorine	2
+CHEBI:33435	diatomic chlorine	2
+CHEBI:33437	chlorine oxoanion	4
+CHEBI:33443	halogen oxoanion	4
+CHEBI:33444	bromine oxoanion	4
+CHEBI:33445	iodine oxoanion	7
+CHEBI:33447	phospho sugar	1
+CHEBI:33458	nitrogen oxoanion	8
+CHEBI:33459	pnictogen oxoanion	4
+CHEBI:33461	phosphorus oxoanion	26
+CHEBI:33466	monoatomic phosphorus	3
+CHEBI:33475	diatomic phosphorus	3
+CHEBI:33482	sulfur oxoanion	39
+CHEBI:33485	chalcogen oxoanion	3
+CHEBI:33488	selenium oxoanion	4
+CHEBI:33497	transition element molecular entity	1
+CHEBI:33500	uranium cation	5
+CHEBI:33501	uranium oxide	2
+CHEBI:33504	alkali metal cation	7
+CHEBI:33513	alkaline earth cation	5
+CHEBI:33515	transition element cation	18
+CHEBI:33516	chromium cation	5
+CHEBI:33520	tellurium oxoanion	6
+CHEBI:33523	peroxysulfate(1-)	2
+CHEBI:33526	mannonate	1
+CHEBI:33527	ribonate	1
+CHEBI:33529	idonate	1
+CHEBI:33530	altronate	1
+CHEBI:33531	galactosaminate	1
+CHEBI:33535	sulfur hydride	9
+CHEBI:33541	thiosulfate(1-)	2
+CHEBI:33544	alpha-amino-acid radical	1
+CHEBI:33549	uronate	2
+CHEBI:33551	organosulfonic acid	1
+CHEBI:33552	sulfonic acid derivative	2
+CHEBI:33554	organosulfonate oxoanion	157
+CHEBI:33555	arenesulfonic acid	2
+CHEBI:33558	alpha-amino-acid anion	119
+CHEBI:33564	dihydroxybenzenesulfonate	2
+CHEBI:33566	catechols	5
+CHEBI:33567	catecholamine	1
+CHEBI:33572	resorcinols	9
+CHEBI:33575	carboxylic acid	4
+CHEBI:33587	germanium hydride	2
+CHEBI:33588	boron hydride	8
+CHEBI:33595	cyclic compound	2
+CHEBI:33599	spiro compound	2
+CHEBI:33609	elemental boron	1
+CHEBI:33610	monoatomic boron	4
+CHEBI:33619	boron oxoanion	6
+CHEBI:33622	aluminium hydride	4
+CHEBI:33623	aluminium oxides	2
+CHEBI:33627	monoatomic aluminium	3
+CHEBI:33628	elemental aluminium	1
+CHEBI:33630	diatomic aluminium	2
+CHEBI:33631	triatomic aluminium	2
+CHEBI:33632	tetraatomic aluminium	1
+CHEBI:33636	bicyclic compound	1
+CHEBI:33655	aromatic compound	2
+CHEBI:33659	organic aromatic compound	1
+CHEBI:33660	inorganic aromatic compound	6
+CHEBI:33687	diatomic helium	3
+CHEBI:33691	helium hydride	2
+CHEBI:33693	oxygen hydride	8
+CHEBI:33694	biomacromolecule	2
+CHEBI:33697	ribonucleic acid	3
+CHEBI:33699	messenger RNA	1
+CHEBI:33702	polyatomic cation	7
+CHEBI:33703	amino-acid cation	12
+CHEBI:33704	alpha-amino acid	6
+CHEBI:33706	beta-amino acid	1
+CHEBI:33708	amino-acid residue	2
+CHEBI:33709	amino acid	1
+CHEBI:33710	alpha-amino-acid residue	4
+CHEBI:33711	C-terminal amino-acid residue	5
+CHEBI:33713	C-terminal alpha-amino-acid residue	1
+CHEBI:33715	N-terminal alpha-amino-acid residue	6
+CHEBI:33719	alpha-amino-acid cation	74
+CHEBI:33721	carbohydrate acid anion	71
+CHEBI:33726	proteinogenic amino-acid residue anion	4
+CHEBI:33727	proteinogenic amino-acid residue cation	7
+CHEBI:33728	proteinogenic amino-acid residue radical	2
+CHEBI:33730	mu4-sulfido-quadro-tetracopper	5
+CHEBI:33732	homonuclear cluster	1
+CHEBI:33734	polyboron hydride	2
+CHEBI:33735	polyboron cluster	1
+CHEBI:33760	hexonate	8
+CHEBI:33761	pentonate	4
+CHEBI:33762	tetronate	1
+CHEBI:33763	trionate	1
+CHEBI:33764	arabinonates	2
+CHEBI:33769	fuconates	2
+CHEBI:33778	galactonates	4
+CHEBI:33782	beryllium coordination entity	4
+CHEBI:33790	beryllium hydride	3
+CHEBI:33798	tetraric acid anion	1
+CHEBI:33804	gluconates	14
+CHEBI:33812	galacturonates	2
+CHEBI:33816	guluronate	1
+CHEBI:33817	L-guluronate	1
+CHEBI:33820	iduronate	2
+CHEBI:33821	mannuronate	1
+CHEBI:33822	organic hydroxy compound	5
+CHEBI:33833	heteroarene	1
+CHEBI:33847	monocyclic arene	2
+CHEBI:33853	phenols	16
+CHEBI:33856	aromatic amino acid	1
+CHEBI:33859	aromatic carboxylic acid	4
+CHEBI:33860	aromatic amine	11
+CHEBI:33861	transition element coordination entity	1
+CHEBI:33862	platinum coordination entity	5
+CHEBI:33864	gulonates	3
+CHEBI:33865	rhamnonates	1
+CHEBI:33866	mannonates	1
+CHEBI:33867	idonates	1
+CHEBI:33868	altronates	1
+CHEBI:33869	ribonates	2
+CHEBI:33871	glycerate	1
+CHEBI:33889	rhodium coordination entity	6
+CHEBI:33890	cobalt coordination entity	8
+CHEBI:33892	iron coordination entity	33
+CHEBI:33900	tagaturonate	1
+CHEBI:33901	fructuronates	1
+CHEBI:33903	glucuronates	6
+CHEBI:33906	cobalt corrinoid	9
+CHEBI:33909	metallotetrapyrrole	1
+CHEBI:33913	corrinoid	2
+CHEBI:33966	elemental silver	2
+CHEBI:33967	silver coordination entity	7
+CHEBI:33970	elemental gold	4
+CHEBI:33971	gold coordination entity	10
+CHEBI:33976	magnesium coordination entity	2
+CHEBI:33985	muramates	2
+CHEBI:33989	alkaline earth hydroxide	1
+CHEBI:3424	carnitinium	2
+CHEBI:3435	carrageenan	3
+CHEBI:35106	nitrogen hydride	19
+CHEBI:35113	elemental mercury	1
+CHEBI:35115	elemental manganese	2
+CHEBI:35117	manganese coordination entity	1
+CHEBI:35118	manganese oxoanion	6
+CHEBI:35133	ketoheptose phosphate	1
+CHEBI:35155	elemental calcium	1
+CHEBI:35157	aldoheptose phosphate	3
+CHEBI:35159	ribose monophosphate	2
+CHEBI:35166	vanadium coordination entity	5
+CHEBI:35171	elemental vanadium	1
+CHEBI:35172	vanadium cation	5
+CHEBI:35174	vanadium oxide	2
+CHEBI:35179	2-oxo monocarboxylic acid anion	90
+CHEBI:35189	sesquiterpene	5
+CHEBI:35190	diterpene	1
+CHEBI:35196	nitrogen oxide	7
+CHEBI:35202	molybdenum coordination entity	25
+CHEBI:35213	cyclodepsipeptide	1
+CHEBI:35218	anthocyanin cation	50
+CHEBI:35233	tungsten coordination entity	8
+CHEBI:35237	cysteine zwitterion	2
+CHEBI:35238	amino-acid zwitterion	283
+CHEBI:35243	serine zwitterion	3
+CHEBI:35257	UDP-glycopeptide	1
+CHEBI:35262	UDP-amino sugar	2
+CHEBI:35267	quaternary ammonium ion	143
+CHEBI:35273	quaternary ammonium salt	21
+CHEBI:35274	ammonium ion derivative	599
+CHEBI:35275	S-glycosyl compound	1
+CHEBI:35281	onium betaine	6
+CHEBI:35282	sulfonium betaine	7
+CHEBI:35283	nitrilium betaine	4
+CHEBI:35284	ammonium betaine	79
+CHEBI:35285	iminium betaine	26
+CHEBI:35286	iminium ion	50
+CHEBI:35287	acylcholine	31
+CHEBI:35315	deoxy hexoside	1
+CHEBI:35317	glycosylgalactose	1
+CHEBI:35343	17beta-hydroxy steroid	1
+CHEBI:35348	3beta-sterol	1
+CHEBI:35352	organonitrogen compound	14
+CHEBI:35353	isocyanide	2
+CHEBI:35358	sulfonamide	10
+CHEBI:35359	carboxamidine	5
+CHEBI:35363	carbohydrazide	1
+CHEBI:35365	metal oxide cage compound	1
+CHEBI:35367	thiocarboxylic acid anion	2
+CHEBI:35381	monosaccharide	2
+CHEBI:35384	idarate(1-)	2
+CHEBI:35385	idarate(2-)	2
+CHEBI:35388	mannarate(1-)	2
+CHEBI:35389	altrarate(1-)	2
+CHEBI:35391	aspartate(1-)	2
+CHEBI:35392	glucarate(1-)	1
+CHEBI:35393	arabinarate(1-)	2
+CHEBI:35400	meso-tartrate(1-)	2
+CHEBI:35402	chromium oxoanion	8
+CHEBI:35403	chromium coordination entity	4
+CHEBI:35405	transition element oxoanion	6
+CHEBI:35406	oxoanion	16
+CHEBI:35407	chromium halide	1
+CHEBI:35408	chromium fluoride	6
+CHEBI:35409	organochromium compound	3
+CHEBI:35415	alpha-amino-acid residue cation	33
+CHEBI:35416	alpha-amino-acid residue anion	146
+CHEBI:35417	alpha-amino-acid residue radical	2
+CHEBI:35436	D-glucoside	1
+CHEBI:35438	nickel coordination entity	20
+CHEBI:35439	pentacyanonickelate(3-)	2
+CHEBI:35478	lithium salt	1
+CHEBI:35489	organic disulfide	4
+CHEBI:35492	cystine zwitterion	2
+CHEBI:35505	hydrate	2
+CHEBI:35509	androstane	2
+CHEBI:35570	mancude organic heterobicyclic parent	2
+CHEBI:35573	organic mancude parent	2
+CHEBI:35580	N-oxide	3
+CHEBI:35604	carbon oxoanion	7
+CHEBI:35615	tropane	1
+CHEBI:35618	aromatic ether	35
+CHEBI:35666	thiopurine	8
+CHEBI:35676	benzazepine	4
+CHEBI:35681	secondary alcohol	15
+CHEBI:35683	aryl sulfide	1
+CHEBI:35689	tetrazoles	4
+CHEBI:35692	dicarboxylic acid	5
+CHEBI:35693	dicarboxylic acid anion	102
+CHEBI:35695	dicarboxylic acid monoanion	65
+CHEBI:35714	polycyclic olefin	1
+CHEBI:35716	C-nitro compound	16
+CHEBI:35727	triazoles	1
+CHEBI:35731	osmium coordination entity	3
+CHEBI:35732	osmium molecular entity	1
+CHEBI:35733	ruthenium coordination entity	12
+CHEBI:35734	ruthenium molecular entity	1
+CHEBI:35735	dicarboxylic acid monoamide	2
+CHEBI:35737	monothiocarboxylic acid	2
+CHEBI:35746	fatty aldehyde	3
+CHEBI:35748	fatty acid ester	3
+CHEBI:35753	tricarboxylic acid anion	22
+CHEBI:35754	tetracarboxylic acid anion	19
+CHEBI:35755	pentacarboxylic acid anion	8
+CHEBI:35757	monocarboxylic acid anion	836
+CHEBI:35766	glycerophosphoserine	1
+CHEBI:35769	pentaoxoiodate(3-)	2
+CHEBI:35775	orthoperiodate ion	5
+CHEBI:35776	arsenic oxoanion	10
+CHEBI:35777	boron oxide	1
+CHEBI:35780	phosphate ion	5
+CHEBI:35782	diphosphate ion	4
+CHEBI:35785	sphingoid	5
+CHEBI:35786	phosphosphingolipid	8
+CHEBI:35804	citrate(1-)	2
+CHEBI:35808	citrate(2-)	2
+CHEBI:35822	arsenic hydride	9
+CHEBI:35827	monoatomic arsenic	3
+CHEBI:35831	diatomic arsenic	1
+CHEBI:35833	tetraatomic arsenic	1
+CHEBI:35838	sodium coordination entity	1
+CHEBI:35850	sulfone	5
+CHEBI:35875	imidazopyrimidine	1
+CHEBI:35879	phosphorus hydride	10
+CHEBI:35883	phosphine	3
+CHEBI:35894	tetraatomic phosphorus	1
+CHEBI:35902	oxo monocarboxylic acid anion	45
+CHEBI:35903	oxo carboxylic acid anion	12
+CHEBI:35904	4-(3-hydroxy-1-benzothiophen-2-yl)-2-oxobut-3-enoate	2
+CHEBI:35944	thiosulfite(1-)	2
+CHEBI:35951	dioxo monocarboxylic acid	1
+CHEBI:35973	3-oxo monocarboxylic acid anion	25
+CHEBI:35974	4-oxo monocarboxylic acid anion	13
+CHEBI:35975	5-oxo monocarboxylic acid anion	21
+CHEBI:35976	6-oxo monocarboxylic acid anion	24
+CHEBI:35979	dioxo monocarboxylic acid anion	15
+CHEBI:35980	trioxo monocarboxylic acid anion	1
+CHEBI:35984	7-oxo monocarboxylic acid anion	2
+CHEBI:35990	bridged compound	1
+CHEBI:35996	penems	1
+CHEBI:36029	butenoate	2
+CHEBI:36030	pentenoate	3
+CHEBI:36054	benzoate ester	9
+CHEBI:36055	furoic acid	1
+CHEBI:36056	furancarboxylate	5
+CHEBI:36059	hydroxy monocarboxylic acid anion	222
+CHEBI:36069	tridecaatomic aluminium	1
+CHEBI:36080	protein	1
+CHEBI:36084	dihydroxybenzoate	24
+CHEBI:36085	trihydroxybenzoate	4
+CHEBI:36086	sulfonatobenzoate	3
+CHEBI:36087	cinnamate ester	16
+CHEBI:36091	cinnamates	7
+CHEBI:36093	inorganic chloride	1
+CHEBI:36094	organic chloride salt	5
+CHEBI:36109	piperidinecarboxylate	3
+CHEBI:36110	pipecolate	2
+CHEBI:36125	cyclitol carboxylic acid anion	3
+CHEBI:36126	cyclohexenecarboxylate	4
+CHEBI:36133	pentenedioate	1
+CHEBI:36134	glutaconate(2-)	1
+CHEBI:36147	oxo dicarboxylate	15
+CHEBI:36154	heptadienedioate	2
+CHEBI:36155	4-amino-2-oxohepta-3,5-dienedioate	2
+CHEBI:36157	muconate	3
+CHEBI:36173	pyridinedicarboxylate	8
+CHEBI:36175	octenedioate	1
+CHEBI:36180	butenedioate	2
+CHEBI:36181	succinate ester	4
+CHEBI:36191	hexenedioate	1
+CHEBI:36193	cyclohexadienedicarboxylate	1
+CHEBI:36205	cyclobutanedicarboxylate	1
+CHEBI:36233	disaccharide	2
+CHEBI:36235	bile acid anion	43
+CHEBI:36243	propanoate ester	1
+CHEBI:36258	but-2-enoate	2
+CHEBI:36262	molybdenum oxoanion	4
+CHEBI:36270	tungsten oxoanion	3
+CHEBI:36289	orthotellurate ion	6
+CHEBI:36299	tricarboxylic acid monoanion	7
+CHEBI:36300	tricarboxylic acid dianion	22
+CHEBI:36313	glycerophosphocholine	205
+CHEBI:36314	glycerophosphoethanolamine	1
+CHEBI:36336	naphthalenesulfonic acid	1
+CHEBI:36338	lepton	4
+CHEBI:36357	polyatomic entity	1
+CHEBI:36358	polyatomic ion	4
+CHEBI:36360	phosphorus oxoacids and derivatives	1
+CHEBI:36389	saturated organic heteromonocyclic parent	1
+CHEBI:36393	thiomorpholines	1
+CHEBI:36401	cycloalkadiene	2
+CHEBI:36409	tris(1,10-phenanthroline)ruthenium(2+)	2
+CHEBI:36434	octadecatrienoate	2
+CHEBI:36445	alkylglucosinolate	32
+CHEBI:36451	alkenylglucosinolate	3
+CHEBI:36452	aralkylglucosinolate	3
+CHEBI:36462	glutaconate(1-)	1
+CHEBI:36465	cis-1,6-dihydroxycyclohexa-2,4-dienecarboxylate	2
+CHEBI:36477	sulfoglycosphingolipid	1
+CHEBI:36520	oligoglycosylceramide	3
+CHEBI:36527	glycosylsphingoid	2
+CHEBI:36529	aristolochene	2
+CHEBI:36537	6-(2-aminophenyl)-2-hydroxy-6-oxohexa-2,4-dienoate	1
+CHEBI:36542	sialopentaosylceramide	5
+CHEBI:36543	sialotetraosylceramide	5
+CHEBI:36545	sialohexaosylceramide	5
+CHEBI:36550	sorbate	1
+CHEBI:36561	mercury coordination entity	5
+CHEBI:36565	cadmium coordination entity	2
+CHEBI:36566	zinc coordination entity	1
+CHEBI:36571	prenylglycerol phosphate	2
+CHEBI:36586	carbonyl compound	3
+CHEBI:36604	metal carbonyl	5
+CHEBI:36609	cyclic dicarboxylic anhydride	3
+CHEBI:36615	triterpenoid	9
+CHEBI:36622	benzimidazole	1
+CHEBI:36640	glycoheptaosylceramide	4
+CHEBI:36649	tellurium hydride	7
+CHEBI:36651	tellurium coordination entity	1
+CHEBI:36659	3-(4-hydroxyphenyl)lactate	1
+CHEBI:36660	elemental tellurium	2
+CHEBI:36668	aluminium coordination entity	5
+CHEBI:36674	phenazine	1
+CHEBI:36683	organochlorine compound	13
+CHEBI:36687	acyl chloride	2
+CHEBI:36700	phosphocholines	64
+CHEBI:36701	1-thio-sn-glycero-3-phosphocholine	2
+CHEBI:36702	2-acyl-1-alkyl-sn-glycero-3-phosphocholine	55
+CHEBI:36707	2-acetyl-1-alkyl-sn-glycero-3-phosphocholine	6
+CHEBI:36709	aminoquinoline	1
+CHEBI:36758	apo carotenoid sesquiterpenoid	1
+CHEBI:36762	abietane diterpenoid	2
+CHEBI:36772	diterpenyl phosphate	1
+CHEBI:36781	1-pyrrolinium	2
+CHEBI:36807	hydrochloride	1
+CHEBI:36816	oxime O-ether	2
+CHEBI:36820	ring assembly	7
+CHEBI:36828	pseudohalide anion	9
+CHEBI:36829	polyatomic monoanion	2
+CHEBI:36830	monoanion	2
+CHEBI:36835	3alpha-hydroxy steroid	1
+CHEBI:36842	19-hydroxy steroid	1
+CHEBI:36868	hexaatomic nitrogen	1
+CHEBI:36871	inorganic radical	1
+CHEBI:36872	organic radical	1
+CHEBI:36873	radical anion	3
+CHEBI:36874	radical cation	2
+CHEBI:36875	radical ion	5
+CHEBI:36876	inorganic radical anion	42
+CHEBI:36877	organic radical anion	11
+CHEBI:36878	inorganic radical ion	2
+CHEBI:36879	inorganic radical cation	28
+CHEBI:36880	organic radical ion	2
+CHEBI:36881	organic radical cation	5
+CHEBI:36889	diatomic bromine	2
+CHEBI:36890	diatomic fluorine	2
+CHEBI:36891	diatomic iodine	2
+CHEBI:36895	monoatomic fluorine	2
+CHEBI:36896	monoatomic bromine	2
+CHEBI:36897	monoatomic iodine	2
+CHEBI:36901	alpha-amino-acid radical cation	2
+CHEBI:36903	selenium hydride	5
+CHEBI:36904	elemental selenium	3
+CHEBI:36910	xenon molecular entity	1
+CHEBI:36914	inorganic ion	13
+CHEBI:36915	inorganic cation	4
+CHEBI:36916	cation	6
+CHEBI:36918	antimony hydride	3
+CHEBI:36921	antimony oxoanion	4
+CHEBI:36922	elemental antimony	1
+CHEBI:36943	aryl phosphate	3
+CHEBI:36963	organooxygen compound	17
+CHEBI:36979	N-glycosylpyridine	1
+CHEBI:36980	pyridine nucleotide	6
+CHEBI:36981	flavin nucleotide	2
+CHEBI:36982	cyclic purine nucleotide	1
+CHEBI:36995	pyrimidine 2'-deoxyribonucleoside 5'-monophosphate	1
+CHEBI:37007	nicotinamide dinucleotide	4
+CHEBI:37008	nicotinic acid mononucleotide	1
+CHEBI:37010	ribonucleoside 5'-monophosphate	2
+CHEBI:37021	purine ribonucleoside 5'-monophosphate	4
+CHEBI:37022	amino-acid anion	16
+CHEBI:37038	purine ribonucleoside 5'-diphosphate	1
+CHEBI:37045	purine ribonucleoside 5'-triphosphate	2
+CHEBI:37054	3-hydroxybutyrate	2
+CHEBI:37086	C-nucleoside	1
+CHEBI:37096	adenosine 5'-phosphate	5
+CHEBI:37097	adenosine 3'-phosphate	1
+CHEBI:37109	monoatomic thallium	2
+CHEBI:37111	gallium molecular entity	1
+CHEBI:37113	elemental thallium	1
+CHEBI:37115	monoatomic indium	2
+CHEBI:37121	guanosine 5'-phosphate	11
+CHEBI:37126	rubidium molecular entity	2
+CHEBI:37128	caesium molecular entity	2
+CHEBI:37129	francium molecular entity	2
+CHEBI:37139	elemental astatine	1
+CHEBI:37141	organobromine compound	7
+CHEBI:37142	organoiodine compound	7
+CHEBI:37143	organofluorine compound	24
+CHEBI:37146	molybdopterin dinucleotide	2
+CHEBI:37149	bromobenzenes	1
+CHEBI:37155	hydrogen butenedioate	2
+CHEBI:37159	bromocarboxylic acid anion	2
+CHEBI:37164	homopolysaccharide	1
+CHEBI:37183	tin hydride	2
+CHEBI:37184	lead hydride	2
+CHEBI:37185	lead coordination entity	1
+CHEBI:37190	silicon coordination entity	2
+CHEBI:37191	silicon oxoanion	3
+CHEBI:37193	elemental lead	2
+CHEBI:37197	bismuth hydride	4
+CHEBI:37203	yttrium molecular entity	1
+CHEBI:37215	lanthanum molecular entity	3
+CHEBI:37228	iridium molecular entity	1
+CHEBI:37237	elemental molybdenum	1
+CHEBI:37239	molybdenum cation	3
+CHEBI:37241	rhenium coordination entity	2
+CHEBI:37242	rhenium oxoanion	2
+CHEBI:37246	elemental sodium	2
+CHEBI:37247	elemental potassium	2
+CHEBI:37253	elemental zinc	1
+CHEBI:37257	phytanate	1
+CHEBI:37262	cerium coordination entity	1
+CHEBI:37265	elemental cerium	3
+CHEBI:37267	elemental europium	2
+CHEBI:37268	europium coordination entity	2
+CHEBI:37279	praseodymium molecular entity	1
+CHEBI:37280	neodymium molecular entity	1
+CHEBI:37282	samarium molecular entity	1
+CHEBI:37284	terbium molecular entity	1
+CHEBI:37285	elemental gadolinium	4
+CHEBI:37292	1-(phosphoribosyl)imidazole	1
+CHEBI:37297	holmium molecular entity	1
+CHEBI:37300	ytterbium molecular entity	1
+CHEBI:37301	lutetium molecular entity	1
+CHEBI:37319	2-hydroxypenta-2,4-dienoate	2
+CHEBI:37329	phosphatidylinositol 5-phosphate	1
+CHEBI:37332	tropane alkaloid	15
+CHEBI:37349	phosphorus oxide	1
+CHEBI:37378	phosphorus halide	3
+CHEBI:37384	bismuth coordination entity	1
+CHEBI:37390	azoxy compound	2
+CHEBI:37403	copper coordination entity	10
+CHEBI:37404	elemental copper	1
+CHEBI:37407	cyclic ether	1
+CHEBI:37410	arene epoxide	1
+CHEBI:37424	sterol 3-beta-D-glucoside	2
+CHEBI:37442	coronate	2
+CHEBI:37466	O-phosphocorrinoid	1
+CHEBI:37481	amidoalkyl phosphate	2
+CHEBI:37485	hydroxyanthraquinones	1
+CHEBI:37512	organic thiophosphate	3
+CHEBI:37533	azo compound	1
+CHEBI:37539	mannarate(2-)	2
+CHEBI:37540	arabinarate(2-)	2
+CHEBI:37545	altrarate(2-)	2
+CHEBI:37554	fatty acyl-CoA	3
+CHEBI:37576	gallate ester	1
+CHEBI:37578	halide	1
+CHEBI:37581	gamma-lactone	2
+CHEBI:37584	nicotinic acid dinucleotide	2
+CHEBI:37592	organic phosphonate	3
+CHEBI:37613	cyclohexadiene	3
+CHEBI:37639	polysaccharide phosphate	2
+CHEBI:37730	nucleotide 2-aminoethylphosphonate	1
+CHEBI:37734	phosphoric ester	2
+CHEBI:37735	phosphonic ester	2
+CHEBI:37739	glycerophospholipid	7
+CHEBI:37750	chlorine oxide	3
+CHEBI:37751	iodine oxide	5
+CHEBI:37752	fluorine oxide	3
+CHEBI:37763	elemental silicon	7
+CHEBI:37764	bromine oxide	3
+CHEBI:37765	halohalide	3
+CHEBI:37767	elemental tin	2
+CHEBI:37773	organic phosphoramidate	1
+CHEBI:37775	molybdenum oxide	2
+CHEBI:37785	organosulfinate oxoanion	8
+CHEBI:37787	acyclic mixed acid anhydride	2
+CHEBI:37799	tungsten oxide	2
+CHEBI:37840	hydroxyflavone sulfate	1
+CHEBI:37896	metal-oxygen cluster	2
+CHEBI:37919	aryl sulfate	2
+CHEBI:37921	pyridazines	3
+CHEBI:37929	xanthene dye	22
+CHEBI:37942	thienopyridine	2
+CHEBI:37947	benzothiazoles	8
+CHEBI:37948	oxaspiro compound	2
+CHEBI:37949	azacycloalkane	1
+CHEBI:37960	cyanine dye	41
+CHEBI:37963	pyranone	1
+CHEBI:37987	Cy3 dye	5
+CHEBI:37989	Cy5 dye	6
+CHEBI:37994	1,1'-diethyl-2,2'-cyanine	1
+CHEBI:37997	homopolymer macromolecule	4
+CHEBI:38032	carbotricyclic compound	4
+CHEBI:38034	aminonaphthalene	1
+CHEBI:38036	sulfobenzoate	1
+CHEBI:38063	quinolizines	5
+CHEBI:38083	malonate ester	1
+CHEBI:38093	phenothiazines	5
+CHEBI:38099	thiadiazoles	3
+CHEBI:38101	organonitrogen heterocyclic compound	9
+CHEBI:38104	oxacycle	8
+CHEBI:38106	organosulfur heterocyclic compound	2
+CHEBI:38111	benzoindole	1
+CHEBI:38124	dialdehyde	1
+CHEBI:38163	organic heterotetracyclic compound	19
+CHEBI:38164	organic heteropentacyclic compound	13
+CHEBI:38170	diamino-1,3,5-triazine	1
+CHEBI:38179	monocyclic heteroarene	1
+CHEBI:38180	polycyclic heteroarene	1
+CHEBI:38181	pyridinemonocarboxylate	6
+CHEBI:38182	monohydroxypyridine	1
+CHEBI:38188	pyridinium salt	3
+CHEBI:38193	phenylpyridine	3
+CHEBI:38198	aminoalkylpyridine	2
+CHEBI:38222	hydrocarbyl anion	3
+CHEBI:38260	pyrrolidines	9
+CHEBI:38261	imidazolidines	1
+CHEBI:38275	pyrrolidinone	2
+CHEBI:38278	organoboron compound	1
+CHEBI:38295	azabicycloalkane	3
+CHEBI:38298	benzodioxoles	1
+CHEBI:38305	gibberellin monocarboxylic acid	2
+CHEBI:38314	pyrazines	2
+CHEBI:38315	beta-D-arabinoside	1
+CHEBI:38316	pyrimidinecarboxylate anion	2
+CHEBI:38337	pyrimidone	7
+CHEBI:38338	aminopyrimidine	15
+CHEBI:38351	2-oxohex-4-enoate	2
+CHEBI:38391	9,11,14-octadecatrienoate	1
+CHEBI:38393	octadeca-9,11-dienoate	2
+CHEBI:38411	chlorocarboxylic acid anion	8
+CHEBI:38412	2,4-dichloromuconate(2-)	1
+CHEBI:38418	1,3-thiazoles	14
+CHEBI:38424	dichloromuconate(2-)	3
+CHEBI:38425	2,5-dichloromuconate(2-)	1
+CHEBI:38427	2,3,5-trichloro-cis,cis-muconate(1-)	2
+CHEBI:38442	tetrachloromuconate(2-)	1
+CHEBI:38443	1-benzopyran	1
+CHEBI:38444	2-benzopyran	1
+CHEBI:38466	imidazolyl carboxylic acid anion	1
+CHEBI:38468	indol-3-yl carboxylic acid anion	6
+CHEBI:38481	alkaloid ester	3
+CHEBI:38511	indolizidine alkaloid	2
+CHEBI:38517	benzophenanthridine alkaloid	9
+CHEBI:38530	quinazolines	2
+CHEBI:38574	ferriheme	3
+CHEBI:38596	pyrazolide	2
+CHEBI:38605	phenethylamine alkaloid	1
+CHEBI:38609	indolecarboxylate	4
+CHEBI:38656	organochlorine pesticide	2
+CHEBI:38668	purinecarboxylate	1
+CHEBI:38669	pyrazolopyrimidine	4
+CHEBI:38670	pyrrolopyrimidine	8
+CHEBI:38674	chromenemonocarboxylate	4
+CHEBI:38676	aminochromene	2
+CHEBI:38684	tetrahydroxyflavone	2
+CHEBI:38695	anthocyanidin	1
+CHEBI:38697	anthocyanin	8
+CHEBI:38698	anthocyanin chlorides	4
+CHEBI:38700	organic sodium salt	5
+CHEBI:38702	inorganic sodium salt	1
+CHEBI:38708	thiomalate(1-)	2
+CHEBI:38710	thiomalate(2-)	2
+CHEBI:38716	carboxylic acid dianion	5
+CHEBI:38717	carboxylic acid trianion	8
+CHEBI:38758	isocoumarins	1
+CHEBI:38762	isochromanes	1
+CHEBI:38768	phthalazines	1
+CHEBI:38771	quinoxaline derivative	1
+CHEBI:38773	quinolinemonocarboxylate	6
+CHEBI:38774	hydroxyquinoline	3
+CHEBI:38777	azetidines	1
+CHEBI:38779	1,3,5-triazinanes	1
+CHEBI:38785	morpholines	6
+CHEBI:38793	pteroate	2
+CHEBI:38795	pteroic acids	1
+CHEBI:38796	pteroates	5
+CHEBI:38818	N-methylcoclaurine	1
+CHEBI:38835	xanthenes	5
+CHEBI:38836	1-benzothiophenes	1
+CHEBI:38856	halophenol	1
+CHEBI:38889	tetraborate(2-)	1
+CHEBI:38901	boron fluoride	1
+CHEBI:38932	pyridopyrimidine	3
+CHEBI:38958	indole alkaloid	9
+CHEBI:38976	alkylbenzene	9
+CHEBI:39010	MES	2
+CHEBI:39033	PIPES	1
+CHEBI:39043	BES	2
+CHEBI:39048	ADA	3
+CHEBI:39054	NTA	4
+CHEBI:39056	nitrilotriacetate(2-)	2
+CHEBI:39061	ACES	1
+CHEBI:39065	bicine	1
+CHEBI:39074	MOPS	1
+CHEBI:39123	calcium cation	2
+CHEBI:39124	calcium ion	1
+CHEBI:39125	barium cation	2
+CHEBI:39126	barium ion	1
+CHEBI:39127	magnesium cation	2
+CHEBI:39128	magnesium ion	1
+CHEBI:39129	strontium cation	2
+CHEBI:39130	strontium ion	1
+CHEBI:39132	beryllium cation	2
+CHEBI:39133	beryllium ion	1
+CHEBI:39173	chloropyridine	1
+CHEBI:39190	organosulfur insecticide	1
+CHEBI:39192	dithiolanes	2
+CHEBI:39201	phenazines	14
+CHEBI:39430	dioxolane	3
+CHEBI:39436	chromenol	4
+CHEBI:39444	diazo compound	2
+CHEBI:39447	pyrimidines	4
+CHEBI:39474	polyazaalkane	3
+CHEBI:39477	aminoxyls	1
+CHEBI:3992	cyclic ketone	4
+CHEBI:4209	D-mannose 1,6-bisphosphate	1
+CHEBI:46619	positronium molecular entity	1
+CHEBI:46633	carbapenems	1
+CHEBI:46637	pentaoxotungstate(4-)	2
+CHEBI:46640	diketone	1
+CHEBI:46685	oxadiazole	2
+CHEBI:46700	benzoxazole	1
+CHEBI:46731	alkyl diphosphate	2
+CHEBI:46756	HEPES	1
+CHEBI:46761	dipeptide	23
+CHEBI:46766	N-acylpyrrolidine	1
+CHEBI:46767	pyrrolidinecarboxylic acid	1
+CHEBI:46769	aminopyrrolidine	1
+CHEBI:46775	N-alkylpyrrolidine	2
+CHEBI:46776	dihydroxypyrrolidine	1
+CHEBI:46777	monohydroxypyrrolidine	1
+CHEBI:46812	1,3-oxazoles	2
+CHEBI:46815	1,2,5-oxadiazole	2
+CHEBI:46818	urate anion	2
+CHEBI:46827	carboxypyridinecarboxylate	6
+CHEBI:46828	quinolinate(1-)	2
+CHEBI:46836	oxacyclopentaindacene	1
+CHEBI:46838	cyclic carbonate ester	1
+CHEBI:46841	lutidinate(1-)	2
+CHEBI:46845	N-alkylpiperazine	1
+CHEBI:46848	N-arylpiperazine	5
+CHEBI:46849	piperazinium salt	1
+CHEBI:46862	cinchomeronate(1-)	2
+CHEBI:46867	indolyl carboxylic acid	1
+CHEBI:46870	isocinchomeronate(1-)	2
+CHEBI:46874	alpha-amino acid ester	6
+CHEBI:46884	bibenzimidazole	3
+CHEBI:46899	benzothiazine	1
+CHEBI:46908	imidazopyridine	9
+CHEBI:46912	ornithinium(1+)	2
+CHEBI:46913	ornithinium(2+)	1
+CHEBI:46920	N-methylpiperazine	4
+CHEBI:46921	indolecarboxamide	1
+CHEBI:46942	oxanes	1
+CHEBI:46975	1,3-thiazine	1
+CHEBI:46986	azepanes	2
+CHEBI:47622	acetate ester	12
+CHEBI:47768	1,2-distearoylphosphatidylethanolamine zwitterion	1
+CHEBI:47769	1,2-distearoylphosphatidylethanolaminium	1
+CHEBI:47779	aminoglycoside	1
+CHEBI:47784	nucleotide conjugate	1
+CHEBI:47798	xi-progoitrin(1-)	2
+CHEBI:47811	penamcarboxylate	2
+CHEBI:47815	gamma-hydroxy-L-arginine	1
+CHEBI:47838	nitrile oxide	6
+CHEBI:47839	nitrile sulfide	2
+CHEBI:47840	nitrile selenide	1
+CHEBI:47846	nitrile ylide	1
+CHEBI:47857	ureas	3
+CHEBI:47865	fluorine oxoanion	2
+CHEBI:47880	steroid ester	8
+CHEBI:47881	3-oxo monocarboxylic acid	1
+CHEBI:47885	dinucleotide	3
+CHEBI:47893	4-O-beta-D-glucosyl-4-coumarate	2
+CHEBI:47896	pyridine nucleoside	2
+CHEBI:47910	S-substituted L-cysteine	2
+CHEBI:47916	flavonoid	18
+CHEBI:47918	diazepine	1
+CHEBI:47923	tripeptide	1
+CHEBI:47927	3-coumarate	1
+CHEBI:47941	4,6-dioxohept-2-enedioate	2
+CHEBI:47942	pantetheine 4'-phosphate(2-)	1
+CHEBI:47956	thiocarboxamide	1
+CHEBI:47978	N-acetylmuramate	1
+CHEBI:47994	L-tryptophan derivative	2
+CHEBI:48033	cobyrinic acid a,c diamide	2
+CHEBI:48116	nucleotide-amino acid	3
+CHEBI:48123	silicate ion	4
+CHEBI:48126	octaketide	1
+CHEBI:48127	nonaketide	1
+CHEBI:48133	pyrroloindole	1
+CHEBI:48134	pyrimidobenzoxazine	1
+CHEBI:48136	xanthosines	1
+CHEBI:48154	sulfur oxide	22
+CHEBI:48235	chromium oxide	3
+CHEBI:48337	pyrrolopyrazine	4
+CHEBI:48338	pyrazinoisoquinoline	1
+CHEBI:48435	triazolopyrimidines	1
+CHEBI:48436	thiophenecarboxylic acid	1
+CHEBI:48443	pyrimidinium salt	1
+CHEBI:48471	sulfamoylbenzoate	3
+CHEBI:48497	imidodiphosphate	1
+CHEBI:48513	carbazoles	5
+CHEBI:48514	pyrimidopyrimidine	1
+CHEBI:48545	pentapeptide	2
+CHEBI:48576	bipiperidines	4
+CHEBI:48588	aminopiperidine	1
+CHEBI:48591	N-acylpiperidine	3
+CHEBI:48599	thiophenium compound	1
+CHEBI:48604	carnitinamide	2
+CHEBI:48618	tricycloalkane	2
+CHEBI:48631	pyridocarbazole	1
+CHEBI:48633	piperidinium ion	17
+CHEBI:48655	pyrroloimidazole	1
+CHEBI:48847	heterocyclic fatty acid	1
+CHEBI:48867	4-(trimethylammonio)but-2-enoic acid	1
+CHEBI:48870	idaric acid anion	2
+CHEBI:48871	galactaric acid anion	2
+CHEBI:48901	thiazoles	1
+CHEBI:48902	1,2-thiazoles	1
+CHEBI:48903	naphthothiazole	1
+CHEBI:48914	glucaric acid anion	2
+CHEBI:48915	allaric acid anion	2
+CHEBI:48916	altraric acid anion	2
+CHEBI:48917	mannaric acid anion	2
+CHEBI:48918	arabinaric acid anion	2
+CHEBI:48919	ribaric acid anion	2
+CHEBI:48920	xylaric acid anion	2
+CHEBI:48929	3-carboxy-2,3-dihydroxypropanoate	3
+CHEBI:48959	monoazo compound	3
+CHEBI:48960	bis(azo) compound	1
+CHEBI:48975	substituted aniline	5
+CHEBI:48997	hexaaquairon	3
+CHEBI:49061	2,3,4-trihydroxybutanoate	1
+CHEBI:49095	beta-amino-acid anion	8
+CHEBI:49096	3-aminoisobutyrate	2
+CHEBI:49104	heteroarenecarbaldehyde	1
+CHEBI:49183	phosphatidylcholine(1+)	4
+CHEBI:49202	elemental platinum	1
+CHEBI:49299	D-fructofuranose 1,6-bisphosphate(4-)	2
+CHEBI:49322	anthracycline antibiotic	1
+CHEBI:49328	bipiperidine	1
+CHEBI:4986	fatty acid methyl ester	1
+CHEBI:49883	tetra-mu3-sulfido-tetrairon	3
+CHEBI:49983	3-aminoalaninate	1
+CHEBI:49985	monoatomic xenon	1
+CHEBI:49987	monoatomic krypton	1
+CHEBI:49990	monoatomic argon	1
+CHEBI:49994	monoatomic neon	1
+CHEBI:49999	monoatomic radon	1
+CHEBI:50007	antimony coordination entity	2
+CHEBI:50017	arsonous acids	1
+CHEBI:50047	organic amino compound	6
+CHEBI:50086	monoatomic tetraanion	1
+CHEBI:50087	elemental germanium	2
+CHEBI:50088	lithium hydrides	2
+CHEBI:50132	calcium coordination entity	2
+CHEBI:50133	iron hydride	1
+CHEBI:50160	steroid acid anion	47
+CHEBI:50219	benzocycloheptathiophene	1
+CHEBI:50229	Schiff base	1
+CHEBI:50298	canonical deoxyribonucleotide residue	4
+CHEBI:50299	canonical ribonucleotide residue	4
+CHEBI:50307	furonaphthodioxole	1
+CHEBI:50313	onium cation	12
+CHEBI:50334	pyridinium ion	45
+CHEBI:50335	organic nitrogen anion	15
+CHEBI:50343	diazonium ion	2
+CHEBI:50356	organic iodide salt	1
+CHEBI:50383	nicotinamide mononucleotide	2
+CHEBI:50413	hydroxyaldehyde	6
+CHEBI:50425	inorganic disulfide	2
+CHEBI:50471	primary arylamine	1
+CHEBI:50477	butyrate ester	2
+CHEBI:50492	thiocarbonyl compound	3
+CHEBI:50496	pentaatomic sulfur	1
+CHEBI:50498	vaccenate(1-)	2
+CHEBI:50511	bipyridines	2
+CHEBI:50523	butenolide	2
+CHEBI:50525	phenolate anion	129
+CHEBI:50526	phenolate	7
+CHEBI:50535	tin coordination entity	3
+CHEBI:50538	N-methyl-alpha-berbine	1
+CHEBI:50539	thiolate anion	2
+CHEBI:50552	naphthalenetrisulfonate	1
+CHEBI:50554	diatomic halohalide	1
+CHEBI:50558	monoatomic uranium	1
+CHEBI:50656	exiguamine	2
+CHEBI:50699	oligosaccharide	2
+CHEBI:50852	glycinyl ester	1
+CHEBI:50860	organic molecular entity	980
+CHEBI:50918	pyrroloquinoline	3
+CHEBI:50938	alkynylborate ion	1
+CHEBI:50946	aziridinium ion	2
+CHEBI:50954	diarsenes	1
+CHEBI:50956	organoarsonic acid anion	4
+CHEBI:50977	tetraorganoborate ion	1
+CHEBI:50990	thiazolidinediones	1
+CHEBI:50995	secondary amino compound	4
+CHEBI:50996	tertiary amino compound	10
+CHEBI:51075	sophorolipid	3
+CHEBI:51080	nitrate ester	1
+CHEBI:51099	selegiline(1+)	1
+CHEBI:51143	nitrogen molecular entity	2
+CHEBI:51151	dipolar compound	1
+CHEBI:51152	nitrogen ylide	1
+CHEBI:51234	magnesium halide	2
+CHEBI:51245	phenanthridines	4
+CHEBI:51277	thioester	2
+CHEBI:51307	diester	6
+CHEBI:51323	cinchona alkaloid	1
+CHEBI:51334	SO-thioperoxol	1
+CHEBI:51339	adamantanes	1
+CHEBI:51353	N-carbamoyl-L-alpha-amino acid	1
+CHEBI:51356	penicillinate anion	34
+CHEBI:51518	halometallate anion	6
+CHEBI:51519	perhalometallate anion	4
+CHEBI:51520	chlorometallate anion	4
+CHEBI:51521	perchlorometallate anion	21
+CHEBI:51523	bromometallate anion	2
+CHEBI:51524	perbromometallate anion	5
+CHEBI:51525	periodometallate anion	2
+CHEBI:51526	iodometallate anion	3
+CHEBI:51527	fluorometallate anion	2
+CHEBI:51528	perfluorometallate anion	30
+CHEBI:51539	halooxometallate anion	4
+CHEBI:51540	chlorooxometallate anion	1
+CHEBI:51541	fluorooxometallate anion	3
+CHEBI:51543	iodooxometallate anion	2
+CHEBI:51548	1,3-benzoxazoles	5
+CHEBI:51551	bromooxometallate anion	2
+CHEBI:51569	N-acyl-amino acid	10
+CHEBI:51589	subphthalocyanines	1
+CHEBI:51614	diarylmethane	24
+CHEBI:51659	dihydrofuran	2
+CHEBI:51681	dimethoxybenzene	2
+CHEBI:51683	methoxybenzenes	8
+CHEBI:51689	enone	1
+CHEBI:51704	glyoxylates	1
+CHEBI:51708	diatomic boron	1
+CHEBI:51791	faropenem(1-)	3
+CHEBI:51803	aminoacridines	4
+CHEBI:51843	alpha-bromoketone	1
+CHEBI:51867	methyl ketone	1
+CHEBI:51879	bisindole alkaloid	1
+CHEBI:51880	asterriquinones	1
+CHEBI:51914	organic heterohexacyclic compound	5
+CHEBI:51978	oxonium betaine	42
+CHEBI:52144	flavonol 7-O-beta-D-glucoside	1
+CHEBI:52157	organic heteroheptacyclic compound	6
+CHEBI:52391	nitrometallate anion	1
+CHEBI:52440	cephalosporin carboxylic acid anion	17
+CHEBI:52500	cobyrinic acid	2
+CHEBI:52514	bromoindole	1
+CHEBI:52661	Alexa Fluor 488	2
+CHEBI:52667	iridium coordination entity	2
+CHEBI:52764	rhodamine green	2
+CHEBI:52782	O-acyl carbohydrate	2
+CHEBI:52837	quinolinium ion	21
+CHEBI:52838	benzothiazolium ion	10
+CHEBI:52839	acridinium ion	8
+CHEBI:52840	indolium ion	11
+CHEBI:52841	benzoxazolium ion	13
+CHEBI:52858	elemental palladium	1
+CHEBI:52888	PoPo-3(4+)	1
+CHEBI:52895	rhodamine 6G(1+)	1
+CHEBI:52898	azamacrocycle	3
+CHEBI:52987	L-asparagine derivative	2
+CHEBI:53012	xanthosine 5'-phosphate	2
+CHEBI:53079	lysine derivative	1
+CHEBI:53128	Se-methylselenocysteinate	2
+CHEBI:53132	Se-methylselenocysteinium	2
+CHEBI:53210	O-propanoyl-L-carnitine	1
+CHEBI:53224	poly(amide) macromolecule	1
+CHEBI:53270	polystyrene macromolecule	1
+CHEBI:53309	polyanionic macromolecule	2
+CHEBI:53326	3,4-dihydroxymandelate	1
+CHEBI:53338	3-hydroxy-3-methyl-2-oxopentanoate	2
+CHEBI:53340	polyvanadate	1
+CHEBI:53348	benzenesulfonates	16
+CHEBI:53368	ionic macromolecule	9
+CHEBI:53435	palladium coordination entity	2
+CHEBI:53488	(7Z,10Z,13Z,16Z,19Z)-docosapentaenoic acid	1
+CHEBI:53507	aromatic diazonium ion	18
+CHEBI:53792	pyridochromene	1
+CHEBI:53800	4-hydroxy-2-oxohexanoate	1
+CHEBI:53802	dibenzooxazepine	1
+CHEBI:55370	imidazolidinone	1
+CHEBI:55380	beta-hydroxy ketone	1
+CHEBI:55384	camphorsulfonate anion	2
+CHEBI:55504	carbacephem	2
+CHEBI:5653	hemiacetal	4
+CHEBI:57248	echinocandin	1
+CHEBI:57260	2-methylbut-2-enoyl-CoA(4-)	1
+CHEBI:57262	3-sn-phosphatidyl-L-serine(1-)	100
+CHEBI:57265	6-(N-acetyl-alpha-D-glucosaminyl)-1-phosphatidyl-1D-myo-inositol(1-)	1
+CHEBI:57276	feruloyl-CoA(4-)	2
+CHEBI:57313	(2R)-2-methylacyl-CoA(4-)	3
+CHEBI:57314	(2S)-2-methylacyl-CoA(4-)	3
+CHEBI:57318	(S)-3-hydroxyacyl-CoA(4-)	11
+CHEBI:57319	(R)-3-hydroxyacyl-CoA(4-)	54
+CHEBI:57320	citramalyl-CoA(5-)	2
+CHEBI:57334	2-hydroxyphytanoyl-CoA(4-)	2
+CHEBI:57336	2-methylbutanoyl-CoA(4-)	2
+CHEBI:57347	3-oxo-fatty acyl-CoA(4-)	62
+CHEBI:57355	4-coumaroyl-CoA(4-)	1
+CHEBI:57372	caffeoyl-CoA(4-)	1
+CHEBI:57382	lactoyl-CoA(4-)	2
+CHEBI:57391	phytanoyl-CoA(4-)	1
+CHEBI:57454	10-formyltetrahydrofolate(2-)	2
+CHEBI:57513	N-acetyl-D-glucosamine 6-phosphate(2-)	1
+CHEBI:57514	1-(alk-1-enyl)-sn-glycero-3-phosphoethanolamine zwitterion	3
+CHEBI:57515	3-hydroxy-N(6),N(6),N(6)-trimethyl-L-lysine zwitterion	1
+CHEBI:57523	dolichyl D-mannosyl phosphate(1-)	1
+CHEBI:57532	8-amino-7-oxononanoic acid zwitterion	1
+CHEBI:57533	geranylgeranyl diphosphate(3-)	1
+CHEBI:57534	1-acylglycerone 3-phosphate(2-)	5
+CHEBI:57537	N-acylneuraminate 9-phosphate(3-)	2
+CHEBI:57560	long-chain fatty acid anion	271
+CHEBI:57563	2-amino-4-oxopentanoic acid zwitterion	1
+CHEBI:57567	N(6)-(1,2-dicarboxylatoethyl)-AMP(4-)	1
+CHEBI:57570	dolichyl diphosphooligosaccharide(2-)	11
+CHEBI:57572	UDP-D-apiose(2-)	1
+CHEBI:57582	dTDP-4-amino-4,6-dideoxy-D-glucose(1-)	1
+CHEBI:57596	dTDP-4-amino-4,6-dideoxy-D-galactose(1-)	1
+CHEBI:57613	phosphatidylethanolamine zwitterion	3
+CHEBI:57619	CDP-abequose(2-)	1
+CHEBI:57621	2-benzylsuccinate(2-)	2
+CHEBI:57643	1,2-diacyl-sn-glycero-3-phosphocholine	756
+CHEBI:57658	1-phosphatidyl-1D-myo-inositol 3,4-bisphosphate(5-)	2
+CHEBI:57666	N-acyl-D-mannosamine 6-phosphate(2-)	1
+CHEBI:57670	N-acylglycinate	45
+CHEBI:57674	N-acylsphingosine 1-phosphate(2-)	13
+CHEBI:57689	2,2-dialkylglycine zwitterion	1
+CHEBI:57691	N(6)-acyl-L-lysine zwitterion	1
+CHEBI:57700	2-methyl-3-oxopropanoate	2
+CHEBI:57714	2-ureidoglycine zwitterion	1
+CHEBI:57715	UDP-N-acetyl-D-mannosamine(2-)	1
+CHEBI:57736	UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-L-lysine(3-)	1
+CHEBI:57739	phosphatidate(2-)	6
+CHEBI:57771	UDP-N-acetyl-3-O-(1-carboxylatovinyl)-D-glucosamine(3-)	1
+CHEBI:57795	1-phosphatidyl-1D-myo-inositol 5-phosphate(3-)	8
+CHEBI:57806	UDP-N-acetyl-D-galactosamine 4,6-bissulfate(4-)	1
+CHEBI:57810	UDP-4-dehydro-6-deoxy-D-glucose(2-)	1
+CHEBI:57836	1-phosphatidyl-1D-myo-inositol 3,4,5-trisphosphate(7-)	3
+CHEBI:57847	UDP-N-acetyl-D-galactosamine(2-)	1
+CHEBI:57852	prephenate(2-)	1
+CHEBI:57875	2-acyl-sn-glycero-3-phosphocholine	27
+CHEBI:57878	2-acetamido-2-deoxy-3-O-(4-deoxy-alpha-L-threo-hex-4-enopyranosyluronate)-6-O-sulfonato-D-galactopyranose(2-)	1
+CHEBI:57880	1-phosphatidyl-1D-myo-inositol(1-)	58
+CHEBI:57923	1-phosphatidyl-1D-myo-inositol 3,5-bisphosphate(5-)	2
+CHEBI:57930	nucleoside 5'-diphosphate(3-)	10
+CHEBI:57953	UDP-N-acetylmuramoyl-L-alaninate(3-)	1
+CHEBI:57968	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate(4-)	1
+CHEBI:57970	1-acyl-sn-glycerol 3-phosphate(2-)	16
+CHEBI:57997	6-(alpha-D-glucosaminyl)-1-phosphatidyl-1D-myo-inositol zwitterion	1
+CHEBI:58001	primary aliphatic ammonium ion	9
+CHEBI:58014	1-alkyl-sn-glycerol 3-phosphate(2-)	3
+CHEBI:58025	octopaminium	1
+CHEBI:58031	2-(3-amino-3-carboxypropyl)-L-histidine dizwitterion	1
+CHEBI:58034	flavonol 3-O-(6-O-malonyl-beta-D-glucoside)(1-)	2
+CHEBI:58043	nucleoside 5'-monophosphate(2-)	16
+CHEBI:58047	thiomorpholine-3-carboxylic acid zwitterion	1
+CHEBI:58062	rosmarinate	1
+CHEBI:58068	2-hydroxy-6-oxohexa-2,4-dienoate	2
+CHEBI:58075	2-hydroxy-4-oxobutane-1,2,4-tricarboxylate	1
+CHEBI:58078	CDP-3,6-dideoxy-D-mannose(2-)	1
+CHEBI:58086	UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alanine(3-)	1
+CHEBI:58088	1-phosphatidyl-1D-myo-inositol 3-phosphate(3-)	3
+CHEBI:58099	dTDP-6-deoxy-L-talose(2-)	1
+CHEBI:58109	(2-chloro-5-oxo-2,5-dihydro-2-furyl)acetate	1
+CHEBI:58110	CDP-3,6-dideoxy-D-glucose(2-)	1
+CHEBI:58123	(2S)-2-hydroxy monocarboxylic acid anion	4
+CHEBI:58127	GDP-D-glucose(2-)	1
+CHEBI:58153	UDP-L-rhamnose(2-)	1
+CHEBI:58163	homocystine zwitterion	1
+CHEBI:58166	CDP-4-dehydro-6-deoxy-D-glucose(2-)	1
+CHEBI:58168	1-O-acyl-sn-glycero-3-phosphocholine	63
+CHEBI:58172	dTDP-D-fucose(2-)	1
+CHEBI:58178	1-phosphatidyl-1D-myo-inositol 4-phosphate(3-)	4
+CHEBI:58188	UDP-N-acetyl-D-galactosamine 4-sulfate(3-)	1
+CHEBI:58209	4-(3-methylbut-2-enyl)-L-tryptophan zwitterion	1
+CHEBI:58219	mevaldate	1
+CHEBI:58222	4-hydroxy-2-oxopentanoate	1
+CHEBI:58233	UDP-L-iduronate(3-)	1
+CHEBI:58279	3-(3,4-dihydroxyphenyl)lactate	1
+CHEBI:58283	CDP-4-dehydro-3,6-dideoxy-D-glucose(2-)	1
+CHEBI:58293	1-acyl-2-oleoyl-sn-glycero-3-phosphocholine betaine	5
+CHEBI:58309	UDP-N-acetylmuramate(3-)	1
+CHEBI:58314	(2R)-2-hydroxy monocarboxylic acid anion	5
+CHEBI:58332	CDP-diacylglycerol(2-)	11
+CHEBI:58342	acyl-CoA(4-)	219
+CHEBI:58345	D-ribose 1,5-bisphosphate(4-)	1
+CHEBI:58355	GDP-L-galactose(2-)	1
+CHEBI:58367	UDP-D-glucose(2-)	1
+CHEBI:58384	cadaverine(2+)	1
+CHEBI:58404	(E)-3,7,11,15-tetramethylhexadec-2-en-1-yl diphosphate(3-)	1
+CHEBI:58423	UDP-D-galactofuranose(2-)	1
+CHEBI:58424	1-(5-phospho-D-ribosyl)-ATP(6-)	1
+CHEBI:58426	N(2)-formyl-N(1)-(5-phospho-D-ribosyl)glycinamide(2-)	1
+CHEBI:58436	phosphatidyl-L-serine(1-)	1
+CHEBI:58439	UDP-D-galactose(2-)	1
+CHEBI:58456	1-phosphatidyl-1D-myo-inositol 4,5-bisphosphate(5-)	4
+CHEBI:58457	N(1)-(5-phospho-D-ribosyl)glycinamide(1-)	1
+CHEBI:58478	2-formamido-N(1)-(5-O-phosphonato-D-ribosyl)acetamidine	1
+CHEBI:58496	N-acetyl-D-amino acid anion	5
+CHEBI:58497	N-acyl-L-aspartate(2-)	1
+CHEBI:58498	6-acetamido-3-aminohexanoic acid zwitterion	1
+CHEBI:58500	7,8-diaminononanoate cation	1
+CHEBI:58510	UDP-3-O-(3-hydroxytetradecanoyl)-D-glucosamine(1-)	1
+CHEBI:58521	trans-3-enoyl-CoA(4-)	17
+CHEBI:58578	UDP-N-acetyl-D-mannosaminouronate(3-)	1
+CHEBI:58580	tetrahydrofolyl-poly(glutamate) macromolecule	3
+CHEBI:58582	UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2,6-diaminoheptanedioate(4-)	1
+CHEBI:58588	flavonol oxoanion	11
+CHEBI:58607	3-hydroxy-5,9,17-trioxo-4,5:9,10-disecoandrosta-1(10),2-dien-4-oate	1
+CHEBI:58608	1,2-diacyl-sn-glycerol 3-phosphate(2-)	45
+CHEBI:58619	S-alkyl thiosulfate anion	2
+CHEBI:58637	2-hydroxy-6-oxonona-2,4,7-trienedioate	2
+CHEBI:58644	p-coumaroylagmatine(1+)	2
+CHEBI:58660	CDP-D-glucose(2-)	1
+CHEBI:58674	D-fructofuranose 1-phosphate(2-)	1
+CHEBI:58683	3-sulfonatolactate(2-)	1
+CHEBI:58712	lipid A(4-)	4
+CHEBI:58714	beta-L-Ara4N-lipid A(2-)	1
+CHEBI:58717	S-substituted L-cysteine zwitterion	2
+CHEBI:58718	S-substituted N-acetyl-L-cysteinate	12
+CHEBI:58720	D-glucopyranuronate	2
+CHEBI:58722	N-acetylmuramate 6-phosphate	1
+CHEBI:58723	2-ammonio-2-deoxy-D-glucopyranose	1
+CHEBI:58725	2-ammonio-2-deoxy-D-glucopyranose 6-phosphate(1-)	1
+CHEBI:58735	D-mannopyranose 6-phosphate(2-)	2
+CHEBI:58776	2-formylglutarate(2-)	1
+CHEBI:58777	2-hydroxymethylglutarate	1
+CHEBI:58783	2-hydroxy-3-methylacyl-CoA(4-)	1
+CHEBI:58784	2-hydroxy-3-methylhexadecanoyl-CoA(4-)	2
+CHEBI:58820	lavandulyl diphosphate(3-)	1
+CHEBI:58832	dihomomethionine zwitterion	1
+CHEBI:58833	trihomomethionine zwitterion	1
+CHEBI:58834	tetrahomomethionine zwitterion	1
+CHEBI:58835	pentahomomethionine zwitterion	1
+CHEBI:58836	hexahomomethionine zwitterion	1
+CHEBI:58840	N-hydroxydihomomethioninate	1
+CHEBI:58841	N-hydroxytrihomomethioninate	1
+CHEBI:58842	N-hydroxytetrahomomethioninate	1
+CHEBI:58843	N-hydroxypentahomomethioninate	1
+CHEBI:58844	N-hydroxyhexahomomethioninate	1
+CHEBI:58845	N,N-dihydroxyhexahomomethioninate	1
+CHEBI:58846	N,N-dihydroxydihomomethioninate	1
+CHEBI:58847	N,N-dihydroxytrihomomethioninate	1
+CHEBI:58848	N,N-dihydroxytetrahomomethioninate	1
+CHEBI:58849	N,N-dihydroxypentahomomethioninate	1
+CHEBI:58855	secondary aliphatic ammonium ion	3
+CHEBI:58856	2,3-trans-enoyl CoA(4-)	74
+CHEBI:58865	N-carbamoyl-L-alpha-amino acid anion	10
+CHEBI:58879	N-acetylphosphinothricin(2-)	1
+CHEBI:58881	N-acetyl-D-hexosamine 1-phosphate(2-)	1
+CHEBI:58882	phosphinothricin(1-)	2
+CHEBI:58895	2-carboxylato-4-methyl-5-[(2-phosphonatooxy)ethylidene]-2,5-dihydrothiazole(3-)	1
+CHEBI:58896	2-hydroxy carboxylate	7
+CHEBI:58900	UDP-2-acetamido-2-deoxy-D-glucuronate(3-)	1
+CHEBI:58903	Delta(11)-fatty acyl-CoA(4-)	2
+CHEBI:58908	L-galactose 1-phosphate(2-)	2
+CHEBI:58910	thyroxine sulfate(1-)	1
+CHEBI:58914	all-trans-polyprenyl diphosphate(3-)	8
+CHEBI:58923	lipoyl-AMP(1-)	1
+CHEBI:58931	oxalatosuccinate(3-)	1
+CHEBI:58941	cyclic tetrapyrrole anion	81
+CHEBI:58942	cationic amino-acid residue	7
+CHEBI:58943	alpha-amino-acid cation residue	19
+CHEBI:58944	dialkyl phosphate anion	15
+CHEBI:58945	organophosphate oxoanion	959
+CHEBI:58946	acyl-CoA oxoanion	84
+CHEBI:58947	N-acylhomoserinate	1
+CHEBI:58950	very long-chain fatty acid anion	37
+CHEBI:58951	short-chain fatty acid anion	20
+CHEBI:58953	saturated fatty acid anion	26
+CHEBI:58954	straight-chain saturated fatty acid anion	25
+CHEBI:58955	branched-chain fatty acid anion	11
+CHEBI:58956	branched-chain saturated fatty acid anion	16
+CHEBI:58958	organosulfate oxoanion	127
+CHEBI:58965	procion yellow MX-4R	1
+CHEBI:59108	N(4)-glycosylated L-asparagine residue	14
+CHEBI:59123	iodobenzoate	1
+CHEBI:59139	gibberellin carboxylic acid anion	20
+CHEBI:59140	precorrin carboxylic acid anion	31
+CHEBI:59202	straight-chain fatty acid	1
+CHEBI:59203	straight-chain fatty acid anion	26
+CHEBI:59252	linear tetrapyrrole anion	29
+CHEBI:59258	N-hydroxy-alpha-amino-acid anion	13
+CHEBI:59326	prostaglandin carboxylic acid anion	67
+CHEBI:59360	hexacarboxylic acid anion	3
+CHEBI:59535	pyrimidoquinolines	5
+CHEBI:59554	medium-chain fatty acid	3
+CHEBI:59558	medium-chain fatty acid anion	42
+CHEBI:59559	mesoporphyrins	1
+CHEBI:59561	diamino acid anion	1
+CHEBI:59635	organophosphonate oxoanion	40
+CHEBI:59643	thia fatty acid	1
+CHEBI:59657	pyryliums	1
+CHEBI:59696	steroid sulfate oxoanion	68
+CHEBI:59699	N,N-dihydroxy-alpha-amino-acid anion	10
+CHEBI:59720	HPETE anion	15
+CHEBI:59724	ribonucleoside triphosphate oxoanion	12
+CHEBI:59737	nucleotide-sugar oxoanion	233
+CHEBI:5975	iron chelate	1
+CHEBI:59770	cyclic acetal	2
+CHEBI:59786	thioaldehyde	1
+CHEBI:59789	S-adenosyl-L-methionine zwitterion	2
+CHEBI:59814	L-alpha-amino acid anion	63
+CHEBI:59835	hydroxy fatty acid anion	135
+CHEBI:59836	oxo fatty acid anion	42
+CHEBI:59848	thia fatty acid anion	2
+CHEBI:59859	benzyl ether	2
+CHEBI:59863	D-fructofuranuronate	2
+CHEBI:59869	L-alpha-amino acid zwitterion	85
+CHEBI:59871	D-alpha-amino acid zwitterion	21
+CHEBI:59874	N-acyl-L-alpha-amino acid anion	55
+CHEBI:59876	N-acyl-D-alpha-amino acid anion	10
+CHEBI:59914	thio fatty acid anion	1
+CHEBI:59918	acyl monophosphate(2-)	4
+CHEBI:59955	D-glycero-D-manno-heptose 7-phosphate(2-)	2
+CHEBI:59957	D-glycero-D-manno-heptose 1,7-bisphosphate(4-)	2
+CHEBI:59964	imidazolium ion	11
+CHEBI:59985	beta-D-glucosyl-(1->4)-N-acetyl-D-glucosaminyl undecaprenyl diphosphate(2-)	1
+CHEBI:59996	1,2-diacyl-sn-glycerol 3-diphosphate(3-)	2
+CHEBI:60000	1-acyl-2-linoleoyl-sn-glycero-3-phosphocholine betaine	3
+CHEBI:60002	D-glycero-D-manno-heptose 1-phosphate(2-)	2
+CHEBI:60015	2,3-dehydroacyl-CoA(4-)	2
+CHEBI:60027	polymer	2
+CHEBI:60029	homopolymer	1
+CHEBI:60038	flavonoid oxoanion	118
+CHEBI:60057	N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-D-glucosaminyl undecaprenyl diphosphate(2-)	1
+CHEBI:60058	S-acylglutathionate(1-)	2
+CHEBI:60065	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-N-acylsphingosine(1-)	1
+CHEBI:60082	vinca alkaloid cation	5
+CHEBI:60086	lipid A oxoanion	36
+CHEBI:60087	3-(cis-5,6-dihydroxycyclohexa-1,3-dienyl)propanoate	2
+CHEBI:60105	alpha-N-acetylneuraminyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-D-glucosaminyl(1-) group	1
+CHEBI:60108	3-[(5S,6R)-5,6-dihydroxycyclohexa-1,3-dienyl]acrylate	1
+CHEBI:60109	3-[(5R,6S)-5,6-dihydroxycyclohexa-1,3-dienyl]acrylate	1
+CHEBI:60110	1-(3-sn-phosphatidyl)-sn-glycerol 3-phosphate(3-)	2
+CHEBI:60117	trehalose sulfate	4
+CHEBI:60160	polyester polymer	3
+CHEBI:60164	ionic polymer	22
+CHEBI:60194	peptide cation	50
+CHEBI:60195	cyclic peptide cation	4
+CHEBI:60196	O-phospho peptide cation	1
+CHEBI:60199	acyl monophosphate(1-)	2
+CHEBI:60215	W-molybdopterin cofactor	3
+CHEBI:60240	divalent metal cation	26
+CHEBI:60242	monovalent inorganic cation	10
+CHEBI:60245	inositol phosphoceramide	1
+CHEBI:60247	silver ion	1
+CHEBI:60248	nickel ion	1
+CHEBI:60249	lead ion	1
+CHEBI:60250	selenium ion	3
+CHEBI:60251	guanidinium ion	68
+CHEBI:60252	lead cation	2
+CHEBI:60253	silver cation	1
+CHEBI:60260	1-(alk-1-enyl)-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	16
+CHEBI:60270	caesium ion	2
+CHEBI:60271	tellurium ion	1
+CHEBI:60272	aluminium ion	1
+CHEBI:60308	3,3',5-triiodo-L-thyroninate	1
+CHEBI:60317	thiolactone	1
+CHEBI:60334	peptide anion	110
+CHEBI:60345	organic phosphoramidate anion	11
+CHEBI:60373	lipid IVA oxoanion	18
+CHEBI:60401	tungsten cation	3
+CHEBI:60466	peptide zwitterion	20
+CHEBI:60473	5,10-methylenetetrahydrofolate polyglutamate macromolecule	1
+CHEBI:60479	lysophosphatidylcholine	50
+CHEBI:60520	1-alkyl-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	10
+CHEBI:60521	indole alkaloid cation	29
+CHEBI:60523	phosphatidylglycerol(1-)	4
+CHEBI:60524	3-O-L-alanyl-1-O-phosphatidylglycerol zwitterion	1
+CHEBI:60531	flavin(1-)	1
+CHEBI:60604	rhodamine B isothiocyanate	1
+CHEBI:60630	2-hydroxypentanoate	1
+CHEBI:60736	poly(caprolactone) polymer	1
+CHEBI:60801	guanyl deoxyribonucleotide residue	1
+CHEBI:60834	beta-carbolines	5
+CHEBI:60847	2,3-dihydro-3-hydroxyanthranilic acid zwitterion	4
+CHEBI:60860	6-ammonio-5-oxocyclohex-2-ene-1-carboxylate	4
+CHEBI:60870	aza fatty acid anion	1
+CHEBI:60895	D-alpha-amino acid anion	4
+CHEBI:60905	metal-sulfur-oxygen cluster	1
+CHEBI:60911	racemate	8
+CHEBI:60914	sialoheptaosylceramide	3
+CHEBI:60978	ketogluconate	2
+CHEBI:60981	UDP-rhamnose(2-)	1
+CHEBI:61007	amino fatty acid anion	3
+CHEBI:61008	nitrogen-containing fatty acid anion	5
+CHEBI:61073	oxygen radical	1
+CHEBI:61096	sialooctaosylceramide	7
+CHEBI:61120	nucleobase-containing molecular entity	2
+CHEBI:61221	penicilloate anion	2
+CHEBI:61296	adenyl ribonucleotide	3
+CHEBI:61304	phosphoglycerate	4
+CHEBI:61310	chromium ion	2
+CHEBI:61319	imide anion	1
+CHEBI:61321	1-alkyl-3-methylimidazolium	7
+CHEBI:61330	icosapentaenoate	1
+CHEBI:61336	C4-dicarboxylate	20
+CHEBI:61355	3-hydroxy carboxylic acid	6
+CHEBI:61360	globoside	12
+CHEBI:61380	acetylenic fatty acid anion	1
+CHEBI:61383	dTDP-4-acetamido-4,6-dideoxy-D-glucose(2-)	1
+CHEBI:61385	UDP-3-O-[(3R)-3-hydroxytetradecanoyl]-D-glucosamine(1-)	1
+CHEBI:61413	oxa fatty acid anion	3
+CHEBI:61469	polyanionic polymer	44
+CHEBI:61527	D-fructofuranose 6-phosphate(2-)	2
+CHEBI:61548	D-glucopyranose 6-phosphate(2-)	2
+CHEBI:61557	nucleoside 5'-triphoshate(4-)	14
+CHEBI:61560	2'-deoxyribonucleoside 5'-triphosphate(4-)	15
+CHEBI:61562	dTDP-4-acetamido-4,6-dideoxy-D-galactose(2-)	1
+CHEBI:61567	D-hexopyranose 6-phosphate(2-)	3
+CHEBI:61655	steroid saponin	1
+CHEBI:61660	organic sulfamate oxoanion	24
+CHEBI:61662	2'-deoxyribonucleoside triphosphate oxoanion	11
+CHEBI:61666	amidobenzoate	8
+CHEBI:61693	carboxyalkyl phosphate oxoanion	3
+CHEBI:61697	fatty acid derivative	6
+CHEBI:61778	triterpenoid saponin	2
+CHEBI:61870	monounsaturated fatty aldehyde	2
+CHEBI:61903	oxo-fatty acyl-CoA	1
+CHEBI:61905	short-chain fatty acyl-CoA	3
+CHEBI:61931	glycerol 1-phosphoserine(1-)	1
+CHEBI:61933	glycerophosphoglycerol(1-)	4
+CHEBI:61935	alpha-D-Man-(1->3)-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61937	alpha-D-Man-(1->3)-[alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61942	alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61943	alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->3)-alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61944	alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61945	alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->6)]-alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61946	alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->6)]-alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61947	alpha-D-Glc-(1->3)-alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->6)]-alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61948	alpha-D-Glc-(1->3)-alpha-D-Glc-(1->3)-alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->6)]-alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:61949	alpha-D-Glc-(1->2)-alpha-D-Glc-(1->3)-alpha-D-Glc-(1->3)-alpha-D-Man-(1->2)-alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->3)-[alpha-D-Man-(1->2)-alpha-D-Man-(1->6)]-alpha-D-Man-(1->6)]-beta-D-Man-(1->4)-beta-D-GlcNAc-(1->4)-D-GlcNAc(PP-Dol)(2-)	1
+CHEBI:62031	polar amino acid zwitterion	9
+CHEBI:62071	2-cis-abscisate	1
+CHEBI:62081	1,1-diunsubstituted alkanesulfonate	10
+CHEBI:62196	polysaccharide acid oxoanion	10
+CHEBI:62237	cardiolipin(2-)	83
+CHEBI:62238	L-rhamnosyl-3-hydroxydecanoyl-3-hydroxydecanoate	1
+CHEBI:62239	3-hydroxydecanoyl-3-hydroxydecanoate	1
+CHEBI:62308	glycododecaosylceramide	1
+CHEBI:62429	2-trans-abscisate	2
+CHEBI:62432	abscisates	2
+CHEBI:62492	sialononaosylceramide	4
+CHEBI:62495	D-glucosylsphingosine(1+)	1
+CHEBI:62499	methyl-branched fatty acid	4
+CHEBI:62524	penicilloate(2-)	1
+CHEBI:62537	N-acylphosphatidylethanolamine(1-)	17
+CHEBI:62552	polyacyl alpha,alpha-trehalose derivative	4
+CHEBI:62565	sialodecaosylceramide	2
+CHEBI:62607	arsonium ion	5
+CHEBI:62618	hydroxyacyl-CoA	1
+CHEBI:62643	anionic phospholipid	118
+CHEBI:62651	thia-alkylglucosinolate	1
+CHEBI:62652	hydroxy-alkylglucosinolate	2
+CHEBI:62663	hydroxy-alkenylglucosinolate	2
+CHEBI:62715	Ins-1-P-6-Man-1-6-Ins-1-P-Cer(d18:0/26:0)	1
+CHEBI:62733	aromatic amide	1
+CHEBI:62761	tyrosine derivative	2
+CHEBI:62764	reactive nitrogen species	3
+CHEBI:62920	icosatetraenoate	2
+CHEBI:62933	oxylipin anion	5
+CHEBI:62937	icosanoid anion	84
+CHEBI:62938	hepoxilin anion	3
+CHEBI:62942	leukotriene anion	35
+CHEBI:62943	prostanoid anion	14
+CHEBI:62944	sialic acid anion	1
+CHEBI:62945	thromboxane anion	10
+CHEBI:62978	4-hydroxyprolinate	1
+CHEBI:63001	3alpha,7alpha,12alpha-trihydroxy-5beta-cholestan-26-oyl-CoA(4-)	1
+CHEBI:63032	1,2-diacyl-sn-glycero-3-phosphosulfocholine	1
+CHEBI:63034	phosphatidylsulfocholine	1
+CHEBI:63048	1,3-thiazolium cation	9
+CHEBI:63056	zinc cation	2
+CHEBI:63062	aluminium cation	2
+CHEBI:63063	cadmium cation	1
+CHEBI:63068	octacarboxylic acid anion	1
+CHEBI:63137	4-hydroxyproline zwitterion	1
+CHEBI:63165	ribonucleoside monophosphate oxoanion	3
+CHEBI:63239	(10E,12Z,15Z)-9-hydroperoxyoctadeca-10,12,15-trienoate	2
+CHEBI:63296	DY-682(2-)	1
+CHEBI:63299	carbohydrate derivative	2
+CHEBI:63309	mycinamicin cation	3
+CHEBI:63353	disaccharide derivative	6
+CHEBI:63367	monosaccharide derivative	20
+CHEBI:63436	carbohydrate acid derivative	1
+CHEBI:63455	tetronic acid derivative	4
+CHEBI:63470	sulfur-containing amino-acid anion	7
+CHEBI:63471	branched-chain amino-acid anion	3
+CHEBI:63473	aromatic amino-acid anion	10
+CHEBI:63477	iodothyroninate	1
+CHEBI:63526	platinum cation	3
+CHEBI:63551	carbohydrate acid derivative anion	182
+CHEBI:63561	ketoaldonate derivative	1
+CHEBI:63571	trisaccharide derivative	2
+CHEBI:63582	1-palmitoylglycerol 3-phosphate(2-)	1
+CHEBI:63590	18-HETE(1-)	1
+CHEBI:63733	aldehyde hydrate	1
+CHEBI:63790	glyco-amino-acid anion	2
+CHEBI:63823	3alpha,7alpha,12alpha,24-tetrahydroxy-5beta-cholestan-26-oate	1
+CHEBI:64012	hydroperoxy fatty acid anion	14
+CHEBI:64096	benzodioxine	1
+CHEBI:64196	thiazolopyrimidine	1
+CHEBI:64223	6-hydroxy-3,7-dimethyloctanoate	2
+CHEBI:64224	6-hydroxy-3-isopropenylheptanoate	2
+CHEBI:64234	3-isopropenyl-6-oxoheptanoate	2
+CHEBI:64263	5-guanidino-3-methyl-2-oxopentanoic acid zwitterion	1
+CHEBI:64290	erythromycin cation	4
+CHEBI:64379	1-acyl-sn-glycero-3-phosphoserine(1-)	5
+CHEBI:64381	1-acyl-sn-glycero-3-phosphoethanolamine zwitterion	11
+CHEBI:64382	organosulfonate salt	1
+CHEBI:64419	meroterpenoid	2
+CHEBI:64423	phosphatidylcholine 34:4	3
+CHEBI:64424	phosphatidylcholine 34:3	7
+CHEBI:64431	phosphatidylcholine 40:6	9
+CHEBI:64433	phosphatidylcholine 36:2	9
+CHEBI:64445	phosphatidylcholine O-38:5	2
+CHEBI:64446	phosphatidylcholine 38:3	6
+CHEBI:64479	O-(pantetheine-4'-phosphoryl)serine(1-) residue	1
+CHEBI:64480	phosphatidylcholine O-38:4	1
+CHEBI:64481	lysophosphatidylcholine 20:3	6
+CHEBI:64482	phosphatidylcholine	3
+CHEBI:64483	lysophosphatidylcholine 14:0	2
+CHEBI:64488	lysophosphatidylcholine 20:3/0:0	2
+CHEBI:64498	phosphatidylcholine 38:7	3
+CHEBI:64504	phosphatidylcholine 36:5	6
+CHEBI:64516	phosphatidylcholine 34:2	14
+CHEBI:64517	phosphatidylcholine 34:1	7
+CHEBI:64519	phosphatidylcholine 38:6	10
+CHEBI:64520	phosphatidylcholine 36:4	15
+CHEBI:64521	phosphatidylcholine 40:7	6
+CHEBI:64523	phosphatidylcholine 36:3	8
+CHEBI:64524	phosphatidylcholine 40:5	5
+CHEBI:64525	phosphatidylcholine 38:5	7
+CHEBI:64526	phosphatidylcholine 38:4	10
+CHEBI:64533	phosphatidylcholine O-40:6	1
+CHEBI:64536	phosphatidylcholine O-38:6	2
+CHEBI:64537	phosphatidylcholine O-36:3	2
+CHEBI:64540	phosphatidylcholine O-36:5	2
+CHEBI:64541	phosphatidylcholine O-34:3	2
+CHEBI:64542	naphtho-gamma-pyrone	1
+CHEBI:64544	phosphatidylcholine O-34:2	2
+CHEBI:64549	lysophosphatidylcholine 18:2	5
+CHEBI:64552	2-hydroxybutyrate	2
+CHEBI:64554	tryptophan zwitterion	2
+CHEBI:64558	methionine zwitterion	2
+CHEBI:64559	lysophosphatidylcholine 20:5	3
+CHEBI:64560	lysophosphatidylcholine 16:1	5
+CHEBI:64561	lysophosphatidylcholine 18:0	5
+CHEBI:64563	lysophosphatidylcholine 16:0	3
+CHEBI:64565	lysophosphatidylcholine 18:3	6
+CHEBI:64566	lysophosphatidylcholine 18:1	5
+CHEBI:64567	lysophosphatidylcholine 22:6	2
+CHEBI:64568	lysophosphatidylcholine 20:4	2
+CHEBI:64572	1,2-diacyl-sn-glycero-3-phospho-N,N-dimethylethanolamine zwitterion	4
+CHEBI:64573	1,2-diacyl-sn-glycero-3-phospho-N-methylethanolamine zwitterion	4
+CHEBI:64583	sphingomyelin	123
+CHEBI:64585	sphingomyelin 33:1	3
+CHEBI:64586	sphingomyelin 32:1	3
+CHEBI:64587	sphingomyelin 34:2	4
+CHEBI:64590	monoalkyl-sn-glycero-3-phosphocholine	17
+CHEBI:64591	lysophosphatidylcholine O-18:1	3
+CHEBI:64592	lysophosphatidylcholine O-16:1	1
+CHEBI:64593	lysophosphatidylcholine O-16:0	1
+CHEBI:64611	ether lipid	28
+CHEBI:64612	1,2-diacyl-sn-glycero-3-phosphoethanolamine zwitterion	130
+CHEBI:64638	phenylazo groups	8
+CHEBI:64641	divalent inorganic cation	1
+CHEBI:64674	1,2-diacyl-sn-glycero-3-phosphoethanolamine	1
+CHEBI:64678	anthracycline cation	10
+CHEBI:64694	3,4-dihydroxy-5-polyprenylbenzoate	5
+CHEBI:64708	one-carbon compound	3
+CHEBI:64712	trivalent inorganic cation	3
+CHEBI:64716	1,2-diacyl-sn-glycero-3-phospho-(1'-sn-glycerol)(1-)	24
+CHEBI:64730	collagen cross-link	2
+CHEBI:64743	2-monolysocardiolipin(2-)	10
+CHEBI:64769	organic cationic group	34
+CHEBI:64770	inorganic cationic group	7
+CHEBI:64771	1-acyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	6
+CHEBI:64775	organic anionic group	291
+CHEBI:64776	inorganic anionic group	13
+CHEBI:64779	2-amino-Delta(2)-thiazoline-4-carboxylic acid zwitterion	2
+CHEBI:64788	3,4-dihydro-4-hydroxyphenylpyruvate	1
+CHEBI:64789	3-(4-hydroxycyclohex-2-en-1-ylidene)pyruvate	2
+CHEBI:64790	tetrahydro-4-hydroxyphenylpyruvate	2
+CHEBI:64813	dimethylbenzoate	6
+CHEBI:64831	trimethylbenzoate	1
+CHEBI:64840	1-acyl-sn-glycero-3-phospho-(1'-sn-glycerol)(1-)	5
+CHEBI:64861	1-acyl-2-octadecanoyl-sn-glycero-3-phosphate(2-)	3
+CHEBI:64862	1-acyl-2-hexadecanoyl-sn-glycero-3-phosphate(2-)	2
+CHEBI:64863	1-acyl-2-tetradecanoyl-sn-glycero-3-phosphate(2-)	2
+CHEBI:64865	1-acyl-2-dodecanoyl-sn-glycero-3-phosphate(2-)	3
+CHEBI:64872	2-acyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	4
+CHEBI:64875	1-hexadecanoyl-2-acyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	6
+CHEBI:64898	anionic amino-acid residue	25
+CHEBI:64916	inositol phosphoceramide(1-)	8
+CHEBI:64928	2-oxohex-3-enedioate	2
+CHEBI:64941	inositol phosphodihydroceramide(1-)	11
+CHEBI:64967	4-carboxyzymosterol(1-)	1
+CHEBI:64982	2-acyl-sn-glycero-3-phosphate(2-)	4
+CHEBI:64987	S-conjugate	1
+CHEBI:64991	mannosylinositol phosphophytoceramide(1-)	3
+CHEBI:64992	inositol phosphomannosylinositol phosphophytoceramide(2-)	7
+CHEBI:64993	inositol phosphophytoceramide(1-)	8
+CHEBI:64997	mannosylinositol phosphorylceramide(1-)	13
+CHEBI:65051	3-hydroxytetracosanoyl-CoA(4-)	2
+CHEBI:65055	1-octadecanoyl-2-acyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	5
+CHEBI:65061	2,5-diketopiperazines	7
+CHEBI:65092	1-monolysocardiolipin(2-)	1
+CHEBI:65097	2-hydroxyhexadecanoate	2
+CHEBI:65102	3-hydroxy fatty acyl-CoA(4-)	57
+CHEBI:65111	3-substituted propionyl-CoA(4-)	40
+CHEBI:65213	2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	11
+CHEBI:65214	2-acyl-sn-glycero-3-phosphoserine(1-)	3
+CHEBI:65215	1-acyl-2-alkyl-sn-glycero-3-phosphocholine	4
+CHEBI:65218	1-alkyl-2-acyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	1
+CHEBI:65220	1-alkyl-2-acyl-sn-glycero-3-phosphoserine(1-)	1
+CHEBI:65260	3-hydroxyacyl-CoA	1
+CHEBI:65261	purine deoxyribonucleotide(1-) residue	5
+CHEBI:65262	pyrimidine deoxyribonucleotide(1-) residue	3
+CHEBI:65292	phosphatidylcholine 28:2	1
+CHEBI:65293	phosphatidylcholine 28:1	1
+CHEBI:65294	phosphatidylcholine 28:0	5
+CHEBI:65296	primary ammonium ion	101
+CHEBI:65301	phosphatidylcholine 30:2	1
+CHEBI:65302	phosphatidylcholine 30:1	3
+CHEBI:65303	phosphatidylcholine 30:0	5
+CHEBI:65317	2'-deoxynucleoside 5'-monophosphate(2-)	11
+CHEBI:65323	monoterpenoid indole alkaloid	30
+CHEBI:65341	5-HETE(1-)	1
+CHEBI:66847	phosphatidylcholine 32:3	2
+CHEBI:66848	phosphatidylcholine 32:2	7
+CHEBI:66849	phosphatidylcholine 32:1	8
+CHEBI:66850	phosphatidylcholine 32:0	4
+CHEBI:66855	phosphatidylcholine 34:0	6
+CHEBI:66856	phosphatidylcholine 36:6	4
+CHEBI:66857	phosphatidylcholine 36:1	4
+CHEBI:66858	phosphatidylcholine 36:0	4
+CHEBI:66859	phosphatidylcholine 38:2	5
+CHEBI:66860	phosphatidylcholine 38:1	7
+CHEBI:66861	phosphatidylcholine 38:0	7
+CHEBI:66862	phosphatidylcholine 40:4	4
+CHEBI:66863	phosphatidylcholine 40:3	3
+CHEBI:66864	phosphatidylcholine 40:2	3
+CHEBI:66865	phosphatidylcholine 40:1	5
+CHEBI:66866	phosphatidylcholine 40:0	1
+CHEBI:66884	N-alkylglycine zwitterion	2
+CHEBI:66916	alanine zwitterion	2
+CHEBI:66934	cyanoamino acid anion	1
+CHEBI:66949	nucleoside 3'-phosphate(2-)	4
+CHEBI:66952	homocysteinate	1
+CHEBI:66954	2',3'-cyclic nucleotide(1-)	4
+CHEBI:66965	phosphatidylcholine 42:6	1
+CHEBI:66966	phosphatidylcholine 42:5	2
+CHEBI:66967	phosphatidylcholine 42:4	1
+CHEBI:66969	phosphatidylcholine 42:2	1
+CHEBI:66970	phosphatidylcholine 42:1	5
+CHEBI:66971	phosphatidylcholine 42:0	5
+CHEBI:66975	phosphatidylcholine 44:4	1
+CHEBI:66979	phosphatidylcholine 44:0	1
+CHEBI:66998	histidinate derivative	1
+CHEBI:67008	kynureninate	1
+CHEBI:67011	folates	3
+CHEBI:67013	methyl-branched fatty acid anion	27
+CHEBI:67014	dihydrofolates	2
+CHEBI:67016	tetrahydrofolate	4
+CHEBI:67022	lipoxin anion	6
+CHEBI:67032	O-phosphonatooxyserine(2-)	2
+CHEBI:67051	phosphopantetheine anion	2
+CHEBI:67054	lysophosphatidylcholine 14:1	1
+CHEBI:67056	lysophosphatidylcholine 20:2	2
+CHEBI:67057	lysophosphatidylcholine 20:1	1
+CHEBI:67058	lysophosphatidylcholine 20:0	1
+CHEBI:67059	lysophosphatidylcholine 22:2	1
+CHEBI:67060	lysophosphatidylcholine 22:1	1
+CHEBI:67064	phosphatidylcholine O-36:4	2
+CHEBI:67065	phosphatidylcholine O-36:2	1
+CHEBI:67066	phosphatidylcholine O-36:1	1
+CHEBI:67067	phosphatidylcholine O-36:0	2
+CHEBI:67068	phosphatidylcholine O-38:3	1
+CHEBI:67069	phosphatidylcholine O-38:2	2
+CHEBI:67070	phosphatidylcholine O-38:1	1
+CHEBI:67071	phosphatidylcholine O-38:0	2
+CHEBI:67076	phosphatidylcholine O-34:1	3
+CHEBI:67077	phosphatidylcholine O-34:0	1
+CHEBI:67083	phosphatidylcholine O-44:5	1
+CHEBI:67084	phosphatidylcholine O-44:4	1
+CHEBI:67085	phosphatidylcholine O-44:3	1
+CHEBI:67090	N-acylsphinganine-1-phosphocholine	10
+CHEBI:67140	phosphate monoester dianion	2
+CHEBI:67274	lysophosphatidylethanolamine zwitterion	24
+CHEBI:68458	multi-methyl-branched fatty acyl-CoA(4-)	10
+CHEBI:68488	alkyl,acyl-sn-glycero-3-phosphoethanolamine zwitterion	62
+CHEBI:68489	alkyl,acyl-sn-glycero-3-phosphocholine	80
+CHEBI:68490	alkyl,acyl-sn-glycero-3-phospho-L-serine(1-)	65
+CHEBI:68491	alkyl,acyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	5
+CHEBI:68497	lysophosphatidylserine(1-)	23
+CHEBI:68498	lysophosphatidyl-1D-myo-inositol(1-)	11
+CHEBI:68527	3-ammonio-3-phenylpropanoate	2
+CHEBI:68568	O-adipoylcarnitine	1
+CHEBI:68607	steroid phosphate oxoanion	5
+CHEBI:68692	decasaccharide derivative	1
+CHEBI:68830	O-decanoylcarnitine	1
+CHEBI:70749	O-hexanoylcarnitine	1
+CHEBI:70775	N-acyl-15-methylhexadecasphing-4-enine-1-phosphocholine	60
+CHEBI:70776	N-acyl-4-hydroxy-15-methylhexadecasphinganine-1-phosphocholine	28
+CHEBI:70856	2-halobenzoate	3
+CHEBI:70857	O-3-methylglutarylcarnitine	1
+CHEBI:70968	15-methylhexadecaphytosphingosine	5
+CHEBI:70977	alkane-alpha,omega-diammonium(2+)	4
+CHEBI:70988	N-monoacetylalkane-alpha,omega-diamine(1+)	1
+CHEBI:70997	O-nonanoylcarnitine	1
+CHEBI:71044	2,3-didehydroadipoyl-CoA(5-)	1
+CHEBI:71179	O-tiglylcarnitine	1
+CHEBI:71221	feruloylacetyl-CoA(4-)	1
+CHEBI:71285	organophosphonate(2-)	4
+CHEBI:71299	xylan derivative	4
+CHEBI:71304	L-gamma-glutamyl-L-amino acid(1-)	1
+CHEBI:71408	3-hydroxyoctadecanoyl-CoA(4-)	1
+CHEBI:71449	hexadec-9-enoate	1
+CHEBI:71455	3-hydroxyicosanoyl-CoA(4-)	2
+CHEBI:71456	3-hydroxydocosanoyl-CoA(4-)	2
+CHEBI:71502	beta-D-GalNAc-(1->4)-[alpha-Neu5Ac-(2->3)]-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	1
+CHEBI:71506	anthocyanidin 3-O-beta-D-sambubioside	3
+CHEBI:71509	anthocyanidin 3-O-sophoroside	1
+CHEBI:71583	anthocyanidin glycoside	155
+CHEBI:71636	versiconol acetate(1-)	1
+CHEBI:71666	gamma-amino acid anion	4
+CHEBI:71697	phosphatidylethanolamine 28:0	2
+CHEBI:71699	phosphatidylethanolamine 28:2	1
+CHEBI:71706	phosphatidylethanolamine 30:2	1
+CHEBI:71711	phosphatidylethanolamine 32:0	1
+CHEBI:71712	phosphatidylethanolamine 32:1 zwitterion	4
+CHEBI:71713	phosphatidylethanolamine 32:2	1
+CHEBI:71714	phosphatidylethanolamine 32:3	1
+CHEBI:71718	phosphatidylethanolamine 34:0 zwitterion	3
+CHEBI:71720	phosphatidylethanolamine 34:1 zwitterion	5
+CHEBI:71721	phosphatidylethanolamine 34:2 zwitterion	4
+CHEBI:71722	phosphatidylethanolamine 34:3 zwitterion	1
+CHEBI:71727	phosphatidylethanolamine 36:1 zwitterion	3
+CHEBI:71728	phosphatidylethanolamine 36:2 zwitterion	2
+CHEBI:71729	phosphatidylethanolamine 36:3 zwitterion	2
+CHEBI:71730	phosphatidylethanolamine 36:4 zwitterion	1
+CHEBI:71732	phosphatidylethanolamine 36:6 zwitterion	1
+CHEBI:71734	phosphatidylethanolamine 38:1	2
+CHEBI:71736	phosphatidylethanolamine 38:3 zwitterion	1
+CHEBI:71737	phosphatidylethanolamine 38:4 zwitterion	1
+CHEBI:71738	phosphatidylethanolamine 38:5 zwitterion	2
+CHEBI:71739	phosphatidylethanolamine 38:6 zwitterion	1
+CHEBI:71746	phosphatidylethanolamine 40:6 zwitterion	2
+CHEBI:71750	phosphatidylethanolamine 42:3 zwitterion	1
+CHEBI:71751	phosphatidylethanolamine 42:4 zwitterion	2
+CHEBI:71752	phosphatidylethanolamine 42:5 zwitterion	1
+CHEBI:71753	phosphatidylethanolamine 42:6 zwitterion	1
+CHEBI:71760	phosphatidylethanolamine 44:6 zwitterion	1
+CHEBI:71840	phosphatidylethanolamine O-34:1 zwitterion	1
+CHEBI:71850	phosphatidylethanolamine O-36:4 zwitterion	1
+CHEBI:71859	phosphatidylethanolamine O-38:6 zwitterion	2
+CHEBI:71862	phosphatidylethanolamine O-40:2 zwitterion	1
+CHEBI:71864	phosphatidylethanolamine O-40:4 zwitterion	1
+CHEBI:71944	aldehydic acid anion	12
+CHEBI:71968	hydroxyflavonoid	8
+CHEBI:72058	phosphatidylserine 34:1(1-)	2
+CHEBI:72059	phosphatidylserine 34:2(1-)	2
+CHEBI:72065	phosphatidylserine 36:1(1-)	1
+CHEBI:72066	phosphatidylserine 36:2(1-)	2
+CHEBI:72067	phosphatidylserine 36:3(1-)	1
+CHEBI:72068	phosphatidylserine 36:4(1-)	1
+CHEBI:72075	phosphatidylserine 38:4(1-)	1
+CHEBI:72076	phosphatidylserine 38:5(1-)	1
+CHEBI:72077	phosphatidylserine 38:6(1-)	1
+CHEBI:72084	phosphatidylserine 40:6(1-)	1
+CHEBI:72347	phosphatidylcholine O-32:1	2
+CHEBI:72348	phosphatidylcholine O-40:2	1
+CHEBI:72381	lysophosphatidylethanolamine zwitterion 14:0	1
+CHEBI:72382	lysophosphatidylethanolamine zwitterion 14:1	2
+CHEBI:72384	lysophosphatidylethanolamine zwitterion 16:0	2
+CHEBI:72387	lysophosphatidylethanolamine zwitterion 18:0	2
+CHEBI:72388	lysophosphatidylethanolamine zwitterion 18:1	3
+CHEBI:72389	lysophosphatidylethanolamine zwitterion 18:2	2
+CHEBI:72405	lysophosphatidylserine 16:0(1-)	1
+CHEBI:72408	lysophosphatidylserine 18:0(1-)	1
+CHEBI:72409	lysophosphatidylserine 18:1(1-)	1
+CHEBI:72423	phosphatidylcholine 26:0	2
+CHEBI:72426	phosphatidylcholine 31:1	1
+CHEBI:72427	phosphatidylcholine 37:4	4
+CHEBI:72428	phosphatidylcholine 46:0	1
+CHEBI:72460	inositol C20 phosphodihydroceramide(1-)	9
+CHEBI:72505	sphingomyelin 30:1	1
+CHEBI:72510	sphingomyelin 32:2	3
+CHEBI:72513	sphingomyelin 34:0	2
+CHEBI:72514	sphingomyelin 34:1	3
+CHEBI:72518	sphingomyelin 36:1	4
+CHEBI:72519	sphingomyelin 36:2	4
+CHEBI:72520	sphingomyelin 36:3	3
+CHEBI:72521	sphingomyelin 36:4	1
+CHEBI:72523	sphingomyelin 38:1	4
+CHEBI:72524	sphingomyelin 38:2	2
+CHEBI:72525	sphingomyelin 38:3	1
+CHEBI:72528	sphingomyelin 40:1	2
+CHEBI:72529	sphingomyelin 40:2	2
+CHEBI:72531	sphingomyelin 40:4	2
+CHEBI:72532	sphingomyelin 42:0	1
+CHEBI:72533	sphingomyelin 42:1	4
+CHEBI:72534	sphingomyelin 42:2	4
+CHEBI:72535	sphingomyelin 42:3	3
+CHEBI:72536	sphingomyelin 42:4	1
+CHEBI:72537	sphingomyelin 44:0	1
+CHEBI:72538	sphingomyelin 44:1	2
+CHEBI:72539	sphingomyelin 44:2	2
+CHEBI:72540	sphingomyelin 44:3	1
+CHEBI:72544	flavonoids	29
+CHEBI:72573	triazene derivative	1
+CHEBI:72582	Man-1-6-Ins-1-P-Cer(t18:0)(1-)	1
+CHEBI:72662	DiHOME	1
+CHEBI:72704	chromenyliums	2
+CHEBI:72736	lysophosphatidylcholine 15:0	1
+CHEBI:72737	lysophosphatidylcholine 17:0	2
+CHEBI:72793	HETrE	1
+CHEBI:72805	2-alkyl-sn-glycero-3-phosphocholine	1
+CHEBI:72807	1,2-dialkyl-sn-glycero-3-phosphocholine	2
+CHEBI:72823	glycerophosphoethanolamine zwitterion	11
+CHEBI:7285	N-(D-glucopyranosyl)nicotinic acid	1
+CHEBI:72885	cardiolipin 68:2(2-)	1
+CHEBI:72889	cardiolipin 70:3(2-)	3
+CHEBI:72890	cardiolipin 70:4(2-)	2
+CHEBI:72892	cardiolipin 70:6(2-)	1
+CHEBI:72893	cardiolipin 70:7(2-)	1
+CHEBI:72896	cardiolipin 72:4(2-)	1
+CHEBI:72897	cardiolipin 72:5(2-)	1
+CHEBI:72898	cardiolipin 72:6(2-)	1
+CHEBI:72899	cardiolipin 72:7(2-)	1
+CHEBI:72900	cardiolipin 72:8(2-)	1
+CHEBI:73017	O-isobutyrylcarnitine	1
+CHEBI:73024	O-acetylcarnitine	3
+CHEBI:73025	O-isovalerylcarnitine	1
+CHEBI:73026	2-methylbutyrylcarnitine	1
+CHEBI:73036	4-hydroxy-2-oxoheptanedioate	1
+CHEBI:73039	O-octanoylcarnitine	2
+CHEBI:73054	O-dodecanoylcarnitine	1
+CHEBI:73061	O-tetradecanoylcarnitine	1
+CHEBI:73067	O-palmitoylcarnitine	1
+CHEBI:73080	hemiaminal	2
+CHEBI:73081	O-(15-carboxypentadecanoyl)carnitine	1
+CHEBI:73202	ceramide phosphoethanolamine zwitterion	11
+CHEBI:73203	N-acylsphingosine 1-phosphoethanolamine zwitterion	1
+CHEBI:73315	1-alkylglycerone 3-phosphate(2-)	9
+CHEBI:73316	2'-deoxyribonucleoside 5'-diphosphate(3-)	8
+CHEBI:73325	1-(alk-1-enyl)-sn-glycero-3-phosphate(2-)	1
+CHEBI:73327	1-(alk-1-enyl)-2-acyl-sn-glycero-3-phosphate(2-)	1
+CHEBI:73332	1-alkyl-2-acyl-sn-glycero-3-phosphate(2-)	5
+CHEBI:73359	alpha-CH2-containing aldehyde	1
+CHEBI:73765	TriHOME	2
+CHEBI:73841	lysophosphatidylcholine (P-16:0/0:0)	1
+CHEBI:73853	lysophosphatidylcholine 17:1	1
+CHEBI:74116	2-hydroxystearoyl-CoA(4-)	1
+CHEBI:74146	C24:1-CoA(4-)	1
+CHEBI:74161	C26:1-CoA(4-)	1
+CHEBI:74231	phosphatidylinositol 32:0(1-)	1
+CHEBI:74232	phosphatidylinositol 34:0(1-)	1
+CHEBI:74237	phosphatidylinositol 34:1(1-)	1
+CHEBI:74238	phosphatidylinositol 34:2(1-)	1
+CHEBI:74240	phosphatidylinositol 38:4(1-)	1
+CHEBI:74349	lysophosphatidylcholine 22:5	3
+CHEBI:74364	phosphatidylinositol 28:0(1-)	1
+CHEBI:74372	phosphatidylinositol 36:2(1-)	1
+CHEBI:74463	lysophosphatidylinositol 16:0(1-)	2
+CHEBI:74465	lysophosphatidylinositol 18:0(1-)	1
+CHEBI:74466	lysophosphatidylinositol 18:1(1-)	1
+CHEBI:74470	lysophosphatidylcholine 24:0	1
+CHEBI:74471	lysophosphatidylcholine 24:1	1
+CHEBI:74503	Ins-1-P-Cer-A(1-)	7
+CHEBI:74507	Ins-1-P-Cer B/B'(1-)	5
+CHEBI:74596	Ins-1-P-Cer-C(1-)	7
+CHEBI:74598	Ins-1-P-Cer D(1-)	2
+CHEBI:747000	(S,S)-2-acylglycero-1-phospho-1'-glycerol(1−)	4
+CHEBI:747002	2-acyl-sn-glycero-3-phospho-(3'-sn-glycerol)(1−)	1
+CHEBI:747003	(R,R)-bis(2-acylglycero)-3-phosphate(1−)	1
+CHEBI:747087	4-hydroxycyclohexanecarboxylate	2
+CHEBI:747347	glycosylphosphatidylinositol zwitterion	12
+CHEBI:747350	glycosylsphingolipid zwitterion	1
+CHEBI:747604	5(S),6-epoxy-18(R)-hydroxy-(7E,9E,11Z,14Z,16E)-icosapentaenoate	1
+CHEBI:747696	a (2E)-N-acyl-2-dehydrophenylalanine(1-)	3
+CHEBI:747697	a (2E)-N-acyl-2-dehydrotyrosine(1-)	9
+CHEBI:747723	3-saturated-2-carboxyacyl-CoA(5-)	3
+CHEBI:74896	3'-end ribonucleotide(1-) residue	1
+CHEBI:74917	1-acyl-2-oleoyl-sn-glycero-3-phosphate(2-)	3
+CHEBI:74920	1-acyl-2-linoleoyl-sn-glycero-3-phosphate(2-)	2
+CHEBI:74922	1-acyl-2-arachidonoyl-sn-glycero-3-phosphate(2-)	4
+CHEBI:74927	furopyran	2
+CHEBI:74944	dithiophosphoric acid	1
+CHEBI:74950	organic phosphorothioate anion	2
+CHEBI:74955	O(4)-phosphonatotyrosine(2-)	2
+CHEBI:74987	Man-1-6-Ins-1-P-Cer B/B'(1-)	2
+CHEBI:74994	Man-1-6-Ins-1-P-Cer C(1-)	3
+CHEBI:74997	mannosyl diphosphorylinositol ceramide(2-)	5
+CHEBI:74998	Ins-1-P-6-Man-1-6-Ins-1-P-Cer A(2-)	1
+CHEBI:75000	Ins-1-P-6-Man-1-6-Ins-1-P-Cer B/B'(2-)	3
+CHEBI:75023	Ins-1-P-6-Man-1-6-Ins-1-P-Cer C(2-)	4
+CHEBI:75063	1-acyl-2-arachidonoyl-sn-glycero-3-phosphocholine	5
+CHEBI:75065	1-acyl-2-arachidonoyl-sn-glycero-3-phosphoserine(1-)	1
+CHEBI:75066	1-acyl-2-linoleoyl-sn-glycero-3-phosphoserine(1-)	1
+CHEBI:75067	1-acyl-2-arachidonoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75069	1-acyl-2-linoleoyl-sn-glycero-3-phosphoethanolamine zwitterion	2
+CHEBI:75111	1-acyl-sn-glycero-3-phosphoglycerol(1-)	2
+CHEBI:75116	1-acyl-2-oleoyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	2
+CHEBI:75137	2,2'-dilysocardiolipin(2-)	1
+CHEBI:75147	1-(alk-1-enyl)-2-oleoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75148	1-(alk-1-enyl)-2-oleoyl-sn-glycero-3-phosphocholine	1
+CHEBI:75152	1-(alk-1-enyl)-2-acyl-sn-glycero-3-phosphoserine(1-)	1
+CHEBI:75154	1-(alk-1-enyl)-2-oleoyl-sn-glycero-3-phosphoserine(1-)	1
+CHEBI:75155	1-(alk-1-enyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75194	phosphatidylinositol 36:4(1-)	2
+CHEBI:75195	phosphatidylglycerol 32:0(1-)	1
+CHEBI:75196	phosphatidylglycerol 32:1(1-)	1
+CHEBI:75199	phosphatidylglycerol 36:1(1-)	1
+CHEBI:75200	phosphatidylglycerol 36:2(1-)	1
+CHEBI:75238	1-acyl-2-oleoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75240	1-acyl-2-palmitoleoyl-sn-glycero-3-phosphocholine	1
+CHEBI:75242	1-acyl-2-oleoyl-sn-glycero-3-phosphoserine(1-)	1
+CHEBI:75243	1-acyl-2-arachidonoyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	4
+CHEBI:75255	1-O-(alk-1-enyl)-2-octanoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75256	1-O-(alk-1-enyl)-2-stearoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75257	1-O-(alk-1-enyl)-2-palmitoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75265	1-acyl-2-palmitoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:75279	1-acyl-2-hexadecanoyl-sn-glycero-3-phosphocholine	11
+CHEBI:75280	1-acyl-2-palmitoyl-sn-glycero-3-phospho-(1'-sn-glycerol)(1-)	1
+CHEBI:75289	1-O-(alk-1-enyl)-2-palmitoyl-sn-glycero-3-phosphocholine	1
+CHEBI:75476	Ins-1-P-Cer-A 34:0(1-)	2
+CHEBI:75477	Ins-1-P-Cer-A 36:0(1-)	2
+CHEBI:75478	Ins-1-P-Cer-A 38:0(1-)	2
+CHEBI:75479	Ins-1-P-Cer-A 40:0(1-)	2
+CHEBI:75480	Ins-1-P-Cer-A 42:0(1-)	2
+CHEBI:75481	Ins-1-P-Cer-A 44:0(1-)	2
+CHEBI:75482	Ins-1-P-Cer-A 46:0(1-)	1
+CHEBI:75519	diazonium betaine	1
+CHEBI:75525	D-galactopyranuronate	1
+CHEBI:75616	gentamicin C(5+)	2
+CHEBI:75659	O-acyl-L-carnitine	30
+CHEBI:75769	B vitamin	1
+CHEBI:75792	1,2-diacyl-sn-glycero-3-phospho-1'-(3'-O-L-lysyl)-sn-glycerol(1+)	1
+CHEBI:75878	cyclic oligonucleotide	3
+CHEBI:75956	beta-D-galactosylceramide sulfate(1-)	10
+CHEBI:76042	aromatic amino-acid zwitterion	3
+CHEBI:760597	O-(S-methyl-malonylpantetheine-4'-phosphoryl)-L-serine(2-) residue	2
+CHEBI:760725	(7R,11R)-phytanoyl-CoA(4−)	2
+CHEBI:760766	glycolipid residue	1
+CHEBI:760790	1-O-(1,2-saturated-alkyl)-sn-glycero-phosphocholine zwitterion	2
+CHEBI:760791	1-O-(1-hydroxyalkyl)-sn-glycero-phosphocholine zwitterion	2
+CHEBI:76083	oleoyl-sn-glycero-3-phosphocholine	2
+CHEBI:760863	N-acyloxyarylamine	1
+CHEBI:760935	sn-glycero-3-phospho-(2'-acyl-1'-sn-glycerol)(1-)	1
+CHEBI:760943	O-acylpseudotropine(1+)	3
+CHEBI:760944	O-acyltropine(1+)	3
+CHEBI:760945	(7R,11R)-3,7,11,15-tetramethylhexadecanoate(1-)	2
+CHEBI:76102	laudanine(1+)	2
+CHEBI:76107	deuterated compound	13
+CHEBI:761168	N-(ω-hydroxy fatty acyl)-L-α-amino acid anion	2
+CHEBI:761177	(R,S)-(2-acylglycero-3-phospho)-(2'-acyl-1'-glycerol)(1−)	1
+CHEBI:761178	(R,R)-2-acylglycero-3-phospho-3'-glycerol(1−)	1
+CHEBI:761179	(S,S)-(2-acylglycero-1-phospho)-(3'-acyl-1'-glycerol)(1−)	1
+CHEBI:761180	(R,R)-(1-acylglycero-3-phospho)-(1'-acyl-3'-glycerol)(1−)	1
+CHEBI:761181	(R,R)-1-acylglycero-3-phospho-3'-glycerol(1−)	1
+CHEBI:76168	1-alkyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:76170	olefinic phospholipid	5
+CHEBI:76176	2-hydroxy fatty acid anion	40
+CHEBI:76177	(2R)-2-hydroxy fatty acid anion	7
+CHEBI:76179	O-(S-acylpantetheine-4'-phosphoryl)serine(1-) residue	198
+CHEBI:76187	gamma-linolenoyl bioconjugate	1
+CHEBI:76224	aromatic ketone	18
+CHEBI:76251	1-O-alkyl-2-arachidonoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:76301	inositol phosphate oxoanion	52
+CHEBI:76307	omega-hydroxy fatty acid anion	5
+CHEBI:76309	omega-oxo fatty acid anion	12
+CHEBI:76424	quercetin O-glycoside	1
+CHEBI:76528	2-acyl-sn-glycero-3-phospho-(1'-sn-glycerol)(1-)	3
+CHEBI:76529	glycerophosphoglycerophosphoglycerol(2-)	4
+CHEBI:76530	sn-glycero-3-monophosphate(2-)	5
+CHEBI:76533	NDP-alpha-D-glucose(2-)	4
+CHEBI:76567	polyunsaturated fatty acid anion	149
+CHEBI:76619	omega-methyl fatty acid anion	10
+CHEBI:76625	11,12-EET(1-)	2
+CHEBI:76628	11-hydroxylaurate	1
+CHEBI:76632	D-lysine derivative	1
+CHEBI:76633	17,18-EETeTr(1-)	2
+CHEBI:76722	2-hydroxybehenate	1
+CHEBI:76724	2-hydroxyoctadecanoate	2
+CHEBI:7676	O-butanoylcarnitine	1
+CHEBI:76928	2,3-saturated fatty acid(1-)	1
+CHEBI:76941	sphingoid 1-phosphate(1-)	9
+CHEBI:76983	N-sulfonylurea	3
+CHEBI:77061	4,8-dimethylnonanoyl-CoA(4-)	1
+CHEBI:77086	O-lauroyl-L-carnitine	1
+CHEBI:77099	(2S)-pristanoyl-CoA(4-)	1
+CHEBI:77132	6-sulfo-D-quinovose(1-)	2
+CHEBI:77135	3-sulfolactaldehyde(1-)	2
+CHEBI:77138	3-sulfopropanediol(1-)	2
+CHEBI:77250	pristanoyl-CoA(4-)	2
+CHEBI:77268	pristanate	2
+CHEBI:77275	(2R)-pristanoyl-CoA(4-)	1
+CHEBI:77283	1-(Z)-alk-1-enyl-sn-glycero-3-phosphate(2-)	1
+CHEBI:77284	1-(Z)-alk-1-enyl-2-acyl-sn-glycero-3-phosphate(2-)	1
+CHEBI:77286	1-(Z)-alk-1-enyl-2-acyl-sn-glycero-3-phosphocholine	12
+CHEBI:77287	1-(Z)-alk-1-enyl-sn-glycero-3-phosphocholine	1
+CHEBI:77288	1-(Z)-alk-1-enyl-sn-glycero-3-phosphoethanolamine zwitterion	2
+CHEBI:77290	1-(Z)-alk-1-enyl-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	17
+CHEBI:77291	1-(Z)-alk-1-enyl-2-oleoyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:77294	1-(Z)-alk-1-enyl-2-oleoyl-sn-glycero-3-phosphocholine	1
+CHEBI:77330	polyunsaturated fatty acyl-CoA(4-)	146
+CHEBI:77331	monounsaturated fatty acyl-CoA(4-)	95
+CHEBI:77332	saturated fatty acyl-CoA(4-)	33
+CHEBI:77369	1-palmitoyl-2-acyl-sn-glycero-3-phosphocholine	6
+CHEBI:77370	1-palmitoyl-2-acyl-sn-glycero-3-phosphoethanolamine zwitterion	2
+CHEBI:77383	1,1-bis(phosphonic acid)	1
+CHEBI:77408	3-[5-cyano-1-(4-fluorophenyl)-1,3-dihydro-2-benzofuran-1-yl]-N,N-dimethylpropan-1-aminium	2
+CHEBI:77450	dicarboxylic acid monoamide(1-)	1
+CHEBI:77452	2-deoxystreptamine cation	2
+CHEBI:77457	1-butyl-2-[(2,6-dimethylphenyl)carbamoyl]piperidinium	2
+CHEBI:77460	L-aminoacyl-L-amino acid zwitterion	11
+CHEBI:7754	oligonucleotide	6
+CHEBI:77575	alkyl,acyl-sn-glycerol 3-phosphate(2-)	1
+CHEBI:77576	monoalkyl-sn-glycerol 3-phosphate(2-)	1
+CHEBI:77578	monoalkyl-sn-glycero-3-phosphoethanolamine zwitterion	3
+CHEBI:77588	1-[6-carboxy-8-(2,4-difluorophenyl)-3-fluoro-5-oxo-5,8-dihydro-1,8-naphthyridin-2-yl]pyrrolidin-3-aminium	2
+CHEBI:77589	monoacyl-sn-glycerol 3-phosphate(2-)	3
+CHEBI:77592	monacyl-sn-glycero-3-phospho-(1'-sn-glycerol)(1-)	2
+CHEBI:77595	(R)-tosufloxacin(1+)	1
+CHEBI:77609	monoalk-1-enyl-sn-glycerol 3-phosphate(2-)	1
+CHEBI:77611	monoalk-1-enyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:77632	unsaturated fatty acyl-CoA(4-)	26
+CHEBI:77636	fatty acyl-CoA(4-)	39
+CHEBI:77673	N-acyl-L-phenylalanine	1
+CHEBI:77717	2,2'-lysobisphosphatidate	4
+CHEBI:77718	carboxamidinium ion	8
+CHEBI:77720	1,1'-lysobisphosphatidate	1
+CHEBI:77755	10-hydroperoxy-8E-octadecenoate	1
+CHEBI:77847	glycerol 1-phosphodiester(1-)	1
+CHEBI:77943	anthocyanidin 3-glucoside 5-[(6-O-4-hydroxycinnamoyl)glucoside] betaine	1
+CHEBI:77949	9-HOTrE(1-)	1
+CHEBI:78049	octadecenoate	8
+CHEBI:78050	octadecatetraenoate	1
+CHEBI:78051	hexacosapentaenoate	1
+CHEBI:78052	tetracosapentaenoate	2
+CHEBI:78053	docosapentaenoate	2
+CHEBI:78054	hexacosatetraenoate	1
+CHEBI:78055	hexacosenoate	2
+CHEBI:78056	tetracosahexaenoate	1
+CHEBI:78057	hexacosahexaenoate	1
+CHEBI:78060	docosahexaenoate	1
+CHEBI:78061	tetracosatetraenoate	1
+CHEBI:78062	octacosatetraenoate	1
+CHEBI:78063	octacosapentaenoate	2
+CHEBI:78066	octacosahexaenoate	1
+CHEBI:78068	tetracosenoate	1
+CHEBI:78069	docosatetraenoate	2
+CHEBI:78072	icosatrienoate	3
+CHEBI:78073	icosadienoate	3
+CHEBI:78075	icosenoate	1
+CHEBI:78076	docosenoate	2
+CHEBI:78077	triacontapentaenoate	2
+CHEBI:78078	12-HPEPE(1-)	1
+CHEBI:78079	triacontatetraenoate	1
+CHEBI:78080	triacontahexaenoate	1
+CHEBI:78081	dotriacontatetraenoate	1
+CHEBI:78082	dotriacontapentaenoate	2
+CHEBI:78083	dotriacontahexaenoate	1
+CHEBI:78085	N-hexadecanoylphosphatidylethanolamine(1-)	1
+CHEBI:78086	tetratriacontatetraenoate	1
+CHEBI:78087	tetratriacontapentaenoate	2
+CHEBI:78088	tetratriacontahexaenoate	1
+CHEBI:78089	hexatriacontatetraenoate	1
+CHEBI:78091	hexatriacontapentaenoate	2
+CHEBI:78092	hexatriacontahexaenoate	1
+CHEBI:78093	octatriacontatetraenoate	1
+CHEBI:78094	octatriacontapentaenoate	2
+CHEBI:78095	hexadecenoate	3
+CHEBI:78096	hexadecadienoate	1
+CHEBI:78113	fatty acid anion 3:0	2
+CHEBI:78115	fatty acid anion 4:0	2
+CHEBI:78116	fatty acid anion 6:0	1
+CHEBI:78117	fatty acid anion 8:0	1
+CHEBI:78118	fatty acid anion 10:0	1
+CHEBI:78119	fatty acid anion 12:0	2
+CHEBI:78120	fatty acid anion 13:0	1
+CHEBI:78121	fatty acid anion 14:0	2
+CHEBI:78122	fatty acid anion 15:0	2
+CHEBI:78123	fatty acid anion 16:0	2
+CHEBI:78124	fatty acid anion 17:0	3
+CHEBI:78125	fatty acid anion 18:0	1
+CHEBI:78126	fatty acid anion 20:0	1
+CHEBI:78127	fatty acid anion 22:0	1
+CHEBI:78128	fatty acid anion 24:0	1
+CHEBI:78129	fatty acid anion 26:0	1
+CHEBI:78130	fatty acid anion 28:0	1
+CHEBI:78131	fatty acid anion 30:0	1
+CHEBI:78166	2-lysophosphatidate(2-)	1
+CHEBI:78167	1-lysophosphatidate(2-)	1
+CHEBI:78168	1-alkylglycerol 3-phosphate(2-)	1
+CHEBI:78169	monoalkylglycerophosphate(2-)	2
+CHEBI:78170	1-acylglycerophosphoethanolamine zwitterion	1
+CHEBI:78171	monoalkenylglycero-3-phosphate(2-)	2
+CHEBI:78172	monoacylglycerol 3-phosphate(2-)	2
+CHEBI:78174	1-(alk-1-enyl)-glycero-3-phosphate(2-)	1
+CHEBI:78182	1-alkyl-2-acyl-glycero-3-phosphate(2-)	1
+CHEBI:78183	1-alkenyl-2-acyl-glycero-3-phosphate(2-)	1
+CHEBI:78184	monoalkylmonoacylglycerolphosphate(2-)	2
+CHEBI:78185	glycero-3-monophosphate(2-)	6
+CHEBI:78186	1-alkyl-2-acyl-glycero-3-phosphocholine	27
+CHEBI:78188	1-(alk-1-enyl)-2-acyl-glycero-3-phosphocholine	20
+CHEBI:78189	alkylacylglycero-3-phosphocholine	16
+CHEBI:78191	2-lysophosphatidylcholine	1
+CHEBI:78192	1-lysophosphatidylcholine	1
+CHEBI:78193	1-alkylglycero-3-phosphocholine	2
+CHEBI:78195	1-(alk-1-enyl)glycero-3-phosphocholine	1
+CHEBI:78196	monoalkylglycerophosphocholine	15
+CHEBI:78197	1-alkyl-2-acyl-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:78198	1-(alk-1-enyl)-2-acyl-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:78199	alkylacylglycero-3-phosphoethanolamine zwitterion	1
+CHEBI:78200	2-acylglycero-3-phosphoethanolamine zwitterion	1
+CHEBI:78201	monoacylglycero-3-phosphoethanolamine zwitterion	3
+CHEBI:78202	1-alkylglycero-3-phosphoethanolamine zwitterion	1
+CHEBI:78203	1-(alk-1-enyl)-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:78204	monoalkylglycerophosphoethanolamine zwitterion	2
+CHEBI:78210	monoacylglycero-3-phosphoglycerol(1-)	5
+CHEBI:78211	1-acylglycero-3-phospho-1'-glycerol(1-)	5
+CHEBI:78212	2-acylglycero-3-phospho-1'-glycerol(1-)	5
+CHEBI:78213	1-acylglycero-3-phospho-L-serine(1-)	1
+CHEBI:78214	2-acylglycero-3-phospho-Lserine(1-)	1
+CHEBI:78218	1-(alk-1-enyl)-2-acetyl-sn-glycero-3-phosphoethanolamine zwitterion	1
+CHEBI:78221	monoacylglycero-3-phospho-L-serine(1-)	3
+CHEBI:78224	1-alkyl-2-acylglycero-3-phosphoserine(1-)	2
+CHEBI:78225	alkyl,acylglycero-3-phospho-L-serine(1-)	2
+CHEBI:78231	1,2-diacylglycero-3-phospho-1-inositol(1-)	1
+CHEBI:78232	1-acylglycero-3-phospho-1-inositol(1-)	1
+CHEBI:78233	2-acylglycero-3-phospho-1-inositol(1-)	1
+CHEBI:78234	monoacylglycero-3-phospho-1-inositol(1-)	3
+CHEBI:78240	benzoxaborole	1
+CHEBI:78245	(2-amino-1-hydroxyethyl)phosphonate zwitterion	2
+CHEBI:78257	isogloboside	7
+CHEBI:78279	lysophosphatidate 18:1	1
+CHEBI:78355	1-(1Z-alkenyl)-2-acyl-sn-glycero-3-phospho-L-serine(1-)	3
+CHEBI:78358	Delta(4)-dafachronate	2
+CHEBI:78396	4-hydroxy-3-polyprenylbenzoate	5
+CHEBI:78415	trioxilin anion	2
+CHEBI:78421	1-oleoyl-2-acyl-sn-glycero-3-phosphocholine	1
+CHEBI:78430	1,2-diacyl-3-(3-O-sulfo-beta-D-galactosyl)glycerol(1-)	2
+CHEBI:78436	ganglioside GD3(2-)	1
+CHEBI:78445	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-N-acylsphingosine(2-)	1
+CHEBI:78452	alpha-Neu5Ac-(2->3)-beta-Gal-(1->3)-beta-GalNAc-(1->4)-[alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)]-beta-Gal-(1->4)-beta-Glc-(1<->1')-Cer(3-)	1
+CHEBI:78455	alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)-beta-Gal-(1->3)-beta-GalNAc-(1->4)-[alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)]-beta-Gal-(1->4)-beta-Glc-(1<->1')-Cer(d18:1)(4-)	1
+CHEBI:78552	ribonucleoside 2'-monophosphate(2-)	4
+CHEBI:78554	2-methyl-3-hydroxybutyrate	1
+CHEBI:78587	Aflatoxin B1 exo glutathione conjugate	1
+CHEBI:78597	N-terminal alpha-amino-acid(1+) residue	3
+CHEBI:78598	N-acetylamino-acid residue	5
+CHEBI:78608	alpha-amino-acid zwitterion	24
+CHEBI:78616	carbohydrates and carbohydrate derivatives	3
+CHEBI:78628	2-hydroxyglutaryl-CoA(5-)	1
+CHEBI:78651	N-acylphytosphingosine-1-phosphocholine	1
+CHEBI:78652	1-octadecyl-2-methylglycero-3-phosphocholine	2
+CHEBI:78655	N-acylsphinganine-1-phosphoethanolamine zwitterion	1
+CHEBI:78657	N-acylphytosphingosine-1-phosphoethanolamine zwitterion	1
+CHEBI:78776	O-(S-3-oxoacylpantetheine-4'-phosphoryl)-L-serine(1-) residue	78
+CHEBI:78784	O-[S-(2E)-2-enoylpantetheine-4'-phosphoryl]-L-serine(1-) residue	72
+CHEBI:78793	1-alkyl-sn-glycero-3-phospho-1D-myo-inositol(1-)	1
+CHEBI:78823	O-(S-3-oxo-4-methylhexanoylpantetheine-4'-phosphoryl)serine(1-) residue	1
+CHEBI:78827	O-[S-(3R)-3-hydroxyacylpantetheine-4'-phosphoryl]serine(1-) residue	54
+CHEBI:78832	(5Z,8Z,11Z,13E)-15-HETE(1-)	1
+CHEBI:78833	11-HETE(1-)	2
+CHEBI:78840	olefinic compound	2
+CHEBI:78871	monoalkylglycerophosphoinositol(1-)	1
+CHEBI:78873	1-alkylglycero-3-phosphoinositol(1-)	2
+CHEBI:78874	alkyl,acylglycerophosphoinositol(1-)	1
+CHEBI:78876	1-alkyl-2-acylglycero-3-phosphoinositol(1-)	1
+CHEBI:78879	monoalkylglycerophosphoserine(1-)	1
+CHEBI:78880	1-alkylglycero-3-phospho-L-serine(1-)	2
+CHEBI:78881	1-(alk-1-enyl)-glycero-3-phospho-L-serine(1-)	1
+CHEBI:78882	1-(alk-1-enyl)-2-acylglycero-3-phospho-L-serine(1-)	1
+CHEBI:78892	fatty acid anion 19:0	3
+CHEBI:78893	fatty acid anion 21:0	1
+CHEBI:78894	docosadienoate	1
+CHEBI:78895	docosatrienoate	2
+CHEBI:78896	tetradecenoate	1
+CHEBI:78993	1,2-dipalmitoylglycero-3-phospho-(1'-D-myo-inositol-3'-phosphate)(3-)	1
+CHEBI:79020	alpha,beta-unsaturated monocarboxylic acid	3
+CHEBI:79210	alpha-N-acetylneuraminyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(1-)	6
+CHEBI:79214	alpha-N-acetylneuraminyl-(2->8)-alpha-N-acetylneuraminyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	5
+CHEBI:79216	alpha-N-acetylneuraminyl-(2->8)-alpha-N-acetylneuraminyl-(2->8)-alpha-N-acetylneuraminyl-(2->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(3-)	5
+CHEBI:79218	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(1-)	6
+CHEBI:79220	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminyl-(2->8)-alpha-N-acetylneuraminyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1)-ceramide(2-)	5
+CHEBI:79323	4-hydroxybenzoate ester	1
+CHEBI:79346	anionic ganglioside	99
+CHEBI:79387	trivalent inorganic anion	18
+CHEBI:79388	divalent inorganic anion	34
+CHEBI:79389	monovalent inorganic anion	54
+CHEBI:80291	aliphatic nitrile	6
+CHEBI:8100	3-phenyllactate	2
+CHEBI:82637	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:82639	alpha-N-acetylneuraminosyl-(2->3)-[beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	6
+CHEBI:82643	N-acetyl-alpha-neuraminosyl-(2->3)-beta-D-galactosyl-(1<->1')-ceramide(1-)	5
+CHEBI:82663	elemental iron	1
+CHEBI:82680	monounsaturated fatty acid anion	43
+CHEBI:82709	S-aryl-L-cysteine zwitterion	1
+CHEBI:82710	S-alkyl-L-cysteine zwitterion	15
+CHEBI:82829	sphinganine-based sphingolipid	2
+CHEBI:82882	2'-O-methylnucleotide 5'-phosphate(1-) residue	1
+CHEBI:82896	N-acylhexadecasphingosine-1-phosphocholine	2
+CHEBI:82939	beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:82940	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminosyl-(2->8)-alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(3-)	5
+CHEBI:82945	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-acetylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(2-)	5
+CHEBI:82950	N-acetyl-beta-D-galactosaminyl-(1->4)-[alpha-N-glycoloylneuraminosyl-(2->3)]-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	1
+CHEBI:82951	alpha-N-glycoloylneuraminosyl-(2->3)-beta-D-galactosyl-(1->4)-N-acetyl-beta-D-glucosaminyl-(1->3)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	4
+CHEBI:82952	O-glutaroyl-L-carnitine	1
+CHEBI:82953	1-(3-O-sulfonato-beta-D-galactosyl)ceramide(1-)	1
+CHEBI:83042	undecenoate	2
+CHEBI:83045	dodecenoate	1
+CHEBI:83064	3'-end ribonucleotide 2',3'-cyclic phosphate(2-) residue	2
+CHEBI:83107	2,6-dimethylheptyl sulfate	2
+CHEBI:83139	long-chain fatty acyl-CoA(4-)	144
+CHEBI:83172	N-tetracosenoylsphingosine-1-phosphocholine	1
+CHEBI:83189	phosphatidylinositol monophosphate(3-)	3
+CHEBI:83191	phosphatidylinositol bisphosphate(5-)	3
+CHEBI:83193	phosphatidylinositol trisphosphate(7-)	1
+CHEBI:83195	glycerophosphoglycerophosphate anion	2
+CHEBI:83228	L-alpha-amino acid residue	29
+CHEBI:83236	2-acylglycerophospho-(2'-acylglycerol)(1-)	5
+CHEBI:83237	acylglycerophosphoacylglycerol(1-)	6
+CHEBI:83308	dioleoylphosphatidate(2-)	1
+CHEBI:83324	pent-2-enoyl-CoA(4-)	1
+CHEBI:83334	12-HPE(8,10,14)TrE(1-)	1
+CHEBI:83336	14-HPDHE(1-)	1
+CHEBI:83342	10-HPO(6,8,12)TrE(1-)	1
+CHEBI:83362	N-hexacosenoylsphingosine-1-phosphocholine	1
+CHEBI:83403	monochlorobenzenes	11
+CHEBI:83408	sn-glycerophosphodiester(1-)	1
+CHEBI:83411	beta-D-glucosiduronate	57
+CHEBI:83575	monofluorobenzenes	1
+CHEBI:83622	fatty acyl-AMP(1-)	4
+CHEBI:83721	long-chain 3-substituted propanoyl-CoA(4-)	9
+CHEBI:83723	medium-chain 3-substituted propanoyl-CoA(4-)	5
+CHEBI:83725	primary alkymercury(1+)	1
+CHEBI:83726	medium-chain 2,3-trans-enoyl CoA(4-)	7
+CHEBI:83727	long-chain 2,3-trans-enoyl CoA(4-)	17
+CHEBI:83728	very long-chain 2,3-trans-enoyl CoA(4-)	2
+CHEBI:83812	non-proteinogenic amino acid derivative	2
+CHEBI:83821	amino-acid derivative	4
+CHEBI:83822	non-proteinogenic L-alpha-amino acid	10
+CHEBI:83824	L-cysteine derivative	3
+CHEBI:83850	N-docosenoylsphingosine-1-phosphocholine	1
+CHEBI:83875	N-acyl-(3-O-sulfo-D-galactosyl)sphingosine(1-)	18
+CHEBI:83876	cationic sphingoid	9
+CHEBI:83893	sphingomyelin 41:1	4
+CHEBI:83916	omega-hydroxyphytanate	1
+CHEBI:83925	non-proteinogenic alpha-amino acid	1
+CHEBI:83941	N-acetyl-D-muramoyl-L-alaninate	1
+CHEBI:83943	L-alanine derivative	1
+CHEBI:83944	D-alanine derivative	1
+CHEBI:83955	2-saturated fatty acid anion	7
+CHEBI:83963	2-acetamido-2-deoxy-3-O-(4-deoxy-alpha-L-threo-hex-4-enopyranosyluronate)-4-O-sulfonato-D-galactopyranose(2-)	1
+CHEBI:83965	L-arginine derivative	3
+CHEBI:83966	D-arginine derivative	1
+CHEBI:83968	3-methyl fatty acyl-CoA(4-)	5
+CHEBI:83969	3-methylpalmitoyl-CoA(4-)	2
+CHEBI:83972	3-methyl fatty acid anion	4
+CHEBI:83976	2-methyl fatty acid anion	5
+CHEBI:83991	imidothioate	8
+CHEBI:84024	14,15-EET(1-)	2
+CHEBI:84025	8,9-EET(1-)	2
+CHEBI:84026	vernolate	1
+CHEBI:84029	(5Z,8Z,11Z)-14,15-dihydroxyicosatrienoate	2
+CHEBI:84031	(5Z,8Z,14Z)-11,12-dihydroxyicosatrienoate	2
+CHEBI:84032	(5Z,11Z,14Z)-8,9-dihydroxyicosatrienoate	2
+CHEBI:84076	L-histidine derivative	9
+CHEBI:84095	2,6-dimethylheptanoyl carnitine	1
+CHEBI:84103	O-(S-2-carboxyacylpantetheine-4'-phosphoryl)-L-serine(2-) residue	3
+CHEBI:84111	L-isoleucine derivative	1
+CHEBI:84121	L-methionine derivative	1
+CHEBI:84124	D-tyrosine derivative	1
+CHEBI:84127	2-carboxyacyl-CoA	1
+CHEBI:84128	2-carboxyacyl CoA(5-)	5
+CHEBI:84130	D-valine derivative	1
+CHEBI:84132	O-(S-2-alkyl-3-oxoacylpantetheine-4'-phosphoryl)-L-serine(1-) residue	3
+CHEBI:84135	L-serine derivative	5
+CHEBI:84139	myo-inositol phosphate(2-)	6
+CHEBI:84143	D-phenylalanine derivative	1
+CHEBI:84144	L-phenylalanine derivative	1
+CHEBI:84146	3beta-hydroxycholest-5-en-26-oate	2
+CHEBI:84188	D-threonine derivative	1
+CHEBI:84189	L-threonine derivative	2
+CHEBI:84196	3-hydroxy fatty acid anion	13
+CHEBI:84198	3-hydroxytetradecanoyl-CoA(4-)	1
+CHEBI:84204	omega-hydroxy fatty acyl-CoA(4-)	5
+CHEBI:84291	organic sulfur anion	8
+CHEBI:84292	dithiocarbamate anions	6
+CHEBI:84313	2-hydroxyoctacosanoate	1
+CHEBI:84315	L-arginyl-L-alpha-amino acid(1+)	1
+CHEBI:84325	2-hydroxy fatty acid anion 24:1	1
+CHEBI:84335	2-hydroxymyristate	2
+CHEBI:84336	2-hydroxyoctadecenoate	1
+CHEBI:84404	ceramide 1-phosphate(2-)	3
+CHEBI:84410	sphingoid base(1+)	26
+CHEBI:84411	3-dehydrosphingoid base(1+)	5
+CHEBI:84443	3-methoxy-4-hydroxy-5-all-trans-polyprenylbenzoate	5
+CHEBI:84465	acyl-sn-glycero-3-phosphocholine	4
+CHEBI:84497	(omega-1)-hydroxy fatty acid anion	14
+CHEBI:8454	progoitrin(1-)	1
+CHEBI:84634	O-tetradecanoyl-L-carnitine	1
+CHEBI:84672	phosphatidylethanol(1-)	1
+CHEBI:84729	hydroxyindoles	5
+CHEBI:84732	sulfohexosyl ceramide(1-)	1
+CHEBI:84733	dihexosylceramide sulfate(1-)	1
+CHEBI:84734	Fe(III)-complexed siderophore	2
+CHEBI:84815	1,2-di-octadecadienoyl-sn-glycero-3-phosphocholine	1
+CHEBI:84818	1-octadecanoyl-2-octadecenoyl-sn-glycero-3-phosphocholine	3
+CHEBI:84824	aromatic L-alpha-amino acid zwitterion	3
+CHEBI:84834	O-hexanoyl-L-carnitine	1
+CHEBI:84836	1,2-di-octadecenoyl-sn-glycero-3-phosphocholine	4
+CHEBI:84847	2,6-dimethylheptanoyl-CoA(4-)	2
+CHEBI:84947	(11Z)-Delta(11)-fatty acyl-CoA(4-)	16
+CHEBI:84948	11,12-saturated fatty acyl-CoA(4-)	76
+CHEBI:84949	(11E)-Delta(11)-fatty acyl-CoA(4-)	2
+CHEBI:84973	oleoyl-sn-glycero-3-phosphate(2-)	2
+CHEBI:85095	O-valeroyl-L-carnitine	1
+CHEBI:85097	4-saturated trans-2-enoyl-CoA(4-)	6
+CHEBI:85099	(2E,4Z)-dienoyl-CoA(4-)	7
+CHEBI:85100	4,5-saturated-trans-2-enoyl-CoA(4-)	4
+CHEBI:85101	trans,trans-2,4-dienoyl-CoA(4-)	4
+CHEBI:85110	(3E,5Z)-dienoyl-CoA(4-)	5
+CHEBI:85111	6-saturated-trans,trans-2,4-dienoyl-CoA(4-)	4
+CHEBI:85171	sphingoid-1-phosphocholine(1+)	1
+CHEBI:85195	9,10-epoxyoctadecanoate	2
+CHEBI:85197	9,10-dihydroxystearate	1
+CHEBI:85216	N-acyllysophosphatidylethanolamine(1-)	6
+CHEBI:85225	N-acyl-sn-glycero-3-phosphoethanolamine(1-)	6
+CHEBI:85307	heparosan D-glucuronic acid zwitterion	1
+CHEBI:85440	very long-chain (R)-3-hydroxyacyl-CoA(4-)	3
+CHEBI:85449	O-tetradecenoyl-L-carnitine	3
+CHEBI:85455	O-hexadecenoyl-L-carnitine	1
+CHEBI:85456	O-hydroxyhexadecenoyl-L-carnitine	1
+CHEBI:85463	O-octadecadienoyl-L-carnitine	1
+CHEBI:85472	O-hydroxybutyryl-L-carnitine	1
+CHEBI:85480	O-butenoyl-L-carnitine	1
+CHEBI:85489	cis-3-enoyl-CoA(4-)	3
+CHEBI:85493	4-saturated-trans-3-enoyl-CoA(4-)	3
+CHEBI:85526	octenoyl-L-carnitine	1
+CHEBI:85541	elemental bismuth	1
+CHEBI:85543	bismuth ion	1
+CHEBI:85544	bismuth cation	1
+CHEBI:85559	(3E,5Z)-dienoyl-CoA	1
+CHEBI:85563	lysophosphatidylcholine 6:0	1
+CHEBI:85564	phosphatidylcholine 24:0	8
+CHEBI:85565	phosphatidylcholine O-30:0	1
+CHEBI:85566	phosphatidylcholine O-30:1	1
+CHEBI:85567	phosphatidylcholine O-30:2	1
+CHEBI:85568	phosphatidylcholine O-32:2	1
+CHEBI:85569	phosphatidylcholine O-40:0	1
+CHEBI:85570	phosphatidylcholine O-40:3	1
+CHEBI:85571	phosphatidylcholine O-40:4	1
+CHEBI:85573	phosphatidylcholine O-40:5	2
+CHEBI:85574	phosphatidylcholine O-40:1	1
+CHEBI:85578	2,4-dihydroxy-5-methyl-6-oxo-2,4-hexadienoate	2
+CHEBI:85582	phosphatidylcholine O-42:0	1
+CHEBI:85583	phosphatidylcholine O-42:1	1
+CHEBI:85584	phosphatidylcholine O-42:2	1
+CHEBI:85585	phosphatidylcholine O-42:3	1
+CHEBI:85588	phosphatidylcholine O-42:4	2
+CHEBI:85592	N-hexadecenoylsphingosine-1-phosphocholine	1
+CHEBI:85593	sphingomyelin d18:1/18:1	2
+CHEBI:85597	N-hydroxytetradecenoylsphingosine-1-phosphocholine	1
+CHEBI:85599	N-hydroxydocosenoylsphingosine-1-phosphocholine	1
+CHEBI:85600	N-hydroxydocosadienoylsphingosine-1-phosphocholine	1
+CHEBI:85601	N-hydroxytetracosenoylsphingosine-1-phosphocholine	1
+CHEBI:85602	N-carbamoyl-D-alpha-amino acid anion	1
+CHEBI:85626	N-hydroxyhexadecenoylsphingosine-1-phosphocholine	1
+CHEBI:85634	(3R)-3-hydroxy fatty acid anion	2
+CHEBI:85638	haloacetate(1-)	4
+CHEBI:85760	sphingomyelin 39:2	1
+CHEBI:85761	sphingomyelin 39:1	3
+CHEBI:85762	sphingomyelin 41:2	2
+CHEBI:85766	phosphatidylcholine 35:2	4
+CHEBI:85767	phosphatidylcholine 37:5	2
+CHEBI:85769	phosphatidylcholine 42:10	2
+CHEBI:85770	phosphatidylcholine 42:8	2
+CHEBI:85773	phosphatidylcholine (P-40:7)	1
+CHEBI:85814	sphingomyelin 33:2	1
+CHEBI:85845	phosphatidylcholine O-32:0	1
+CHEBI:85850	phosphatidylcholine 40:9	2
+CHEBI:85851	phosphatidylcholine 40:8	3
+CHEBI:85853	phosphatidylcholine 33:2	4
+CHEBI:85861	phosphatidylcholine (P-34:2)	1
+CHEBI:85862	phosphatidylcholine (P-36:2)	1
+CHEBI:85863	phosphatidylcholine (P-38:4)	1
+CHEBI:86030	O-(hydroxyhexadecanoyl)carnitine	1
+CHEBI:86032	O-hexadecenoylcarnitine	1
+CHEBI:86033	O-(hydroxyhexadecenoyl)carnitine	1
+CHEBI:86035	O-hexadecadienoylcarnitine	1
+CHEBI:86036	O-(hydroxyhexadecadienoyl)carnitine	1
+CHEBI:86039	O-(hydroxyoctadecenoyl)carnitine	1
+CHEBI:86040	3-hydroxyoctanoyl-CoA(4-)	2
+CHEBI:86041	3-hydroxydecanoyl-CoA(4-)	2
+CHEBI:86043	O-acyl-D-carnitine	5
+CHEBI:86050	O-valeroylcarnitine	1
+CHEBI:86063	O-decenoylcarnitine	2
+CHEBI:86064	O-decadienoylcarnitine	1
+CHEBI:86065	O-dodecenoylcarnitine	1
+CHEBI:86066	O-tetradecenoylcarnitine	2
+CHEBI:86067	O-(hydroxytetradecenoyl)carnitine	1
+CHEBI:86069	O-tetradecadienoylcarnitine	2
+CHEBI:86070	O-(hydroxytetradecadienoyl)carnitine	2
+CHEBI:86073	O-propenoylcarnitine	1
+CHEBI:86077	O-butenoylcarnitine	1
+CHEBI:86081	O-glutaconylcarnitine	1
+CHEBI:86082	O-hexenoylcarnitine	1
+CHEBI:86084	O-pimelylcarnitine	1
+CHEBI:86139	N-methyl-L-alpha-amino acid zwitterion	1
+CHEBI:86263	O-(S-2-dodecenoylpantetheine-4'-phosphoryl)-L-serine(1-) residue	1
+CHEBI:86315	methyl sulfide	3
+CHEBI:86322	alkaloid antibiotic	2
+CHEBI:86421	2-nitrophenols	2
+CHEBI:86472	phosphatidylcholine 33:1	5
+CHEBI:86475	O-octadecenoylcarnitine	4
+CHEBI:86478	antibiotic antifungal agent	1
+CHEBI:86480	O-octadecadienoylcarnitine	2
+CHEBI:86486	O-methylglutarylcarnitine	1
+CHEBI:86490	C4-acylcarnitine	3
+CHEBI:86492	C5-acylcarnitine	4
+CHEBI:86493	C9-acylcarnitine	2
+CHEBI:86494	botanical anti-fungal agent	2
+CHEBI:87113	antibiotic antifungal drug	1
+CHEBI:87228	sulfonamide antibiotic	1
+CHEBI:87264	O-fumarylcarnitine	1
+CHEBI:87584	N(2)-acyl-L-glutaminate	5
+CHEBI:87656	hexanoate ester	3
+CHEBI:87657	octanoate ester	5
+CHEBI:87658	decanoate ester	6
+CHEBI:87659	dodecanoate ester	7
+CHEBI:87691	tetradecanoate ester	25
+CHEBI:87785	beta-Gal-(1->3)-beta-GalNAc-(1->4)-[alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)]-beta-Gal-(1->4)-beta-Glc-(1<->1')-Cer(2-)	1
+CHEBI:87902	an alpha-mycolic acid	1
+CHEBI:87903	an alpha-mycolate	13
+CHEBI:87910	arylmethylammonium	1
+CHEBI:88056	ganglioside GM1/1b(1-)	3
+CHEBI:88057	ganglioside GD1(2-)	9
+CHEBI:88058	ganglioside GT1(3-)	4
+CHEBI:88059	ganglioside GQ1(4-)	5
+CHEBI:88060	ganglioside GP1(5-)	2
+CHEBI:88068	monosialomonoglycosylceramide(1-)	1
+CHEBI:88071	monosialodiglycosylceramide(1-)	1
+CHEBI:88075	trisialodiglycosylceramide(3-)	1
+CHEBI:88076	monosialotriglycosylceramide(1-)	1
+CHEBI:88077	disialotriglycosylceramide(2-)	1
+CHEBI:88078	trisialotriglycosylceramide(3-)	1
+CHEBI:88081	fatty acid anion 23:0	1
+CHEBI:88148	2,3-saturated fatty acyl-CoA(4-)	1
+CHEBI:88186	metal cation allergen	2
+CHEBI:88332	aralkylammonium	1
+CHEBI:89575	3,5-Diiodothyronine	1
+CHEBI:90138	phenylalanine betaine	2
+CHEBI:90141	tyrosine betaine	2
+CHEBI:90151	alpha-N-acetylneuraminosyl-(2->3)-beta-D-galactosyl-(1->3)-N-acetyl-beta-D-galactosaminyl-(1->4)-beta-D-galactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	5
+CHEBI:90157	2-methylhexenoyl-CoA(4-)	1
+CHEBI:90163	beta-D-3-sulfogalactosyl-(1->4)-beta-D-glucosyl-(1<->1')-ceramide(1-)	1
+CHEBI:90189	alpha-L-Fuc-(1->2)-beta-D-Gal-(1->3)-beta-D-GlcNAc-(1->4)-[alpha-Neu5Ac-(2->3)]-beta-D-Gal-(1->4)-beta-D-Glc-Cer(1-)	5
+CHEBI:90246	alpha-Neu5Ac-(2->3)-beta-D-Gal-(1->3)-[alpha-Neu5Ac-(2->6)]-beta-D-GalNAc-(1->4)-beta-D-Gal-(1->4)-beta-D-Glc-Cer(2-)	5
+CHEBI:90265	alpha-L-Fuc-(1->2)-beta-D-Gal-(1->3)-beta-D-GalNAc-(1->4)-[alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)]-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-ceramide(2-)	5
+CHEBI:90335	alpha-N-Neu5Ac-(2->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-[alpha-L-Fuc-(1->3)]-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	4
+CHEBI:90336	alpha-N-Neu5Ac-(2->3)-beta-D-Gal-(1->4)-[alpha-L-Fuc-(1->3)]-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	4
+CHEBI:90339	alpha-N-Neu5Ac-(2->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	4
+CHEBI:90383	alpha-Neu5Gc-(2->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	4
+CHEBI:90384	alpha-Neu5Gc-(2->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-[alpha-L-Fuc-(1->3)]-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	4
+CHEBI:90390	alpha-Neu5Ac-(2->3)-beta-D-Gal-(1->4)-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	4
+CHEBI:90392	alpha-Neu5Ac-(2->3)-beta-D-Gal-(1->4)-[alpha-L-Fuc-(1->3)]-beta-D-GlcNAc-(1->3)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(1-)	4
+CHEBI:90462	phosphatidylcholine (18:0/22:5)	3
+CHEBI:90495	sphingomyelin 37:0	1
+CHEBI:90501	alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)-beta-D-Gal-(1->3)-beta-D-GalNAc-(1->4)-[alpha-Neu5Ac-(2->3)]-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-Cer(3-)	5
+CHEBI:90512	alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)-beta-Gal-(1->3)-beta-GalNAc-(1->4)-[alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)]-beta-Gal-(1->4)-beta-Glc-Cer(5-)	5
+CHEBI:90513	alpha-Neu5Ac-(2->3)-beta-Gal-(1->3)-beta-GalNAc-(1->4)-[alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)]-beta-Gal-(1->4)-beta-Glc-Cer(4-)	5
+CHEBI:90546	medium-chain fatty acyl-CoA(4-)	65
+CHEBI:90582	hexadecatrienoate	1
+CHEBI:90631	5-hydroperoxy-15-HETE(1-)	1
+CHEBI:90675	ribonucleotide residue(1-)	17
+CHEBI:90716	8-HETE(1-)	1
+CHEBI:90718	12-HETE(1-)	2
+CHEBI:90725	very long-chain 3-oxoacyl-CoA(4-)	9
+CHEBI:90726	3-oxoacyl-CoA(4-)	8
+CHEBI:90736	very long-chain acyl-CoA(4-)	26
+CHEBI:90762	N-acetyl-D-glucosaminyl-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysyl-D-alanine(2-)	1
+CHEBI:90763	N-acetyl-D-glucosaminyl-(1->4)-N-acetylmuramoyl-L-alanyl-D-glutamyl-6-carboxy-L-lysine(2-)	1
+CHEBI:90779	S-substituted glutathione(1-)	39
+CHEBI:90782	C-terminal proteinogenic amino-acid residue(1-)	9
+CHEBI:90799	dipeptide zwitterion	69
+CHEBI:90822	5-HPETE(1-)	1
+CHEBI:90823	13-HPODE(1-)	2
+CHEBI:90825	18-HEPE(1-)	1
+CHEBI:90826	(5S)-hydroperoxy-18-hydroxy-EPE(1-)	2
+CHEBI:90856	alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)-beta-D-Gal-(1->3)-beta-D-GalNac-(1->4)-beta-D-Gal-(1->4)-beta-D-Glc-(1<->1')-ceramide(2-)	5
+CHEBI:90859	alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)-beta-D-Gal-(1<->1')-ceramide(2-)	1
+CHEBI:90862	alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)-beta-Gal-(1->3)-beta-GalNAc-(1->4)-[alpha-Neu5Ac-(2->8)-alpha-Neu5Ac-(2->3)]-beta-Gal-(1->4)-beta-Glc-(1<->1')-Cer(4-)	5
+CHEBI:90866	14-HDoHE(1-)	2
+CHEBI:90883	2,3-dichloromuconate(2-)	1
+CHEBI:90887	2-hydroxy-6-oxo-2,4-heptadienoate	1
+CHEBI:91004	D-galactopyranose 6-phosphate(2-)	2
+CHEBI:91007	aromatic carboxylate	9
+CHEBI:91036	phosphatidylinositol 36:3(1-)	1
+CHEBI:91040	phosphatidylinositol 40:6(1-)	1
+CHEBI:91046	aryl phosphonate	1
+CHEBI:91055	phosphatidylethanolamine 40:8 zwitterion	1
+CHEBI:91177	maltose 6'-phosphate(2-)	1
+CHEBI:91297	lysophosphatidylcholine(0:0/16:0)	1
+CHEBI:91298	lysophosphatidylcholine(0:0/16:1)	1
+CHEBI:91299	lysophosphatidylcholine(0:0/18:0)	1
+CHEBI:91302	lysophosphatidylcholine(0:0/18:2)	1
+CHEBI:91303	lysophosphatidylcholine(0:0/20:4)	1
+CHEBI:91305	lysophosphatidylcholine(16:1/0:0)	1
+CHEBI:91309	lysophosphatidylcholine(18:2/0:0)	1
+CHEBI:91310	lysophosphatidylcholine(20:4/0:0)	2
+CHEBI:91312	lysophosphatidylcholine 22:4	1
+CHEBI:91322	phosphatidylcholine 35:4	1

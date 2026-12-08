@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[**Ion-family register · 27,013 source records**](results/ion_registry/README.md) contains 4,015 named chemical or spectroscopic groupings and the definitions of the two simulated source families, Aster and Birch.
+
 [**Phases 7056–10055 · Ion families, human calcium routes and pump energy**](notes/ION_ROUTES_7056_10055.md) tests family discrimination, influence after separation and whether observed paths can distinguish a responsive rule from fixed playback.
 
 [**Phase 7055 · Can the sphere track material that disperses and re-forms?**](notes/PHASE_7055_MATERIAL_TRACKING.md) tests a measured mineral tracer, simulated material histories, sampling gaps and false alarms.
