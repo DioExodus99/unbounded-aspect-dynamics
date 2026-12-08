@@ -1,0 +1,50 @@
+{
+  "distinct_pairs_each_arm": 12800,
+  "free_flagged": 8422,
+  "human_order": {
+    "flat": {
+      "comparisons": 8,
+      "passes": false,
+      "wins": 3
+    },
+    "sphere": {
+      "comparisons": 8,
+      "passes": false,
+      "wins": 5
+    }
+  },
+  "matched_contexts_changing_excess": {
+    "coupling": [
+      143,
+      192
+    ],
+    "gap": [
+      91,
+      256
+    ],
+    "graph": [
+      99,
+      192
+    ],
+    "mean_K_mM": [
+      64,
+      192
+    ],
+    "profile": [
+      56,
+      192
+    ]
+  },
+  "ordered_sphere_wins": 1,
+  "positive_by_coupling": {
+    "0.0": 0,
+    "0.25": 122,
+    "1.0": 72,
+    "3.0": 29
+  },
+  "receiver_more_than_sham": 223,
+  "rigid_flagged": 676,
+  "sham_receiver_spiked": 72,
+  "spike_count_dt_disagreements": 0,
+  "stim_receiver_spiked": 294
+}

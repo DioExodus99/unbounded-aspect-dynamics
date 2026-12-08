@@ -3960,3 +3960,1603 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 3952 | [Can agreement or intervention identify an effective connection?](notes/interconnection/phases_3905_3954.md#phase-3952) |
 | 3953 | [Did partners use confidence more similarly?](notes/interconnection/phases_3905_3954.md#phase-3953) |
 | 3954 | [Which interpretations of shared consciousness can these tests distinguish?](notes/interconnection/phases_3905_3954.md#phase-3954) |
+| 3955 | [Zhang awakening 1](notes/ion_action/phases_3955_4004.md#phase-3955) |
+| 3956 | [Zhang awakening 2](notes/ion_action/phases_3955_4004.md#phase-3956) |
+| 3957 | [Zhang awakening 3](notes/ion_action/phases_3955_4004.md#phase-3957) |
+| 3958 | [Zhang awakening 4](notes/ion_action/phases_3955_4004.md#phase-3958) |
+| 3959 | [Zhang awakening 5](notes/ion_action/phases_3955_4004.md#phase-3959) |
+| 3960 | [Zhang awakening 6](notes/ion_action/phases_3955_4004.md#phase-3960) |
+| 3961 | [Zhang awakening 7](notes/ion_action/phases_3955_4004.md#phase-3961) |
+| 3962 | [Zhang awakening 8](notes/ion_action/phases_3955_4004.md#phase-3962) |
+| 3963 | [Zhang awakening 9](notes/ion_action/phases_3955_4004.md#phase-3963) |
+| 3964 | [Zhang awakening 10](notes/ion_action/phases_3955_4004.md#phase-3964) |
+| 3965 | [Zhang awakening 11](notes/ion_action/phases_3955_4004.md#phase-3965) |
+| 3966 | [Zhang awakening 12](notes/ion_action/phases_3955_4004.md#phase-3966) |
+| 3967 | [Zhang awakening 13](notes/ion_action/phases_3955_4004.md#phase-3967) |
+| 3968 | [Zhang awakening 14](notes/ion_action/phases_3955_4004.md#phase-3968) |
+| 3969 | [Zhang awakening 15](notes/ion_action/phases_3955_4004.md#phase-3969) |
+| 3970 | [Zhang awakening 16](notes/ion_action/phases_3955_4004.md#phase-3970) |
+| 3971 | [Zhang awakening 17](notes/ion_action/phases_3955_4004.md#phase-3971) |
+| 3972 | [Zhang awakening 18](notes/ion_action/phases_3955_4004.md#phase-3972) |
+| 3973 | [Zhang awakening 19](notes/ion_action/phases_3955_4004.md#phase-3973) |
+| 3974 | [Zhang awakening 20](notes/ion_action/phases_3955_4004.md#phase-3974) |
+| 3975 | [Zhang awakening 21](notes/ion_action/phases_3955_4004.md#phase-3975) |
+| 3976 | [Zhang awakening 22](notes/ion_action/phases_3955_4004.md#phase-3976) |
+| 3977 | [Zhang awakening 23](notes/ion_action/phases_3955_4004.md#phase-3977) |
+| 3978 | [Zhang awakening 24](notes/ion_action/phases_3955_4004.md#phase-3978) |
+| 3979 | [Zhang awakening 25](notes/ion_action/phases_3955_4004.md#phase-3979) |
+| 3980 | [Zhang awakening 26](notes/ion_action/phases_3955_4004.md#phase-3980) |
+| 3981 | [Zhang awakening 27](notes/ion_action/phases_3955_4004.md#phase-3981) |
+| 3982 | [Zhang awakening 28](notes/ion_action/phases_3955_4004.md#phase-3982) |
+| 3983 | [Zhang awakening 29](notes/ion_action/phases_3955_4004.md#phase-3983) |
+| 3984 | [Zhang awakening 30](notes/ion_action/phases_3955_4004.md#phase-3984) |
+| 3985 | [Zhang awakening 31](notes/ion_action/phases_3955_4004.md#phase-3985) |
+| 3986 | [Zhang awakening 32](notes/ion_action/phases_3955_4004.md#phase-3986) |
+| 3987 | [Zhang awakening 33](notes/ion_action/phases_3955_4004.md#phase-3987) |
+| 3988 | [Zhang awakening 34](notes/ion_action/phases_3955_4004.md#phase-3988) |
+| 3989 | [Zhang awakening 35](notes/ion_action/phases_3955_4004.md#phase-3989) |
+| 3990 | [Zhang awakening 36](notes/ion_action/phases_3955_4004.md#phase-3990) |
+| 3991 | [Zhang awakening 37](notes/ion_action/phases_3955_4004.md#phase-3991) |
+| 3992 | [Zhang awakening 38](notes/ion_action/phases_3955_4004.md#phase-3992) |
+| 3993 | [Zhang awakening 39](notes/ion_action/phases_3955_4004.md#phase-3993) |
+| 3994 | [Zhang awakening 40](notes/ion_action/phases_3955_4004.md#phase-3994) |
+| 3995 | [Zhang awakening 41](notes/ion_action/phases_3955_4004.md#phase-3995) |
+| 3996 | [Zhang awakening 42](notes/ion_action/phases_3955_4004.md#phase-3996) |
+| 3997 | [Zhang awakening 43](notes/ion_action/phases_3955_4004.md#phase-3997) |
+| 3998 | [Zhang awakening 44](notes/ion_action/phases_3955_4004.md#phase-3998) |
+| 3999 | [Zhang awakening 45](notes/ion_action/phases_3955_4004.md#phase-3999) |
+| 4000 | [Zhang awakening 46](notes/ion_action/phases_3955_4004.md#phase-4000) |
+| 4001 | [Zhang awakening 47](notes/ion_action/phases_3955_4004.md#phase-4001) |
+| 4002 | [Zhang awakening 48](notes/ion_action/phases_3955_4004.md#phase-4002) |
+| 4003 | [Zhang awakening 49](notes/ion_action/phases_3955_4004.md#phase-4003) |
+| 4004 | [Zhang awakening 50](notes/ion_action/phases_3955_4004.md#phase-4004) |
+| 4005 | [Zhang awakening 51](notes/ion_action/phases_4005_4054.md#phase-4005) |
+| 4006 | [Zhang awakening 52](notes/ion_action/phases_4005_4054.md#phase-4006) |
+| 4007 | [Zhang awakening 53](notes/ion_action/phases_4005_4054.md#phase-4007) |
+| 4008 | [Zhang awakening 54](notes/ion_action/phases_4005_4054.md#phase-4008) |
+| 4009 | [Zhang awakening 55](notes/ion_action/phases_4005_4054.md#phase-4009) |
+| 4010 | [Zhang awakening 56](notes/ion_action/phases_4005_4054.md#phase-4010) |
+| 4011 | [Zhang awakening 57](notes/ion_action/phases_4005_4054.md#phase-4011) |
+| 4012 | [Zhang awakening 58](notes/ion_action/phases_4005_4054.md#phase-4012) |
+| 4013 | [Zhang awakening 59](notes/ion_action/phases_4005_4054.md#phase-4013) |
+| 4014 | [Zhang awakening 60](notes/ion_action/phases_4005_4054.md#phase-4014) |
+| 4015 | [Zhang awakening 61](notes/ion_action/phases_4005_4054.md#phase-4015) |
+| 4016 | [Zhang awakening 62](notes/ion_action/phases_4005_4054.md#phase-4016) |
+| 4017 | [Zhang awakening 63](notes/ion_action/phases_4005_4054.md#phase-4017) |
+| 4018 | [Zhang awakening 64](notes/ion_action/phases_4005_4054.md#phase-4018) |
+| 4019 | [Zhang awakening 65](notes/ion_action/phases_4005_4054.md#phase-4019) |
+| 4020 | [Zhang awakening 66](notes/ion_action/phases_4005_4054.md#phase-4020) |
+| 4021 | [Zhang awakening 67](notes/ion_action/phases_4005_4054.md#phase-4021) |
+| 4022 | [Zhang awakening 68](notes/ion_action/phases_4005_4054.md#phase-4022) |
+| 4023 | [Zhang awakening 69](notes/ion_action/phases_4005_4054.md#phase-4023) |
+| 4024 | [Zhang awakening 70](notes/ion_action/phases_4005_4054.md#phase-4024) |
+| 4025 | [Zhang awakening 71](notes/ion_action/phases_4005_4054.md#phase-4025) |
+| 4026 | [Zhang awakening 72](notes/ion_action/phases_4005_4054.md#phase-4026) |
+| 4027 | [Zhang awakening 73](notes/ion_action/phases_4005_4054.md#phase-4027) |
+| 4028 | [Zhang awakening 74](notes/ion_action/phases_4005_4054.md#phase-4028) |
+| 4029 | [Zhang awakening 75](notes/ion_action/phases_4005_4054.md#phase-4029) |
+| 4030 | [Zhang awakening 76](notes/ion_action/phases_4005_4054.md#phase-4030) |
+| 4031 | [Zhang awakening 77](notes/ion_action/phases_4005_4054.md#phase-4031) |
+| 4032 | [Zhang awakening 78](notes/ion_action/phases_4005_4054.md#phase-4032) |
+| 4033 | [Zhang awakening 79](notes/ion_action/phases_4005_4054.md#phase-4033) |
+| 4034 | [Zhang awakening 80](notes/ion_action/phases_4005_4054.md#phase-4034) |
+| 4035 | [Zhang awakening 81](notes/ion_action/phases_4005_4054.md#phase-4035) |
+| 4036 | [Zhang awakening 82](notes/ion_action/phases_4005_4054.md#phase-4036) |
+| 4037 | [Zhang awakening 83](notes/ion_action/phases_4005_4054.md#phase-4037) |
+| 4038 | [Zhang awakening 84](notes/ion_action/phases_4005_4054.md#phase-4038) |
+| 4039 | [Zhang awakening 85](notes/ion_action/phases_4005_4054.md#phase-4039) |
+| 4040 | [Zhang awakening 86](notes/ion_action/phases_4005_4054.md#phase-4040) |
+| 4041 | [Zhang awakening 87](notes/ion_action/phases_4005_4054.md#phase-4041) |
+| 4042 | [Zhang awakening 88](notes/ion_action/phases_4005_4054.md#phase-4042) |
+| 4043 | [Zhang awakening 89](notes/ion_action/phases_4005_4054.md#phase-4043) |
+| 4044 | [Zhang awakening 90](notes/ion_action/phases_4005_4054.md#phase-4044) |
+| 4045 | [Zhang awakening 91](notes/ion_action/phases_4005_4054.md#phase-4045) |
+| 4046 | [Zhang awakening 92](notes/ion_action/phases_4005_4054.md#phase-4046) |
+| 4047 | [Zhang awakening 93](notes/ion_action/phases_4005_4054.md#phase-4047) |
+| 4048 | [Zhang awakening 94](notes/ion_action/phases_4005_4054.md#phase-4048) |
+| 4049 | [Zhang awakening 95](notes/ion_action/phases_4005_4054.md#phase-4049) |
+| 4050 | [Zhang awakening 96](notes/ion_action/phases_4005_4054.md#phase-4050) |
+| 4051 | [Zhang awakening 97](notes/ion_action/phases_4005_4054.md#phase-4051) |
+| 4052 | [Zhang awakening 98](notes/ion_action/phases_4005_4054.md#phase-4052) |
+| 4053 | [Zhang awakening 99](notes/ion_action/phases_4005_4054.md#phase-4053) |
+| 4054 | [Zhang awakening 100](notes/ion_action/phases_4005_4054.md#phase-4054) |
+| 4055 | [Zhang awakening 101](notes/ion_action/phases_4055_4104.md#phase-4055) |
+| 4056 | [Zhang awakening 102](notes/ion_action/phases_4055_4104.md#phase-4056) |
+| 4057 | [Zhang awakening 103](notes/ion_action/phases_4055_4104.md#phase-4057) |
+| 4058 | [Zhang awakening 104](notes/ion_action/phases_4055_4104.md#phase-4058) |
+| 4059 | [Zhang awakening 105](notes/ion_action/phases_4055_4104.md#phase-4059) |
+| 4060 | [Zhang awakening 106](notes/ion_action/phases_4055_4104.md#phase-4060) |
+| 4061 | [Zhang awakening 107](notes/ion_action/phases_4055_4104.md#phase-4061) |
+| 4062 | [Zhang awakening 108](notes/ion_action/phases_4055_4104.md#phase-4062) |
+| 4063 | [Zhang awakening 109](notes/ion_action/phases_4055_4104.md#phase-4063) |
+| 4064 | [Zhang awakening 110](notes/ion_action/phases_4055_4104.md#phase-4064) |
+| 4065 | [Zhang awakening 111](notes/ion_action/phases_4055_4104.md#phase-4065) |
+| 4066 | [Zhang awakening 112](notes/ion_action/phases_4055_4104.md#phase-4066) |
+| 4067 | [Zhang awakening 113](notes/ion_action/phases_4055_4104.md#phase-4067) |
+| 4068 | [Zhang awakening 114](notes/ion_action/phases_4055_4104.md#phase-4068) |
+| 4069 | [Zhang awakening 115](notes/ion_action/phases_4055_4104.md#phase-4069) |
+| 4070 | [Zhang awakening 116](notes/ion_action/phases_4055_4104.md#phase-4070) |
+| 4071 | [Zhang awakening 117](notes/ion_action/phases_4055_4104.md#phase-4071) |
+| 4072 | [Zhang awakening 118](notes/ion_action/phases_4055_4104.md#phase-4072) |
+| 4073 | [Zhang awakening 119](notes/ion_action/phases_4055_4104.md#phase-4073) |
+| 4074 | [Zhang awakening 120](notes/ion_action/phases_4055_4104.md#phase-4074) |
+| 4075 | [Zhang awakening 121](notes/ion_action/phases_4055_4104.md#phase-4075) |
+| 4076 | [Zhang awakening 122](notes/ion_action/phases_4055_4104.md#phase-4076) |
+| 4077 | [Zhang awakening 123](notes/ion_action/phases_4055_4104.md#phase-4077) |
+| 4078 | [Zhang awakening 124](notes/ion_action/phases_4055_4104.md#phase-4078) |
+| 4079 | [Zhang awakening 125](notes/ion_action/phases_4055_4104.md#phase-4079) |
+| 4080 | [Zhang awakening 126](notes/ion_action/phases_4055_4104.md#phase-4080) |
+| 4081 | [Zhang awakening 127](notes/ion_action/phases_4055_4104.md#phase-4081) |
+| 4082 | [Zhang awakening 128](notes/ion_action/phases_4055_4104.md#phase-4082) |
+| 4083 | [Zhang awakening 129](notes/ion_action/phases_4055_4104.md#phase-4083) |
+| 4084 | [Zhang awakening 130](notes/ion_action/phases_4055_4104.md#phase-4084) |
+| 4085 | [Zhang awakening 131](notes/ion_action/phases_4055_4104.md#phase-4085) |
+| 4086 | [Zhang awakening 132](notes/ion_action/phases_4055_4104.md#phase-4086) |
+| 4087 | [Zhang awakening 133](notes/ion_action/phases_4055_4104.md#phase-4087) |
+| 4088 | [Zhang awakening 134](notes/ion_action/phases_4055_4104.md#phase-4088) |
+| 4089 | [Zhang awakening 135](notes/ion_action/phases_4055_4104.md#phase-4089) |
+| 4090 | [Zhang awakening 136](notes/ion_action/phases_4055_4104.md#phase-4090) |
+| 4091 | [Zhang awakening 137](notes/ion_action/phases_4055_4104.md#phase-4091) |
+| 4092 | [Zhang awakening 138](notes/ion_action/phases_4055_4104.md#phase-4092) |
+| 4093 | [Zhang awakening 139](notes/ion_action/phases_4055_4104.md#phase-4093) |
+| 4094 | [Zhang awakening 140](notes/ion_action/phases_4055_4104.md#phase-4094) |
+| 4095 | [Zhang awakening 141](notes/ion_action/phases_4055_4104.md#phase-4095) |
+| 4096 | [Zhang awakening 142](notes/ion_action/phases_4055_4104.md#phase-4096) |
+| 4097 | [Zhang awakening 143](notes/ion_action/phases_4055_4104.md#phase-4097) |
+| 4098 | [Zhang awakening 144](notes/ion_action/phases_4055_4104.md#phase-4098) |
+| 4099 | [Zhang awakening 145](notes/ion_action/phases_4055_4104.md#phase-4099) |
+| 4100 | [Zhang awakening 146](notes/ion_action/phases_4055_4104.md#phase-4100) |
+| 4101 | [Zhang awakening 147](notes/ion_action/phases_4055_4104.md#phase-4101) |
+| 4102 | [Zhang awakening 148](notes/ion_action/phases_4055_4104.md#phase-4102) |
+| 4103 | [Zhang awakening 149](notes/ion_action/phases_4055_4104.md#phase-4103) |
+| 4104 | [Zhang awakening 150](notes/ion_action/phases_4055_4104.md#phase-4104) |
+| 4105 | [Zhang awakening 151](notes/ion_action/phases_4105_4154.md#phase-4105) |
+| 4106 | [Zhang awakening 152](notes/ion_action/phases_4105_4154.md#phase-4106) |
+| 4107 | [Zhang awakening 153](notes/ion_action/phases_4105_4154.md#phase-4107) |
+| 4108 | [Zhang awakening 154](notes/ion_action/phases_4105_4154.md#phase-4108) |
+| 4109 | [Zhang awakening 155](notes/ion_action/phases_4105_4154.md#phase-4109) |
+| 4110 | [Zhang awakening 156](notes/ion_action/phases_4105_4154.md#phase-4110) |
+| 4111 | [Zhang awakening 157](notes/ion_action/phases_4105_4154.md#phase-4111) |
+| 4112 | [Zhang awakening 158](notes/ion_action/phases_4105_4154.md#phase-4112) |
+| 4113 | [Zhang awakening 159](notes/ion_action/phases_4105_4154.md#phase-4113) |
+| 4114 | [Zhang awakening 160](notes/ion_action/phases_4105_4154.md#phase-4114) |
+| 4115 | [Zhang awakening 161](notes/ion_action/phases_4105_4154.md#phase-4115) |
+| 4116 | [Zhang awakening 162](notes/ion_action/phases_4105_4154.md#phase-4116) |
+| 4117 | [Zhang awakening 163](notes/ion_action/phases_4105_4154.md#phase-4117) |
+| 4118 | [Zhang awakening 164](notes/ion_action/phases_4105_4154.md#phase-4118) |
+| 4119 | [Zhang awakening 165](notes/ion_action/phases_4105_4154.md#phase-4119) |
+| 4120 | [Zhang awakening 166](notes/ion_action/phases_4105_4154.md#phase-4120) |
+| 4121 | [Zhang awakening 167](notes/ion_action/phases_4105_4154.md#phase-4121) |
+| 4122 | [Zhang awakening 168](notes/ion_action/phases_4105_4154.md#phase-4122) |
+| 4123 | [Zhang awakening 169](notes/ion_action/phases_4105_4154.md#phase-4123) |
+| 4124 | [Zhang awakening 170](notes/ion_action/phases_4105_4154.md#phase-4124) |
+| 4125 | [Zhang awakening 171](notes/ion_action/phases_4105_4154.md#phase-4125) |
+| 4126 | [Zhang awakening 172](notes/ion_action/phases_4105_4154.md#phase-4126) |
+| 4127 | [Zhang awakening 173](notes/ion_action/phases_4105_4154.md#phase-4127) |
+| 4128 | [Zhang awakening 174](notes/ion_action/phases_4105_4154.md#phase-4128) |
+| 4129 | [Zhang awakening 175](notes/ion_action/phases_4105_4154.md#phase-4129) |
+| 4130 | [Zhang awakening 176](notes/ion_action/phases_4105_4154.md#phase-4130) |
+| 4131 | [Zhang awakening 177](notes/ion_action/phases_4105_4154.md#phase-4131) |
+| 4132 | [Zhang awakening 178](notes/ion_action/phases_4105_4154.md#phase-4132) |
+| 4133 | [Zhang awakening 179](notes/ion_action/phases_4105_4154.md#phase-4133) |
+| 4134 | [Zhang awakening 180](notes/ion_action/phases_4105_4154.md#phase-4134) |
+| 4135 | [Zhang awakening 181](notes/ion_action/phases_4105_4154.md#phase-4135) |
+| 4136 | [Zhang awakening 182](notes/ion_action/phases_4105_4154.md#phase-4136) |
+| 4137 | [Zhang awakening 183](notes/ion_action/phases_4105_4154.md#phase-4137) |
+| 4138 | [Zhang awakening 184](notes/ion_action/phases_4105_4154.md#phase-4138) |
+| 4139 | [Zhang awakening 185](notes/ion_action/phases_4105_4154.md#phase-4139) |
+| 4140 | [Zhang awakening 186](notes/ion_action/phases_4105_4154.md#phase-4140) |
+| 4141 | [Zhang awakening 187](notes/ion_action/phases_4105_4154.md#phase-4141) |
+| 4142 | [Zhang awakening 188](notes/ion_action/phases_4105_4154.md#phase-4142) |
+| 4143 | [Zhang awakening 189](notes/ion_action/phases_4105_4154.md#phase-4143) |
+| 4144 | [Zhang awakening 190](notes/ion_action/phases_4105_4154.md#phase-4144) |
+| 4145 | [Zhang awakening 191](notes/ion_action/phases_4105_4154.md#phase-4145) |
+| 4146 | [Zhang awakening 192](notes/ion_action/phases_4105_4154.md#phase-4146) |
+| 4147 | [Zhang awakening 193](notes/ion_action/phases_4105_4154.md#phase-4147) |
+| 4148 | [Zhang awakening 194](notes/ion_action/phases_4105_4154.md#phase-4148) |
+| 4149 | [Zhang awakening 195](notes/ion_action/phases_4105_4154.md#phase-4149) |
+| 4150 | [Zhang awakening 196](notes/ion_action/phases_4105_4154.md#phase-4150) |
+| 4151 | [Zhang awakening 197](notes/ion_action/phases_4105_4154.md#phase-4151) |
+| 4152 | [Zhang awakening 198](notes/ion_action/phases_4105_4154.md#phase-4152) |
+| 4153 | [Zhang awakening 199](notes/ion_action/phases_4105_4154.md#phase-4153) |
+| 4154 | [Zhang awakening 200](notes/ion_action/phases_4105_4154.md#phase-4154) |
+| 4155 | [Zhang awakening 201](notes/ion_action/phases_4155_4204.md#phase-4155) |
+| 4156 | [Zhang awakening 202](notes/ion_action/phases_4155_4204.md#phase-4156) |
+| 4157 | [Zhang awakening 203](notes/ion_action/phases_4155_4204.md#phase-4157) |
+| 4158 | [Zhang awakening 204](notes/ion_action/phases_4155_4204.md#phase-4158) |
+| 4159 | [Zhang awakening 205](notes/ion_action/phases_4155_4204.md#phase-4159) |
+| 4160 | [Zhang awakening 206](notes/ion_action/phases_4155_4204.md#phase-4160) |
+| 4161 | [Zhang awakening 207](notes/ion_action/phases_4155_4204.md#phase-4161) |
+| 4162 | [Zhang awakening 208](notes/ion_action/phases_4155_4204.md#phase-4162) |
+| 4163 | [Zhang awakening 209](notes/ion_action/phases_4155_4204.md#phase-4163) |
+| 4164 | [Zhang awakening 210](notes/ion_action/phases_4155_4204.md#phase-4164) |
+| 4165 | [Zhang awakening 211](notes/ion_action/phases_4155_4204.md#phase-4165) |
+| 4166 | [Zhang awakening 212](notes/ion_action/phases_4155_4204.md#phase-4166) |
+| 4167 | [Zhang awakening 213](notes/ion_action/phases_4155_4204.md#phase-4167) |
+| 4168 | [Zhang awakening 214](notes/ion_action/phases_4155_4204.md#phase-4168) |
+| 4169 | [Zhang awakening 215](notes/ion_action/phases_4155_4204.md#phase-4169) |
+| 4170 | [Zhang awakening 216](notes/ion_action/phases_4155_4204.md#phase-4170) |
+| 4171 | [Zhang awakening 217](notes/ion_action/phases_4155_4204.md#phase-4171) |
+| 4172 | [Zhang awakening 218](notes/ion_action/phases_4155_4204.md#phase-4172) |
+| 4173 | [Zhang awakening 219](notes/ion_action/phases_4155_4204.md#phase-4173) |
+| 4174 | [Zhang awakening 220](notes/ion_action/phases_4155_4204.md#phase-4174) |
+| 4175 | [Zhang awakening 221](notes/ion_action/phases_4155_4204.md#phase-4175) |
+| 4176 | [Zhang awakening 222](notes/ion_action/phases_4155_4204.md#phase-4176) |
+| 4177 | [Zhang awakening 223](notes/ion_action/phases_4155_4204.md#phase-4177) |
+| 4178 | [Zhang awakening 224](notes/ion_action/phases_4155_4204.md#phase-4178) |
+| 4179 | [Zhang awakening 225](notes/ion_action/phases_4155_4204.md#phase-4179) |
+| 4180 | [Zhang awakening 226](notes/ion_action/phases_4155_4204.md#phase-4180) |
+| 4181 | [Zhang awakening 227](notes/ion_action/phases_4155_4204.md#phase-4181) |
+| 4182 | [Zhang awakening 228](notes/ion_action/phases_4155_4204.md#phase-4182) |
+| 4183 | [Zhang awakening 229](notes/ion_action/phases_4155_4204.md#phase-4183) |
+| 4184 | [Zhang awakening 230](notes/ion_action/phases_4155_4204.md#phase-4184) |
+| 4185 | [Zhang awakening 231](notes/ion_action/phases_4155_4204.md#phase-4185) |
+| 4186 | [Zhang awakening 232](notes/ion_action/phases_4155_4204.md#phase-4186) |
+| 4187 | [Zhang awakening 233](notes/ion_action/phases_4155_4204.md#phase-4187) |
+| 4188 | [Zhang awakening 234](notes/ion_action/phases_4155_4204.md#phase-4188) |
+| 4189 | [Zhang awakening 235](notes/ion_action/phases_4155_4204.md#phase-4189) |
+| 4190 | [Zhang awakening 236](notes/ion_action/phases_4155_4204.md#phase-4190) |
+| 4191 | [Zhang awakening 237](notes/ion_action/phases_4155_4204.md#phase-4191) |
+| 4192 | [Zhang awakening 238](notes/ion_action/phases_4155_4204.md#phase-4192) |
+| 4193 | [Zhang awakening 239](notes/ion_action/phases_4155_4204.md#phase-4193) |
+| 4194 | [Zhang awakening 240](notes/ion_action/phases_4155_4204.md#phase-4194) |
+| 4195 | [Zhang awakening 241](notes/ion_action/phases_4155_4204.md#phase-4195) |
+| 4196 | [Zhang awakening 242](notes/ion_action/phases_4155_4204.md#phase-4196) |
+| 4197 | [Zhang awakening 243](notes/ion_action/phases_4155_4204.md#phase-4197) |
+| 4198 | [Zhang awakening 244](notes/ion_action/phases_4155_4204.md#phase-4198) |
+| 4199 | [Zhang awakening 245](notes/ion_action/phases_4155_4204.md#phase-4199) |
+| 4200 | [Zhang awakening 246](notes/ion_action/phases_4155_4204.md#phase-4200) |
+| 4201 | [Zhang awakening 247](notes/ion_action/phases_4155_4204.md#phase-4201) |
+| 4202 | [Zhang awakening 248](notes/ion_action/phases_4155_4204.md#phase-4202) |
+| 4203 | [Zhang awakening 249](notes/ion_action/phases_4155_4204.md#phase-4203) |
+| 4204 | [Zhang awakening 250](notes/ion_action/phases_4155_4204.md#phase-4204) |
+| 4205 | [Zhang awakening 251](notes/ion_action/phases_4205_4254.md#phase-4205) |
+| 4206 | [Zhang awakening 252](notes/ion_action/phases_4205_4254.md#phase-4206) |
+| 4207 | [Zhang awakening 253](notes/ion_action/phases_4205_4254.md#phase-4207) |
+| 4208 | [Zhang awakening 254](notes/ion_action/phases_4205_4254.md#phase-4208) |
+| 4209 | [Zhang awakening 255](notes/ion_action/phases_4205_4254.md#phase-4209) |
+| 4210 | [Zhang awakening 256](notes/ion_action/phases_4205_4254.md#phase-4210) |
+| 4211 | [Zhang awakening 257](notes/ion_action/phases_4205_4254.md#phase-4211) |
+| 4212 | [Zhang awakening 258](notes/ion_action/phases_4205_4254.md#phase-4212) |
+| 4213 | [Zhang awakening 259](notes/ion_action/phases_4205_4254.md#phase-4213) |
+| 4214 | [Zhang awakening 260](notes/ion_action/phases_4205_4254.md#phase-4214) |
+| 4215 | [Zhang awakening 261](notes/ion_action/phases_4205_4254.md#phase-4215) |
+| 4216 | [Zhang awakening 262](notes/ion_action/phases_4205_4254.md#phase-4216) |
+| 4217 | [Zhang awakening 263](notes/ion_action/phases_4205_4254.md#phase-4217) |
+| 4218 | [Zhang awakening 264](notes/ion_action/phases_4205_4254.md#phase-4218) |
+| 4219 | [Zhang awakening 265](notes/ion_action/phases_4205_4254.md#phase-4219) |
+| 4220 | [Zhang awakening 266](notes/ion_action/phases_4205_4254.md#phase-4220) |
+| 4221 | [Zhang awakening 267](notes/ion_action/phases_4205_4254.md#phase-4221) |
+| 4222 | [Zhang awakening 268](notes/ion_action/phases_4205_4254.md#phase-4222) |
+| 4223 | [Zhang awakening 269](notes/ion_action/phases_4205_4254.md#phase-4223) |
+| 4224 | [Zhang awakening 270](notes/ion_action/phases_4205_4254.md#phase-4224) |
+| 4225 | [Zhang awakening 271](notes/ion_action/phases_4205_4254.md#phase-4225) |
+| 4226 | [Zhang awakening 272](notes/ion_action/phases_4205_4254.md#phase-4226) |
+| 4227 | [Zhang awakening 273](notes/ion_action/phases_4205_4254.md#phase-4227) |
+| 4228 | [Zhang awakening 274](notes/ion_action/phases_4205_4254.md#phase-4228) |
+| 4229 | [Zhang awakening 275](notes/ion_action/phases_4205_4254.md#phase-4229) |
+| 4230 | [Zhang awakening 276](notes/ion_action/phases_4205_4254.md#phase-4230) |
+| 4231 | [Zhang awakening 277](notes/ion_action/phases_4205_4254.md#phase-4231) |
+| 4232 | [Zhang awakening 278](notes/ion_action/phases_4205_4254.md#phase-4232) |
+| 4233 | [Zhang awakening 279](notes/ion_action/phases_4205_4254.md#phase-4233) |
+| 4234 | [Zhang awakening 280](notes/ion_action/phases_4205_4254.md#phase-4234) |
+| 4235 | [Zhang awakening 281](notes/ion_action/phases_4205_4254.md#phase-4235) |
+| 4236 | [Zhang awakening 282](notes/ion_action/phases_4205_4254.md#phase-4236) |
+| 4237 | [Zhang awakening 283](notes/ion_action/phases_4205_4254.md#phase-4237) |
+| 4238 | [Zhang awakening 284](notes/ion_action/phases_4205_4254.md#phase-4238) |
+| 4239 | [Zhang awakening 285](notes/ion_action/phases_4205_4254.md#phase-4239) |
+| 4240 | [Zhang awakening 286](notes/ion_action/phases_4205_4254.md#phase-4240) |
+| 4241 | [Zhang awakening 287](notes/ion_action/phases_4205_4254.md#phase-4241) |
+| 4242 | [Zhang awakening 288](notes/ion_action/phases_4205_4254.md#phase-4242) |
+| 4243 | [Zhang awakening 289](notes/ion_action/phases_4205_4254.md#phase-4243) |
+| 4244 | [Zhang awakening 290](notes/ion_action/phases_4205_4254.md#phase-4244) |
+| 4245 | [Zhang awakening 291](notes/ion_action/phases_4205_4254.md#phase-4245) |
+| 4246 | [Zhang awakening 292](notes/ion_action/phases_4205_4254.md#phase-4246) |
+| 4247 | [Zhang awakening 293](notes/ion_action/phases_4205_4254.md#phase-4247) |
+| 4248 | [Zhang awakening 294](notes/ion_action/phases_4205_4254.md#phase-4248) |
+| 4249 | [Zhang awakening 295](notes/ion_action/phases_4205_4254.md#phase-4249) |
+| 4250 | [Zhang awakening 296](notes/ion_action/phases_4205_4254.md#phase-4250) |
+| 4251 | [Zhang awakening 297](notes/ion_action/phases_4205_4254.md#phase-4251) |
+| 4252 | [Zhang awakening 298](notes/ion_action/phases_4205_4254.md#phase-4252) |
+| 4253 | [Zhang awakening 299](notes/ion_action/phases_4205_4254.md#phase-4253) |
+| 4254 | [Zhang awakening 300](notes/ion_action/phases_4205_4254.md#phase-4254) |
+| 4255 | [Zhang awakening 301](notes/ion_action/phases_4255_4304.md#phase-4255) |
+| 4256 | [Zhang awakening 302](notes/ion_action/phases_4255_4304.md#phase-4256) |
+| 4257 | [Zhang awakening 303](notes/ion_action/phases_4255_4304.md#phase-4257) |
+| 4258 | [Zhang awakening 304](notes/ion_action/phases_4255_4304.md#phase-4258) |
+| 4259 | [Zhang awakening 305](notes/ion_action/phases_4255_4304.md#phase-4259) |
+| 4260 | [Zhang awakening 306](notes/ion_action/phases_4255_4304.md#phase-4260) |
+| 4261 | [Zhang awakening 307](notes/ion_action/phases_4255_4304.md#phase-4261) |
+| 4262 | [Zhang awakening 308](notes/ion_action/phases_4255_4304.md#phase-4262) |
+| 4263 | [Oudiette awakening 1](notes/ion_action/phases_4255_4304.md#phase-4263) |
+| 4264 | [Oudiette awakening 2](notes/ion_action/phases_4255_4304.md#phase-4264) |
+| 4265 | [Oudiette awakening 3](notes/ion_action/phases_4255_4304.md#phase-4265) |
+| 4266 | [Oudiette awakening 4](notes/ion_action/phases_4255_4304.md#phase-4266) |
+| 4267 | [Oudiette awakening 5](notes/ion_action/phases_4255_4304.md#phase-4267) |
+| 4268 | [Oudiette awakening 6](notes/ion_action/phases_4255_4304.md#phase-4268) |
+| 4269 | [Oudiette awakening 7](notes/ion_action/phases_4255_4304.md#phase-4269) |
+| 4270 | [Oudiette awakening 8](notes/ion_action/phases_4255_4304.md#phase-4270) |
+| 4271 | [Oudiette awakening 9](notes/ion_action/phases_4255_4304.md#phase-4271) |
+| 4272 | [Oudiette awakening 10](notes/ion_action/phases_4255_4304.md#phase-4272) |
+| 4273 | [Oudiette awakening 11](notes/ion_action/phases_4255_4304.md#phase-4273) |
+| 4274 | [Oudiette awakening 12](notes/ion_action/phases_4255_4304.md#phase-4274) |
+| 4275 | [Oudiette awakening 13](notes/ion_action/phases_4255_4304.md#phase-4275) |
+| 4276 | [Oudiette awakening 14](notes/ion_action/phases_4255_4304.md#phase-4276) |
+| 4277 | [Oudiette awakening 15](notes/ion_action/phases_4255_4304.md#phase-4277) |
+| 4278 | [Oudiette awakening 16](notes/ion_action/phases_4255_4304.md#phase-4278) |
+| 4279 | [Oudiette awakening 17](notes/ion_action/phases_4255_4304.md#phase-4279) |
+| 4280 | [Oudiette awakening 18](notes/ion_action/phases_4255_4304.md#phase-4280) |
+| 4281 | [Oudiette awakening 19](notes/ion_action/phases_4255_4304.md#phase-4281) |
+| 4282 | [Oudiette awakening 20](notes/ion_action/phases_4255_4304.md#phase-4282) |
+| 4283 | [Oudiette awakening 21](notes/ion_action/phases_4255_4304.md#phase-4283) |
+| 4284 | [Oudiette awakening 22](notes/ion_action/phases_4255_4304.md#phase-4284) |
+| 4285 | [Oudiette awakening 23](notes/ion_action/phases_4255_4304.md#phase-4285) |
+| 4286 | [Oudiette awakening 24](notes/ion_action/phases_4255_4304.md#phase-4286) |
+| 4287 | [Oudiette awakening 25](notes/ion_action/phases_4255_4304.md#phase-4287) |
+| 4288 | [Oudiette awakening 26](notes/ion_action/phases_4255_4304.md#phase-4288) |
+| 4289 | [Oudiette awakening 27](notes/ion_action/phases_4255_4304.md#phase-4289) |
+| 4290 | [Oudiette awakening 28](notes/ion_action/phases_4255_4304.md#phase-4290) |
+| 4291 | [Oudiette awakening 29](notes/ion_action/phases_4255_4304.md#phase-4291) |
+| 4292 | [Oudiette awakening 30](notes/ion_action/phases_4255_4304.md#phase-4292) |
+| 4293 | [Oudiette awakening 31](notes/ion_action/phases_4255_4304.md#phase-4293) |
+| 4294 | [Oudiette awakening 32](notes/ion_action/phases_4255_4304.md#phase-4294) |
+| 4295 | [Oudiette awakening 33](notes/ion_action/phases_4255_4304.md#phase-4295) |
+| 4296 | [Oudiette awakening 34](notes/ion_action/phases_4255_4304.md#phase-4296) |
+| 4297 | [Oudiette awakening 35](notes/ion_action/phases_4255_4304.md#phase-4297) |
+| 4298 | [Oudiette awakening 36](notes/ion_action/phases_4255_4304.md#phase-4298) |
+| 4299 | [Oudiette awakening 37](notes/ion_action/phases_4255_4304.md#phase-4299) |
+| 4300 | [Oudiette awakening 38](notes/ion_action/phases_4255_4304.md#phase-4300) |
+| 4301 | [Oudiette awakening 39](notes/ion_action/phases_4255_4304.md#phase-4301) |
+| 4302 | [Oudiette awakening 40](notes/ion_action/phases_4255_4304.md#phase-4302) |
+| 4303 | [Oudiette awakening 41](notes/ion_action/phases_4255_4304.md#phase-4303) |
+| 4304 | [Oudiette awakening 42](notes/ion_action/phases_4255_4304.md#phase-4304) |
+| 4305 | [Oudiette awakening 43](notes/ion_action/phases_4305_4354.md#phase-4305) |
+| 4306 | [Oudiette awakening 44](notes/ion_action/phases_4305_4354.md#phase-4306) |
+| 4307 | [Oudiette awakening 45](notes/ion_action/phases_4305_4354.md#phase-4307) |
+| 4308 | [Oudiette awakening 46](notes/ion_action/phases_4305_4354.md#phase-4308) |
+| 4309 | [Oudiette awakening 47](notes/ion_action/phases_4305_4354.md#phase-4309) |
+| 4310 | [Oudiette awakening 48](notes/ion_action/phases_4305_4354.md#phase-4310) |
+| 4311 | [Oudiette awakening 49](notes/ion_action/phases_4305_4354.md#phase-4311) |
+| 4312 | [Oudiette awakening 50](notes/ion_action/phases_4305_4354.md#phase-4312) |
+| 4313 | [Oudiette awakening 51](notes/ion_action/phases_4305_4354.md#phase-4313) |
+| 4314 | [Oudiette awakening 52](notes/ion_action/phases_4305_4354.md#phase-4314) |
+| 4315 | [Oudiette awakening 53](notes/ion_action/phases_4305_4354.md#phase-4315) |
+| 4316 | [Oudiette awakening 54](notes/ion_action/phases_4305_4354.md#phase-4316) |
+| 4317 | [Oudiette awakening 55](notes/ion_action/phases_4305_4354.md#phase-4317) |
+| 4318 | [Oudiette awakening 56](notes/ion_action/phases_4305_4354.md#phase-4318) |
+| 4319 | [Oudiette awakening 57](notes/ion_action/phases_4305_4354.md#phase-4319) |
+| 4320 | [Oudiette awakening 58](notes/ion_action/phases_4305_4354.md#phase-4320) |
+| 4321 | [Oudiette awakening 59](notes/ion_action/phases_4305_4354.md#phase-4321) |
+| 4322 | [Oudiette awakening 60](notes/ion_action/phases_4305_4354.md#phase-4322) |
+| 4323 | [Oudiette awakening 61](notes/ion_action/phases_4305_4354.md#phase-4323) |
+| 4324 | [Oudiette awakening 62](notes/ion_action/phases_4305_4354.md#phase-4324) |
+| 4325 | [Oudiette awakening 63](notes/ion_action/phases_4305_4354.md#phase-4325) |
+| 4326 | [Oudiette awakening 64](notes/ion_action/phases_4305_4354.md#phase-4326) |
+| 4327 | [Oudiette awakening 65](notes/ion_action/phases_4305_4354.md#phase-4327) |
+| 4328 | [Oudiette awakening 66](notes/ion_action/phases_4305_4354.md#phase-4328) |
+| 4329 | [Oudiette awakening 67](notes/ion_action/phases_4305_4354.md#phase-4329) |
+| 4330 | [Oudiette awakening 68](notes/ion_action/phases_4305_4354.md#phase-4330) |
+| 4331 | [Oudiette awakening 69](notes/ion_action/phases_4305_4354.md#phase-4331) |
+| 4332 | [Oudiette awakening 70](notes/ion_action/phases_4305_4354.md#phase-4332) |
+| 4333 | [Oudiette awakening 71](notes/ion_action/phases_4305_4354.md#phase-4333) |
+| 4334 | [Oudiette awakening 72](notes/ion_action/phases_4305_4354.md#phase-4334) |
+| 4335 | [Oudiette awakening 73](notes/ion_action/phases_4305_4354.md#phase-4335) |
+| 4336 | [Oudiette awakening 74](notes/ion_action/phases_4305_4354.md#phase-4336) |
+| 4337 | [Oudiette awakening 75](notes/ion_action/phases_4305_4354.md#phase-4337) |
+| 4338 | [Oudiette awakening 76](notes/ion_action/phases_4305_4354.md#phase-4338) |
+| 4339 | [Oudiette awakening 77](notes/ion_action/phases_4305_4354.md#phase-4339) |
+| 4340 | [Oudiette awakening 78](notes/ion_action/phases_4305_4354.md#phase-4340) |
+| 4341 | [Oudiette awakening 79](notes/ion_action/phases_4305_4354.md#phase-4341) |
+| 4342 | [Oudiette awakening 80](notes/ion_action/phases_4305_4354.md#phase-4342) |
+| 4343 | [Oudiette awakening 81](notes/ion_action/phases_4305_4354.md#phase-4343) |
+| 4344 | [Oudiette awakening 82](notes/ion_action/phases_4305_4354.md#phase-4344) |
+| 4345 | [Oudiette awakening 83](notes/ion_action/phases_4305_4354.md#phase-4345) |
+| 4346 | [Oudiette awakening 84](notes/ion_action/phases_4305_4354.md#phase-4346) |
+| 4347 | [Oudiette awakening 85](notes/ion_action/phases_4305_4354.md#phase-4347) |
+| 4348 | [Oudiette awakening 86](notes/ion_action/phases_4305_4354.md#phase-4348) |
+| 4349 | [Oudiette awakening 87](notes/ion_action/phases_4305_4354.md#phase-4349) |
+| 4350 | [Oudiette awakening 88](notes/ion_action/phases_4305_4354.md#phase-4350) |
+| 4351 | [Oudiette awakening 89](notes/ion_action/phases_4305_4354.md#phase-4351) |
+| 4352 | [Oudiette awakening 90](notes/ion_action/phases_4305_4354.md#phase-4352) |
+| 4353 | [Oudiette awakening 91](notes/ion_action/phases_4305_4354.md#phase-4353) |
+| 4354 | [Oudiette awakening 92](notes/ion_action/phases_4305_4354.md#phase-4354) |
+| 4355 | [Oudiette awakening 93](notes/ion_action/phases_4355_4404.md#phase-4355) |
+| 4356 | [Oudiette awakening 94](notes/ion_action/phases_4355_4404.md#phase-4356) |
+| 4357 | [Oudiette awakening 95](notes/ion_action/phases_4355_4404.md#phase-4357) |
+| 4358 | [Oudiette awakening 96](notes/ion_action/phases_4355_4404.md#phase-4358) |
+| 4359 | [Oudiette awakening 97](notes/ion_action/phases_4355_4404.md#phase-4359) |
+| 4360 | [Oudiette awakening 98](notes/ion_action/phases_4355_4404.md#phase-4360) |
+| 4361 | [Oudiette awakening 99](notes/ion_action/phases_4355_4404.md#phase-4361) |
+| 4362 | [Oudiette awakening 100](notes/ion_action/phases_4355_4404.md#phase-4362) |
+| 4363 | [Oudiette awakening 101](notes/ion_action/phases_4355_4404.md#phase-4363) |
+| 4364 | [Oudiette awakening 102](notes/ion_action/phases_4355_4404.md#phase-4364) |
+| 4365 | [Oudiette awakening 103](notes/ion_action/phases_4355_4404.md#phase-4365) |
+| 4366 | [Oudiette awakening 104](notes/ion_action/phases_4355_4404.md#phase-4366) |
+| 4367 | [Oudiette awakening 105](notes/ion_action/phases_4355_4404.md#phase-4367) |
+| 4368 | [Oudiette awakening 106](notes/ion_action/phases_4355_4404.md#phase-4368) |
+| 4369 | [Oudiette awakening 107](notes/ion_action/phases_4355_4404.md#phase-4369) |
+| 4370 | [Oudiette awakening 108](notes/ion_action/phases_4355_4404.md#phase-4370) |
+| 4371 | [Oudiette awakening 109](notes/ion_action/phases_4355_4404.md#phase-4371) |
+| 4372 | [Oudiette awakening 110](notes/ion_action/phases_4355_4404.md#phase-4372) |
+| 4373 | [Oudiette awakening 111](notes/ion_action/phases_4355_4404.md#phase-4373) |
+| 4374 | [Oudiette awakening 112](notes/ion_action/phases_4355_4404.md#phase-4374) |
+| 4375 | [Oudiette awakening 113](notes/ion_action/phases_4355_4404.md#phase-4375) |
+| 4376 | [Oudiette awakening 114](notes/ion_action/phases_4355_4404.md#phase-4376) |
+| 4377 | [Oudiette awakening 115](notes/ion_action/phases_4355_4404.md#phase-4377) |
+| 4378 | [Oudiette awakening 116](notes/ion_action/phases_4355_4404.md#phase-4378) |
+| 4379 | [Oudiette awakening 117](notes/ion_action/phases_4355_4404.md#phase-4379) |
+| 4380 | [Oudiette awakening 118](notes/ion_action/phases_4355_4404.md#phase-4380) |
+| 4381 | [Oudiette awakening 119](notes/ion_action/phases_4355_4404.md#phase-4381) |
+| 4382 | [Oudiette awakening 120](notes/ion_action/phases_4355_4404.md#phase-4382) |
+| 4383 | [Oudiette awakening 121](notes/ion_action/phases_4355_4404.md#phase-4383) |
+| 4384 | [Oudiette awakening 122](notes/ion_action/phases_4355_4404.md#phase-4384) |
+| 4385 | [Oudiette awakening 123](notes/ion_action/phases_4355_4404.md#phase-4385) |
+| 4386 | [Oudiette awakening 124](notes/ion_action/phases_4355_4404.md#phase-4386) |
+| 4387 | [Oudiette awakening 125](notes/ion_action/phases_4355_4404.md#phase-4387) |
+| 4388 | [Oudiette awakening 126](notes/ion_action/phases_4355_4404.md#phase-4388) |
+| 4389 | [Oudiette awakening 127](notes/ion_action/phases_4355_4404.md#phase-4389) |
+| 4390 | [Oudiette awakening 128](notes/ion_action/phases_4355_4404.md#phase-4390) |
+| 4391 | [Oudiette awakening 129](notes/ion_action/phases_4355_4404.md#phase-4391) |
+| 4392 | [Oudiette awakening 130](notes/ion_action/phases_4355_4404.md#phase-4392) |
+| 4393 | [Oudiette awakening 131](notes/ion_action/phases_4355_4404.md#phase-4393) |
+| 4394 | [Oudiette awakening 132](notes/ion_action/phases_4355_4404.md#phase-4394) |
+| 4395 | [Oudiette awakening 133](notes/ion_action/phases_4355_4404.md#phase-4395) |
+| 4396 | [Oudiette awakening 134](notes/ion_action/phases_4355_4404.md#phase-4396) |
+| 4397 | [Oudiette awakening 135](notes/ion_action/phases_4355_4404.md#phase-4397) |
+| 4398 | [Oudiette awakening 136](notes/ion_action/phases_4355_4404.md#phase-4398) |
+| 4399 | [Oudiette awakening 137](notes/ion_action/phases_4355_4404.md#phase-4399) |
+| 4400 | [Oudiette awakening 138](notes/ion_action/phases_4355_4404.md#phase-4400) |
+| 4401 | [Oudiette awakening 139](notes/ion_action/phases_4355_4404.md#phase-4401) |
+| 4402 | [Oudiette awakening 140](notes/ion_action/phases_4355_4404.md#phase-4402) |
+| 4403 | [Oudiette awakening 141](notes/ion_action/phases_4355_4404.md#phase-4403) |
+| 4404 | [Oudiette awakening 142](notes/ion_action/phases_4355_4404.md#phase-4404) |
+| 4405 | [Oudiette awakening 143](notes/ion_action/phases_4405_4454.md#phase-4405) |
+| 4406 | [Oudiette awakening 144](notes/ion_action/phases_4405_4454.md#phase-4406) |
+| 4407 | [Oudiette awakening 145](notes/ion_action/phases_4405_4454.md#phase-4407) |
+| 4408 | [Oudiette awakening 146](notes/ion_action/phases_4405_4454.md#phase-4408) |
+| 4409 | [Oudiette awakening 147](notes/ion_action/phases_4405_4454.md#phase-4409) |
+| 4410 | [Oudiette awakening 148](notes/ion_action/phases_4405_4454.md#phase-4410) |
+| 4411 | [Oudiette awakening 149](notes/ion_action/phases_4405_4454.md#phase-4411) |
+| 4412 | [Oudiette awakening 150](notes/ion_action/phases_4405_4454.md#phase-4412) |
+| 4413 | [Oudiette awakening 151](notes/ion_action/phases_4405_4454.md#phase-4413) |
+| 4414 | [Oudiette awakening 152](notes/ion_action/phases_4405_4454.md#phase-4414) |
+| 4415 | [Oudiette awakening 153](notes/ion_action/phases_4405_4454.md#phase-4415) |
+| 4416 | [Oudiette awakening 154](notes/ion_action/phases_4405_4454.md#phase-4416) |
+| 4417 | [Oudiette awakening 155](notes/ion_action/phases_4405_4454.md#phase-4417) |
+| 4418 | [Oudiette awakening 156](notes/ion_action/phases_4405_4454.md#phase-4418) |
+| 4419 | [Oudiette awakening 157](notes/ion_action/phases_4405_4454.md#phase-4419) |
+| 4420 | [Oudiette awakening 158](notes/ion_action/phases_4405_4454.md#phase-4420) |
+| 4421 | [Oudiette awakening 159](notes/ion_action/phases_4405_4454.md#phase-4421) |
+| 4422 | [Oudiette awakening 160](notes/ion_action/phases_4405_4454.md#phase-4422) |
+| 4423 | [Oudiette awakening 161](notes/ion_action/phases_4405_4454.md#phase-4423) |
+| 4424 | [Oudiette awakening 162](notes/ion_action/phases_4405_4454.md#phase-4424) |
+| 4425 | [Oudiette awakening 163](notes/ion_action/phases_4405_4454.md#phase-4425) |
+| 4426 | [Oudiette awakening 164](notes/ion_action/phases_4405_4454.md#phase-4426) |
+| 4427 | [Oudiette awakening 165](notes/ion_action/phases_4405_4454.md#phase-4427) |
+| 4428 | [Oudiette awakening 166](notes/ion_action/phases_4405_4454.md#phase-4428) |
+| 4429 | [Oudiette awakening 167](notes/ion_action/phases_4405_4454.md#phase-4429) |
+| 4430 | [Oudiette awakening 168](notes/ion_action/phases_4405_4454.md#phase-4430) |
+| 4431 | [Oudiette awakening 169](notes/ion_action/phases_4405_4454.md#phase-4431) |
+| 4432 | [Oudiette awakening 170](notes/ion_action/phases_4405_4454.md#phase-4432) |
+| 4433 | [Oudiette awakening 171](notes/ion_action/phases_4405_4454.md#phase-4433) |
+| 4434 | [Oudiette awakening 172](notes/ion_action/phases_4405_4454.md#phase-4434) |
+| 4435 | [Oudiette awakening 173](notes/ion_action/phases_4405_4454.md#phase-4435) |
+| 4436 | [Oudiette awakening 174](notes/ion_action/phases_4405_4454.md#phase-4436) |
+| 4437 | [Oudiette awakening 175](notes/ion_action/phases_4405_4454.md#phase-4437) |
+| 4438 | [Oudiette awakening 176](notes/ion_action/phases_4405_4454.md#phase-4438) |
+| 4439 | [Oudiette awakening 177](notes/ion_action/phases_4405_4454.md#phase-4439) |
+| 4440 | [Oudiette awakening 178](notes/ion_action/phases_4405_4454.md#phase-4440) |
+| 4441 | [Oudiette awakening 179](notes/ion_action/phases_4405_4454.md#phase-4441) |
+| 4442 | [Oudiette awakening 180](notes/ion_action/phases_4405_4454.md#phase-4442) |
+| 4443 | [Oudiette awakening 181](notes/ion_action/phases_4405_4454.md#phase-4443) |
+| 4444 | [Oudiette awakening 182](notes/ion_action/phases_4405_4454.md#phase-4444) |
+| 4445 | [Oudiette awakening 183](notes/ion_action/phases_4405_4454.md#phase-4445) |
+| 4446 | [Oudiette awakening 184](notes/ion_action/phases_4405_4454.md#phase-4446) |
+| 4447 | [Oudiette awakening 185](notes/ion_action/phases_4405_4454.md#phase-4447) |
+| 4448 | [Oudiette awakening 186](notes/ion_action/phases_4405_4454.md#phase-4448) |
+| 4449 | [Oudiette awakening 187](notes/ion_action/phases_4405_4454.md#phase-4449) |
+| 4450 | [Oudiette awakening 188](notes/ion_action/phases_4405_4454.md#phase-4450) |
+| 4451 | [Oudiette awakening 189](notes/ion_action/phases_4405_4454.md#phase-4451) |
+| 4452 | [Oudiette awakening 190](notes/ion_action/phases_4405_4454.md#phase-4452) |
+| 4453 | [Oudiette awakening 191](notes/ion_action/phases_4405_4454.md#phase-4453) |
+| 4454 | [Oudiette awakening 192](notes/ion_action/phases_4405_4454.md#phase-4454) |
+| 4455 | [Oudiette awakening 193](notes/ion_action/phases_4455_4504.md#phase-4455) |
+| 4456 | [Oudiette awakening 194](notes/ion_action/phases_4455_4504.md#phase-4456) |
+| 4457 | [Oudiette awakening 195](notes/ion_action/phases_4455_4504.md#phase-4457) |
+| 4458 | [Oudiette awakening 196](notes/ion_action/phases_4455_4504.md#phase-4458) |
+| 4459 | [Oudiette awakening 197](notes/ion_action/phases_4455_4504.md#phase-4459) |
+| 4460 | [Oudiette awakening 198](notes/ion_action/phases_4455_4504.md#phase-4460) |
+| 4461 | [Oudiette awakening 199](notes/ion_action/phases_4455_4504.md#phase-4461) |
+| 4462 | [Oudiette awakening 200](notes/ion_action/phases_4455_4504.md#phase-4462) |
+| 4463 | [Oudiette awakening 201](notes/ion_action/phases_4455_4504.md#phase-4463) |
+| 4464 | [Oudiette awakening 202](notes/ion_action/phases_4455_4504.md#phase-4464) |
+| 4465 | [Oudiette awakening 203](notes/ion_action/phases_4455_4504.md#phase-4465) |
+| 4466 | [Oudiette awakening 204](notes/ion_action/phases_4455_4504.md#phase-4466) |
+| 4467 | [Oudiette awakening 205](notes/ion_action/phases_4455_4504.md#phase-4467) |
+| 4468 | [Oudiette awakening 206](notes/ion_action/phases_4455_4504.md#phase-4468) |
+| 4469 | [Oudiette awakening 207](notes/ion_action/phases_4455_4504.md#phase-4469) |
+| 4470 | [Oudiette awakening 208](notes/ion_action/phases_4455_4504.md#phase-4470) |
+| 4471 | [Oudiette awakening 209](notes/ion_action/phases_4455_4504.md#phase-4471) |
+| 4472 | [Oudiette awakening 210](notes/ion_action/phases_4455_4504.md#phase-4472) |
+| 4473 | [Oudiette awakening 211](notes/ion_action/phases_4455_4504.md#phase-4473) |
+| 4474 | [Oudiette awakening 212](notes/ion_action/phases_4455_4504.md#phase-4474) |
+| 4475 | [Oudiette awakening 213](notes/ion_action/phases_4455_4504.md#phase-4475) |
+| 4476 | [Oudiette awakening 214](notes/ion_action/phases_4455_4504.md#phase-4476) |
+| 4477 | [Oudiette awakening 215](notes/ion_action/phases_4455_4504.md#phase-4477) |
+| 4478 | [Oudiette awakening 216](notes/ion_action/phases_4455_4504.md#phase-4478) |
+| 4479 | [Oudiette awakening 217](notes/ion_action/phases_4455_4504.md#phase-4479) |
+| 4480 | [Oudiette awakening 218](notes/ion_action/phases_4455_4504.md#phase-4480) |
+| 4481 | [Oudiette awakening 219](notes/ion_action/phases_4455_4504.md#phase-4481) |
+| 4482 | [Oudiette awakening 220](notes/ion_action/phases_4455_4504.md#phase-4482) |
+| 4483 | [Oudiette awakening 221](notes/ion_action/phases_4455_4504.md#phase-4483) |
+| 4484 | [Oudiette awakening 222](notes/ion_action/phases_4455_4504.md#phase-4484) |
+| 4485 | [Oudiette awakening 223](notes/ion_action/phases_4455_4504.md#phase-4485) |
+| 4486 | [Oudiette awakening 224](notes/ion_action/phases_4455_4504.md#phase-4486) |
+| 4487 | [Oudiette awakening 225](notes/ion_action/phases_4455_4504.md#phase-4487) |
+| 4488 | [Oudiette awakening 226](notes/ion_action/phases_4455_4504.md#phase-4488) |
+| 4489 | [Oudiette awakening 227](notes/ion_action/phases_4455_4504.md#phase-4489) |
+| 4490 | [Oudiette awakening 228](notes/ion_action/phases_4455_4504.md#phase-4490) |
+| 4491 | [Oudiette awakening 229](notes/ion_action/phases_4455_4504.md#phase-4491) |
+| 4492 | [Oudiette awakening 230](notes/ion_action/phases_4455_4504.md#phase-4492) |
+| 4493 | [Oudiette awakening 231](notes/ion_action/phases_4455_4504.md#phase-4493) |
+| 4494 | [Oudiette awakening 232](notes/ion_action/phases_4455_4504.md#phase-4494) |
+| 4495 | [Oudiette awakening 233](notes/ion_action/phases_4455_4504.md#phase-4495) |
+| 4496 | [Oudiette awakening 234](notes/ion_action/phases_4455_4504.md#phase-4496) |
+| 4497 | [Oudiette awakening 235](notes/ion_action/phases_4455_4504.md#phase-4497) |
+| 4498 | [Oudiette awakening 236](notes/ion_action/phases_4455_4504.md#phase-4498) |
+| 4499 | [Oudiette awakening 237](notes/ion_action/phases_4455_4504.md#phase-4499) |
+| 4500 | [Oudiette awakening 238](notes/ion_action/phases_4455_4504.md#phase-4500) |
+| 4501 | [Oudiette awakening 239](notes/ion_action/phases_4455_4504.md#phase-4501) |
+| 4502 | [Oudiette awakening 240](notes/ion_action/phases_4455_4504.md#phase-4502) |
+| 4503 | [Oudiette awakening 241](notes/ion_action/phases_4455_4504.md#phase-4503) |
+| 4504 | [Oudiette awakening 242](notes/ion_action/phases_4455_4504.md#phase-4504) |
+| 4505 | [Oudiette awakening 243](notes/ion_action/phases_4505_4554.md#phase-4505) |
+| 4506 | [Oudiette awakening 244](notes/ion_action/phases_4505_4554.md#phase-4506) |
+| 4507 | [Oudiette awakening 245](notes/ion_action/phases_4505_4554.md#phase-4507) |
+| 4508 | [Oudiette awakening 246](notes/ion_action/phases_4505_4554.md#phase-4508) |
+| 4509 | [line network · source potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4509) |
+| 4510 | [line network · source potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4510) |
+| 4511 | [line network · source potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4511) |
+| 4512 | [line network · source potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4512) |
+| 4513 | [line network · source potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4513) |
+| 4514 | [line network · source potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4514) |
+| 4515 | [line network · source potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4515) |
+| 4516 | [line network · source potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4516) |
+| 4517 | [line network · source potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4517) |
+| 4518 | [line network · source potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4518) |
+| 4519 | [line network · source potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4519) |
+| 4520 | [line network · source potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4520) |
+| 4521 | [line network · source potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4521) |
+| 4522 | [line network · source potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4522) |
+| 4523 | [line network · source potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4523) |
+| 4524 | [line network · source potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4524) |
+| 4525 | [line network · source potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4525) |
+| 4526 | [line network · source potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4526) |
+| 4527 | [line network · source potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4527) |
+| 4528 | [line network · source potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4528) |
+| 4529 | [line network · source potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4529) |
+| 4530 | [line network · source potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4530) |
+| 4531 | [line network · source potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4531) |
+| 4532 | [line network · source potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4532) |
+| 4533 | [line network · source potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4533) |
+| 4534 | [line network · source potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4534) |
+| 4535 | [line network · source potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4535) |
+| 4536 | [line network · source potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4536) |
+| 4537 | [line network · source potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4537) |
+| 4538 | [line network · source potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4538) |
+| 4539 | [line network · source potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4539) |
+| 4540 | [line network · source potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4540) |
+| 4541 | [line network · source potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4541) |
+| 4542 | [line network · source potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4542) |
+| 4543 | [line network · source potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4543) |
+| 4544 | [line network · source potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4544) |
+| 4545 | [line network · source potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4545) |
+| 4546 | [line network · source potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4546) |
+| 4547 | [line network · source potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4547) |
+| 4548 | [line network · source potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4548) |
+| 4549 | [line network · source potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4549) |
+| 4550 | [line network · source potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4550) |
+| 4551 | [line network · source potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4551) |
+| 4552 | [line network · source potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4505_4554.md#phase-4552) |
+| 4553 | [line network · source potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4505_4554.md#phase-4553) |
+| 4554 | [line network · source potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4505_4554.md#phase-4554) |
+| 4555 | [line network · source potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4555) |
+| 4556 | [line network · source potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4556) |
+| 4557 | [line network · receiver potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4557) |
+| 4558 | [line network · receiver potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4558) |
+| 4559 | [line network · receiver potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4559) |
+| 4560 | [line network · receiver potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4560) |
+| 4561 | [line network · receiver potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4561) |
+| 4562 | [line network · receiver potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4562) |
+| 4563 | [line network · receiver potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4563) |
+| 4564 | [line network · receiver potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4564) |
+| 4565 | [line network · receiver potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4565) |
+| 4566 | [line network · receiver potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4566) |
+| 4567 | [line network · receiver potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4567) |
+| 4568 | [line network · receiver potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4568) |
+| 4569 | [line network · receiver potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4569) |
+| 4570 | [line network · receiver potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4570) |
+| 4571 | [line network · receiver potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4571) |
+| 4572 | [line network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4572) |
+| 4573 | [line network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4573) |
+| 4574 | [line network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4574) |
+| 4575 | [line network · receiver potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4575) |
+| 4576 | [line network · receiver potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4576) |
+| 4577 | [line network · receiver potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4577) |
+| 4578 | [line network · receiver potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4578) |
+| 4579 | [line network · receiver potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4579) |
+| 4580 | [line network · receiver potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4580) |
+| 4581 | [line network · receiver potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4581) |
+| 4582 | [line network · receiver potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4582) |
+| 4583 | [line network · receiver potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4583) |
+| 4584 | [line network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4584) |
+| 4585 | [line network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4585) |
+| 4586 | [line network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4586) |
+| 4587 | [line network · receiver potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4587) |
+| 4588 | [line network · receiver potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4588) |
+| 4589 | [line network · receiver potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4589) |
+| 4590 | [line network · receiver potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4590) |
+| 4591 | [line network · receiver potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4591) |
+| 4592 | [line network · receiver potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4592) |
+| 4593 | [line network · receiver potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4593) |
+| 4594 | [line network · receiver potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4594) |
+| 4595 | [line network · receiver potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4595) |
+| 4596 | [line network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4596) |
+| 4597 | [line network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4597) |
+| 4598 | [line network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4598) |
+| 4599 | [line network · receiver potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4599) |
+| 4600 | [line network · receiver potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4600) |
+| 4601 | [line network · receiver potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4601) |
+| 4602 | [line network · receiver potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4555_4604.md#phase-4602) |
+| 4603 | [line network · receiver potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4555_4604.md#phase-4603) |
+| 4604 | [line network · receiver potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4555_4604.md#phase-4604) |
+| 4605 | [line network · even potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4605) |
+| 4606 | [line network · even potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4606) |
+| 4607 | [line network · even potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4607) |
+| 4608 | [line network · even potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4608) |
+| 4609 | [line network · even potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4609) |
+| 4610 | [line network · even potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4610) |
+| 4611 | [line network · even potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4611) |
+| 4612 | [line network · even potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4612) |
+| 4613 | [line network · even potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4613) |
+| 4614 | [line network · even potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4614) |
+| 4615 | [line network · even potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4615) |
+| 4616 | [line network · even potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4616) |
+| 4617 | [line network · even potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4617) |
+| 4618 | [line network · even potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4618) |
+| 4619 | [line network · even potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4619) |
+| 4620 | [line network · even potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4620) |
+| 4621 | [line network · even potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4621) |
+| 4622 | [line network · even potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4622) |
+| 4623 | [line network · even potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4623) |
+| 4624 | [line network · even potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4624) |
+| 4625 | [line network · even potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4625) |
+| 4626 | [line network · even potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4626) |
+| 4627 | [line network · even potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4627) |
+| 4628 | [line network · even potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4628) |
+| 4629 | [line network · even potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4629) |
+| 4630 | [line network · even potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4630) |
+| 4631 | [line network · even potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4631) |
+| 4632 | [line network · even potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4632) |
+| 4633 | [line network · even potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4633) |
+| 4634 | [line network · even potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4634) |
+| 4635 | [line network · even potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4635) |
+| 4636 | [line network · even potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4636) |
+| 4637 | [line network · even potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4637) |
+| 4638 | [line network · even potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4638) |
+| 4639 | [line network · even potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4639) |
+| 4640 | [line network · even potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4640) |
+| 4641 | [line network · even potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4641) |
+| 4642 | [line network · even potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4642) |
+| 4643 | [line network · even potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4643) |
+| 4644 | [line network · even potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4644) |
+| 4645 | [line network · even potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4645) |
+| 4646 | [line network · even potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4646) |
+| 4647 | [line network · even potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4647) |
+| 4648 | [line network · even potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4648) |
+| 4649 | [line network · even potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4649) |
+| 4650 | [line network · even potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4650) |
+| 4651 | [line network · even potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4651) |
+| 4652 | [line network · even potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4605_4654.md#phase-4652) |
+| 4653 | [line network · uniform potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4605_4654.md#phase-4653) |
+| 4654 | [line network · uniform potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4605_4654.md#phase-4654) |
+| 4655 | [line network · uniform potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4655) |
+| 4656 | [line network · uniform potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4656) |
+| 4657 | [line network · uniform potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4657) |
+| 4658 | [line network · uniform potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4658) |
+| 4659 | [line network · uniform potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4659) |
+| 4660 | [line network · uniform potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4660) |
+| 4661 | [line network · uniform potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4661) |
+| 4662 | [line network · uniform potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4662) |
+| 4663 | [line network · uniform potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4663) |
+| 4664 | [line network · uniform potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4664) |
+| 4665 | [line network · uniform potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4665) |
+| 4666 | [line network · uniform potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4666) |
+| 4667 | [line network · uniform potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4667) |
+| 4668 | [line network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4668) |
+| 4669 | [line network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4669) |
+| 4670 | [line network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4670) |
+| 4671 | [line network · uniform potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4671) |
+| 4672 | [line network · uniform potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4672) |
+| 4673 | [line network · uniform potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4673) |
+| 4674 | [line network · uniform potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4674) |
+| 4675 | [line network · uniform potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4675) |
+| 4676 | [line network · uniform potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4676) |
+| 4677 | [line network · uniform potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4677) |
+| 4678 | [line network · uniform potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4678) |
+| 4679 | [line network · uniform potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4679) |
+| 4680 | [line network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4680) |
+| 4681 | [line network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4681) |
+| 4682 | [line network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4682) |
+| 4683 | [line network · uniform potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4683) |
+| 4684 | [line network · uniform potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4684) |
+| 4685 | [line network · uniform potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4685) |
+| 4686 | [line network · uniform potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4686) |
+| 4687 | [line network · uniform potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4687) |
+| 4688 | [line network · uniform potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4688) |
+| 4689 | [line network · uniform potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4689) |
+| 4690 | [line network · uniform potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4690) |
+| 4691 | [line network · uniform potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4691) |
+| 4692 | [line network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4692) |
+| 4693 | [line network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4693) |
+| 4694 | [line network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4694) |
+| 4695 | [line network · uniform potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4695) |
+| 4696 | [line network · uniform potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4696) |
+| 4697 | [line network · uniform potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4697) |
+| 4698 | [line network · uniform potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4698) |
+| 4699 | [line network · uniform potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4699) |
+| 4700 | [line network · uniform potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4700) |
+| 4701 | [ring network · source potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4701) |
+| 4702 | [ring network · source potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4655_4704.md#phase-4702) |
+| 4703 | [ring network · source potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4655_4704.md#phase-4703) |
+| 4704 | [ring network · source potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4655_4704.md#phase-4704) |
+| 4705 | [ring network · source potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4705) |
+| 4706 | [ring network · source potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4706) |
+| 4707 | [ring network · source potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4707) |
+| 4708 | [ring network · source potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4708) |
+| 4709 | [ring network · source potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4709) |
+| 4710 | [ring network · source potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4710) |
+| 4711 | [ring network · source potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4711) |
+| 4712 | [ring network · source potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4712) |
+| 4713 | [ring network · source potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4713) |
+| 4714 | [ring network · source potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4714) |
+| 4715 | [ring network · source potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4715) |
+| 4716 | [ring network · source potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4716) |
+| 4717 | [ring network · source potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4717) |
+| 4718 | [ring network · source potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4718) |
+| 4719 | [ring network · source potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4719) |
+| 4720 | [ring network · source potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4720) |
+| 4721 | [ring network · source potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4721) |
+| 4722 | [ring network · source potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4722) |
+| 4723 | [ring network · source potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4723) |
+| 4724 | [ring network · source potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4724) |
+| 4725 | [ring network · source potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4725) |
+| 4726 | [ring network · source potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4726) |
+| 4727 | [ring network · source potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4727) |
+| 4728 | [ring network · source potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4728) |
+| 4729 | [ring network · source potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4729) |
+| 4730 | [ring network · source potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4730) |
+| 4731 | [ring network · source potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4731) |
+| 4732 | [ring network · source potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4732) |
+| 4733 | [ring network · source potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4733) |
+| 4734 | [ring network · source potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4734) |
+| 4735 | [ring network · source potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4735) |
+| 4736 | [ring network · source potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4736) |
+| 4737 | [ring network · source potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4737) |
+| 4738 | [ring network · source potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4738) |
+| 4739 | [ring network · source potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4739) |
+| 4740 | [ring network · source potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4740) |
+| 4741 | [ring network · source potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4741) |
+| 4742 | [ring network · source potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4742) |
+| 4743 | [ring network · source potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4743) |
+| 4744 | [ring network · source potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4744) |
+| 4745 | [ring network · source potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4745) |
+| 4746 | [ring network · source potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4746) |
+| 4747 | [ring network · source potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4747) |
+| 4748 | [ring network · source potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4748) |
+| 4749 | [ring network · receiver potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4749) |
+| 4750 | [ring network · receiver potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4750) |
+| 4751 | [ring network · receiver potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4751) |
+| 4752 | [ring network · receiver potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4705_4754.md#phase-4752) |
+| 4753 | [ring network · receiver potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4705_4754.md#phase-4753) |
+| 4754 | [ring network · receiver potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4705_4754.md#phase-4754) |
+| 4755 | [ring network · receiver potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4755) |
+| 4756 | [ring network · receiver potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4756) |
+| 4757 | [ring network · receiver potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4757) |
+| 4758 | [ring network · receiver potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4758) |
+| 4759 | [ring network · receiver potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4759) |
+| 4760 | [ring network · receiver potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4760) |
+| 4761 | [ring network · receiver potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4761) |
+| 4762 | [ring network · receiver potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4762) |
+| 4763 | [ring network · receiver potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4763) |
+| 4764 | [ring network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4764) |
+| 4765 | [ring network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4765) |
+| 4766 | [ring network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4766) |
+| 4767 | [ring network · receiver potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4767) |
+| 4768 | [ring network · receiver potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4768) |
+| 4769 | [ring network · receiver potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4769) |
+| 4770 | [ring network · receiver potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4770) |
+| 4771 | [ring network · receiver potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4771) |
+| 4772 | [ring network · receiver potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4772) |
+| 4773 | [ring network · receiver potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4773) |
+| 4774 | [ring network · receiver potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4774) |
+| 4775 | [ring network · receiver potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4775) |
+| 4776 | [ring network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4776) |
+| 4777 | [ring network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4777) |
+| 4778 | [ring network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4778) |
+| 4779 | [ring network · receiver potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4779) |
+| 4780 | [ring network · receiver potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4780) |
+| 4781 | [ring network · receiver potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4781) |
+| 4782 | [ring network · receiver potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4782) |
+| 4783 | [ring network · receiver potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4783) |
+| 4784 | [ring network · receiver potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4784) |
+| 4785 | [ring network · receiver potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4785) |
+| 4786 | [ring network · receiver potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4786) |
+| 4787 | [ring network · receiver potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4787) |
+| 4788 | [ring network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4788) |
+| 4789 | [ring network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4789) |
+| 4790 | [ring network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4790) |
+| 4791 | [ring network · receiver potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4791) |
+| 4792 | [ring network · receiver potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4792) |
+| 4793 | [ring network · receiver potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4793) |
+| 4794 | [ring network · receiver potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4794) |
+| 4795 | [ring network · receiver potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4795) |
+| 4796 | [ring network · receiver potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4796) |
+| 4797 | [ring network · even potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4797) |
+| 4798 | [ring network · even potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4798) |
+| 4799 | [ring network · even potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4799) |
+| 4800 | [ring network · even potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4800) |
+| 4801 | [ring network · even potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4801) |
+| 4802 | [ring network · even potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4755_4804.md#phase-4802) |
+| 4803 | [ring network · even potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4755_4804.md#phase-4803) |
+| 4804 | [ring network · even potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4755_4804.md#phase-4804) |
+| 4805 | [ring network · even potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4805) |
+| 4806 | [ring network · even potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4806) |
+| 4807 | [ring network · even potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4807) |
+| 4808 | [ring network · even potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4808) |
+| 4809 | [ring network · even potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4809) |
+| 4810 | [ring network · even potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4810) |
+| 4811 | [ring network · even potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4811) |
+| 4812 | [ring network · even potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4812) |
+| 4813 | [ring network · even potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4813) |
+| 4814 | [ring network · even potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4814) |
+| 4815 | [ring network · even potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4815) |
+| 4816 | [ring network · even potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4816) |
+| 4817 | [ring network · even potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4817) |
+| 4818 | [ring network · even potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4818) |
+| 4819 | [ring network · even potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4819) |
+| 4820 | [ring network · even potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4820) |
+| 4821 | [ring network · even potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4821) |
+| 4822 | [ring network · even potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4822) |
+| 4823 | [ring network · even potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4823) |
+| 4824 | [ring network · even potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4824) |
+| 4825 | [ring network · even potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4825) |
+| 4826 | [ring network · even potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4826) |
+| 4827 | [ring network · even potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4827) |
+| 4828 | [ring network · even potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4828) |
+| 4829 | [ring network · even potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4829) |
+| 4830 | [ring network · even potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4830) |
+| 4831 | [ring network · even potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4831) |
+| 4832 | [ring network · even potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4832) |
+| 4833 | [ring network · even potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4833) |
+| 4834 | [ring network · even potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4834) |
+| 4835 | [ring network · even potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4835) |
+| 4836 | [ring network · even potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4836) |
+| 4837 | [ring network · even potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4837) |
+| 4838 | [ring network · even potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4838) |
+| 4839 | [ring network · even potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4839) |
+| 4840 | [ring network · even potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4840) |
+| 4841 | [ring network · even potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4841) |
+| 4842 | [ring network · even potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4842) |
+| 4843 | [ring network · even potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4843) |
+| 4844 | [ring network · even potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4844) |
+| 4845 | [ring network · uniform potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4845) |
+| 4846 | [ring network · uniform potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4846) |
+| 4847 | [ring network · uniform potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4847) |
+| 4848 | [ring network · uniform potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4848) |
+| 4849 | [ring network · uniform potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4849) |
+| 4850 | [ring network · uniform potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4850) |
+| 4851 | [ring network · uniform potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4851) |
+| 4852 | [ring network · uniform potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4805_4854.md#phase-4852) |
+| 4853 | [ring network · uniform potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4805_4854.md#phase-4853) |
+| 4854 | [ring network · uniform potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4805_4854.md#phase-4854) |
+| 4855 | [ring network · uniform potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4855) |
+| 4856 | [ring network · uniform potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4856) |
+| 4857 | [ring network · uniform potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4857) |
+| 4858 | [ring network · uniform potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4858) |
+| 4859 | [ring network · uniform potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4859) |
+| 4860 | [ring network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4860) |
+| 4861 | [ring network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4861) |
+| 4862 | [ring network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4862) |
+| 4863 | [ring network · uniform potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4863) |
+| 4864 | [ring network · uniform potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4864) |
+| 4865 | [ring network · uniform potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4865) |
+| 4866 | [ring network · uniform potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4866) |
+| 4867 | [ring network · uniform potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4867) |
+| 4868 | [ring network · uniform potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4868) |
+| 4869 | [ring network · uniform potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4869) |
+| 4870 | [ring network · uniform potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4870) |
+| 4871 | [ring network · uniform potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4871) |
+| 4872 | [ring network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4872) |
+| 4873 | [ring network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4873) |
+| 4874 | [ring network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4874) |
+| 4875 | [ring network · uniform potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4875) |
+| 4876 | [ring network · uniform potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4876) |
+| 4877 | [ring network · uniform potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4877) |
+| 4878 | [ring network · uniform potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4878) |
+| 4879 | [ring network · uniform potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4879) |
+| 4880 | [ring network · uniform potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4880) |
+| 4881 | [ring network · uniform potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4881) |
+| 4882 | [ring network · uniform potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4882) |
+| 4883 | [ring network · uniform potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4883) |
+| 4884 | [ring network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4884) |
+| 4885 | [ring network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4885) |
+| 4886 | [ring network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4886) |
+| 4887 | [ring network · uniform potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4887) |
+| 4888 | [ring network · uniform potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4888) |
+| 4889 | [ring network · uniform potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4889) |
+| 4890 | [ring network · uniform potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4890) |
+| 4891 | [ring network · uniform potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4891) |
+| 4892 | [ring network · uniform potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4892) |
+| 4893 | [star network · source potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4893) |
+| 4894 | [star network · source potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4894) |
+| 4895 | [star network · source potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4895) |
+| 4896 | [star network · source potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4896) |
+| 4897 | [star network · source potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4897) |
+| 4898 | [star network · source potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4898) |
+| 4899 | [star network · source potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4899) |
+| 4900 | [star network · source potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4900) |
+| 4901 | [star network · source potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4901) |
+| 4902 | [star network · source potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4855_4904.md#phase-4902) |
+| 4903 | [star network · source potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4855_4904.md#phase-4903) |
+| 4904 | [star network · source potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4855_4904.md#phase-4904) |
+| 4905 | [star network · source potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4905) |
+| 4906 | [star network · source potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4906) |
+| 4907 | [star network · source potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4907) |
+| 4908 | [star network · source potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4908) |
+| 4909 | [star network · source potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4909) |
+| 4910 | [star network · source potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4910) |
+| 4911 | [star network · source potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4911) |
+| 4912 | [star network · source potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4912) |
+| 4913 | [star network · source potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4913) |
+| 4914 | [star network · source potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4914) |
+| 4915 | [star network · source potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4915) |
+| 4916 | [star network · source potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4916) |
+| 4917 | [star network · source potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4917) |
+| 4918 | [star network · source potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4918) |
+| 4919 | [star network · source potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4919) |
+| 4920 | [star network · source potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4920) |
+| 4921 | [star network · source potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4921) |
+| 4922 | [star network · source potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4922) |
+| 4923 | [star network · source potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4923) |
+| 4924 | [star network · source potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4924) |
+| 4925 | [star network · source potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4925) |
+| 4926 | [star network · source potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4926) |
+| 4927 | [star network · source potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4927) |
+| 4928 | [star network · source potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4928) |
+| 4929 | [star network · source potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4929) |
+| 4930 | [star network · source potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4930) |
+| 4931 | [star network · source potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4931) |
+| 4932 | [star network · source potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4932) |
+| 4933 | [star network · source potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4933) |
+| 4934 | [star network · source potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4934) |
+| 4935 | [star network · source potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4935) |
+| 4936 | [star network · source potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4936) |
+| 4937 | [star network · source potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4937) |
+| 4938 | [star network · source potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4938) |
+| 4939 | [star network · source potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4939) |
+| 4940 | [star network · source potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4940) |
+| 4941 | [star network · receiver potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4941) |
+| 4942 | [star network · receiver potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4942) |
+| 4943 | [star network · receiver potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4943) |
+| 4944 | [star network · receiver potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4944) |
+| 4945 | [star network · receiver potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4945) |
+| 4946 | [star network · receiver potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4946) |
+| 4947 | [star network · receiver potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4947) |
+| 4948 | [star network · receiver potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4948) |
+| 4949 | [star network · receiver potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4949) |
+| 4950 | [star network · receiver potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4950) |
+| 4951 | [star network · receiver potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4951) |
+| 4952 | [star network · receiver potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4905_4954.md#phase-4952) |
+| 4953 | [star network · receiver potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4905_4954.md#phase-4953) |
+| 4954 | [star network · receiver potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4905_4954.md#phase-4954) |
+| 4955 | [star network · receiver potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4955) |
+| 4956 | [star network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4956) |
+| 4957 | [star network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4957) |
+| 4958 | [star network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4958) |
+| 4959 | [star network · receiver potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4959) |
+| 4960 | [star network · receiver potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4960) |
+| 4961 | [star network · receiver potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4961) |
+| 4962 | [star network · receiver potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4962) |
+| 4963 | [star network · receiver potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4963) |
+| 4964 | [star network · receiver potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4964) |
+| 4965 | [star network · receiver potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4965) |
+| 4966 | [star network · receiver potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4966) |
+| 4967 | [star network · receiver potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4967) |
+| 4968 | [star network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4968) |
+| 4969 | [star network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4969) |
+| 4970 | [star network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4970) |
+| 4971 | [star network · receiver potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4971) |
+| 4972 | [star network · receiver potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4972) |
+| 4973 | [star network · receiver potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4973) |
+| 4974 | [star network · receiver potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4974) |
+| 4975 | [star network · receiver potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4975) |
+| 4976 | [star network · receiver potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4976) |
+| 4977 | [star network · receiver potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4977) |
+| 4978 | [star network · receiver potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4978) |
+| 4979 | [star network · receiver potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4979) |
+| 4980 | [star network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4980) |
+| 4981 | [star network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4981) |
+| 4982 | [star network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4982) |
+| 4983 | [star network · receiver potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4983) |
+| 4984 | [star network · receiver potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4984) |
+| 4985 | [star network · receiver potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4985) |
+| 4986 | [star network · receiver potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4986) |
+| 4987 | [star network · receiver potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4987) |
+| 4988 | [star network · receiver potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4988) |
+| 4989 | [star network · even potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4989) |
+| 4990 | [star network · even potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4990) |
+| 4991 | [star network · even potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4991) |
+| 4992 | [star network · even potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4992) |
+| 4993 | [star network · even potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4993) |
+| 4994 | [star network · even potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4994) |
+| 4995 | [star network · even potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4995) |
+| 4996 | [star network · even potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4996) |
+| 4997 | [star network · even potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-4997) |
+| 4998 | [star network · even potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-4998) |
+| 4999 | [star network · even potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-4999) |
+| 5000 | [star network · even potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-5000) |
+| 5001 | [star network · even potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-5001) |
+| 5002 | [star network · even potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_4955_5004.md#phase-5002) |
+| 5003 | [star network · even potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_4955_5004.md#phase-5003) |
+| 5004 | [star network · even potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_4955_5004.md#phase-5004) |
+| 5005 | [star network · even potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5005) |
+| 5006 | [star network · even potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5006) |
+| 5007 | [star network · even potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5007) |
+| 5008 | [star network · even potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5008) |
+| 5009 | [star network · even potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5009) |
+| 5010 | [star network · even potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5010) |
+| 5011 | [star network · even potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5011) |
+| 5012 | [star network · even potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5012) |
+| 5013 | [star network · even potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5013) |
+| 5014 | [star network · even potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5014) |
+| 5015 | [star network · even potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5015) |
+| 5016 | [star network · even potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5016) |
+| 5017 | [star network · even potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5017) |
+| 5018 | [star network · even potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5018) |
+| 5019 | [star network · even potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5019) |
+| 5020 | [star network · even potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5020) |
+| 5021 | [star network · even potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5021) |
+| 5022 | [star network · even potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5022) |
+| 5023 | [star network · even potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5023) |
+| 5024 | [star network · even potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5024) |
+| 5025 | [star network · even potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5025) |
+| 5026 | [star network · even potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5026) |
+| 5027 | [star network · even potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5027) |
+| 5028 | [star network · even potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5028) |
+| 5029 | [star network · even potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5029) |
+| 5030 | [star network · even potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5030) |
+| 5031 | [star network · even potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5031) |
+| 5032 | [star network · even potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5032) |
+| 5033 | [star network · even potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5033) |
+| 5034 | [star network · even potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5034) |
+| 5035 | [star network · even potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5035) |
+| 5036 | [star network · even potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5036) |
+| 5037 | [star network · uniform potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5037) |
+| 5038 | [star network · uniform potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5038) |
+| 5039 | [star network · uniform potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5039) |
+| 5040 | [star network · uniform potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5040) |
+| 5041 | [star network · uniform potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5041) |
+| 5042 | [star network · uniform potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5042) |
+| 5043 | [star network · uniform potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5043) |
+| 5044 | [star network · uniform potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5044) |
+| 5045 | [star network · uniform potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5045) |
+| 5046 | [star network · uniform potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5046) |
+| 5047 | [star network · uniform potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5047) |
+| 5048 | [star network · uniform potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5048) |
+| 5049 | [star network · uniform potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5049) |
+| 5050 | [star network · uniform potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5050) |
+| 5051 | [star network · uniform potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5051) |
+| 5052 | [star network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5005_5054.md#phase-5052) |
+| 5053 | [star network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5005_5054.md#phase-5053) |
+| 5054 | [star network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5005_5054.md#phase-5054) |
+| 5055 | [star network · uniform potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5055) |
+| 5056 | [star network · uniform potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5056) |
+| 5057 | [star network · uniform potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5057) |
+| 5058 | [star network · uniform potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5058) |
+| 5059 | [star network · uniform potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5059) |
+| 5060 | [star network · uniform potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5060) |
+| 5061 | [star network · uniform potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5061) |
+| 5062 | [star network · uniform potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5062) |
+| 5063 | [star network · uniform potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5063) |
+| 5064 | [star network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5064) |
+| 5065 | [star network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5065) |
+| 5066 | [star network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5066) |
+| 5067 | [star network · uniform potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5067) |
+| 5068 | [star network · uniform potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5068) |
+| 5069 | [star network · uniform potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5069) |
+| 5070 | [star network · uniform potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5070) |
+| 5071 | [star network · uniform potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5071) |
+| 5072 | [star network · uniform potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5072) |
+| 5073 | [star network · uniform potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5073) |
+| 5074 | [star network · uniform potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5074) |
+| 5075 | [star network · uniform potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5075) |
+| 5076 | [star network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5076) |
+| 5077 | [star network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5077) |
+| 5078 | [star network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5078) |
+| 5079 | [star network · uniform potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5079) |
+| 5080 | [star network · uniform potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5080) |
+| 5081 | [star network · uniform potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5081) |
+| 5082 | [star network · uniform potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5082) |
+| 5083 | [star network · uniform potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5083) |
+| 5084 | [star network · uniform potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5084) |
+| 5085 | [cliques network · source potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5085) |
+| 5086 | [cliques network · source potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5086) |
+| 5087 | [cliques network · source potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5087) |
+| 5088 | [cliques network · source potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5088) |
+| 5089 | [cliques network · source potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5089) |
+| 5090 | [cliques network · source potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5090) |
+| 5091 | [cliques network · source potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5091) |
+| 5092 | [cliques network · source potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5092) |
+| 5093 | [cliques network · source potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5093) |
+| 5094 | [cliques network · source potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5094) |
+| 5095 | [cliques network · source potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5095) |
+| 5096 | [cliques network · source potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5096) |
+| 5097 | [cliques network · source potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5097) |
+| 5098 | [cliques network · source potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5098) |
+| 5099 | [cliques network · source potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5099) |
+| 5100 | [cliques network · source potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5100) |
+| 5101 | [cliques network · source potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5101) |
+| 5102 | [cliques network · source potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5055_5104.md#phase-5102) |
+| 5103 | [cliques network · source potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5055_5104.md#phase-5103) |
+| 5104 | [cliques network · source potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5055_5104.md#phase-5104) |
+| 5105 | [cliques network · source potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5105) |
+| 5106 | [cliques network · source potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5106) |
+| 5107 | [cliques network · source potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5107) |
+| 5108 | [cliques network · source potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5108) |
+| 5109 | [cliques network · source potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5109) |
+| 5110 | [cliques network · source potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5110) |
+| 5111 | [cliques network · source potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5111) |
+| 5112 | [cliques network · source potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5112) |
+| 5113 | [cliques network · source potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5113) |
+| 5114 | [cliques network · source potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5114) |
+| 5115 | [cliques network · source potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5115) |
+| 5116 | [cliques network · source potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5116) |
+| 5117 | [cliques network · source potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5117) |
+| 5118 | [cliques network · source potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5118) |
+| 5119 | [cliques network · source potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5119) |
+| 5120 | [cliques network · source potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5120) |
+| 5121 | [cliques network · source potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5121) |
+| 5122 | [cliques network · source potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5122) |
+| 5123 | [cliques network · source potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5123) |
+| 5124 | [cliques network · source potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5124) |
+| 5125 | [cliques network · source potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5125) |
+| 5126 | [cliques network · source potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5126) |
+| 5127 | [cliques network · source potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5127) |
+| 5128 | [cliques network · source potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5128) |
+| 5129 | [cliques network · source potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5129) |
+| 5130 | [cliques network · source potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5130) |
+| 5131 | [cliques network · source potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5131) |
+| 5132 | [cliques network · source potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5132) |
+| 5133 | [cliques network · receiver potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5133) |
+| 5134 | [cliques network · receiver potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5134) |
+| 5135 | [cliques network · receiver potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5135) |
+| 5136 | [cliques network · receiver potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5136) |
+| 5137 | [cliques network · receiver potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5137) |
+| 5138 | [cliques network · receiver potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5138) |
+| 5139 | [cliques network · receiver potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5139) |
+| 5140 | [cliques network · receiver potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5140) |
+| 5141 | [cliques network · receiver potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5141) |
+| 5142 | [cliques network · receiver potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5142) |
+| 5143 | [cliques network · receiver potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5143) |
+| 5144 | [cliques network · receiver potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5144) |
+| 5145 | [cliques network · receiver potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5145) |
+| 5146 | [cliques network · receiver potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5146) |
+| 5147 | [cliques network · receiver potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5147) |
+| 5148 | [cliques network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5148) |
+| 5149 | [cliques network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5149) |
+| 5150 | [cliques network · receiver potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5150) |
+| 5151 | [cliques network · receiver potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5151) |
+| 5152 | [cliques network · receiver potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5105_5154.md#phase-5152) |
+| 5153 | [cliques network · receiver potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5105_5154.md#phase-5153) |
+| 5154 | [cliques network · receiver potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5105_5154.md#phase-5154) |
+| 5155 | [cliques network · receiver potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5155) |
+| 5156 | [cliques network · receiver potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5156) |
+| 5157 | [cliques network · receiver potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5157) |
+| 5158 | [cliques network · receiver potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5158) |
+| 5159 | [cliques network · receiver potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5159) |
+| 5160 | [cliques network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5160) |
+| 5161 | [cliques network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5161) |
+| 5162 | [cliques network · receiver potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5162) |
+| 5163 | [cliques network · receiver potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5163) |
+| 5164 | [cliques network · receiver potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5164) |
+| 5165 | [cliques network · receiver potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5165) |
+| 5166 | [cliques network · receiver potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5166) |
+| 5167 | [cliques network · receiver potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5167) |
+| 5168 | [cliques network · receiver potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5168) |
+| 5169 | [cliques network · receiver potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5169) |
+| 5170 | [cliques network · receiver potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5170) |
+| 5171 | [cliques network · receiver potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5171) |
+| 5172 | [cliques network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5172) |
+| 5173 | [cliques network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5173) |
+| 5174 | [cliques network · receiver potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5174) |
+| 5175 | [cliques network · receiver potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5175) |
+| 5176 | [cliques network · receiver potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5176) |
+| 5177 | [cliques network · receiver potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5177) |
+| 5178 | [cliques network · receiver potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5178) |
+| 5179 | [cliques network · receiver potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5179) |
+| 5180 | [cliques network · receiver potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5180) |
+| 5181 | [cliques network · even potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5181) |
+| 5182 | [cliques network · even potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5182) |
+| 5183 | [cliques network · even potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5183) |
+| 5184 | [cliques network · even potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5184) |
+| 5185 | [cliques network · even potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5185) |
+| 5186 | [cliques network · even potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5186) |
+| 5187 | [cliques network · even potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5187) |
+| 5188 | [cliques network · even potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5188) |
+| 5189 | [cliques network · even potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5189) |
+| 5190 | [cliques network · even potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5190) |
+| 5191 | [cliques network · even potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5191) |
+| 5192 | [cliques network · even potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5192) |
+| 5193 | [cliques network · even potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5193) |
+| 5194 | [cliques network · even potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5194) |
+| 5195 | [cliques network · even potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5195) |
+| 5196 | [cliques network · even potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5196) |
+| 5197 | [cliques network · even potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5197) |
+| 5198 | [cliques network · even potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5198) |
+| 5199 | [cliques network · even potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5199) |
+| 5200 | [cliques network · even potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5200) |
+| 5201 | [cliques network · even potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5201) |
+| 5202 | [cliques network · even potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5155_5204.md#phase-5202) |
+| 5203 | [cliques network · even potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5155_5204.md#phase-5203) |
+| 5204 | [cliques network · even potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5155_5204.md#phase-5204) |
+| 5205 | [cliques network · even potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5205) |
+| 5206 | [cliques network · even potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5206) |
+| 5207 | [cliques network · even potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5207) |
+| 5208 | [cliques network · even potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5208) |
+| 5209 | [cliques network · even potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5209) |
+| 5210 | [cliques network · even potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5210) |
+| 5211 | [cliques network · even potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5211) |
+| 5212 | [cliques network · even potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5212) |
+| 5213 | [cliques network · even potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5213) |
+| 5214 | [cliques network · even potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5214) |
+| 5215 | [cliques network · even potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5215) |
+| 5216 | [cliques network · even potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5216) |
+| 5217 | [cliques network · even potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5217) |
+| 5218 | [cliques network · even potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5218) |
+| 5219 | [cliques network · even potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5219) |
+| 5220 | [cliques network · even potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5220) |
+| 5221 | [cliques network · even potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5221) |
+| 5222 | [cliques network · even potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5222) |
+| 5223 | [cliques network · even potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5223) |
+| 5224 | [cliques network · even potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5224) |
+| 5225 | [cliques network · even potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5225) |
+| 5226 | [cliques network · even potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5226) |
+| 5227 | [cliques network · even potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5227) |
+| 5228 | [cliques network · even potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5228) |
+| 5229 | [cliques network · uniform potassium, +0 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5229) |
+| 5230 | [cliques network · uniform potassium, +0 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5230) |
+| 5231 | [cliques network · uniform potassium, +0 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5231) |
+| 5232 | [cliques network · uniform potassium, +0 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5232) |
+| 5233 | [cliques network · uniform potassium, +0 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5233) |
+| 5234 | [cliques network · uniform potassium, +0 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5234) |
+| 5235 | [cliques network · uniform potassium, +0 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5235) |
+| 5236 | [cliques network · uniform potassium, +0 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5236) |
+| 5237 | [cliques network · uniform potassium, +0 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5237) |
+| 5238 | [cliques network · uniform potassium, +0 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5238) |
+| 5239 | [cliques network · uniform potassium, +0 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5239) |
+| 5240 | [cliques network · uniform potassium, +0 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5240) |
+| 5241 | [cliques network · uniform potassium, +0.2 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5241) |
+| 5242 | [cliques network · uniform potassium, +0.2 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5242) |
+| 5243 | [cliques network · uniform potassium, +0.2 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5243) |
+| 5244 | [cliques network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5244) |
+| 5245 | [cliques network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5245) |
+| 5246 | [cliques network · uniform potassium, +0.2 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5246) |
+| 5247 | [cliques network · uniform potassium, +0.2 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5247) |
+| 5248 | [cliques network · uniform potassium, +0.2 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5248) |
+| 5249 | [cliques network · uniform potassium, +0.2 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5249) |
+| 5250 | [cliques network · uniform potassium, +0.2 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5250) |
+| 5251 | [cliques network · uniform potassium, +0.2 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5251) |
+| 5252 | [cliques network · uniform potassium, +0.2 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5205_5254.md#phase-5252) |
+| 5253 | [cliques network · uniform potassium, +0.4 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5205_5254.md#phase-5253) |
+| 5254 | [cliques network · uniform potassium, +0.4 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5205_5254.md#phase-5254) |
+| 5255 | [cliques network · uniform potassium, +0.4 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5255) |
+| 5256 | [cliques network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5255_5304.md#phase-5256) |
+| 5257 | [cliques network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5255_5304.md#phase-5257) |
+| 5258 | [cliques network · uniform potassium, +0.4 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5258) |
+| 5259 | [cliques network · uniform potassium, +0.4 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5255_5304.md#phase-5259) |
+| 5260 | [cliques network · uniform potassium, +0.4 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5255_5304.md#phase-5260) |
+| 5261 | [cliques network · uniform potassium, +0.4 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5261) |
+| 5262 | [cliques network · uniform potassium, +0.4 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5255_5304.md#phase-5262) |
+| 5263 | [cliques network · uniform potassium, +0.4 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5255_5304.md#phase-5263) |
+| 5264 | [cliques network · uniform potassium, +0.4 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5264) |
+| 5265 | [cliques network · uniform potassium, +0.8 mM mean, coupling 0, interval 2 ms](notes/ion_action/phases_5255_5304.md#phase-5265) |
+| 5266 | [cliques network · uniform potassium, +0.8 mM mean, coupling 0, interval 8 ms](notes/ion_action/phases_5255_5304.md#phase-5266) |
+| 5267 | [cliques network · uniform potassium, +0.8 mM mean, coupling 0, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5267) |
+| 5268 | [cliques network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 2 ms](notes/ion_action/phases_5255_5304.md#phase-5268) |
+| 5269 | [cliques network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 8 ms](notes/ion_action/phases_5255_5304.md#phase-5269) |
+| 5270 | [cliques network · uniform potassium, +0.8 mM mean, coupling 0.25, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5270) |
+| 5271 | [cliques network · uniform potassium, +0.8 mM mean, coupling 1, interval 2 ms](notes/ion_action/phases_5255_5304.md#phase-5271) |
+| 5272 | [cliques network · uniform potassium, +0.8 mM mean, coupling 1, interval 8 ms](notes/ion_action/phases_5255_5304.md#phase-5272) |
+| 5273 | [cliques network · uniform potassium, +0.8 mM mean, coupling 1, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5273) |
+| 5274 | [cliques network · uniform potassium, +0.8 mM mean, coupling 3, interval 2 ms](notes/ion_action/phases_5255_5304.md#phase-5274) |
+| 5275 | [cliques network · uniform potassium, +0.8 mM mean, coupling 3, interval 8 ms](notes/ion_action/phases_5255_5304.md#phase-5275) |
+| 5276 | [cliques network · uniform potassium, +0.8 mM mean, coupling 3, interval 18 ms](notes/ion_action/phases_5255_5304.md#phase-5276) |
+| 5277 | [Forward transport · 2 hops, 1 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5277) |
+| 5278 | [Reverse transport · 2 hops, 1 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5278) |
+| 5279 | [Forward transport · 2 hops, 1 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5279) |
+| 5280 | [Reverse transport · 2 hops, 1 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5280) |
+| 5281 | [Forward transport · 2 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5255_5304.md#phase-5281) |
+| 5282 | [Reverse transport · 2 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5255_5304.md#phase-5282) |
+| 5283 | [Forward transport · 2 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5255_5304.md#phase-5283) |
+| 5284 | [Reverse transport · 2 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5255_5304.md#phase-5284) |
+| 5285 | [Forward transport · 2 hops, 2 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5285) |
+| 5286 | [Reverse transport · 2 hops, 2 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5286) |
+| 5287 | [Forward transport · 2 hops, 2 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5287) |
+| 5288 | [Reverse transport · 2 hops, 2 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5288) |
+| 5289 | [Forward transport · 2 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5255_5304.md#phase-5289) |
+| 5290 | [Reverse transport · 2 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5255_5304.md#phase-5290) |
+| 5291 | [Forward transport · 2 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5255_5304.md#phase-5291) |
+| 5292 | [Reverse transport · 2 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5255_5304.md#phase-5292) |
+| 5293 | [Forward transport · 2 hops, 4 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5293) |
+| 5294 | [Reverse transport · 2 hops, 4 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5294) |
+| 5295 | [Forward transport · 2 hops, 4 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5295) |
+| 5296 | [Reverse transport · 2 hops, 4 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5296) |
+| 5297 | [Forward transport · 2 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5255_5304.md#phase-5297) |
+| 5298 | [Reverse transport · 2 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5255_5304.md#phase-5298) |
+| 5299 | [Forward transport · 2 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5255_5304.md#phase-5299) |
+| 5300 | [Reverse transport · 2 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5255_5304.md#phase-5300) |
+| 5301 | [Forward transport · 2 hops, 8 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5301) |
+| 5302 | [Reverse transport · 2 hops, 8 ticks per link, single input](notes/ion_action/phases_5255_5304.md#phase-5302) |
+| 5303 | [Forward transport · 2 hops, 8 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5303) |
+| 5304 | [Reverse transport · 2 hops, 8 ticks per link, pair input](notes/ion_action/phases_5255_5304.md#phase-5304) |
+| 5305 | [Forward transport · 2 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5305) |
+| 5306 | [Reverse transport · 2 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5306) |
+| 5307 | [Forward transport · 2 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5307) |
+| 5308 | [Reverse transport · 2 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5308) |
+| 5309 | [Forward transport · 4 hops, 1 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5309) |
+| 5310 | [Reverse transport · 4 hops, 1 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5310) |
+| 5311 | [Forward transport · 4 hops, 1 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5311) |
+| 5312 | [Reverse transport · 4 hops, 1 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5312) |
+| 5313 | [Forward transport · 4 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5313) |
+| 5314 | [Reverse transport · 4 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5314) |
+| 5315 | [Forward transport · 4 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5315) |
+| 5316 | [Reverse transport · 4 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5316) |
+| 5317 | [Forward transport · 4 hops, 2 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5317) |
+| 5318 | [Reverse transport · 4 hops, 2 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5318) |
+| 5319 | [Forward transport · 4 hops, 2 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5319) |
+| 5320 | [Reverse transport · 4 hops, 2 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5320) |
+| 5321 | [Forward transport · 4 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5321) |
+| 5322 | [Reverse transport · 4 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5322) |
+| 5323 | [Forward transport · 4 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5323) |
+| 5324 | [Reverse transport · 4 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5324) |
+| 5325 | [Forward transport · 4 hops, 4 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5325) |
+| 5326 | [Reverse transport · 4 hops, 4 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5326) |
+| 5327 | [Forward transport · 4 hops, 4 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5327) |
+| 5328 | [Reverse transport · 4 hops, 4 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5328) |
+| 5329 | [Forward transport · 4 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5329) |
+| 5330 | [Reverse transport · 4 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5330) |
+| 5331 | [Forward transport · 4 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5331) |
+| 5332 | [Reverse transport · 4 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5332) |
+| 5333 | [Forward transport · 4 hops, 8 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5333) |
+| 5334 | [Reverse transport · 4 hops, 8 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5334) |
+| 5335 | [Forward transport · 4 hops, 8 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5335) |
+| 5336 | [Reverse transport · 4 hops, 8 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5336) |
+| 5337 | [Forward transport · 4 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5337) |
+| 5338 | [Reverse transport · 4 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5338) |
+| 5339 | [Forward transport · 4 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5339) |
+| 5340 | [Reverse transport · 4 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5340) |
+| 5341 | [Forward transport · 8 hops, 1 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5341) |
+| 5342 | [Reverse transport · 8 hops, 1 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5342) |
+| 5343 | [Forward transport · 8 hops, 1 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5343) |
+| 5344 | [Reverse transport · 8 hops, 1 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5344) |
+| 5345 | [Forward transport · 8 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5345) |
+| 5346 | [Reverse transport · 8 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5346) |
+| 5347 | [Forward transport · 8 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5347) |
+| 5348 | [Reverse transport · 8 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5305_5354.md#phase-5348) |
+| 5349 | [Forward transport · 8 hops, 2 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5349) |
+| 5350 | [Reverse transport · 8 hops, 2 ticks per link, single input](notes/ion_action/phases_5305_5354.md#phase-5350) |
+| 5351 | [Forward transport · 8 hops, 2 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5351) |
+| 5352 | [Reverse transport · 8 hops, 2 ticks per link, pair input](notes/ion_action/phases_5305_5354.md#phase-5352) |
+| 5353 | [Forward transport · 8 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5353) |
+| 5354 | [Reverse transport · 8 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5305_5354.md#phase-5354) |
+| 5355 | [Forward transport · 8 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5355) |
+| 5356 | [Reverse transport · 8 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5356) |
+| 5357 | [Forward transport · 8 hops, 4 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5357) |
+| 5358 | [Reverse transport · 8 hops, 4 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5358) |
+| 5359 | [Forward transport · 8 hops, 4 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5359) |
+| 5360 | [Reverse transport · 8 hops, 4 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5360) |
+| 5361 | [Forward transport · 8 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5361) |
+| 5362 | [Reverse transport · 8 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5362) |
+| 5363 | [Forward transport · 8 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5363) |
+| 5364 | [Reverse transport · 8 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5364) |
+| 5365 | [Forward transport · 8 hops, 8 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5365) |
+| 5366 | [Reverse transport · 8 hops, 8 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5366) |
+| 5367 | [Forward transport · 8 hops, 8 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5367) |
+| 5368 | [Reverse transport · 8 hops, 8 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5368) |
+| 5369 | [Forward transport · 8 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5369) |
+| 5370 | [Reverse transport · 8 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5370) |
+| 5371 | [Forward transport · 8 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5371) |
+| 5372 | [Reverse transport · 8 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5372) |
+| 5373 | [Forward transport · 16 hops, 1 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5373) |
+| 5374 | [Reverse transport · 16 hops, 1 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5374) |
+| 5375 | [Forward transport · 16 hops, 1 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5375) |
+| 5376 | [Reverse transport · 16 hops, 1 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5376) |
+| 5377 | [Forward transport · 16 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5377) |
+| 5378 | [Reverse transport · 16 hops, 1 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5378) |
+| 5379 | [Forward transport · 16 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5379) |
+| 5380 | [Reverse transport · 16 hops, 1 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5380) |
+| 5381 | [Forward transport · 16 hops, 2 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5381) |
+| 5382 | [Reverse transport · 16 hops, 2 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5382) |
+| 5383 | [Forward transport · 16 hops, 2 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5383) |
+| 5384 | [Reverse transport · 16 hops, 2 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5384) |
+| 5385 | [Forward transport · 16 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5385) |
+| 5386 | [Reverse transport · 16 hops, 2 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5386) |
+| 5387 | [Forward transport · 16 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5387) |
+| 5388 | [Reverse transport · 16 hops, 2 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5388) |
+| 5389 | [Forward transport · 16 hops, 4 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5389) |
+| 5390 | [Reverse transport · 16 hops, 4 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5390) |
+| 5391 | [Forward transport · 16 hops, 4 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5391) |
+| 5392 | [Reverse transport · 16 hops, 4 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5392) |
+| 5393 | [Forward transport · 16 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5393) |
+| 5394 | [Reverse transport · 16 hops, 4 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5394) |
+| 5395 | [Forward transport · 16 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5395) |
+| 5396 | [Reverse transport · 16 hops, 4 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5396) |
+| 5397 | [Forward transport · 16 hops, 8 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5397) |
+| 5398 | [Reverse transport · 16 hops, 8 ticks per link, single input](notes/ion_action/phases_5355_5404.md#phase-5398) |
+| 5399 | [Forward transport · 16 hops, 8 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5399) |
+| 5400 | [Reverse transport · 16 hops, 8 ticks per link, pair input](notes/ion_action/phases_5355_5404.md#phase-5400) |
+| 5401 | [Forward transport · 16 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5401) |
+| 5402 | [Reverse transport · 16 hops, 8 ticks per link, periodic input](notes/ion_action/phases_5355_5404.md#phase-5402) |
+| 5403 | [Forward transport · 16 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5403) |
+| 5404 | [Reverse transport · 16 hops, 8 ticks per link, irregular input](notes/ion_action/phases_5355_5404.md#phase-5404) |
+| 5405 | [The original action hypothesis · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5405) |
+| 5406 | [The original action hypothesis · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5406) |
+| 5407 | [The original action hypothesis · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5407) |
+| 5408 | [The original action hypothesis · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5408) |
+| 5409 | [The original action hypothesis · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5409) |
+| 5410 | [Membrane excitability · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5410) |
+| 5411 | [Membrane excitability · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5411) |
+| 5412 | [Membrane excitability · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5412) |
+| 5413 | [Membrane excitability · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5413) |
+| 5414 | [Membrane excitability · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5414) |
+| 5415 | [Extracellular ions and arousal · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5415) |
+| 5416 | [Extracellular ions and arousal · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5416) |
+| 5417 | [Extracellular ions and arousal · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5417) |
+| 5418 | [Extracellular ions and arousal · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5418) |
+| 5419 | [Extracellular ions and arousal · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5419) |
+| 5420 | [The awakening reporter · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5420) |
+| 5421 | [The awakening reporter · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5421) |
+| 5422 | [The awakening reporter · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5422) |
+| 5423 | [The awakening reporter · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5423) |
+| 5424 | [The awakening reporter · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5424) |
+| 5425 | [Temporal order and memory · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5425) |
+| 5426 | [Temporal order and memory · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5426) |
+| 5427 | [Temporal order and memory · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5427) |
+| 5428 | [Temporal order and memory · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5428) |
+| 5429 | [Temporal order and memory · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5429) |
+| 5430 | [Ordinary and spherical coordinates · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5430) |
+| 5431 | [Ordinary and spherical coordinates · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5431) |
+| 5432 | [Ordinary and spherical coordinates · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5432) |
+| 5433 | [Ordinary and spherical coordinates · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5433) |
+| 5434 | [Ordinary and spherical coordinates · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5434) |
+| 5435 | [Transport, ancestry and assembly · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5435) |
+| 5436 | [Transport, ancestry and assembly · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5436) |
+| 5437 | [Transport, ancestry and assembly · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5437) |
+| 5438 | [Transport, ancestry and assembly · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5438) |
+| 5439 | [Transport, ancestry and assembly · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5439) |
+| 5440 | [Interpersonal coupling · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5440) |
+| 5441 | [Interpersonal coupling · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5441) |
+| 5442 | [Interpersonal coupling · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5442) |
+| 5443 | [Interpersonal coupling · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5443) |
+| 5444 | [Interpersonal coupling · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5444) |
+| 5445 | [Machine implementation · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5445) |
+| 5446 | [Machine implementation · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5446) |
+| 5447 | [Machine implementation · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5447) |
+| 5448 | [Machine implementation · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5448) |
+| 5449 | [Machine implementation · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5449) |
+| 5450 | [The subject of experience · Operational definition](notes/ion_action/phases_5405_5454.md#phase-5450) |
+| 5451 | [The subject of experience · Evidence review](notes/ion_action/phases_5405_5454.md#phase-5451) |
+| 5452 | [The subject of experience · Alternative explanation](notes/ion_action/phases_5405_5454.md#phase-5452) |
+| 5453 | [The subject of experience · Falsification test](notes/ion_action/phases_5405_5454.md#phase-5453) |
+| 5454 | [The subject of experience · Follow-up design](notes/ion_action/phases_5405_5454.md#phase-5454) |
+| 5455 | [K group · half-width 0.25 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5455) |
+| 5456 | [K group · half-width 0.25 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5456) |
+| 5457 | [K group · half-width 0.25 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5457) |
+| 5458 | [K group · half-width 0.25 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5458) |
+| 5459 | [K group · half-width 0.5 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5459) |
+| 5460 | [K group · half-width 0.5 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5460) |
+| 5461 | [K group · half-width 0.5 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5461) |
+| 5462 | [K group · half-width 0.5 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5462) |
+| 5463 | [K group · half-width 1 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5463) |
+| 5464 | [K group · half-width 1 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5464) |
+| 5465 | [K group · half-width 1 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5465) |
+| 5466 | [K group · half-width 1 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5466) |
+| 5467 | [K group · half-width 2 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5467) |
+| 5468 | [K group · half-width 2 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5468) |
+| 5469 | [K group · half-width 2 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5469) |
+| 5470 | [K group · half-width 2 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5470) |
+| 5471 | [K group · half-width 4 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5471) |
+| 5472 | [K group · half-width 4 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5472) |
+| 5473 | [K group · half-width 4 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5473) |
+| 5474 | [K group · half-width 4 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5474) |
+| 5475 | [Na group · half-width 0.25 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5475) |
+| 5476 | [Na group · half-width 0.25 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5476) |
+| 5477 | [Na group · half-width 0.25 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5477) |
+| 5478 | [Na group · half-width 0.25 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5478) |
+| 5479 | [Na group · half-width 0.5 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5479) |
+| 5480 | [Na group · half-width 0.5 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5480) |
+| 5481 | [Na group · half-width 0.5 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5481) |
+| 5482 | [Na group · half-width 0.5 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5482) |
+| 5483 | [Na group · half-width 1 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5483) |
+| 5484 | [Na group · half-width 1 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5484) |
+| 5485 | [Na group · half-width 1 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5485) |
+| 5486 | [Na group · half-width 1 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5486) |
+| 5487 | [Na group · half-width 2 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5487) |
+| 5488 | [Na group · half-width 2 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5488) |
+| 5489 | [Na group · half-width 2 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5489) |
+| 5490 | [Na group · half-width 2 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5490) |
+| 5491 | [Na group · half-width 4 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5491) |
+| 5492 | [Na group · half-width 4 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5492) |
+| 5493 | [Na group · half-width 4 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5493) |
+| 5494 | [Na group · half-width 4 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5494) |
+| 5495 | [Ca group · half-width 0.25 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5495) |
+| 5496 | [Ca group · half-width 0.25 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5496) |
+| 5497 | [Ca group · half-width 0.25 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5497) |
+| 5498 | [Ca group · half-width 0.25 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5498) |
+| 5499 | [Ca group · half-width 0.5 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5499) |
+| 5500 | [Ca group · half-width 0.5 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5500) |
+| 5501 | [Ca group · half-width 0.5 nm, background 50 mM](notes/ion_action/phases_5455_5504.md#phase-5501) |
+| 5502 | [Ca group · half-width 0.5 nm, background 150 mM](notes/ion_action/phases_5455_5504.md#phase-5502) |
+| 5503 | [Ca group · half-width 1 nm, background 1 mM](notes/ion_action/phases_5455_5504.md#phase-5503) |
+| 5504 | [Ca group · half-width 1 nm, background 10 mM](notes/ion_action/phases_5455_5504.md#phase-5504) |
+| 5505 | [Ca group · half-width 1 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5505) |
+| 5506 | [Ca group · half-width 1 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5506) |
+| 5507 | [Ca group · half-width 2 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5507) |
+| 5508 | [Ca group · half-width 2 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5508) |
+| 5509 | [Ca group · half-width 2 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5509) |
+| 5510 | [Ca group · half-width 2 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5510) |
+| 5511 | [Ca group · half-width 4 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5511) |
+| 5512 | [Ca group · half-width 4 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5512) |
+| 5513 | [Ca group · half-width 4 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5513) |
+| 5514 | [Ca group · half-width 4 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5514) |
+| 5515 | [Mg group · half-width 0.25 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5515) |
+| 5516 | [Mg group · half-width 0.25 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5516) |
+| 5517 | [Mg group · half-width 0.25 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5517) |
+| 5518 | [Mg group · half-width 0.25 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5518) |
+| 5519 | [Mg group · half-width 0.5 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5519) |
+| 5520 | [Mg group · half-width 0.5 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5520) |
+| 5521 | [Mg group · half-width 0.5 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5521) |
+| 5522 | [Mg group · half-width 0.5 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5522) |
+| 5523 | [Mg group · half-width 1 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5523) |
+| 5524 | [Mg group · half-width 1 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5524) |
+| 5525 | [Mg group · half-width 1 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5525) |
+| 5526 | [Mg group · half-width 1 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5526) |
+| 5527 | [Mg group · half-width 2 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5527) |
+| 5528 | [Mg group · half-width 2 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5528) |
+| 5529 | [Mg group · half-width 2 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5529) |
+| 5530 | [Mg group · half-width 2 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5530) |
+| 5531 | [Mg group · half-width 4 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5531) |
+| 5532 | [Mg group · half-width 4 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5532) |
+| 5533 | [Mg group · half-width 4 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5533) |
+| 5534 | [Mg group · half-width 4 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5534) |
+| 5535 | [KCl group · half-width 0.25 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5535) |
+| 5536 | [KCl group · half-width 0.25 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5536) |
+| 5537 | [KCl group · half-width 0.25 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5537) |
+| 5538 | [KCl group · half-width 0.25 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5538) |
+| 5539 | [KCl group · half-width 0.5 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5539) |
+| 5540 | [KCl group · half-width 0.5 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5540) |
+| 5541 | [KCl group · half-width 0.5 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5541) |
+| 5542 | [KCl group · half-width 0.5 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5542) |
+| 5543 | [KCl group · half-width 1 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5543) |
+| 5544 | [KCl group · half-width 1 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5544) |
+| 5545 | [KCl group · half-width 1 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5545) |
+| 5546 | [KCl group · half-width 1 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5546) |
+| 5547 | [KCl group · half-width 2 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5547) |
+| 5548 | [KCl group · half-width 2 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5548) |
+| 5549 | [KCl group · half-width 2 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5549) |
+| 5550 | [KCl group · half-width 2 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5550) |
+| 5551 | [KCl group · half-width 4 nm, background 1 mM](notes/ion_action/phases_5505_5554.md#phase-5551) |
+| 5552 | [KCl group · half-width 4 nm, background 10 mM](notes/ion_action/phases_5505_5554.md#phase-5552) |
+| 5553 | [KCl group · half-width 4 nm, background 50 mM](notes/ion_action/phases_5505_5554.md#phase-5553) |
+| 5554 | [KCl group · half-width 4 nm, background 150 mM](notes/ion_action/phases_5505_5554.md#phase-5554) |

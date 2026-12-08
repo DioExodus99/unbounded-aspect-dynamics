@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 5554
+
+Matched simulations produced identical daughter ion counts from different origins. Source labeling and interventions separated fragmentation, recruitment, mixed ancestry and common drive. Local ion conditions and pulse timing changed network responses. Signed temporal ordering of scalp EEG did not improve report predictions across both cohorts and both endpoints. The origin of subjective experience remains unresolved. [Results, sources and limits](notes/IONS_ACTION_3955_5554.md)
+
 ## Findings through Phase 3954
 
 Partners’ reported confidence distributions converged more in the joint-decision condition relative to their own isolated baselines. Arithmetic pooling gave slightly better forward forecasts than the sphere in both tasks. In the simulation, identical outputs arose with and without a directed connection. Direct bit counts and sphere angles agreed under intervention. These measurements leave the existence of a literal shared subject unresolved. [Report and 500 phased results](notes/INTERCONNECTED_PERSPECTIVES_3455_3954.md)
