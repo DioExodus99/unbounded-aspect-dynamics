@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 10055
+
+A species-selective reporter identified source families above chance when their compositions differed. In matched-composition controls an independent parent marker was needed. The study also reconstructs human calcium disposition and separates joint pump movement, energetic feasibility and the limits of prediction. [Full evidence and limitations](notes/ION_ROUTES_7056_10055.md)
+
 ## Findings through Phase 7055
 
 On 5,120 fresh simulated histories, accounting for variable strength and timing raised probability-sphere recovery to 95.84%. A conventional likelihood model that averaged across those variations reached 97.73%. A measured algal tracer series and an exact identity counterexample distinguish tracking a tagged population from following an individual ion. [Phase 7055](notes/PHASE_7055_MATERIAL_TRACKING.md)

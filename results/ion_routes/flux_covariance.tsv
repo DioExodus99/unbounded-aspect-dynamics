@@ -1,0 +1,5 @@
+mean_cycles_per_window	mean_na_out	mean_k_in	na_variance	k_variance	shared_covariance	independent_covariance
+0	0	0	0	0	0	0
+0.5	1.5	1	4.5	2	3	0
+1	3	2	9	4	6	0
+4	12	8	36	16	24	0

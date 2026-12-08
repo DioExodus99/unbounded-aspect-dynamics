@@ -1,0 +1,50 @@
+{
+  "phase_count": 3000,
+  "day20_young": {
+    "urine": 0.2387924550739981,
+    "endogenous_fecal": 0.14737179151053936,
+    "slow_bone": 0.3653778713559652,
+    "pool1": 0.013516476295007766,
+    "pool2": 0.015120165817241255,
+    "pool3": 0.04607032398307437,
+    "pool4": 0.17375091596417028
+  },
+  "human_tv": {
+    "reference": {
+      "standard_tv": 0.1069541132587313,
+      "sphere_tv": 0.10717074762776929
+    },
+    "pilot": {
+      "standard_tv": 0.08119999403799695,
+      "sphere_tv": 0.0790334231888997
+    }
+  },
+  "measured_urine_share_error": {
+    "reference": {
+      "standard_error": 0.08313382982946299,
+      "sphere_error": 0.08423989116942623
+    },
+    "pilot": {
+      "standard_error": 0.038560941555597306,
+      "sphere_error": 0.042911589091501
+    }
+  },
+  "daily_urine_young": 0.275,
+  "daily_feces_young": 0.739,
+  "forward_feasible": 507,
+  "work_range": [
+    23.168156093879187,
+    50.09852673490376
+  ],
+  "positive_blocked_true_effects": {
+    "memory": 0,
+    "common": 0,
+    "mediated": 0,
+    "injected": 216
+  },
+  "generator_max_tv": 2.2453826992174797e-16,
+  "carrier_max_tv": 0.0,
+  "positive_intervention_tv": 288,
+  "positive_deterministic_perfect_readout": 48,
+  "joint_bounds_checked": 48
+}
