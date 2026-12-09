@@ -7133,3 +7133,16 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phase 10058
 
 [Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md)
+
+## Phases 10059–13058
+
+[Phases 10059–13058 · When does sodium actually leave?](notes/PUMP_SERIES_10059_13058.md)
+
+| Phases | Results for every phase |
+| --- | --- |
+| 10059–11058 | [early results](results/pump_series/early.tsv) |
+| 11059–11558 | [bins results](results/pump_series/bins.tsv) |
+| 11559–12058 | [tracks results](results/pump_series/tracks.tsv) |
+| 12059–13058 | [structures results](results/pump_series/structures.tsv) |
+
+[All 3,000 indexed perspectives with questions and answers](results/pump_series/seven_questions.tsv.gz)

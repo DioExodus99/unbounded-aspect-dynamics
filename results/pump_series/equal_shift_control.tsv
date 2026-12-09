@@ -1,0 +1,3 @@
+group	retinal_shift_A	median_angle_rad	median_raw_radial_A
+closest_50	0.5	0.01518116625	0.285521796
+furthest_50	0.5	0.003771025435	0.2234785211

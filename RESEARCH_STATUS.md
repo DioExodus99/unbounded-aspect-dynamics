@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 13058
+
+[Phases 10059–13058 · When does sodium actually leave?](notes/PUMP_SERIES_10059_13058.md) found 12 of 13 binding/dissociation events at 20° to below 40°, a region containing 42.8% of sampled time. Early rotation failed to beat event frequency on average. A geometric control revealed that the proportional sphere reading is sensitive to proximity.
+
 ## Findings through Phase 10058
 
 [Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md) compares future contact-loss forecasts between two published simulated release tracks. The water-versus-protein contact angle beat training prevalence on both runs. Additional features failed to improve both directions.
