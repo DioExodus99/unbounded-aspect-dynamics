@@ -7176,3 +7176,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 16159–17158 · Ion-pair clocks and seen/unseen reports](notes/KINETICS_VISIBILITY_16159_17158.md)
 
 [All 1,000 phase results](results/kinetics_visibility/phases.tsv) · [7,000 perspective questions and answers](results/kinetics_visibility/questions.tsv.gz) · [Protocol and source files](reproducibility/kinetics_visibility/README.md)
+
+## Phases 17159–17166
+
+[Phases 17159–17166 · Can sphere math predict ion-contact duration?](notes/NACL_CONTACTS_17159_17166.md)
+
+[Phase and subset scores](results/nacl_contacts/scores.tsv) · [Matched clock results](results/nacl_contacts/matched_clocks.tsv) · [Eight questions per phase](results/nacl_contacts/questions.tsv)

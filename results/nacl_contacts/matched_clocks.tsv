@@ -1,0 +1,3 @@
+partition	entries	native_mean_ps	coarse_mean_ps	mean_extra_ps	median_extra_ps	missed_by_first_10ps	delayed_beyond_rounding	test_horizon_ps
+train	364	7.83791208791	15.8516483516	8.01373626374	7	39	49	100
+test	224	6.71875	14.5535714286	7.83482142857	7	23	30	100

@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 17166
+
+[Phases 17159–17166 · Can sphere math predict ion-contact duration?](notes/NACL_CONTACTS_17159_17166.md) found a primary mean error of 0.85 ps for ordinary fitting and 1.21 ps for the sphere. For 224 matched cluster entries, inspecting every 10 ps increased the mean time to first recorded separation from 6.72 to 14.55 ps.
+
 ## Findings through Phase 17158
 
 [Phases 16159–17158 · Ion-pair clocks and seen/unseen reports](notes/KINETICS_VISIBILITY_16159_17158.md) — Both representations recovered the model lifetime in all 40 primary cohorts. Across two open vision datasets, the task condition improved forecasts of reported visibility and the choice of geometry had little effect.

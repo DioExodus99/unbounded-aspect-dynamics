@@ -1,0 +1,65 @@
+phase	perspective	question	answer
+17159	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17159	What	What ends this clock?	Distance exceeds 3.48 Å for 1 consecutive saved frame(s), dated to the first outside frame.
+17159	Where	Where are the observations?	The periodic coordinate trajectory.
+17159	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17159	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17159	How	How many observations train and score the forecast?	328 training and 203 test entries.
+17159	If	If raw training survival predicts the later mean, what is its error?	1.0729 ps.
+17159	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 1.2054 ps, ordinary 0.8527 ps.
+17160	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17160	What	What ends this clock?	Distance exceeds 3.48 Å for 2 consecutive saved frame(s), dated to the first outside frame.
+17160	Where	Where are the observations?	The periodic coordinate trajectory.
+17160	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17160	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17160	How	How many observations train and score the forecast?	304 training and 191 test entries.
+17160	If	If raw training survival predicts the later mean, what is its error?	2.3839 ps.
+17160	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 2.6552 ps, ordinary 1.8619 ps.
+17161	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17161	What	What ends this clock?	Distance exceeds 3.2 Å for 1 consecutive saved frame(s), dated to the first outside frame.
+17161	Where	Where are the observations?	The periodic coordinate trajectory.
+17161	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17161	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17161	How	How many observations train and score the forecast?	304 training and 195 test entries.
+17161	If	If raw training survival predicts the later mean, what is its error?	1.2254 ps.
+17161	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 1.1659 ps, ordinary 1.1019 ps.
+17162	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17162	What	What ends this clock?	Distance exceeds 3.2 Å for 2 consecutive saved frame(s), dated to the first outside frame.
+17162	Where	Where are the observations?	The periodic coordinate trajectory.
+17162	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17162	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17162	How	How many observations train and score the forecast?	281 training and 183 test entries.
+17162	If	If raw training survival predicts the later mean, what is its error?	2.5718 ps.
+17162	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 2.7190 ps, ordinary 2.1158 ps.
+17163	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17163	What	What ends this clock?	Distance exceeds 4 Å for 1 consecutive saved frame(s), dated to the first outside frame.
+17163	Where	Where are the observations?	The periodic coordinate trajectory.
+17163	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17163	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17163	How	How many observations train and score the forecast?	416 training and 260 test entries.
+17163	If	If raw training survival predicts the later mean, what is its error?	1.0625 ps.
+17163	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 1.3540 ps, ordinary 0.6242 ps.
+17164	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17164	What	What ends this clock?	Distance exceeds 4 Å for 2 consecutive saved frame(s), dated to the first outside frame.
+17164	Where	Where are the observations?	The periodic coordinate trajectory.
+17164	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17164	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17164	How	How many observations train and score the forecast?	382 training and 240 test entries.
+17164	If	If raw training survival predicts the later mean, what is its error?	1.7679 ps.
+17164	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 2.2398 ps, ordinary 0.9457 ps.
+17165	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17165	What	What ends this clock?	The pair first has different recorded cluster IDs on the 1 ps clock.
+17165	Where	Where are the observations?	The public aggregate labels.
+17165	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17165	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17165	How	How many observations train and score the forecast?	364 training and 224 test entries.
+17165	If	If raw training survival predicts the later mean, what is its error?	1.1192 ps.
+17165	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 1.3523 ps, ordinary 0.8627 ps.
+17166	Who	Who is tracked?	Identified Na and Cl ions in the public aqueous simulation.
+17166	What	What ends this clock?	The pair first has different recorded cluster IDs on the 10 ps clock.
+17166	Where	Where are the observations?	The public aggregate labels.
+17166	Why	Why restrict the duration to 100 ps?	Every eligible entry has the same complete observation window.
+17166	When	When is scoring done?	Only entry anchors in the later segment, with 100 ps remaining.
+17166	How	How many observations train and score the forecast?	364 training and 224 test entries.
+17166	If	If raw training survival predicts the later mean, what is its error?	1.2981 ps.
+17166	Can	Can the sphere reduce absolute mean error relative to ordinary fitting in this phase?	No. Sphere 1.4840 ps, ordinary 1.0125 ps.
