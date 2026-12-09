@@ -1,0 +1,2 @@
+frames	max_distance_error_A	max_angle_error_rad	train_eligible	test_eligible	train_positive
+201	7.1054273576e-15	7.1054273576e-15	1798	1173	139

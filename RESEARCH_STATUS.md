@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 19167
+
+[Phases 18168–19167 · Could ions help make an experience possible?](notes/FOCAL_VIEW_18168_19167.md) found 45 contacts with a named chloride versus 146 with any chloride across 500 simulated checkpoints. In a separate visual study, 407 of 919 closely matched within-person pairs gave different reports. The human study supplies no ionic measurements, and neither branch showed a consistent forecast advantage for sphere math.
+
 ## Findings through Phase 18167
 
 [Phases 17168–18167 · Does motor rotation predict sodium contact return?](notes/PUMP_STATE_17168_18167.md) found that the frequency baseline beat both full return models. An exploratory interruption-age rule performed better in both runs, although its longest group comprised just two ongoing interruptions.

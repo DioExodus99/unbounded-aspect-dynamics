@@ -1,0 +1,4 @@
+scope	cases	target_contact	any_contact
+all	500	45	146
+recent_contact	59	5	18
+no_recent_contact	441	40	128

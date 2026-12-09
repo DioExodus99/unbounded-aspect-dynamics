@@ -7192,3 +7192,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 17168–18167 · Does motor rotation predict sodium contact return?](notes/PUMP_STATE_17168_18167.md)
 
 [All 1,000 forecasts](results/pump_state/phases.tsv) · [8,000 perspective questions](results/pump_state/questions.tsv.gz) · [Independent current measurements](results/pump_state/current_windows.tsv)
+
+## Phases 18168–19167
+
+[Could ions help make an experience possible?](notes/FOCAL_VIEW_18168_19167.md)
+
+[All 1,000 forecasts](results/focal_view/phases.tsv) · [8,000 perspective questions](results/focal_view/questions.tsv.gz) · [Matched visibility reports](results/focal_view/matched_stimuli.tsv)
