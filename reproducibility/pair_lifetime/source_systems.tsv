@@ -1,0 +1,6 @@
+system	salt	solvent	tau_rot_ps	kon_per_M_ns	koff_per_ns
+mg_water	MgSO4	water	152	1.8	0.011
+cd_water	CdSO4	water	154	2.3	0.009
+tba_an	Bu4NBr	acetonitrile	213	8.0	0.35
+na_an	NaClO4	acetonitrile	121	10.7	0.44
+na_dmf	NaClO4	dimethylformamide	260	4.7	1.50

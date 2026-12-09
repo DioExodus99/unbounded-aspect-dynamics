@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 15159–16158 · How long do two ions stay paired?](notes/ION_PAIR_LIFETIMES_15159_16158.md) compares published dielectric studies and 1,000 known-lifetime simulations using ordinary and spherical rate profiles.
+
 [Phases 14159–15158 · Can EEG distinguish a forgotten dream from a report of no experience?](notes/DREAM_PROBE_14159_15158.md) compares verified Finnish REM EEG and French daytime recordings with explicit experience-without-recall labels.
 
 [Phases 14059–14158 · What does a dream report measure?](notes/DREAM_CODING_14059_14158.md) uses two original study protocols to test how missing distinctions about dream recall change EEG forecast rankings.

@@ -1,0 +1,4 @@
+salt	K_1992_per_M	K_reported_plusminus	kon_1992_per_M_ns	kon_reported_plusminus	koff_1995_per_ns	koff_reported_plusminus	lifetime_1992_ns	lifetime_1995_ns	ratio_1992_to_1995	alternative_K_low	alternative_K_high	lifetime_alternative_low_ns	lifetime_alternative_high_ns
+MgSO4	164	25	2.4	0.4	0.015	0.003	68.3333333333	66.6666666667	1.025	161	174	67.0833333333	72.5
+CdSO4	269	87	1.9	0.4	0.0075	0.0014	141.578947368	133.333333333	1.06184210526	239	250	125.789473684	131.578947368
+Na2SO4	17.5	0.8	6.4	0.5	0.37	0.03	2.734375	2.7027027027	1.01171875	4.5	5.3	0.703125	0.828125

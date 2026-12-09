@@ -1,0 +1,2 @@
+cases	paired_success_difference	bootstrap_low	bootstrap_high	sphere_only	ordinary_only
+200	-0.01	-0.025	0	0	2

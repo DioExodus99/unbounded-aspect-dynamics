@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 16158
+
+[Phases 15159–16158 · How long do two ions stay paired?](notes/ION_PAIR_LIFETIMES_15159_16158.md) found sphere recovery within a factor of two in 135/200 moderate-interference simulations, versus 137/200 for ordinary fitting. Identical relaxation spectra can arise from different breakup lifetimes when rotation and the association constant are unknown. The experimental paper checks reconstruct fitted quantities and supply no independently observed breakup times.
+
 ## Findings through Phase 15158
 
 [Phases 14159–15158 · Can EEG distinguish a forgotten dream from a report of no experience?](notes/DREAM_PROBE_14159_15158.md) found 22 impressions of dreaming among 32 reports without content. Two scalp EEG readings did not improve on sleep stage and eye activity consistently across the two cohorts.

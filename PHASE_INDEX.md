@@ -7164,3 +7164,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 14159–15158 · Can EEG distinguish a forgotten dream from a report of no experience?](notes/DREAM_PROBE_14159_15158.md)
 
 [All 1,000 phase results](results/dream_probe/phases.tsv) · [7,000 questions and answers](results/dream_probe/questions.tsv.gz) · [Mask and reveal](results/dream_probe/mask_reveal.tsv)
+
+## Phases 15159–16158
+
+[Phases 15159–16158 · How long do two ions stay paired?](notes/ION_PAIR_LIFETIMES_15159_16158.md)
+
+[All 1,000 phase results](results/pair_lifetime/phases.tsv) · [7,000 perspective questions and answers](results/pair_lifetime/questions.tsv.gz) · [Paper-based cross-checks](results/pair_lifetime/figure3_fits.tsv)
