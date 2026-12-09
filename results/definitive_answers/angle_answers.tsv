@@ -1,0 +1,4 @@
+tolerance_deg	n	existence	number_of_solutions	feasible_low_deg	feasible_high_deg	angle_26_admissible	extreme_low_phase	extreme_high_phase
+20	1000	no	none	-	-	no	17174	17516
+24.1154855	1000	yes	one	26.1075685	26.1075685	no	17174	17516
+25	1000	yes	continuum	25.223054	26.992083	yes	17174	17516

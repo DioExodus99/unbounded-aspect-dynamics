@@ -1,0 +1,9 @@
+pool	ordered_set_pairs	distinct_count_pairs
+0	1	1
+1	4	4
+2	16	9
+3	64	16
+4	256	25
+5	1024	36
+6	4096	49
+7	16384	64

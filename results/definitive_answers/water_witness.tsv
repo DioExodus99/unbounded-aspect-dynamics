@@ -1,0 +1,3 @@
+sample	frame	sodium	chloride	before	after	lower	upper	actual_replaced	actual_retained	old_ids	new_ids	worst_adaptive_questions
+primary	126	667	690	2	2	0	2	0	2	218,464	218,464	2
+primary	124	667	690	2	2	0	2	2	0	218,572	374,464	2

@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) compares witnesses, counterexamples, ranges and follow-up measurements in the water-exchange, pump and visual records.
+
 [Phase 19171 · How many readings prove that one answer is impossible?](notes/QUESTION_CODES_19171.md) derives limits for circular and spherical measurements and checks one compression rule on six kinds of public data.
 
 [Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md) compares ion shapes and water exchange, publishes a verified archive of all 735 earlier result files and solves two periodic grids of over two million equations each.

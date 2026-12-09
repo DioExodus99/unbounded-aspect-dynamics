@@ -7208,3 +7208,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phase 19171
 
 [Question-dependent compression over geometry and time](notes/QUESTION_CODES_19171.md) · [General equation and proof](notes/QUESTION_CODES_THEORY.md) · [Equal spherical caps](notes/QUESTION_CODES_SPHERE.md) · [Eight perspective questions](reproducibility/question_codes/QUESTIONS.md)
+
+## Phase 19172
+
+[Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) · [Direct water-identity witnesses](results/definitive_answers/water_witness.tsv) · [Pump answers](results/definitive_answers/angle_answers.tsv) · [Follow-up costs](results/definitive_answers/probe_costs.tsv)

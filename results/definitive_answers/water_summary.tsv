@@ -1,0 +1,4 @@
+sample	n	available_oxygen_ids	unique_from_counts	ambiguous_from_counts	resolved_with_overlap	equal_counts	equal_and_swapped	maximum_binary_depth
+primary	500	222	44	456	500	218	170	2
+other_late	673	222	52	621	673	278	230	2
+all_late	1173	222	96	1077	1173	496	400	2

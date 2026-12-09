@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 19172
+
+[Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) found that the number of replaced waters was determined by a pair of counts in 44 of 500 primary checkpoints. Measuring overlap resolved all 500. At ±25°, the pump angles admit a definite range with multiple fitting representatives.
+
 ## Findings through Phase 19171
 
 [The question-dependent compression study](notes/QUESTION_CODES_19171.md) verified exact minima for specified readouts and found that retaining the entire sodium contact replay requires 3,957 codes for 4,021 states. A geometric derivation gives a finite conflict bound on a circle and no uniform bound on a two-sphere at the same ±120° tolerance. Mathematical priority is unestablished.
