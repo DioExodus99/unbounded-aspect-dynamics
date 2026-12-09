@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 15158
+
+[Phases 14159–15158 · Can EEG distinguish a forgotten dream from a report of no experience?](notes/DREAM_PROBE_14159_15158.md) found 22 impressions of dreaming among 32 reports without content. Two scalp EEG readings did not improve on sleep stage and eye activity consistently across the two cohorts.
+
 ## Findings through Phase 14158
 
 [Phases 14059–14158 · What does a dream report measure?](notes/DREAM_CODING_14059_14158.md) shows that 70 of 308 Zhang/Wamsley records leave an experience-without-recall judgment unresolved. Either model could rank first in 40 of 50 comparisons under the allowed labels. The stage/eye baseline gave the lowest recalled-content error in both primary cohort transfers.

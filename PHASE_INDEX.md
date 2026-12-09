@@ -7158,3 +7158,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 14059–14158 · What does a dream report measure?](notes/DREAM_CODING_14059_14158.md)
 
 [14059–14108 · 50 recalled-content forecasts](results/dream_coding/content_scores.tsv) · [14109–14158 · 50 paired bounds](results/dream_coding/experience_bounds.tsv) · [700 questions and answers](results/dream_coding/questions.tsv)
+
+## Phases 14159–15158
+
+[Phases 14159–15158 · Can EEG distinguish a forgotten dream from a report of no experience?](notes/DREAM_PROBE_14159_15158.md)
+
+[All 1,000 phase results](results/dream_probe/phases.tsv) · [7,000 questions and answers](results/dream_probe/questions.tsv.gz) · [Mask and reveal](results/dream_probe/mask_reveal.tsv)
