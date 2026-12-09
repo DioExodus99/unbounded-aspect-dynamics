@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 18167
+
+[Phases 17168–18167 · Does motor rotation predict sodium contact return?](notes/PUMP_STATE_17168_18167.md) found that the frequency baseline beat both full return models. An exploratory interruption-age rule performed better in both runs, although its longest group comprised just two ongoing interruptions.
+
 ## Findings through Phase 17167
 
 [Phase 17167 · What happens between an ion’s detachment and return?](notes/PHASE_17167_ION_RETURNS.md) found single-ion clusters on both sides of 15 of 23 first splits. In two selected pump runs, a tracked sodium regained a protein contact after 14 of 16 interruptions.

@@ -1,0 +1,5 @@
+intracellular_Na_mM	level	intensity_mW_mm2	normalized_peak	normalized_sustained
+0	lowest	0.00354398	0.0011292	0.00341212
+0	highest	27.7872	1	0.111818
+110	lowest	0.00354398	-0.00360491	-0.000219358
+110	highest	27.7872	1	0.134239

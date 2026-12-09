@@ -7186,3 +7186,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phase 17167
 
 [Phase 17167 · What happens between an ion’s detachment and return?](notes/PHASE_17167_ION_RETURNS.md)
+
+## Phases 17168–18167
+
+[Phases 17168–18167 · Does motor rotation predict sodium contact return?](notes/PUMP_STATE_17168_18167.md)
+
+[All 1,000 forecasts](results/pump_state/phases.tsv) · [8,000 perspective questions](results/pump_state/questions.tsv.gz) · [Independent current measurements](results/pump_state/current_windows.tsv)
