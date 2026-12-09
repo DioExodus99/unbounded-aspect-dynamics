@@ -1,0 +1,25 @@
+{
+  "phase": 29173,
+  "species": "Na",
+  "test_waters": 3581,
+  "test_ions": 91,
+  "events": 2794,
+  "informative_groups": 72,
+  "event_rate": 0.7802289863166714,
+  "base_brier": 0.16962859147366643,
+  "ordinary_brier": 0.16965040975135334,
+  "sphere_brier": 0.16964992977472398,
+  "brier_gain": -2.1818277686916003e-05,
+  "brier_gain_block_95": [
+    -6.660136382983058e-05,
+    2.7950386819434585e-05
+  ],
+  "concordance": 0.5173611111111112,
+  "concordance_block_95": [
+    0.44176571313456886,
+    0.6174242424242424
+  ],
+  "permutation_exceedances": 3904,
+  "permutation_trials": 9999,
+  "permutation_p": 0.3905
+}

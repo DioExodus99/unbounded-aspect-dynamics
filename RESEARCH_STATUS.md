@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 32172
+
+The primary starting-distance clue ranked waters at 51.7% in the NavMs sodium cone. A nearby-water clue in the full shell improved forecasts inside NavMs, then performed worse than starting occupancy in every time block of the independent bulk simulation. [Full findings and next work](notes/FIRST_SNAPSHOT_29173_32172.md)
+
 ## Findings through Phase 29172
 
 [The ion and experience study](notes/ION_EXPERIENCE_26173_29172.md) found a positive high-minus-low saltiness rating difference in all 68 participants in the prespecified control comparison. The present molecular and sensory studies have no same-trial local hydration measurement. An exact counterexample and prospective paired-study analysis specify the unresolved link.

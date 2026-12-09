@@ -7228,3 +7228,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 26173–29172
 
 [Study report](notes/ION_EXPERIENCE_26173_29172.md) · [Browse 600 question trees](results/experience_bridge/README.md) · [New paired-data study protocol and analysis](reproducibility/experience_bridge/PAIRED_STUDY.md) · [All perspective answers](results/experience_bridge/perspectives.tsv.gz)
+
+## Phases 29173–32172
+
+[Study report](notes/FIRST_SNAPSHOT_29173_32172.md) · [600 question trees and 3,000 phase cards](results/first_snapshot/README.md) · [External scores](results/first_snapshot/transfer/toyota.tsv) · [Reproduction](reproducibility/first_snapshot/README.md)
