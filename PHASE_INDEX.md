@@ -7152,3 +7152,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 13059–14058 · Does hydration help predict which ion leaves?](notes/CHANNEL_EXIT_13059_14058.md)
 
 [All 1,000 numbered cases](results/channel_exit/phases.tsv) · [Individual forecasts](results/channel_exit/predictions.tsv) · [7,000 questions and answers](results/channel_exit/questions.tsv)
+
+## Phases 14059–14158
+
+[Phases 14059–14158 · What does a dream report measure?](notes/DREAM_CODING_14059_14158.md)
+
+[14059–14108 · 50 recalled-content forecasts](results/dream_coding/content_scores.tsv) · [14109–14158 · 50 paired bounds](results/dream_coding/experience_bounds.tsv) · [700 questions and answers](results/dream_coding/questions.tsv)

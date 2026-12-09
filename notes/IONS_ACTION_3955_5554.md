@@ -54,6 +54,8 @@ The earlier project calculated the effect of potassium on equilibrium potential 
 
 ## Can the same action principle predict a human report?
 
+**Updated interpretation.** The Zhang/Wamsley code for an open report without content leaves an experience-without-recall judgment unresolved. The historical “any affirmative experience” rows used that code as zero when fitting or scoring. Use the recalled-content rows for direct comparison across cohorts. The [Later coding audit](DREAM_CODING_14059_14158.md) calculates the full range of model rankings allowed by the unresolved reports.
+
 We regenerated the EEG features from the two original human DREAM archives. The early window covered 50–30 seconds and the late window 30–10 seconds before awakening. For each occipital and central recording we formed a three-part spectral distribution: slow, alpha and remaining power within 1–25 Hz. The ordinary model used power fractions; the sphere model used their square roots. Each sees the same underlying observations. Sleep stage and an eye-channel control were present in every forecast. We trained exclusively on one cohort and scored on the other, reversing roles. Each person received equal total scoring weight. [DREAM database](https://doi.org/10.1038/s41467-025-61945-1) · [Zhang/Wamsley archive](https://doi.org/10.6084/m9.figshare.22226692.v1) · [Oudiette/Lacaux archive](https://doi.org/10.6084/m9.figshare.22210684.v1)
 
 | Held-out cohort and endpoint | Ordinary, signed order | Sphere, signed order | Ordinary, unsigned change | Sphere, unsigned change |

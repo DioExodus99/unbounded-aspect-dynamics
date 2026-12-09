@@ -23,6 +23,8 @@ python reproducibility/ion_action/run.py ../ion-rebuild/results ../ion-rebuild/n
 
 ## Data, assumptions and controls
 
+For Zhang/Wamsley, code 0 means that the open report supplied no recalled content. Experience without recall was unmeasured as a distinct class. The historical flag called “any” assigns code 0 a negative value. See the [protocol-specific reanalysis](../../notes/DREAM_CODING_14059_14158.md) for how this changes interpretation.
+
 | Output | Interpretation |
 |---|---|
 | eeg_inputs.tsv | Report 0 = negative, 1 = affirmative without detail, 2 = recalled content. NA = missing. The 554 rows retain only study, remapped group, stage and band fractions in the two pre-awakening windows. |

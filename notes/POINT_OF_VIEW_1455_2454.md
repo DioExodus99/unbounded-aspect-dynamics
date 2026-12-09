@@ -35,9 +35,11 @@ In the assistant task, “left” and “ahead” were computed relative to the 
 
 ## Where experience and recall separate
 
+The [Later coding audit](DREAM_CODING_14059_14158.md) distinguishes the 70 open reports without recalled content from the Oudiette/Lacaux category for no reported experience. The historical forecast scores below refer to the source codes.
+
 | Awakening source | Negative category | Experience without detail | With content | Missing |
 | --- | ---: | ---: | ---: | ---: |
-| Zhang and Wamsley | 70 | 0 | 238 | 0 |
+| Zhang and Wamsley | 70 without recalled content | Unmeasured | 238 | 0 |
 | Oudiette/Lacaux | 7 | 14 | 214 | 11 |
 
 For each held-out person, we fitted a model to other people that predicted the source-coded report from stage and pre-awakening EEG power. We evaluated both $a=P(\text{affirmative report})$ and $b=P(\text{report with content})$. The Zhang training set has no separate positive-without-content observations, so its predictions lie on $a=b$ by construction. That line in the figure reflects class coverage in the dataset. It is no evidence that experience and recall are identical in Zhang participants. Eleven missing source reports in Oudiette/Lacaux have forecasts but contribute zero scoring weight. [Source classification](https://doi.org/10.1038/s41467-025-61945-1) · [Zhang archive](https://doi.org/10.6084/m9.figshare.22226692.v1) · [Oudiette/Lacaux archive](https://doi.org/10.6084/m9.figshare.22210684.v1)

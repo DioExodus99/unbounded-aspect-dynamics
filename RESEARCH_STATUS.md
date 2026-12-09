@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 14158
+
+[Phases 14059–14158 · What does a dream report measure?](notes/DREAM_CODING_14059_14158.md) shows that 70 of 308 Zhang/Wamsley records leave an experience-without-recall judgment unresolved. Either model could rank first in 40 of 50 comparisons under the allowed labels. The stage/eye baseline gave the lowest recalled-content error in both primary cohort transfers.
+
 ## Findings through Phase 14058
 
 [Phases 13059–14058 · Does hydration help predict which ion leaves?](notes/CHANNEL_EXIT_13059_14058.md) found that hydration improved position-based forecasts of departure from a 1 nm channel region in three of four within-species comparisons. Repeated visits by a few ions limit generalization to other trajectories or whole-pump exit.

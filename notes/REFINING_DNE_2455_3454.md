@@ -39,6 +39,8 @@ We compared all three rules using the same two previously trained EEG forecasts,
 | Zhang/Wamsley | 308 / 28 | 0.445729 | 0.445729 | 0.445729 | 0 within rounding, all three selected the baseline |
 | Oudiette/Lacaux | 235 / 62 | 0.200019 | 0.200413 | 0.198917 | −0.001102 [−0.001793, −0.000376] |
 
+The [Later coding audit](DREAM_CODING_14059_14158.md) establishes that Zhang/Wamsley did not separately measure experience without recalled detail. Its three-category scores evaluate the exported codes.
+
 The one-direction gain is small. The baseline alone already scored 0.199180 on Oudiette/Lacaux. With the weight fixed at one half, the new sphere also improved that transfer but worsened the Zhang transfer. The Zhang training labels never included experience without recalled detail. All transferred mixtures gave that category zero probability, including on 14 Oudiette/Lacaux awakenings where it occurred. Raw logarithmic loss was infinite in that direction. A separately declared 1% uniform mixture shows the effect of introducing probability for an unseen category. The person-level bootstrap describes variation with these predictions held fixed. [Scores](../results/refine256/human_scores.tsv) · [Paired contrasts](../results/refine256/human_contrasts.tsv) · [Weight searches](../results/refine256/source_tuning.tsv)
 
 ## Which observer is this memory about?
