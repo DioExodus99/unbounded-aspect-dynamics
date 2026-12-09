@@ -7146,3 +7146,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 | 12059–13058 | [structures results](results/pump_series/structures.tsv) |
 
 [All 3,000 indexed perspectives with questions and answers](results/pump_series/seven_questions.tsv.gz)
+
+## Phases 13059–14058
+
+[Phases 13059–14058 · Does hydration help predict which ion leaves?](notes/CHANNEL_EXIT_13059_14058.md)
+
+[All 1,000 numbered cases](results/channel_exit/phases.tsv) · [Individual forecasts](results/channel_exit/predictions.tsv) · [7,000 questions and answers](results/channel_exit/questions.tsv)

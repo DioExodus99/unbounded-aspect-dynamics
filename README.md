@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 13059–14058 · Does hydration help predict which ion leaves?](notes/CHANNEL_EXIT_13059_14058.md) tracks individual sodium and potassium ions and nearby water in independent channel simulations.
+
 [Phases 10059–13058 · When does sodium actually leave?](notes/PUMP_SERIES_10059_13058.md) compares 50 simulated pump runs, site dissociation and physical exit, and an independent light-driven pump experiment.
 
 [Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md) tests whether water contacts, rotation and energy predict what happens next in a bacterial rotary pump.

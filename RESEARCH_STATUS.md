@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 14058
+
+[Phases 13059–14058 · Does hydration help predict which ion leaves?](notes/CHANNEL_EXIT_13059_14058.md) found that hydration improved position-based forecasts of departure from a 1 nm channel region in three of four within-species comparisons. Repeated visits by a few ions limit generalization to other trajectories or whole-pump exit.
+
 ## Findings through Phase 13058
 
 [Phases 10059–13058 · When does sodium actually leave?](notes/PUMP_SERIES_10059_13058.md) found 12 of 13 binding/dissociation events at 20° to below 40°, a region containing 42.8% of sampled time. Early rotation failed to beat event frequency on average. A geometric control revealed that the proportional sphere reading is sensitive to proximity.
