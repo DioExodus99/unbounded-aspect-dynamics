@@ -7182,3 +7182,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 17159–17166 · Can sphere math predict ion-contact duration?](notes/NACL_CONTACTS_17159_17166.md)
 
 [Phase and subset scores](results/nacl_contacts/scores.tsv) · [Matched clock results](results/nacl_contacts/matched_clocks.tsv) · [Eight questions per phase](results/nacl_contacts/questions.tsv)
+
+## Phase 17167
+
+[Phase 17167 · What happens between an ion’s detachment and return?](notes/PHASE_17167_ION_RETURNS.md)

@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 17167
+
+[Phase 17167 · What happens between an ion’s detachment and return?](notes/PHASE_17167_ION_RETURNS.md) found single-ion clusters on both sides of 15 of 23 first splits. In two selected pump runs, a tracked sodium regained a protein contact after 14 of 16 interruptions.
+
 ## Findings through Phase 17166
 
 [Phases 17159–17166 · Can sphere math predict ion-contact duration?](notes/NACL_CONTACTS_17159_17166.md) found a primary mean error of 0.85 ps for ordinary fitting and 1.21 ps for the sphere. For 224 matched cluster entries, inspecting every 10 ps increased the mean time to first recorded separation from 6.72 to 14.55 ps.

@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phase 17167 · What happens between an ion’s detachment and return?](notes/PHASE_17167_ION_RETURNS.md) follows individual cluster reunions and the return of protein contact in a known rotary pump.
+
 [Phases 17159–17166 · Can sphere math predict ion-contact duration?](notes/NACL_CONTACTS_17159_17166.md) tests later sodium chloride contacts and the effect of missed separations between snapshots.
 
 [Phases 16159–17158 · Ion-pair clocks and seen/unseen reports](notes/KINETICS_VISIBILITY_16159_17158.md) compares 500 chemistry simulations and 500 recorded visual trials using two author teams’ public task definitions.

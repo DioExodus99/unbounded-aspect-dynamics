@@ -1,0 +1,17 @@
+run	first_zero_ns	zero_samples	before_water	before_protein	before_angle_deg	first_zero_water	first_zero_protein	first_zero_angle_deg	first_return_water	first_return_protein	first_return_angle_deg	return_ns	status
+5	276	5	2	1	52.2388	2	0	65.9052	2	1	52.2388	281	contact_returned
+5	321	5	4	1	60.0	5	0	73.2213	3	1	56.7891	326	contact_returned
+5	336	65	4	1	60.0	5	0	73.2213					record_ended
+35	359	4	4	1	60.0	4	0	71.5651	4	1	60.0	363	contact_returned
+35	507	3	4	1	60.0	3	0	69.2952	2	1	52.2388	510	contact_returned
+35	514	6	3	1	56.7891	3	0	69.2952	3	1	56.7891	520	contact_returned
+35	522	5	4	1	60.0	3	0	69.2952	4	1	60.0	527	contact_returned
+35	638	7	3	1	56.7891	2	0	65.9052	4	1	60.0	645	contact_returned
+35	647	4	5	1	62.425	5	0	73.2213	3	1	56.7891	651	contact_returned
+35	654	4	4	1	60.0	3	0	69.2952	3	1	56.7891	658	contact_returned
+35	659	9	3	1	56.7891	4	0	71.5651	4	1	60.0	668	contact_returned
+35	671	3	4	1	60.0	4	0	71.5651	2	1	52.2388	674	contact_returned
+35	675	3	2	1	52.2388	4	0	71.5651	3	1	56.7891	678	contact_returned
+35	741	3	4	1	60.0	4	0	71.5651	3	2	49.797	744	contact_returned
+35	745	6	3	2	49.797	4	0	71.5651	3	1	56.7891	751	contact_returned
+35	756	45	3	2	49.797	5	0	73.2213					record_ended
