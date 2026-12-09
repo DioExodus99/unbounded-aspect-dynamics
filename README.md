@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 23173–26172 · Joe’s question tree](notes/QUESTION_TREE_23173_26172.md) applies Who, What, Where, Why, When, How, If and Can to 3,000 four-check series. The water-exchange relationship recurred in independently generated sodium coordinates. [Browse every phase](results/question_tree/README.md)
+
 [Phases 20173–23172 · Four tests and a conclusion for each of 3,000 questions](notes/QUESTION_SERIES_20173_23172.md). Starting with this batch, each primary research question has its own series of tests and a published conclusion. [Browse the 3,000 series](results/question_series/README.md)
 
 [Phases 19173–20172 · One question and one individual test per phase](notes/DISTINCT_QUESTIONS_19173_20172.md) reports all 1,000 decisions. Grouping 24,210 cases into 494 rows preserved every registered score.

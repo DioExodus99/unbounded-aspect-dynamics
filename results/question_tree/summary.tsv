@@ -1,0 +1,17 @@
+group	value	phases	four_pass	four_fail	mixed	incomplete	yes	no	undetermined
+all	all	3000	1215	780	450	555	1215	1318	467
+domain	contacts	300	37	139	49	75	37	205	58
+domain	water	400	250	76	55	19	250	131	19
+domain	motor	200	28	54	53	65	28	115	57
+domain	vision	300	56	182	62	0	56	244	0
+domain	sleep	300	28	95	48	129	28	191	81
+domain	lifetime	300	195	23	17	65	195	40	65
+domain	membrane	300	72	103	122	3	72	225	3
+domain	circle	300	57	15	29	199	57	59	184
+domain	machine	300	215	73	12	0	215	85	0
+domain	probes	300	277	20	3	0	277	23	0
+slot	root	600	177	54	234	135	177	308	115
+slot	present	600	255	136	96	113	255	272	73
+slot	absent	600	225	158	88	129	225	274	101
+slot	present_followup	600	275	234	12	79	275	246	79
+slot	absent_followup	600	283	198	20	99	283	218	99

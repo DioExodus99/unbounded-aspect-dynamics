@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 26172
+
+[The 600 question trees](notes/QUESTION_TREE_23173_26172.md) include 3,000 conclusions, 12,000 checks and 24,000 perspective questions and answers. In the independent sodium trajectory the late high-occupancy difference was +28.1 percentage points and the within-ion comparison gave +15.2 points. These are simulation-derived hydration results.
+
 ## Findings through Phase 23172
 
 [The 3,000-question series](notes/QUESTION_SERIES_20173_23172.md) includes 12,000 checks. The water-occupancy rule survived matching and single-case removal within the original trajectory. Spherical pooling improved both losses in both directions for 143 of 600 series. Overall, 416 series passed all four checks and 1,306 gave mixed results.
