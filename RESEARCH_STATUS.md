@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 23172
+
+[The 3,000-question series](notes/QUESTION_SERIES_20173_23172.md) includes 12,000 checks. The water-occupancy rule survived matching and single-case removal within the original trajectory. Spherical pooling improved both losses in both directions for 143 of 600 series. Overall, 416 series passed all four checks and 1,306 gave mixed results.
+
 ## Findings through Phase 20172
 
 [The 1,000-question study](notes/DISTINCT_QUESTIONS_19173_20172.md) returned 240 affirmative decisions, 653 negative, 13 ties and 94 with insufficient support. A 494-row table preserved all registered decisions. Across 200 paired comparisons the spherical midpoint had lower evaluation error 102 times and the ordinary midpoint 98 times.

@@ -7216,3 +7216,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 19173–20172
 
 [All 1,000 individually specified tests, grouped for browsing](notes/DISTINCT_QUESTIONS_19173_20172.md#browse-all-1000-individual-tests) · [Registered questions](reproducibility/distinct_questions/registered_questions.tsv) · [Full results](results/distinct_questions/tests.tsv) · [Individual phase cards](results/distinct_questions/phase_cards.zip) · [Compressed counts](results/distinct_questions/compressed_cells.tsv)
+
+## Phases 20173–23172
+
+[Research report](notes/QUESTION_SERIES_20173_23172.md) · [Browse 3,000 individually numbered question series](results/question_series/README.md) · [Protocol and four-check decision criteria](reproducibility/question_series/PROTOCOL.md) · [Results by method and domain](results/question_series/summary.tsv)

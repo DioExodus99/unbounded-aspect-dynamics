@@ -1,0 +1,17 @@
+group	value	phases	four_pass	four_fail	mixed	incomplete	yes	no	undetermined	passed_checks	failed_checks	insufficient_checks
+all	all	3000	416	915	1306	363	416	2408	176	4425	6543	1032
+method	enrichment	600	194	160	179	67	194	382	24	1174	1098	128
+method	compression	600	11	220	196	173	11	528	61	483	1429	488
+method	sphere	600	143	70	359	28	143	429	28	1300	988	112
+method	erasure	600	25	82	485	8	25	567	8	1118	1250	32
+method	overlap	600	43	383	87	87	43	502	55	350	1778	272
+domain	contacts	300	26	87	157	30	26	256	18	405	689	106
+domain	water	400	63	153	175	9	63	337	0	581	999	20
+domain	motor	200	28	25	75	72	28	121	51	302	278	220
+domain	vision	300	30	82	188	0	30	270	0	541	659	0
+domain	sleep	300	45	57	103	95	45	207	48	401	501	298
+domain	lifetime	300	44	131	122	3	44	255	1	425	767	8
+domain	membrane	300	14	119	158	9	14	286	0	368	814	18
+domain	circle	300	36	39	90	135	36	212	52	366	494	340
+domain	machine	300	63	75	152	10	63	231	6	558	620	22
+domain	probes	300	67	147	86	0	67	233	0	478	722	0

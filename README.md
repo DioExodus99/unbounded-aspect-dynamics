@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 20173–23172 · Four tests and a conclusion for each of 3,000 questions](notes/QUESTION_SERIES_20173_23172.md). Starting with this batch, each primary research question has its own series of tests and a published conclusion. [Browse the 3,000 series](results/question_series/README.md)
+
 [Phases 19173–20172 · One question and one individual test per phase](notes/DISTINCT_QUESTIONS_19173_20172.md) reports all 1,000 decisions. Grouping 24,210 cases into 494 rows preserved every registered score.
 
 [Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) compares witnesses, counterexamples, ranges and follow-up measurements in the water-exchange, pump and visual records.
