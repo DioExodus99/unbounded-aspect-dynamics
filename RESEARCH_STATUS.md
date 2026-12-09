@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 33172
+
+At the same 50 ps endpoints, fine sampling exposed returns in 667 of 945 retained water observations, compared with 216 on the coarse grid. The frozen neighbor clue met the forecast and ranking criteria in two of four independently started simulations. [Results and limits](notes/MATCHED_WATER_32173_33172.md)
+
 ## Findings through Phase 32172
 
 The primary starting-distance clue ranked waters at 51.7% in the NavMs sodium cone. A nearby-water clue in the full shell improved forecasts inside NavMs, then performed worse than starting occupancy in every time block of the independent bulk simulation. [Full findings and next work](notes/FIRST_SNAPSHOT_29173_32172.md)

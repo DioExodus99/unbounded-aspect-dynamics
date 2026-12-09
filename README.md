@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 32173–33172 · Water that leaves sodium and comes back](notes/MATCHED_WATER_32173_33172.md). Four independently started simulations show how much exchange a slower recording interval misses. [Contribute a check or citation](https://github.com/DioExodus99/unbounded-aspect-dynamics/issues/7)
+
 [Phases 29173–32172 · Predicting water turnover from one snapshot](notes/FIRST_SNAPSHOT_29173_32172.md) tests which water will leave, compares sphere and standard forecasts, and carries two frozen models into an independent bulk-salt trajectory. [Browse the 3,000 phases](results/first_snapshot/README.md)
 
 [Phases 26173–29172 · Can ion hydration predict a sensory report?](notes/ION_EXPERIENCE_26173_29172.md) includes paired saltiness ratings from 68 people, a proof of the missing molecular link and a runnable design for testing it. [Browse all 3,000 phases](results/experience_bridge/README.md)

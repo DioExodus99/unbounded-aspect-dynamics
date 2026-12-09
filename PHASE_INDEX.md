@@ -7232,3 +7232,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 29173–32172
 
 [Study report](notes/FIRST_SNAPSHOT_29173_32172.md) · [600 question trees and 3,000 phase cards](results/first_snapshot/README.md) · [External scores](results/first_snapshot/transfer/toyota.tsv) · [Reproduction](reproducibility/first_snapshot/README.md)
+
+## Phases 32173–33172
+
+[Report](notes/MATCHED_WATER_32173_33172.md) · [1,000 phase cards](results/matched_water/README.md) · [Matched-start trajectories](results/matched_water/trajectories) · [Replay](reproducibility/matched_water/README.md)
