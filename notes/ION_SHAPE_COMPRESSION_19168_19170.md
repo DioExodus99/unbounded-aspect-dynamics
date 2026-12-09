@@ -8,7 +8,7 @@ The salt-water simulation represents sodium as a single site with a rotationally
 
 ![Nitrate and ammonium bond directions alongside six water oxygen directions around a sodium](../results/ion_shape/shapes.png)
 
-The purple arrow in the third panel points to the named chloride. Thin lines locate water oxygens relative to sodium. These lines are not a measurement of a covalent bond. The salts in the first two panels are static dictionary templates, displayed for a geometry check. The third panel is a recorded sodium environment from frame 144.
+The purple arrow in the third panel points to the named chloride. Thin lines locate water oxygens relative to sodium. These lines are not a measurement of a covalent bond. The first two panels show static ion templates used to check the geometry calculation. The third panel is a recorded sodium environment from frame 144.
 
 For unit directions $u_i$ from a central atom, $Q=\sum_i u_i u_i^T/n$ summarizes their angular spread. Nitrate's three O–N–O angles averaged 120.00°, and one eigenvalue of $Q$ was below 0.000001, as expected for nearly coplanar sites. The ammonium template had four directions in three dimensions. Its six H–N–H angles averaged 109.42° with a 98.25°–112.22° range. Those individual angles describe this coordinate template. An ideal regular tetrahedron has six angles of about 109.47°. [Intrinsic geometry measurements](../results/ion_shape/intrinsic.tsv)
 
