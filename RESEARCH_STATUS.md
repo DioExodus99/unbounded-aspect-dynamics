@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 29172
+
+[The ion and experience study](notes/ION_EXPERIENCE_26173_29172.md) found a positive high-minus-low saltiness rating difference in all 68 participants in the prespecified control comparison. The present molecular and sensory studies have no same-trial local hydration measurement. An exact counterexample and prospective paired-study analysis specify the unresolved link.
+
 ## Findings through Phase 26172
 
 [The 600 question trees](notes/QUESTION_TREE_23173_26172.md) include 3,000 conclusions, 12,000 checks and 24,000 perspective questions and answers. In the independent sodium trajectory the late high-occupancy difference was +28.1 percentage points and the within-ion comparison gave +15.2 points. These are simulation-derived hydration results.

@@ -7224,3 +7224,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 23173–26172
 
 [Research report](notes/QUESTION_TREE_23173_26172.md) · [Browse 600 question trees](results/question_tree/README.md) · [Independent sodium and potassium follow-up](results/question_tree/browse/water_01.md#phase-23473) · [All eight perspective questions per phase](results/question_tree/perspectives.tsv.gz)
+
+## Phases 26173–29172
+
+[Study report](notes/ION_EXPERIENCE_26173_29172.md) · [Browse 600 question trees](results/experience_bridge/README.md) · [New paired-data study protocol and analysis](reproducibility/experience_bridge/PAIRED_STUDY.md) · [All perspective answers](results/experience_bridge/perspectives.tsv.gz)

@@ -1,0 +1,14 @@
+group	key	phases	four_pass	four_fail	mixed	incomplete	yes	no	undetermined
+all	all	3000	1348	977	675	0	1348	1652	0
+domain	bridge	20	12	8	0	0	12	8	0
+domain	dose	1120	684	363	73	0	684	436	0
+domain	carrier_slope	560	153	274	133	0	153	407	0
+domain	carrier_level	160	62	46	52	0	62	98	0
+domain	carrier_difference	240	75	113	52	0	75	165	0
+domain	water	450	311	56	83	0	311	139	0
+domain	sleep	450	51	117	282	0	51	399	0
+slot	root	600	325	175	100	0	325	275	0
+slot	support	600	316	208	76	0	316	284	0
+slot	alternative	600	276	218	106	0	276	324	0
+slot	support_followup	600	121	300	179	0	121	479	0
+slot	alternative_followup	600	310	76	214	0	310	290	0
