@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 10057
+
+[Phase 10057 · Two readings of an ion site](notes/PHASE_10057_DUAL_TENSOR_WIDTH.md) identified 21/21 previously evaluated pump positions, tying ordinary distances. In an angular control the neighborhood proportions stayed fixed while one triangle width increased by 0.366 Å.
+
 ## Findings through Phase 10056
 
 Three local landmark distances identified the registered sodium site in 21 of 21 non-template positions across seven pump chain models. Both UAD spheres and both ordinary metrics matched. Uniform distance scaling leaves both sphere points unchanged. This analysis measures physical surroundings, while subjective experience remains untested. [Phase 10056](notes/PHASE_10056_ION_POINT_OF_VIEW.md)
