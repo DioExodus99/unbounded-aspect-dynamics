@@ -7170,3 +7170,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 15159–16158 · How long do two ions stay paired?](notes/ION_PAIR_LIFETIMES_15159_16158.md)
 
 [All 1,000 phase results](results/pair_lifetime/phases.tsv) · [7,000 perspective questions and answers](results/pair_lifetime/questions.tsv.gz) · [Paper-based cross-checks](results/pair_lifetime/figure3_fits.tsv)
+
+## Phases 16159–17158
+
+[Phases 16159–17158 · Ion-pair clocks and seen/unseen reports](notes/KINETICS_VISIBILITY_16159_17158.md)
+
+[All 1,000 phase results](results/kinetics_visibility/phases.tsv) · [7,000 perspective questions and answers](results/kinetics_visibility/questions.tsv.gz) · [Protocol and source files](reproducibility/kinetics_visibility/README.md)

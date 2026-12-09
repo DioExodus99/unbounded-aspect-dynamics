@@ -55,3 +55,6 @@ python reproducibility/phase352_behavior_eeg_alignment.py ds005273-development
 ```
 
 [Reproduction script](../reproducibility/phase352_behavior_eeg_alignment.py) · [Public input manifest](../reproducibility/phase352_sources.tsv) · [Aggregate results](../results/phase352_behavior_eeg_alignment.json) · [Original Phase 41 audit](PHASE_41_RESEARCH_REPORT.md)
+
+
+[Phases 16659–17158](KINETICS_VISIBILITY_16159_17158.md) compare the public preprocessing definitions with the development event tables and score participant-held-out forecasts.

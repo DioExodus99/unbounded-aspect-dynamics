@@ -20,3 +20,5 @@ No changes to the already frozen response, contrast, missingness, tie or reporti
 Sources: [initial Phase 46 protocol](PHASE_46_PREDECLARED_EVENT_AUDIT.md); [NEMAR on006171](https://nemar.org/dataset/on006171); [BIDS mirror](https://github.com/nemarDatasets/on006171).
 
 **Evidence classification:** verified raw-event schema mismatch; interpretation of composite codes remains unknown pending source verification.
+
+[Phase 46 amendment B](KINETICS_VISIBILITY_16159_17158.md) now resolves the noninformative cue codes from the authors’ public task scripts and audits the corresponding event tables.

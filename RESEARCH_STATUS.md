@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 17158
+
+[Phases 16159–17158 · Ion-pair clocks and seen/unseen reports](notes/KINETICS_VISIBILITY_16159_17158.md) — Both representations recovered the model lifetime in all 40 primary cohorts. Across two open vision datasets, the task condition improved forecasts of reported visibility and the choice of geometry had little effect.
+
 ## Findings through Phase 16158
 
 [Phases 15159–16158 · How long do two ions stay paired?](notes/ION_PAIR_LIFETIMES_15159_16158.md) found sphere recovery within a factor of two in 135/200 moderate-interference simulations, versus 137/200 for ordinary fitting. Identical relaxation spectra can arise from different breakup lifetimes when rotation and the association constant are unknown. The experimental paper checks reconstruct fitted quantities and supply no independently observed breakup times.
