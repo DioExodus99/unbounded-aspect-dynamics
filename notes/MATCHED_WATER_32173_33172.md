@@ -52,3 +52,5 @@ A pass means the observed difference favored the registered direction by more th
 Distinguish a momentary radius crossing from sustained exchange by specifying a second distance or a minimum time outside before scoring new data. A longer trajectory with another water and ion model would test whether the size of the recording-interval effect transfers. An independent analysis using uncertainty across simulation starts would help judge how much precision these short runs support.
 
 [Browse the 1,000 phases](../results/matched_water/README.md) · [Registered protocol](../reproducibility/matched_water/PROTOCOL.md) · [Code and replay instructions](../reproducibility/matched_water/README.md) · [Contribute a check or citation](https://github.com/DioExodus99/unbounded-aspect-dynamics/issues/7)
+
+[Follow-up sensitivity analysis and proposed sodium hydration experiment](SODIUM_HYDRATION_MEASUREMENT_DESIGN.md)
