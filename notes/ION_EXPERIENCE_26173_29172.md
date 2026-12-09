@@ -64,3 +64,5 @@ Sphere pooling had lower forecast error across both losses and both held-out-uni
 | Can? | Salt dose and reported saltiness are linked in the observed data. Whether molecular hydration contributes additional information is open. An answer about salt perception would still leave the origin of consciousness in general unresolved. |
 
 [All 24,000 perspective questions and answers](../results/experience_bridge/perspectives.tsv.gz)
+
+A subsequent question asks what happens to a hydrated ion in high vacuum. Gas-phase experiments give a direct, size-dependent answer for water loss. [Vacuum control and isotope follow-up](VACUUM_HYDRATION_CONTROL.md)

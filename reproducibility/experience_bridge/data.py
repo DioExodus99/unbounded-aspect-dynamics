@@ -16,7 +16,11 @@ ZIP="https://data.mendeley.com/public-api/zip/b8w4vwgdnn/download/1"
 
 
 def obtain():
-    with urllib.request.urlopen(ZIP,timeout=60) as response:
+    request = urllib.request.Request(ZIP, headers={
+        "Accept": "*/*",
+        "User-Agent": "UAD-research/1.0 (+https://github.com/DioExodus99/unbounded-aspect-dynamics)",
+    })
+    with urllib.request.urlopen(request, timeout=60) as response:
         with zipfile.ZipFile(io.BytesIO(response.read())) as archive:
             names=[s for s in archive.namelist() if s.endswith("/Rawdata.xlsx")]
             if len(names)!=1:raise ValueError("Unexpected archive inventory")
