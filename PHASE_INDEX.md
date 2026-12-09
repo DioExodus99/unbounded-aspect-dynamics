@@ -7129,3 +7129,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phase 10057
 
 [Phase 10057 · Two readings of an ion site](notes/PHASE_10057_DUAL_TENSOR_WIDTH.md)
+
+## Phase 10058
+
+[Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md)

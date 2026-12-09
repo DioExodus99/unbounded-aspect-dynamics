@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 10058
+
+[Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md) compares future contact-loss forecasts between two published simulated release tracks. The water-versus-protein contact angle beat training prevalence on both runs. Additional features failed to improve both directions.
+
 ## Findings through Phase 10057
 
 [Phase 10057 · Two readings of an ion site](notes/PHASE_10057_DUAL_TENSOR_WIDTH.md) identified 21/21 previously evaluated pump positions, tying ordinary distances. In an angular control the neighborhood proportions stayed fixed while one triangle width increased by 0.366 Å.

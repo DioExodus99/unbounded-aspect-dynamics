@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md) tests whether water contacts, rotation and energy predict what happens next in a bacterial rotary pump.
+
 [Phase 10057 · Two readings of an ion site](notes/PHASE_10057_DUAL_TENSOR_WIDTH.md) combines UAD Dual Numerical Equivalency with the three-site geometry of the OpenAI tensor preprint.
 
 [**Phase 10056 · The local view from a sodium ion**](notes/PHASE_10056_ION_POINT_OF_VIEW.md) compares four ways to distinguish three positions occupied by the same species in published pump structures.

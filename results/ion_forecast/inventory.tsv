@@ -1,0 +1,3 @@
+run	frames	end_ns	eligible_windows	positive_windows	zero_contact_spells_3_samples	onsets_after_positive
+5	401	400	300	15	3	3
+35	801	800	610	48	13	13
