@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 20172
+
+[The 1,000-question study](notes/DISTINCT_QUESTIONS_19173_20172.md) returned 240 affirmative decisions, 653 negative, 13 ties and 94 with insufficient support. A 494-row table preserved all registered decisions. Across 200 paired comparisons the spherical midpoint had lower evaluation error 102 times and the ordinary midpoint 98 times.
+
 ## Findings through Phase 19172
 
 [Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) found that the number of replaced waters was determined by a pair of counts in 44 of 500 primary checkpoints. Measuring overlap resolved all 500. At ±25°, the pump angles admit a definite range with multiple fitting representatives.

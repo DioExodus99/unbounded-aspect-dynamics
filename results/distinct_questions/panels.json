@@ -1,0 +1,115 @@
+{
+  "circle": {
+    "calibration": 162,
+    "column_audit": [],
+    "evaluation": 189,
+    "evaluation_events": [
+      11,
+      37
+    ],
+    "thresholds": {}
+  },
+  "contacts": {
+    "calibration": 231,
+    "column_audit": [],
+    "evaluation": 248,
+    "evaluation_events": [
+      23,
+      49
+    ],
+    "thresholds": {}
+  },
+  "lifetime": {
+    "calibration": 500,
+    "column_audit": [],
+    "evaluation": 500,
+    "evaluation_events": [
+      285,
+      125
+    ],
+    "thresholds": {
+      "true_kon_per_M_ns": 4.69468080948,
+      "true_rot0_ns": 0.168352056375
+    }
+  },
+  "machine": {
+    "calibration": 1656,
+    "column_audit": [
+      "columns 4,5 complementary"
+    ],
+    "evaluation": 1674,
+    "evaluation_events": [
+      941,
+      466
+    ],
+    "thresholds": {}
+  },
+  "membrane": {
+    "calibration": 399,
+    "column_audit": [],
+    "evaluation": 369,
+    "evaluation_events": [
+      148,
+      116
+    ],
+    "thresholds": {}
+  },
+  "motor": {
+    "calibration": 349,
+    "column_audit": [],
+    "evaluation": 651,
+    "evaluation_events": [
+      58,
+      387
+    ],
+    "thresholds": {}
+  },
+  "probes": {
+    "calibration": 4124,
+    "column_audit": [],
+    "evaluation": 4067,
+    "evaluation_events": [
+      633,
+      1147
+    ],
+    "thresholds": {}
+  },
+  "sleep": {
+    "calibration": 235,
+    "column_audit": [],
+    "evaluation": 133,
+    "evaluation_events": [
+      122,
+      8
+    ],
+    "thresholds": {
+      "C3_early_alpha": 0.2824379763,
+      "O1_early_slow": 0.2993527554,
+      "eye_early_slow": 0.8158934177
+    }
+  },
+  "vision": {
+    "calibration": 4037,
+    "column_audit": [],
+    "evaluation": 3561,
+    "evaluation_events": [
+      1763,
+      1678
+    ],
+    "thresholds": {
+      "calibration_signed_contrast_median": 0.0291179
+    }
+  },
+  "water": {
+    "calibration": 556,
+    "column_audit": [],
+    "evaluation": 569,
+    "evaluation_events": [
+      345,
+      256
+    ],
+    "thresholds": {
+      "calibration_spread_median": 0.1510427848445
+    }
+  }
+}

@@ -7212,3 +7212,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phase 19172
 
 [Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) · [Direct water-identity witnesses](results/definitive_answers/water_witness.tsv) · [Pump answers](results/definitive_answers/angle_answers.tsv) · [Follow-up costs](results/definitive_answers/probe_costs.tsv)
+
+## Phases 19173–20172
+
+[All 1,000 individually specified tests, grouped for browsing](notes/DISTINCT_QUESTIONS_19173_20172.md#browse-all-1000-individual-tests) · [Registered questions](reproducibility/distinct_questions/registered_questions.tsv) · [Full results](results/distinct_questions/tests.tsv) · [Individual phase cards](results/distinct_questions/phase_cards.zip) · [Compressed counts](results/distinct_questions/compressed_cells.tsv)

@@ -1,0 +1,8 @@
+kind	yes	no	tie	insufficient
+rate	46	50	0	4
+necessary	5	95	0	0
+sufficient	0	100	0	0
+joint	54	113	1	32
+reversal	32	112	12	44
+geometry	102	98	0	0
+resolve	1	85	0	14
