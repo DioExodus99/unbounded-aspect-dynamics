@@ -7198,3 +7198,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Could ions help make an experience possible?](notes/FOCAL_VIEW_18168_19167.md)
 
 [All 1,000 forecasts](results/focal_view/phases.tsv) · [8,000 perspective questions](results/focal_view/questions.tsv.gz) · [Matched visibility reports](results/focal_view/matched_stimuli.tsv)
+
+## Phases 19168–19170
+
+[Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md)
+
+[Exchange states](results/ion_shape/exchange_states.tsv) · [Lossless research archive](results/ion_shape/research_results_through_19167.tar.xz) · [Large-system checks](results/ion_shape/field_checks.json)

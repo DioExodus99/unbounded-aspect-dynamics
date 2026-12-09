@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 19170
+
+[Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md) found replacements in 170 of 218 equal-count primary checkpoints. The improvement in contact forecasts did not repeat on the other 673 cases. The public results archive saved 54.1% and the trajectory saved 82.8% with exact recovery.
+
 ## Findings through Phase 19167
 
 [Phases 18168–19167 · Could ions help make an experience possible?](notes/FOCAL_VIEW_18168_19167.md) found 45 contacts with a named chloride versus 146 with any chloride across 500 simulated checkpoints. In a separate visual study, 407 of 919 closely matched within-person pairs gave different reports. The human study supplies no ionic measurements, and neither branch showed a consistent forecast advantage for sphere math.

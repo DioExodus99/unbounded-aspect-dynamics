@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md) compares ion shapes and water exchange, publishes a verified archive of all 735 earlier result files and solves two periodic grids of over two million equations each.
+
 [Phases 18168–19167 · Could ions help make an experience possible?](notes/FOCAL_VIEW_18168_19167.md) follows individual salt-water partners and compares one person's reports across closely matched visual trials.
 
 [Phases 17168–18167 · Does motor rotation predict sodium contact return?](notes/PUMP_STATE_17168_18167.md) compares 1,000 cross-run forecasts with two independent light-pump current traces.

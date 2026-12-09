@@ -1,0 +1,4 @@
+sample	n	equal_counts	equal_with_exchange	equal_without_exchange	contacts_with	contacts_without
+primary	500	218	170	48	18	4
+other_late	673	278	230	48	20	4
+all_late	1173	496	400	96	38	8

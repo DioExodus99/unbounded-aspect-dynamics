@@ -1,0 +1,10 @@
+{
+  "commit": "f043c4fe33b5cf33c7c5eedb39d757886d6ad731",
+  "scope": "all tracked results/ files at this revision",
+  "files": 735,
+  "source_file_bytes": 22556228,
+  "tar_bytes": 23142400,
+  "archive_bytes": 10346696,
+  "archive_sha256": "0af8e28d6e2a8f3fce9f5a9730bf11624bbee5df946ab3ea7dcaf8a97daed0d1",
+  "fraction_saved_vs_source_bytes": 0.5412931630235339
+}

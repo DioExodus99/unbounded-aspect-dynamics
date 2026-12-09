@@ -1,0 +1,12 @@
+# Questions by phase
+
+| Perspective | Phase 19168 · Shape | Phase 19169 · Exchange | Phase 19170 · Compression |
+|---|---|---|---|
+| Who defines the reference? | A named sodium in water, or the central nitrogen in each static ion template. | The same sodium and named chloride determine both cones. | The prior public Git revision identifies the files. The fixed grid identifies each unknown. |
+| What is retained? | Bond angles, shell occupancy, radius and angular moments. | Prior and present occupancies plus the number of replacements beyond their net change. | The file codecs retain every byte of the pinned inputs. The state table retains counts and outcomes for each state. |
+| Where is shape measured? | At the central site, using neighboring directions under periodic boundaries for water. | Within 3.2 Å and 60° of the direction toward the named partner at each time. | The numerical example places sparse sources on a periodic cube. |
+| Why compare against a simpler reading? | Water count or radius alone could account for apparent shape benefits. | Count changes alone could account for an apparent exchange effect. | Plain XZ and the original casewise score give independent baselines. |
+| When is information available? | At the forecast checkpoint, before the future contact checks. | Source IDs at the checkpoint and the preceding saved frame. | Archives reconstruct the original records at any later time. Summary tables apply to the particular recorded split. |
+| How is the result checked? | Compare ordinary and sphere-decoded forecasts and verify against the preceding study. | Compare counts alone, identity exchange and wrong-water-ID controls. | Recover every earlier file, reproduce statewise Brier scores and evaluate the local equation at every grid site. |
+| If direction or identity were removed, what changes? | A random chloride direction retains spread but loses true orientation. | Equal counts hide 170 replacements among 218 equal-count primary checkpoints. | The raw archive can answer later questions about individual identities. The state table cannot reconstruct their names or order. |
+| Can this establish more about experience? | The ion simulation measures simulated positions. | It supports a test of contact prediction with identified partners. | Smaller files and accurate equation solutions preserve or compute specified quantities. Evidence about experience would require appropriate observations. |

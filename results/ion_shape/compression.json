@@ -1,0 +1,10 @@
+{
+  "original_bytes": 7701010,
+  "raw_xz_bytes": 1661496,
+  "column_xz_bytes": 1325136,
+  "published_codec": "columns_xz",
+  "published_bytes": 1325136,
+  "fraction_saved": 0.8279269862005114,
+  "original_and_decoded_sha256": "9e1ef8933d4b10c81c9624e457cbc28ef331f91abd7c702d8c5fcd6e36201cab",
+  "archive_sha256": "15a9381f7478fe5fed47b9284d596b691637413beeeaa31e4f90c7f15516b609"
+}

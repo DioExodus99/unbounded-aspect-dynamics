@@ -1,0 +1,26 @@
+[
+  {
+    "field": "ion_charge",
+    "frame": 144,
+    "n": 128,
+    "strength": 0.75,
+    "equations": 2097152,
+    "source_cells": 40,
+    "source_sum": 0.0,
+    "maximum_abs_residual": 6.661338147750939e-16,
+    "rms_residual": 2.381751499701867e-18,
+    "cells_over_1e_12": 0
+  },
+  {
+    "field": "water_exchange",
+    "frame": 144,
+    "n": 128,
+    "strength": 0.75,
+    "equations": 2097152,
+    "source_cells": 35,
+    "source_sum": 7.0,
+    "maximum_abs_residual": 4.440892098500626e-16,
+    "rms_residual": 2.0452445224156205e-18,
+    "cells_over_1e_12": 0
+  }
+]
