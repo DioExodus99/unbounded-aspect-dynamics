@@ -1,0 +1,3 @@
+# Waveform matching decision before scoring
+
+The Turku v1 archive contains 134 EDF files and 134 metadata rows. Three literal filename lookups failed. For case 125 the extra dot before the extension can be removed unambiguously. For case 132 the stated filename has its digits transposed, while the separate numeric case and participant fields exactly identify an existing file. For case 133 there is no matching file. A file marked case 135 has no matching metadata row. Retain the case 133 metadata for the inventory, exclude it from forecasting, and leave file 135 unused. Apply these rules without reference to outcomes. Use the same complete-record set across all window lengths. Freeze these choices before model scoring.
