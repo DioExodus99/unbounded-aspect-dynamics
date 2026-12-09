@@ -7204,3 +7204,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md)
 
 [Exchange states](results/ion_shape/exchange_states.tsv) · [Lossless research archive](results/ion_shape/research_results_through_19167.tar.xz) · [Large-system checks](results/ion_shape/field_checks.json)
+
+## Phase 19171
+
+[Question-dependent compression over geometry and time](notes/QUESTION_CODES_19171.md) · [General equation and proof](notes/QUESTION_CODES_THEORY.md) · [Equal spherical caps](notes/QUESTION_CODES_SPHERE.md) · [Eight perspective questions](reproducibility/question_codes/QUESTIONS.md)

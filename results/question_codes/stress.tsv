@@ -1,0 +1,28 @@
+test	case	value
+exhaustive_binary_intervals	minimum_1_codes	10935
+exhaustive_binary_intervals	minimum_2_codes	4056
+exhaustive_binary_intervals	minimum_3_codes	4692
+cyclic_answer_alphabet	3 directions	3
+cyclic_answer_alphabet	4 directions	4
+cyclic_answer_alphabet	8 directions	8
+cyclic_answer_alphabet	16 directions	16
+cyclic_answer_alphabet	32 directions	32
+cyclic_answer_alphabet	64 directions	64
+cyclic_answer_alphabet	128 directions	128
+cyclic_answer_alphabet	256 directions	256
+continuous_sphere_closed_caps	4 equatorial plus 2 polar	6
+continuous_sphere_closed_caps	5 equatorial plus 2 polar	7
+continuous_sphere_closed_caps	8 equatorial plus 2 polar	10
+continuous_sphere_closed_caps	16 equatorial plus 2 polar	18
+continuous_sphere_closed_caps	32 equatorial plus 2 polar	34
+continuous_sphere_closed_caps	64 equatorial plus 2 polar	66
+continuous_sphere_closed_caps	128 equatorial plus 2 polar	130
+continuous_sphere_closed_caps	256 equatorial plus 2 polar	258
+delayed_pair	4 states	2
+delayed_pair	16 states	14
+delayed_pair	64 states	62
+delayed_pair	256 states	254
+hidden_successor_conflict	impossible even with singleton codes	1
+missing_treatment	unconstrained	2
+missing_treatment	abstention_required	3
+five_cycle_conflicts	certified minimum codes	3

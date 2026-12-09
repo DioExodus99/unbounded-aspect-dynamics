@@ -1,0 +1,13 @@
+dataset	agree_through	first_difference	track_a	index_a	track_b	index_b	answer_a	answer_b
+sodium_contact	0	1	667	3	667	2	1	0
+sodium_contact	1	2	667	2	667	1	1	0
+sodium_contact	2	3	667	1	667	0	1	0
+sodium_contact	4	5	667	50	667	49	1	0
+sodium_contact	8	9	667	46	667	45	1	0
+sodium_contact	16	17	667	38	667	37	1	0
+sodium_contact	32	33	670	159	668	48	0	1
+human_next_archived_report	0	1	10	1	10	0	1	0
+human_next_archived_report	1	2	10	3	10	2	0	1
+human_next_archived_report	2	3	10	11	10	3	0	1
+human_next_archived_report	4	5	10	9	10	1	0	1
+human_next_archived_report	8	9	12	3	12	2	1	0

@@ -1,0 +1,9 @@
+tolerance_deg	test	parameter	feasible	infeasible
+5.0	small_cap_seeded	3	0	48
+60.0	small_cap_seeded	3	24	24
+70.0	small_cap_seeded	3	25	23
+71.0	small_cap_seeded	4	24	24
+80.0	small_cap_seeded	4	27	21
+89.0	small_cap_seeded	4	36	12
+70.52877936550931	tetrahedron_at_boundary	4	4	1
+90	axes_at_hemisphere	6	6	1

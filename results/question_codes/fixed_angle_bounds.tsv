@@ -1,0 +1,8 @@
+tolerance_deg	sharp_continuous_bound	grid_centers	nonempty_subsets_checked	grid_minimal_conflicts	max_observed_on_grid
+5	2	12	4095	66	2
+30	2	12	4095	42	2
+60	3	12	4095	22	3
+90	4	12	4095	55	4
+120	6	12	4095	57	6
+150	12	12	4095	1	12
+170	36	12	4095	0	0

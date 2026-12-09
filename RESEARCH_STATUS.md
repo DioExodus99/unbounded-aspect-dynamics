@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Findings through Phase 19171
+
+[The question-dependent compression study](notes/QUESTION_CODES_19171.md) verified exact minima for specified readouts and found that retaining the entire sodium contact replay requires 3,957 codes for 4,021 states. A geometric derivation gives a finite conflict bound on a circle and no uniform bound on a two-sphere at the same ±120° tolerance. Mathematical priority is unestablished.
+
 ## Findings through Phase 19170
 
 [Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md) found replacements in 170 of 218 equal-count primary checkpoints. The improvement in contact forecasts did not repeat on the other 673 cases. The public results archive saved 54.1% and the trajectory saved 82.8% with exact recovery.
