@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Phases 55201–55204
+
+In one panel of 68 people, using three prior ratings reduced held-out fourth-rating error compared with two. The fourth differed in 44 of 58 person–dose combinations with matching first ratings. In four simulated NaCl solutions, 352 of 591 equal-count windows ended with different water identities. In 132 of the 239 identical-set windows an original water was outside at an intermediate snapshot. These results support testing repeat schedules and recording molecular identities over time. A link between these measurements and subjective experience remains untested. [Taste](results/taste_branches/reference_ratings/README.md) · [Hydration](results/bridge_water/shell_identity/README.md) · [Reproduce](reproducibility/repeats_and_shells/README.md)
+
 ## Phases 50201–55200
 
 In four repeated recipes, adding the remembered sweet finish of the original tasting changed held-out Brier error for a remembered salty beginning on the repeat from 0.07414 to 0.07313. The 95% interval for the gain included zero in both directions. The workbook records sensory reports and leaves same-trial oral delivery and neural activity unmeasured. [Forecasts, uncertainty and pilot implication](results/taste_branches/direction/README.md)

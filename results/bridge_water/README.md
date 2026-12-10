@@ -1,5 +1,7 @@
 # Shared water around sodium
 
+[Phases 55,203–55,204](shell_identity/README.md) follow every water in a sodium shell to check for changes that two endpoint snapshots can miss.
+
 [Study report](../../notes/BRIDGE_WATER_33173_36172.md) · [Primary results](primary.tsv) · [Phase table](phases.tsv.gz) · [All checks](checks.tsv.gz) · [Eight perspectives per phase](perspectives.tsv.gz)
 
 Each phase has four checks, in seed order 33173, 33923, 34673 and 35423. The first three question types report probability differences. The two forecasts report reductions in Brier loss.

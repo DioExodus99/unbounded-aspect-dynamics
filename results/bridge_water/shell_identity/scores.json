@@ -1,0 +1,122 @@
+{
+  "33173": {
+    "windows": 260,
+    "eligible": 260,
+    "equal_count": 137,
+    "changed_identities": 83,
+    "exact_set": 54,
+    "sampled_exit_return": 30,
+    "two_frame_exit_return": 14,
+    "changed_given_equal": 0.6058394160583942,
+    "transient_rates": [
+      0.5555555555555556,
+      0.25925925925925924
+    ],
+    "sphere_equal_count_set": [
+      0.7978943831550651,
+      0.3144985159881279,
+      -0.514252114016912
+    ],
+    "sphere_exit_return": [
+      0.8075772681954138,
+      0.37686939182452633,
+      -0.45363908275174464
+    ]
+  },
+  "33923": {
+    "windows": 260,
+    "eligible": 260,
+    "equal_count": 163,
+    "changed_identities": 91,
+    "exact_set": 72,
+    "sampled_exit_return": 35,
+    "two_frame_exit_return": 14,
+    "changed_given_equal": 0.558282208588957,
+    "transient_rates": [
+      0.4861111111111111,
+      0.19444444444444445
+    ],
+    "sphere_equal_count_set": [
+      0.853119684357795,
+      0.3768381427838113,
+      -0.36080440449709633
+    ],
+    "sphere_exit_return": [
+      0.7630582891748675,
+      0.305223315669947,
+      -0.5697199091597274
+    ]
+  },
+  "34673": {
+    "windows": 260,
+    "eligible": 260,
+    "equal_count": 149,
+    "changed_identities": 92,
+    "exact_set": 57,
+    "sampled_exit_return": 34,
+    "two_frame_exit_return": 18,
+    "changed_given_equal": 0.6174496644295302,
+    "transient_rates": [
+      0.5964912280701754,
+      0.3157894736842105
+    ],
+    "sphere_equal_count_set": [
+      0.8326706072004297,
+      0.31853842020419126,
+      -0.4529822675980655
+    ],
+    "sphere_exit_return": [
+      0.8196235990695707,
+      0.43391837597800803,
+      -0.3740748572636922
+    ]
+  },
+  "35423": {
+    "windows": 260,
+    "eligible": 260,
+    "equal_count": 142,
+    "changed_identities": 86,
+    "exact_set": 56,
+    "sampled_exit_return": 33,
+    "two_frame_exit_return": 14,
+    "changed_given_equal": 0.6056338028169014,
+    "transient_rates": [
+      0.5892857142857143,
+      0.25
+    ],
+    "sphere_equal_count_set": [
+      0.8123212321232122,
+      0.32035203520352035,
+      -0.4873487348734873
+    ],
+    "sphere_exit_return": [
+      0.8360099524994344,
+      0.354670888939154,
+      -0.41868355575661603
+    ]
+  },
+  "pooled": {
+    "windows": 1040,
+    "eligible": 1040,
+    "equal_count": 591,
+    "changed_identities": 352,
+    "exact_set": 239,
+    "sampled_exit_return": 132,
+    "two_frame_exit_return": 60,
+    "changed_given_equal": 0.5956006768189509,
+    "transient_rates": [
+      0.5523012552301255,
+      0.2510460251046025
+    ],
+    "sphere_equal_count_set": [
+      0.8261279218710726,
+      0.33408557246562837,
+      -0.45376148687972184
+    ],
+    "sphere_exit_return": [
+      0.8074220999424148,
+      0.3670100454283703,
+      -0.46192334762300846
+    ]
+  }
+}

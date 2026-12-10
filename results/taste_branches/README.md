@@ -10,6 +10,8 @@ The [phase 50,200 follow-up](fixed_salt/README.md) examines the two pairs with u
 
 [Phases 50,201–55,200](direction/README.md) test whether one taste report adds predictive information about another on an identical repeat. The two prespecified directions have uncertain gains.
 
+[Phases 55,201–55,202](reference_ratings/README.md) compare one, two and three earlier ratings as predictors of a fourth, then check what happens when the first two agree.
+
 ## Phase 50,198. Any recipe pair that could isolate a later salt effect?
 
 The parent question concerned the proposed target sip. Its rated interval is four seconds and its early answer must be locked before the target profiles separate after six seconds. The earlier archive audit found zero ten-second matches with a different later salt profile. A shorter window could allow new comparisons. We checked all 91 pairs of distinct programs across the five delivered channels at one-second resolution. Four duplicate recipes reproduced their originals exactly and were excluded from the 91.
