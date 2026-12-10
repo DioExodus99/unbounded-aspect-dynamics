@@ -1,0 +1,24 @@
+{
+  "phases": 5000,
+  "supported": 5000,
+  "rows_with_fewer_than_five_units": 40,
+  "minimum_people_or_claims": 3,
+  "supported_omit_checks": 20000,
+  "total_omit_checks": 20000,
+  "primary_hits_and_exposures_independent_then_shared": [
+    [
+      987,
+      1560
+    ],
+    [
+      899,
+      1560
+    ]
+  ],
+  "max_abs_difference": {
+    "components": 2.1316282072803006e-14,
+    "scores": 2.842170943040401e-14,
+    "omissions": 2.842170943040401e-14,
+    "sphere": 1.4239276424632408e-11
+  }
+}

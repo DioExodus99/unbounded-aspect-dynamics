@@ -1,0 +1,10 @@
+{
+  "rows": 3120,
+  "columns": 148,
+  "rank": 148,
+  "independent_minus_shared": 0.05823530760783502,
+  "residualized_slope": 0.0582353076078354,
+  "residualized_indicator_ss": 765.547836352679,
+  "sweeps": 24,
+  "largest_residual_group_mean": 6.372492811212993e-13
+}

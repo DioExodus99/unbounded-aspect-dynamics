@@ -1,0 +1,31 @@
+{
+  "cases": 48,
+  "correct": {
+    "session": 48,
+    "two_votes": 20,
+    "best_individual": 32,
+    "independence": 32,
+    "origin_aware": 48
+  },
+  "origin_correct_total": {
+    "withheld": [
+      16,
+      16
+    ],
+    "copy": [
+      16,
+      16
+    ],
+    "own": [
+      16,
+      16
+    ]
+  },
+  "paired": {
+    "reversal_cases": 8,
+    "both_reversed_correctly": 8,
+    "correct_withheld_abstentions": 8,
+    "stable_cases": 8,
+    "all_stable_correctly": 8
+  }
+}

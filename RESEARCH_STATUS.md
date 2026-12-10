@@ -249,3 +249,7 @@ The assistant gave the designated search location on 96 of 96 named questions, i
 ## Phases 75205–80204
 
 The session scored 128/128 named search answers following explicit testimony rules. It followed four trusted current messages even when they contradicted both the last direct sighting and the true location. A two-condition program matched every answer. The grid separates predicting a search from finding the token. [Report, source and checks](results/assistant_comparison/testimony/README.md)
+
+## Phases 80205–85204
+
+In 78 people's archived ratings, a ten-point change toward consensus was 5.64 percentage points more frequent with independent sources (paired 95% interval 2.14–9.15). A source-aware program and the assistant both solved 48/48 fictional items. Shared errors can produce apparent corroboration even when witnesses observe separately. The evidence measures belief change and conditional inference. The mechanism of subjective experience remains open. [Data, limits and proposed intervention](results/assistant_comparison/source_origins/README.md)

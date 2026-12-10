@@ -7296,3 +7296,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 75205–80204
 
 [Direct sight, testimony and the search of a named witness](results/assistant_comparison/testimony/README.md) · [Frozen design](reproducibility/testimony/PROTOCOL.md)
+
+## Phases 80205–85204
+
+[Independent and shared sources, 5,000 human-data analyses and 48 assistant responses](results/assistant_comparison/source_origins/README.md) · [Design and replay](reproducibility/source_origins/README.md)

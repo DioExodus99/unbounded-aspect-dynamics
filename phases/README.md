@@ -48,3 +48,23 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [79,455–79,704](079455-079704.md) | Individual questions and results |
 | [79,705–79,954](079705-079954.md) | Individual questions and results |
 | [79,955–80,204](079955-080204.md) | Individual questions and results |
+| [80,205–80,454](080205-080454.md) | Individual questions, counts and results |
+| [80,455–80,704](080455-080704.md) | Individual questions, counts and results |
+| [80,705–80,954](080705-080954.md) | Individual questions, counts and results |
+| [80,955–81,204](080955-081204.md) | Individual questions, counts and results |
+| [81,205–81,454](081205-081454.md) | Individual questions, counts and results |
+| [81,455–81,704](081455-081704.md) | Individual questions, counts and results |
+| [81,705–81,954](081705-081954.md) | Individual questions, counts and results |
+| [81,955–82,204](081955-082204.md) | Individual questions, counts and results |
+| [82,205–82,454](082205-082454.md) | Individual questions, counts and results |
+| [82,455–82,704](082455-082704.md) | Individual questions, counts and results |
+| [82,705–82,954](082705-082954.md) | Individual questions, counts and results |
+| [82,955–83,204](082955-083204.md) | Individual questions, counts and results |
+| [83,205–83,454](083205-083454.md) | Individual questions, counts and results |
+| [83,455–83,704](083455-083704.md) | Individual questions, counts and results |
+| [83,705–83,954](083705-083954.md) | Individual questions, counts and results |
+| [83,955–84,204](083955-084204.md) | Individual questions, counts and results |
+| [84,205–84,454](084205-084454.md) | Individual questions, counts and results |
+| [84,455–84,704](084455-084704.md) | Individual questions, counts and results |
+| [84,705–84,954](084705-084954.md) | Individual questions, counts and results |
+| [84,955–85,204](084955-085204.md) | Individual questions, counts and results |
