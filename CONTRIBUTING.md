@@ -15,4 +15,4 @@ A report submitted for review is not a request to endorse the theory, and partic
 
 ## UAD phase comparisons
 
-For each new UAD phase, apply the project’s spherical relation alongside appropriate standard mathematics on the same inputs. Name the sphere map, retain the original measurements and units, and report any gain, tie, loss or information discarded by normalization. Use Who, What, Where, Why, When, How and If for each perspective.
+For each new UAD phase, apply the project’s spherical relation alongside appropriate standard mathematics on the same inputs. Name the sphere map, retain the original measurements and units, and report any gain, tie, loss or information discarded by normalization. Use the [question tree](reproducibility/question_tree/PERSPECTIVES.md) for each distinct research question, including follow-ups. Apply Who, What, Where, Why, When, How, If and Can. Record the parent question, four checks and their evidence status, a scoped conclusion, and the next question or stopping reason. See the [worked taste example and teaching exercise](reproducibility/question_tree/TEACHING.md).
