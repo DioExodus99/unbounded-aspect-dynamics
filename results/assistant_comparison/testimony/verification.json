@@ -1,0 +1,6 @@
+{
+  "phases": 5000,
+  "supported_conditional_checks": 18000,
+  "impossible_conditional_checks": 2000,
+  "max_residual": 1.4945822357503857e-12
+}

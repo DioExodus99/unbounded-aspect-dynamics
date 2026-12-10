@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 75,205–80,204 · When a witness hears something they never saw](results/assistant_comparison/testimony/README.md)
+
 [Phases 70,205–75,204 · Whose earlier view determines where they search?](results/assistant_comparison/witness_history/README.md)
 
 [Phases 65,205–70,204 · When the picture changes, does the answer follow?](results/assistant_comparison/report_replay/README.md)

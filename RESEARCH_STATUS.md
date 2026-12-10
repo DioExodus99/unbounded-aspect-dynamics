@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Phases 75205–80204
+
+The session scored 128/128 named search answers following explicit testimony rules. It followed four trusted current messages even when they contradicted both the last direct sighting and the true location. A two-condition program matched every answer. The grid separates predicting a search from finding the token. [Report, source and checks](results/assistant_comparison/testimony/README.md)
+
 ## Phases 70205–75204
 
 The assistant gave the designated search location on 96 of 96 named questions, including 48 answers on name-swapped stories where witnesses disagreed. A last-observation-per-person program also scored 96. In the finite observer model, two attendance questions could jointly settle agreement even when either alone left the odds unchanged. The behavioral task tests tracking named histories. [Study, limits and 5,000 results](results/assistant_comparison/witness_history/README.md)
