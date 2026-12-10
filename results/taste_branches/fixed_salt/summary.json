@@ -1,0 +1,172 @@
+{
+  "total_distinct_pairs": 91,
+  "retained_pairs": [
+    {
+      "pair": [
+        "S01",
+        "S02"
+      ],
+      "start_match_seconds": 7,
+      "first_different_second": 8,
+      "other_channels_differing": [
+        "Sweet",
+        "Lemon"
+      ],
+      "primary": true,
+      "reports": {
+        "beginning": {
+          "n": 49,
+          "neither": 41,
+          "first_only": 4,
+          "second_only": 3,
+          "both": 1,
+          "first_rate": 0.10204081632653061,
+          "second_rate": 0.08163265306122448,
+          "signed_difference": -0.02040816326530612,
+          "discordant": 7,
+          "discordance_rate": 0.14285714285714285,
+          "discordance_95": [
+            0.05942150569031266,
+            0.2724215126955975
+          ],
+          "sphere_first_second": [
+            0.20065520065520068,
+            0.16052416052416052,
+            -0.9664209664209666
+          ]
+        },
+        "finish": {
+          "n": 49,
+          "neither": 8,
+          "first_only": 6,
+          "second_only": 9,
+          "both": 26,
+          "first_rate": 0.6530612244897959,
+          "second_rate": 0.7142857142857143,
+          "signed_difference": 0.061224489795918366,
+          "discordant": 15,
+          "discordance_rate": 0.30612244897959184,
+          "discordance_95": [
+            0.1825194476458736,
+            0.4541524365052557
+          ],
+          "sphere_first_second": [
+            0.6744086021505376,
+            0.7376344086021506,
+            -0.03268817204301071
+          ]
+        }
+      }
+    },
+    {
+      "pair": [
+        "S04",
+        "S05"
+      ],
+      "start_match_seconds": 0,
+      "first_different_second": 1,
+      "other_channels_differing": [
+        "Sweet",
+        "Acid",
+        "Lemon"
+      ],
+      "primary": false,
+      "reports": {
+        "beginning": {
+          "n": 49,
+          "neither": 44,
+          "first_only": 3,
+          "second_only": 2,
+          "both": 0,
+          "first_rate": 0.061224489795918366,
+          "second_rate": 0.04081632653061224,
+          "signed_difference": -0.02040816326530612,
+          "discordant": 5,
+          "discordance_rate": 0.10204081632653061,
+          "discordance_95": [
+            0.03397170498394369,
+            0.2222766962828575
+          ],
+          "sphere_first_second": [
+            0.12178956089478045,
+            0.0811930405965203,
+            -0.9892294946147474
+          ]
+        },
+        "finish": {
+          "n": 49,
+          "neither": 37,
+          "first_only": 4,
+          "second_only": 6,
+          "both": 2,
+          "first_rate": 0.12244897959183673,
+          "second_rate": 0.16326530612244897,
+          "signed_difference": 0.04081632653061224,
+          "discordant": 10,
+          "discordance_rate": 0.20408163265306123,
+          "discordance_95": [
+            0.10244938549524284,
+            0.34342999304648203
+          ],
+          "sphere_first_second": [
+            0.2351059576169532,
+            0.3134746101559376,
+            -0.9200319872051178
+          ]
+        }
+      }
+    }
+  ],
+  "identical_recipe_repeats": [
+    {
+      "pair": [
+        "S02",
+        "S02_2"
+      ],
+      "reports": {
+        "beginning": {
+          "n": 49,
+          "neither": 43,
+          "first_only": 2,
+          "second_only": 2,
+          "both": 2,
+          "first_rate": 0.08163265306122448,
+          "second_rate": 0.08163265306122448,
+          "signed_difference": 0.0,
+          "discordant": 4,
+          "discordance_rate": 0.08163265306122448,
+          "discordance_95": [
+            0.022690880643071724,
+            0.19601418347889096
+          ],
+          "sphere_first_second": [
+            0.1611179613645705,
+            0.1611179613645705,
+            -0.9736950267159885
+          ]
+        },
+        "finish": {
+          "n": 49,
+          "neither": 7,
+          "first_only": 4,
+          "second_only": 7,
+          "both": 31,
+          "first_rate": 0.7142857142857143,
+          "second_rate": 0.7755102040816326,
+          "signed_difference": 0.061224489795918366,
+          "discordant": 11,
+          "discordance_rate": 0.22448979591836735,
+          "discordance_95": [
+            0.11774342055419111,
+            0.3662430188592968
+          ],
+          "sphere_first_second": [
+            0.6765285996055228,
+            0.7345167652859961,
+            0.05285996055226814
+          ]
+        }
+      }
+    }
+  ]
+}

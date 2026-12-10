@@ -7264,3 +7264,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 50198–50199
 
 [Matched beginnings and recurrence of early reports](results/taste_branches/README.md) · [Fixed checks](reproducibility/taste_branches/PROTOCOL.md) · [All counts](results/taste_branches/summary.json)
+
+## Phase 50200
+
+[Taste and sensory reporting · Changes at fixed programmed salt](results/taste_branches/fixed_salt/README.md) · [Paired counts](results/taste_branches/fixed_salt/summary.json)

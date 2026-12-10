@@ -6,6 +6,8 @@ Five pairs of archived recipes share their first seven seconds of programmed del
 
 These are new exploratory analyses of existing records. The [comparison rules](https://github.com/DioExodus99/unbounded-aspect-dynamics/commit/28e847e19c114bb557bdd89fd91d1d35327ffcdb) were published before this scoring pass. The prior ten-second result and the overall early-selection count were known. The data are the Visalli and Béno [Mendeley workbook, version 1, CC BY 4.0](https://doi.org/10.17632/3j6h7mrxnf.1), described by Béno, Nicolle and Visalli in the [methods paper](https://doi.org/10.1016/j.dib.2023.109271).
 
+The [phase 50,200 follow-up](fixed_salt/README.md) examines the two pairs with unchanged programmed salt and checks disagreement on an identical repeat.
+
 ## Phase 50,198. Any recipe pair that could isolate a later salt effect?
 
 The parent question concerned the proposed target sip. Its rated interval is four seconds and its early answer must be locked before the target profiles separate after six seconds. The earlier archive audit found zero ten-second matches with a different later salt profile. A shorter window could allow new comparisons. We checked all 91 pairs of distinct programs across the five delivered channels at one-second resolution. Four duplicate recipes reproduced their originals exactly and were excluded from the 91.
