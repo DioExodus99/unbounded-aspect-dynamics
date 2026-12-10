@@ -1,0 +1,5 @@
+# Design calculation fixed before reading the paired outcomes
+
+Code A = S12 and B = S13. Let a and b be their observed report probabilities. Only the A salt schedule on the A background and the B salt schedule on the B background are available in this pair. Let x be B salt on A background and y be A salt on B background. If all four cells could be compared on the same scale, the equal-background average B-minus-A salt contrast would be ((x−a)+(b−y))/2. With 0 ≤ x,y ≤ 1 the sharp range is [(b−a−1)/2, (b−a+1)/2]. The endpoints are attained at (x,y)=(0,1) and (1,0). Report that range for the primary sample, preserving the uncertainty of a and b separately. It is a range of possible table completions, not a sampling interval or a causal estimate from the existing fixed-order panel.
+
+The registered question tree specifies the missing-control audit. This addendum fixes how the audit will be illustrated with the primary counts. Include a Lean check of the bound for all admissible missing cells and endpoint attainability, along with the existing direct spherical chart recovery.
