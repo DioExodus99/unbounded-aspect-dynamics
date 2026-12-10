@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 50201–55200 · Can sweetness predict saltiness?](results/taste_branches/direction/README.md) adds a first-tasting clue to a repeat forecast and tests what happens when the two descriptors swap roles.
+
 [Phase 50200 · When programmed salt stays the same](results/taste_branches/fixed_salt/README.md) pairs individual beginning and finish reports and compares them with an identical-program repeat.
 
 [Phases 50198–50199 · Any identical starts followed by different salt?](results/taste_branches/README.md) Five pairs of recipes had identical seven-second starts. Later co-ingredients changed in all five. A second branch checks which early salt reports recurred across recipes.

@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Phases 50201–55200
+
+In four repeated recipes, adding the remembered sweet finish of the original tasting changed held-out Brier error for a remembered salty beginning on the repeat from 0.07414 to 0.07313. The 95% interval for the gain included zero in both directions. The workbook records sensory reports and leaves same-trial oral delivery and neural activity unmeasured. [Forecasts, uncertainty and pilot implication](results/taste_branches/direction/README.md)
+
 ## Phases 36173–46172
 
 In 360 paired tastings, adding two blood-oxygen measures reduced held-out error in predicting within-person saltiness differences from 1.110 to 1.097 points. The uncertainty interval included zero. Transferring the fitted signal terms to an odor task increased error for both soups. Individual oral sodium activity and the origin of a point of view remain unmeasured. [Report and uncertainty](notes/TASTE_SIGNAL_36173_46172.md)

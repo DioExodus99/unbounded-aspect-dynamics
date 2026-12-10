@@ -7268,3 +7268,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phase 50200
 
 [Taste and sensory reporting · Changes at fixed programmed salt](results/taste_branches/fixed_salt/README.md) · [Paired counts](results/taste_branches/fixed_salt/summary.json)
+
+## Phases 50201–55200
+
+[Can sweetness predict saltiness, and does the reverse work?](results/taste_branches/direction/README.md) · [All 5,000 phases](results/taste_branches/direction/README.md#browse-all-5000-phases) · [Protocol and replay](reproducibility/taste_direction/README.md)

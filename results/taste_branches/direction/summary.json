@@ -1,0 +1,61 @@
+{
+  "first": 50201,
+  "last": 55200,
+  "phases": 5000,
+  "checks": 20000,
+  "cross_descriptor": {
+    "forecast improved": 1402,
+    "forecast worsened": 2598
+  },
+  "identical_descriptor": 1000,
+  "primary": {
+    "sweet_finish_to_salty_beginning": {
+      "gain": 0.0010180493391024493,
+      "interval": [
+        -0.007029803292222117,
+        0.009065901970427016
+      ],
+      "baseline_loss": 0.0741435229913548,
+      "augmented_loss": 0.07312547365225233,
+      "phases": [
+        50257,
+        51507,
+        52757,
+        54007
+      ]
+    },
+    "salty_beginning_to_sweet_finish": {
+      "gain": -0.0012435112639904748,
+      "interval": [
+        -0.006680176651511158,
+        0.004193154123530209
+      ],
+      "baseline_loss": 0.09548882861564345,
+      "augmented_loss": 0.0967323398796339,
+      "phases": [
+        50213,
+        51463,
+        52713,
+        53963
+      ]
+    },
+    "forward_minus_reverse": {
+      "gain": 0.002261560603092924,
+      "interval": [
+        -0.007616628154652789,
+        0.012139749360838637
+      ]
+    }
+  },
+  "panels": [
+    49,
+    49,
+    49,
+    50,
+    50
+  ],
+  "excluded_live_trials_outside_these_pairs": {
+    "TDS": 1,
+    "TCATA": 0
+  }
+}
