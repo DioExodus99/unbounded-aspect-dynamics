@@ -47,10 +47,27 @@ The next discrimination would remove the explicit trust label and vary each sour
 
 ## All phase records
 
-| Range (compressed TSV) | Range | Range | Range |
-|---|---|---|---|
-| [75,205–75,454](phases_75205_75454.tsv.gz) | [75,455–75,704](phases_75455_75704.tsv.gz) | [75,705–75,954](phases_75705_75954.tsv.gz) | [75,955–76,204](phases_75955_76204.tsv.gz) |
-| [76,205–76,454](phases_76205_76454.tsv.gz) | [76,455–76,704](phases_76455_76704.tsv.gz) | [76,705–76,954](phases_76705_76954.tsv.gz) | [76,955–77,204](phases_76955_77204.tsv.gz) |
-| [77,205–77,454](phases_77205_77454.tsv.gz) | [77,455–77,704](phases_77455_77704.tsv.gz) | [77,705–77,954](phases_77705_77954.tsv.gz) | [77,955–78,204](phases_77955_78204.tsv.gz) |
-| [78,205–78,454](phases_78205_78454.tsv.gz) | [78,455–78,704](phases_78455_78704.tsv.gz) | [78,705–78,954](phases_78705_78954.tsv.gz) | [78,955–79,204](phases_78955_79204.tsv.gz) |
-| [79,205–79,454](phases_79205_79454.tsv.gz) | [79,455–79,704](phases_79455_79704.tsv.gz) | [79,705–79,954](phases_79705_79954.tsv.gz) | [79,955–80,204](phases_79955_80204.tsv.gz) |
+[Browse phases in numerical order](../../../phases/README.md)
+
+| Phase range (compressed TSV) |
+|---|
+| [75,205–75,454](phases_75205_75454.tsv.gz) |
+| [75,455–75,704](phases_75455_75704.tsv.gz) |
+| [75,705–75,954](phases_75705_75954.tsv.gz) |
+| [75,955–76,204](phases_75955_76204.tsv.gz) |
+| [76,205–76,454](phases_76205_76454.tsv.gz) |
+| [76,455–76,704](phases_76455_76704.tsv.gz) |
+| [76,705–76,954](phases_76705_76954.tsv.gz) |
+| [76,955–77,204](phases_76955_77204.tsv.gz) |
+| [77,205–77,454](phases_77205_77454.tsv.gz) |
+| [77,455–77,704](phases_77455_77704.tsv.gz) |
+| [77,705–77,954](phases_77705_77954.tsv.gz) |
+| [77,955–78,204](phases_77955_78204.tsv.gz) |
+| [78,205–78,454](phases_78205_78454.tsv.gz) |
+| [78,455–78,704](phases_78455_78704.tsv.gz) |
+| [78,705–78,954](phases_78705_78954.tsv.gz) |
+| [78,955–79,204](phases_78955_79204.tsv.gz) |
+| [79,205–79,454](phases_79205_79454.tsv.gz) |
+| [79,455–79,704](phases_79455_79704.tsv.gz) |
+| [79,705–79,954](phases_79705_79954.tsv.gz) |
+| [79,955–80,204](phases_79955_80204.tsv.gz) |

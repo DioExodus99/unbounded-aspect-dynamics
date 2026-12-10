@@ -1,0 +1,50 @@
+# UAD phase directory
+
+Start with the lowest phase at the top. Choose a range to see its records in numerical order. The six-digit filenames also sort correctly in the GitHub file list.
+
+[Project overview](../README.md)
+
+| Phase range | Contents |
+|---|---|
+| [1–250](000001-000250.md) | Reports and records |
+| [251–500](000251-000500.md) | Reports and records |
+| [501–750](000501-000750.md) | Reports and records |
+| [751–1,000](000751-001000.md) | Reports and records |
+| [1,001–1,250](001001-001250.md) | Reports and records |
+| [1,251–1,500](001251-001500.md) | Reports and records |
+| [1,501–5,000](001501-005000.md) | Reports and records |
+| [5,001–10,000](005001-010000.md) | Reports and records |
+| [10,001–15,000](010001-015000.md) | Reports and records |
+| [15,001–20,000](015001-020000.md) | Reports and records |
+| [20,001–25,000](020001-025000.md) | Reports and records |
+| [25,001–30,000](025001-030000.md) | Reports and records |
+| [30,001–35,000](030001-035000.md) | Reports and records |
+| [35,001–40,000](035001-040000.md) | Reports and records |
+| [40,001–45,000](040001-045000.md) | Reports and records |
+| [45,001–50,000](045001-050000.md) | Reports and records |
+| [50,001–55,000](050001-055000.md) | Reports and records |
+| [55,001–60,000](055001-060000.md) | Reports and records |
+| [60,001–65,000](060001-065000.md) | Reports and records |
+| [65,001–70,000](065001-070000.md) | Reports and records |
+| [70,001–75,000](070001-075000.md) | Reports and records |
+| [75,001–75,204](075001-075204.md) | Reports and records |
+| [75,205–75,454](075205-075454.md) | Individual questions and results |
+| [75,455–75,704](075455-075704.md) | Individual questions and results |
+| [75,705–75,954](075705-075954.md) | Individual questions and results |
+| [75,955–76,204](075955-076204.md) | Individual questions and results |
+| [76,205–76,454](076205-076454.md) | Individual questions and results |
+| [76,455–76,704](076455-076704.md) | Individual questions and results |
+| [76,705–76,954](076705-076954.md) | Individual questions and results |
+| [76,955–77,204](076955-077204.md) | Individual questions and results |
+| [77,205–77,454](077205-077454.md) | Individual questions and results |
+| [77,455–77,704](077455-077704.md) | Individual questions and results |
+| [77,705–77,954](077705-077954.md) | Individual questions and results |
+| [77,955–78,204](077955-078204.md) | Individual questions and results |
+| [78,205–78,454](078205-078454.md) | Individual questions and results |
+| [78,455–78,704](078455-078704.md) | Individual questions and results |
+| [78,705–78,954](078705-078954.md) | Individual questions and results |
+| [78,955–79,204](078955-079204.md) | Individual questions and results |
+| [79,205–79,454](079205-079454.md) | Individual questions and results |
+| [79,455–79,704](079455-079704.md) | Individual questions and results |
+| [79,705–79,954](079705-079954.md) | Individual questions and results |
+| [79,955–80,204](079955-080204.md) | Individual questions and results |

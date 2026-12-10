@@ -1,192 +1,6 @@
 # Research status and claim boundaries
 
-## Phases 75205–80204
-
-The session scored 128/128 named search answers following explicit testimony rules. It followed four trusted current messages even when they contradicted both the last direct sighting and the true location. A two-condition program matched every answer. The grid separates predicting a search from finding the token. [Report, source and checks](results/assistant_comparison/testimony/README.md)
-
-## Phases 70205–75204
-
-The assistant gave the designated search location on 96 of 96 named questions, including 48 answers on name-swapped stories where witnesses disagreed. A last-observation-per-person program also scored 96. In the finite observer model, two attendance questions could jointly settle agreement even when either alone left the odds unchanged. The behavioral task tests tracking named histories. [Study, limits and 5,000 results](results/assistant_comparison/witness_history/README.md)
-
-## Phases 65205–70204
-
-The assistant followed 12/12 side switches. Copying its first answers recovered 0/12 switches and reading the darker circle center recovered 12/12. Five thousand finite-model calculations identify which records separate two proposed ways to produce answers. This measures input tracking and leaves subjective experience unresolved. [Changed-card experiment and model grid](results/assistant_comparison/report_replay/README.md)
-
-## Phases 60205–65204
-
-Among the same 49 people, 27 named a salty beginning for S13 versus 18 for S12. The salt total matched while the salt schedule, acid and lemon changed. Every one of the ten eligible recipe pairs changed other channels. Missing crossed recipes prevent a salt-only interpretation. [Report, unusual combinations and tested mathematical bound](results/taste_branches/redistribution/README.md)
-
-## Phases 55205–60204
-
-Naming a simple salt sample tracked a stronger early-salt contrast in retrospective reports from 29 people. Two live panels gave uncertain estimates, and naming salt added little to forecasts for an unseen person. A separate 68-person threshold task did not show a clear association with adjacent-dose ordering. [Phases 55,205–60,204 · Can naming salt alone predict what someone reports in a mixture?](results/taste_branches/recognition/README.md)
-
-## Phases 55201–55204
-
-In one panel of 68 people, using three prior ratings reduced held-out fourth-rating error compared with two. The fourth differed in 44 of 58 person–dose combinations with matching first ratings. In four simulated NaCl solutions, 352 of 591 equal-count windows ended with different water identities. In 132 of the 239 identical-set windows an original water was outside at an intermediate snapshot. These results support testing repeat schedules and recording molecular identities over time. A link between these measurements and subjective experience remains untested. [Taste](results/taste_branches/reference_ratings/README.md) · [Hydration](results/bridge_water/shell_identity/README.md) · [Reproduce](reproducibility/repeats_and_shells/README.md)
-
-## Phases 50201–55200
-
-In four repeated recipes, adding the remembered sweet finish of the original tasting changed held-out Brier error for a remembered salty beginning on the repeat from 0.07414 to 0.07313. The 95% interval for the gain included zero in both directions. The workbook records sensory reports and leaves same-trial oral delivery and neural activity unmeasured. [Forecasts, uncertainty and pilot implication](results/taste_branches/direction/README.md)
-
-## Phases 36173–46172
-
-In 360 paired tastings, adding two blood-oxygen measures reduced held-out error in predicting within-person saltiness differences from 1.110 to 1.097 points. The uncertainty interval included zero. Transferring the fitted signal terms to an odor task increased error for both soups. Individual oral sodium activity and the origin of a point of view remain unmeasured. [Report and uncertainty](notes/TASTE_SIGNAL_36173_46172.md)
-
-## Findings through Phase 33172
-
-At the same 50 ps endpoints, fine sampling exposed returns in 667 of 945 retained water observations, compared with 216 on the coarse grid. The frozen neighbor clue met the forecast and ranking criteria in two of four independently started simulations. [Results and limits](notes/MATCHED_WATER_32173_33172.md)
-
-## Findings through Phase 32172
-
-The primary starting-distance clue ranked waters at 51.7% in the NavMs sodium cone. A nearby-water clue in the full shell improved forecasts inside NavMs, then performed worse than starting occupancy in every time block of the independent bulk simulation. [Full findings and next work](notes/FIRST_SNAPSHOT_29173_32172.md)
-
-## Findings through Phase 29172
-
-[The ion and experience study](notes/ION_EXPERIENCE_26173_29172.md) found a positive high-minus-low saltiness rating difference in all 68 participants in the prespecified control comparison. The present molecular and sensory studies have no same-trial local hydration measurement. An exact counterexample and prospective paired-study analysis specify the unresolved link.
-
-## Findings through Phase 26172
-
-[The 600 question trees](notes/QUESTION_TREE_23173_26172.md) include 3,000 conclusions, 12,000 checks and 24,000 perspective questions and answers. In the independent sodium trajectory the late high-occupancy difference was +28.1 percentage points and the within-ion comparison gave +15.2 points. These are simulation-derived hydration results.
-
-## Findings through Phase 23172
-
-[The 3,000-question series](notes/QUESTION_SERIES_20173_23172.md) includes 12,000 checks. The water-occupancy rule survived matching and single-case removal within the original trajectory. Spherical pooling improved both losses in both directions for 143 of 600 series. Overall, 416 series passed all four checks and 1,306 gave mixed results.
-
-## Findings through Phase 20172
-
-[The 1,000-question study](notes/DISTINCT_QUESTIONS_19173_20172.md) returned 240 affirmative decisions, 653 negative, 13 ties and 94 with insufficient support. A 494-row table preserved all registered decisions. Across 200 paired comparisons the spherical midpoint had lower evaluation error 102 times and the ordinary midpoint 98 times.
-
-## Findings through Phase 19172
-
-[Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) found that the number of replaced waters was determined by a pair of counts in 44 of 500 primary checkpoints. Measuring overlap resolved all 500. At ±25°, the pump angles admit a definite range with multiple fitting representatives.
-
-## Findings through Phase 19171
-
-[The question-dependent compression study](notes/QUESTION_CODES_19171.md) verified exact minima for specified readouts and found that retaining the entire sodium contact replay requires 3,957 codes for 4,021 states. A geometric derivation gives a finite conflict bound on a circle and no uniform bound on a two-sphere at the same ±120° tolerance. Mathematical priority is unestablished.
-
-## Findings through Phase 19170
-
-[Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md) found replacements in 170 of 218 equal-count primary checkpoints. The improvement in contact forecasts did not repeat on the other 673 cases. The public results archive saved 54.1% and the trajectory saved 82.8% with exact recovery.
-
-## Findings through Phase 19167
-
-[Phases 18168–19167 · Could ions help make an experience possible?](notes/FOCAL_VIEW_18168_19167.md) found 45 contacts with a named chloride versus 146 with any chloride across 500 simulated checkpoints. In a separate visual study, 407 of 919 closely matched within-person pairs gave different reports. The human study supplies no ionic measurements, and neither branch showed a consistent forecast advantage for sphere math.
-
-## Findings through Phase 18167
-
-[Phases 17168–18167 · Does motor rotation predict sodium contact return?](notes/PUMP_STATE_17168_18167.md) found that the frequency baseline beat both full return models. An exploratory interruption-age rule performed better in both runs, although its longest group comprised just two ongoing interruptions.
-
-## Findings through Phase 17167
-
-[Phase 17167 · What happens between an ion’s detachment and return?](notes/PHASE_17167_ION_RETURNS.md) found single-ion clusters on both sides of 15 of 23 first splits. In two selected pump runs, a tracked sodium regained a protein contact after 14 of 16 interruptions.
-
-## Findings through Phase 17166
-
-[Phases 17159–17166 · Can sphere math predict ion-contact duration?](notes/NACL_CONTACTS_17159_17166.md) found a primary mean error of 0.85 ps for ordinary fitting and 1.21 ps for the sphere. For 224 matched cluster entries, inspecting every 10 ps increased the mean time to first recorded separation from 6.72 to 14.55 ps.
-
-## Findings through Phase 17158
-
-[Phases 16159–17158 · Ion-pair clocks and seen/unseen reports](notes/KINETICS_VISIBILITY_16159_17158.md) — Both representations recovered the model lifetime in all 40 primary cohorts. Across two open vision datasets, the task condition improved forecasts of reported visibility and the choice of geometry had little effect.
-
-## Findings through Phase 16158
-
-[Phases 15159–16158 · How long do two ions stay paired?](notes/ION_PAIR_LIFETIMES_15159_16158.md) found sphere recovery within a factor of two in 135/200 moderate-interference simulations, versus 137/200 for ordinary fitting. Identical relaxation spectra can arise from different breakup lifetimes when rotation and the association constant are unknown. The experimental paper checks reconstruct fitted quantities and supply no independently observed breakup times.
-
-## Findings through Phase 15158
-
-[Phases 14159–15158 · Can EEG distinguish a forgotten dream from a report of no experience?](notes/DREAM_PROBE_14159_15158.md) found 22 impressions of dreaming among 32 reports without content. Two scalp EEG readings did not improve on sleep stage and eye activity consistently across the two cohorts.
-
-## Findings through Phase 14158
-
-[Phases 14059–14158 · What does a dream report measure?](notes/DREAM_CODING_14059_14158.md) shows that 70 of 308 Zhang/Wamsley records leave an experience-without-recall judgment unresolved. Either model could rank first in 40 of 50 comparisons under the allowed labels. The stage/eye baseline gave the lowest recalled-content error in both primary cohort transfers.
-
-## Findings through Phase 14058
-
-[Phases 13059–14058 · Does hydration help predict which ion leaves?](notes/CHANNEL_EXIT_13059_14058.md) found that hydration improved position-based forecasts of departure from a 1 nm channel region in three of four within-species comparisons. Repeated visits by a few ions limit generalization to other trajectories or whole-pump exit.
-
-## Findings through Phase 13058
-
-[Phases 10059–13058 · When does sodium actually leave?](notes/PUMP_SERIES_10059_13058.md) found 12 of 13 binding/dissociation events at 20° to below 40°, a region containing 42.8% of sampled time. Early rotation failed to beat event frequency on average. A geometric control revealed that the proportional sphere reading is sensitive to proximity.
-
-## Findings through Phase 10058
-
-[Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md) compares future contact-loss forecasts between two published simulated release tracks. The water-versus-protein contact angle beat training prevalence on both runs. Additional features failed to improve both directions.
-
-## Findings through Phase 10057
-
-[Phase 10057 · Two readings of an ion site](notes/PHASE_10057_DUAL_TENSOR_WIDTH.md) identified 21/21 previously evaluated pump positions, tying ordinary distances. In an angular control the neighborhood proportions stayed fixed while one triangle width increased by 0.366 Å.
-
-## Findings through Phase 10056
-
-Three local landmark distances identified the registered sodium site in 21 of 21 non-template positions across seven pump chain models. Both UAD spheres and both ordinary metrics matched. Uniform distance scaling leaves both sphere points unchanged. This analysis measures physical surroundings, while subjective experience remains untested. [Phase 10056](notes/PHASE_10056_ION_POINT_OF_VIEW.md)
-
-## Findings through Phase 10055
-
-A species-selective reporter identified source families above chance when their compositions differed. In matched-composition controls an independent parent marker was needed. The study also reconstructs human calcium disposition and separates joint pump movement, energetic feasibility and the limits of prediction. [Full evidence and limitations](notes/ION_ROUTES_7056_10055.md)
-
-## Findings through Phase 7055
-
-On 5,120 fresh simulated histories, accounting for variable strength and timing raised probability-sphere recovery to 95.84%. A conventional likelihood model that averaged across those variations reached 97.73%. A measured algal tracer series and an exact identity counterexample distinguish tracking a tagged population from following an individual ion. [Phase 7055](notes/PHASE_7055_MATERIAL_TRACKING.md)
-
-## Findings through Phase 7054
-
-UAD sphere math stabilized direction forecasts across angular origins. Ordinary circular statistics matched that result. Material labels distinguished simulated ion turnover, and a finite-supply model allowed both fragment growth and new assembly. Neither the biological angle measurements nor the simulations establish the material ancestry of a brain cluster or consciousness at a larger scale. [Results and tests](notes/GROWTH_5555_7054.md)
-
-## Findings through Phase 5554
-
-Matched simulations produced identical daughter ion counts from different origins. Source labeling and interventions separated fragmentation, recruitment, mixed ancestry and common drive. Local ion conditions and pulse timing changed network responses. Signed temporal ordering of scalp EEG did not improve report predictions across both cohorts and both endpoints. The origin of subjective experience remains unresolved. [Results, sources and limits](notes/IONS_ACTION_3955_5554.md)
-
-## Findings through Phase 3954
-
-Partners’ reported confidence distributions converged more in the joint-decision condition relative to their own isolated baselines. Arithmetic pooling gave slightly better forward forecasts than the sphere in both tasks. In the simulation, identical outputs arose with and without a directed connection. Direct bit counts and sphere angles agreed under intervention. These measurements leave the existence of a literal shared subject unresolved. [Report and 500 phased results](notes/INTERCONNECTED_PERSPECTIVES_3455_3954.md)
-
-## Findings through Phase 3454
-
-At 16 stored observers, widening a clean associative memory from 32 to 256 bits raised exact pose recovery from 7.86% to 69.24%. The sphere-angle equation predicted source effects in 128 public attention probes. A square-root probability sphere improved one sleep-study transfer and tied the other, missing the predeclared two-direction criterion. The origin of subjective experience remains open. [Report, comparisons and 1,000 records](notes/REFINING_DNE_2455_3454.md)
-
-## Findings through Phase 2454
-
-Timed touch changed reported bodily ownership; code interventions isolated which selected source reaches an attention output. Sleep EEG power products did not consistently predict both affirmation and detail across studies. [Results, limits and 1,000 numbered records](notes/POINT_OF_VIEW_1455_2454.md)
-
-## Findings through Phase 1454
-
-The current assistant and a deterministic pixel reader produced identical reports on 16 images. This gives an exact example of the limits of inferring a private experience from agreement on a task. [Definition, human evidence and code comparison](notes/PHASE_1454_CONSCIOUSNESS_AND_ASSISTANT_CODE.md)
-
-## Findings through Phase 1453
-
-Spherical DNE represents a constant second reading by a family of circles. A free-axis rotation transferred less accurately than a flat rigid fit in each of four human experiments. [Equations, results and noise checks](notes/SPHERICAL_DNE_1354_1453.md)
-
-## Findings through Phase 1352
-
-The [full research summary](notes/UAD_RESEARCH_SUMMARY_1_1352.md) compares the human, neural and assistant results, including the shape–texture and after-display studies.
-
-## Findings through Phase 952
-
-Finding a flashed stimulus and recognizing a feature separated within each of 20 human observers. A visually matched grating analysis retained a 42.1-point tilt-accuracy gap between reports of seeing and not seeing. Five-person EEG sensitivity checks leave the direction of the proposed coordination effect unresolved. [Synthesis and limitations](notes/GLIMPSE_653_952.md)
-
-## Status through Phase 652
-
-A single assistant’s frozen answers were scored on 300 items drawn from five public human datasets. Agreement varied by task and stimulus. The 300 comparisons measure outputs. A separate human analysis relates reported glimpses to word detection and letter-case judgments. The evidence leaves the proposed biological origin of subjective experience open. [Synthesis and limitations](notes/ASSISTANT_HUMAN_353_652.md) · [Observed responses](results/assistant_human/assistant_responses.tsv)
-
-## Status through Phase 350
-
-The same set of reports yielded 77.5% with at least a glimpse and 49.9% with at least some identifiable detail. What counts as a positive result therefore depends on which report distinctions the model retains. The analysis supplies no answer to whether mathematics can explain subjective experience itself. [Equations and behavioral data](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md)
-
-## Status through Phase 349
-
-Direct mouse recordings support a relationship between neuronal ATP and changing electrical activity across sleep onset, with distinct time courses across metabolic, vascular and activity indicators after stimulation. Human PET and EEG modestly improved classification of bedside signs in one exploratory model. The human measurements were acquired on different days, leaving moment-to-moment coordination and its relation to subjective experience open. [Mouse measurements](notes/PHASE_348_ENERGY_TIMING.md) · [Human measurements](notes/PHASE_349_METABOLISM_AND_EEG.md)
-
-## Status through Phase 347
-
-Changing the timing between a sound and a visual event changes reported content in multiple tasks. Published cortical interventions add evidence for a role of the left posterior superior temporal sulcus in a particular speech illusion. A tested pairwise EEG timing statistic showed mixed held-out results for dream recall. The studies leave the origin of subjective experience open. [Evidence, alternatives and next discriminating test](notes/PHASE_347_TIMING_AND_EXPERIENCE.md) · [Reproduction guide](reproducibility/TIMING_SERIES.md)
-
-## Status through Phase 247
-
-The [current synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) documents raw EEG and behavioral reanalyses, comparisons of published fMRI maps, and exact counterexamples. Changing visible speech cues changed reports of the same recorded sound. A proposed two-channel interaction failed to improve prediction in the primary held-out EEG comparisons. The causal mechanism of subjective experience remains open. The [phase index](PHASE_INDEX.md) and [reproduction guide](reproducibility/ACTION_SERIES.md) link the complete calculations.
-
-## Historical status through Phase 45
-
-**Version:** Research status through Phase 45 (December 6, 2026). No independent peer review or completed raw human EEG waveform analysis.
+[Browse the numbered phase records](phases/README.md)
 
 ## Established within mathematical models
 - State aggregation can discard histories; equally expressive full-state mathematics recovers them.
@@ -200,6 +14,15 @@ The [current synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) documents raw EEG 
 - Phase 40 reconstructed experimental event codes from the published authors' script for one public visual-perception EEG dataset.
 - Phase 41 audited 22 accessible participant event logs. Phase 40/41 did **not** analyze raw EEG waveforms from the participants, only event metadata and software fixtures.
 
+## Unresolved
+- Whether consciousness is best understood as a process, property, relation or another kind of phenomenon.
+- Whether any proposed UAD feature is necessary, sufficient or specific to conscious perception.
+- How to validate in systems unable to give reliable experience reports.
+- Whether the research introduces a mathematically novel structure beyond established vector, tensor, state-space and causal models.
+
+## Preprint/paper status
+This repository is not a published peer-reviewed paper, not an OSF preregistration, and not an empirical finding about biological consciousness. A GitHub repository by itself does not validate the results.
+
 ## New work: Phases 42–45
 
 - **Phase 42:** General-relativity/quantum-physics compatibility is a notational consistency extension, not a verified new gravitational, quantum or consciousness mechanism.
@@ -208,6 +31,10 @@ The [current synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) documents raw EEG 
 - **Phase 45:** Exact causal-graph examples show observationally identical phase/report distributions with different hypothetical intervention effects. A randomized-stimulation counterexample does not identify uniquely phase-mediated behavior if phase and power always co-vary; an acausal-filter fixture can leak post-event signal into a falsely successful prestimulus prediction. These are **synthetic tests**.
 - **Public dataset metadata newly checked:** OpenNeuro ds006171 / NEMAR on006171, whose published 2024 paper reported alpha-power effects but no alpha-phase detection effect in its studied tasks. Thirty-six participant directories, task and event definitions, photodiode correction, contrast and channel metadata have been inspected; **no participant-level EEG signals or trial outcomes were analyzed**. A secondary analysis would be exploratory, not an untouched confirmation.
 - **External review:** [Phase 45 independent technical question](https://github.com/DioExodus99/unbounded-aspect-dynamics/issues/3).
+
+## Historical status through Phase 45
+
+**Version:** Research status through Phase 45 (December 6, 2026). No independent peer review or completed raw human EEG waveform analysis.
 
 ## Phase 46 — real event-data QC, not neural modeling
 
@@ -239,11 +66,186 @@ The [current synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) documents raw EEG 
 - **No raw EEG waveforms, neural phase, neural causal interventions, or phenomenal experience measures** were analyzed. This cannot establish an attention effect or consciousness mechanism.
 - [Phase 47 report](notes/PHASE_47_SIGNAL_DETECTION_AND_NEURAL_MECHANISMS.md) and [underlying result JSON](results/phase47_sdt_behavioral_sensitivity.json).
 
-## Unresolved
-- Whether consciousness is best understood as a process, property, relation or another kind of phenomenon.
-- Whether any proposed UAD feature is necessary, sufficient or specific to conscious perception.
-- How to validate in systems unable to give reliable experience reports.
-- Whether the research introduces a mathematically novel structure beyond established vector, tensor, state-space and causal models.
+## Status through Phase 247
 
-## Preprint/paper status
-This repository is not a published peer-reviewed paper, not an OSF preregistration, and not an empirical finding about biological consciousness. A GitHub repository by itself does not validate the results.
+The [current synthesis](notes/PHASE_247_SYNERGY_IN_ACTION.md) documents raw EEG and behavioral reanalyses, comparisons of published fMRI maps, and exact counterexamples. Changing visible speech cues changed reports of the same recorded sound. A proposed two-channel interaction failed to improve prediction in the primary held-out EEG comparisons. The causal mechanism of subjective experience remains open. The [phase index](PHASE_INDEX.md) and [reproduction guide](reproducibility/ACTION_SERIES.md) link the complete calculations.
+
+## Status through Phase 347
+
+Changing the timing between a sound and a visual event changes reported content in multiple tasks. Published cortical interventions add evidence for a role of the left posterior superior temporal sulcus in a particular speech illusion. A tested pairwise EEG timing statistic showed mixed held-out results for dream recall. The studies leave the origin of subjective experience open. [Evidence, alternatives and next discriminating test](notes/PHASE_347_TIMING_AND_EXPERIENCE.md) · [Reproduction guide](reproducibility/TIMING_SERIES.md)
+
+## Status through Phase 349
+
+Direct mouse recordings support a relationship between neuronal ATP and changing electrical activity across sleep onset, with distinct time courses across metabolic, vascular and activity indicators after stimulation. Human PET and EEG modestly improved classification of bedside signs in one exploratory model. The human measurements were acquired on different days, leaving moment-to-moment coordination and its relation to subjective experience open. [Mouse measurements](notes/PHASE_348_ENERGY_TIMING.md) · [Human measurements](notes/PHASE_349_METABOLISM_AND_EEG.md)
+
+## Status through Phase 350
+
+The same set of reports yielded 77.5% with at least a glimpse and 49.9% with at least some identifiable detail. What counts as a positive result therefore depends on which report distinctions the model retains. The analysis supplies no answer to whether mathematics can explain subjective experience itself. [Equations and behavioral data](notes/PHASE_350_DISTORTION_AND_OBSERVATION.md)
+
+## Status through Phase 652
+
+A single assistant’s frozen answers were scored on 300 items drawn from five public human datasets. Agreement varied by task and stimulus. The 300 comparisons measure outputs. A separate human analysis relates reported glimpses to word detection and letter-case judgments. The evidence leaves the proposed biological origin of subjective experience open. [Synthesis and limitations](notes/ASSISTANT_HUMAN_353_652.md) · [Observed responses](results/assistant_human/assistant_responses.tsv)
+
+## Findings through Phase 952
+
+Finding a flashed stimulus and recognizing a feature separated within each of 20 human observers. A visually matched grating analysis retained a 42.1-point tilt-accuracy gap between reports of seeing and not seeing. Five-person EEG sensitivity checks leave the direction of the proposed coordination effect unresolved. [Synthesis and limitations](notes/GLIMPSE_653_952.md)
+
+## Findings through Phase 1352
+
+The [full research summary](notes/UAD_RESEARCH_SUMMARY_1_1352.md) compares the human, neural and assistant results, including the shape–texture and after-display studies.
+
+## Findings through Phase 1453
+
+Spherical DNE represents a constant second reading by a family of circles. A free-axis rotation transferred less accurately than a flat rigid fit in each of four human experiments. [Equations, results and noise checks](notes/SPHERICAL_DNE_1354_1453.md)
+
+## Findings through Phase 1454
+
+The current assistant and a deterministic pixel reader produced identical reports on 16 images. This gives an exact example of the limits of inferring a private experience from agreement on a task. [Definition, human evidence and code comparison](notes/PHASE_1454_CONSCIOUSNESS_AND_ASSISTANT_CODE.md)
+
+## Findings through Phase 2454
+
+Timed touch changed reported bodily ownership; code interventions isolated which selected source reaches an attention output. Sleep EEG power products did not consistently predict both affirmation and detail across studies. [Results, limits and 1,000 numbered records](notes/POINT_OF_VIEW_1455_2454.md)
+
+## Findings through Phase 3454
+
+At 16 stored observers, widening a clean associative memory from 32 to 256 bits raised exact pose recovery from 7.86% to 69.24%. The sphere-angle equation predicted source effects in 128 public attention probes. A square-root probability sphere improved one sleep-study transfer and tied the other, missing the predeclared two-direction criterion. The origin of subjective experience remains open. [Report, comparisons and 1,000 records](notes/REFINING_DNE_2455_3454.md)
+
+## Findings through Phase 3954
+
+Partners’ reported confidence distributions converged more in the joint-decision condition relative to their own isolated baselines. Arithmetic pooling gave slightly better forward forecasts than the sphere in both tasks. In the simulation, identical outputs arose with and without a directed connection. Direct bit counts and sphere angles agreed under intervention. These measurements leave the existence of a literal shared subject unresolved. [Report and 500 phased results](notes/INTERCONNECTED_PERSPECTIVES_3455_3954.md)
+
+## Findings through Phase 5554
+
+Matched simulations produced identical daughter ion counts from different origins. Source labeling and interventions separated fragmentation, recruitment, mixed ancestry and common drive. Local ion conditions and pulse timing changed network responses. Signed temporal ordering of scalp EEG did not improve report predictions across both cohorts and both endpoints. The origin of subjective experience remains unresolved. [Results, sources and limits](notes/IONS_ACTION_3955_5554.md)
+
+## Findings through Phase 7054
+
+UAD sphere math stabilized direction forecasts across angular origins. Ordinary circular statistics matched that result. Material labels distinguished simulated ion turnover, and a finite-supply model allowed both fragment growth and new assembly. Neither the biological angle measurements nor the simulations establish the material ancestry of a brain cluster or consciousness at a larger scale. [Results and tests](notes/GROWTH_5555_7054.md)
+
+## Findings through Phase 7055
+
+On 5,120 fresh simulated histories, accounting for variable strength and timing raised probability-sphere recovery to 95.84%. A conventional likelihood model that averaged across those variations reached 97.73%. A measured algal tracer series and an exact identity counterexample distinguish tracking a tagged population from following an individual ion. [Phase 7055](notes/PHASE_7055_MATERIAL_TRACKING.md)
+
+## Findings through Phase 10055
+
+A species-selective reporter identified source families above chance when their compositions differed. In matched-composition controls an independent parent marker was needed. The study also reconstructs human calcium disposition and separates joint pump movement, energetic feasibility and the limits of prediction. [Full evidence and limitations](notes/ION_ROUTES_7056_10055.md)
+
+## Findings through Phase 10056
+
+Three local landmark distances identified the registered sodium site in 21 of 21 non-template positions across seven pump chain models. Both UAD spheres and both ordinary metrics matched. Uniform distance scaling leaves both sphere points unchanged. This analysis measures physical surroundings, while subjective experience remains untested. [Phase 10056](notes/PHASE_10056_ION_POINT_OF_VIEW.md)
+
+## Findings through Phase 10057
+
+[Phase 10057 · Two readings of an ion site](notes/PHASE_10057_DUAL_TENSOR_WIDTH.md) identified 21/21 previously evaluated pump positions, tying ordinary distances. In an angular control the neighborhood proportions stayed fixed while one triangle width increased by 0.366 Å.
+
+## Findings through Phase 10058
+
+[Phase 10058 · Forecasting sodium contact loss](notes/PHASE_10058_FORECASTING_ION_CONTACT_LOSS.md) compares future contact-loss forecasts between two published simulated release tracks. The water-versus-protein contact angle beat training prevalence on both runs. Additional features failed to improve both directions.
+
+## Findings through Phase 13058
+
+[Phases 10059–13058 · When does sodium actually leave?](notes/PUMP_SERIES_10059_13058.md) found 12 of 13 binding/dissociation events at 20° to below 40°, a region containing 42.8% of sampled time. Early rotation failed to beat event frequency on average. A geometric control revealed that the proportional sphere reading is sensitive to proximity.
+
+## Findings through Phase 14058
+
+[Phases 13059–14058 · Does hydration help predict which ion leaves?](notes/CHANNEL_EXIT_13059_14058.md) found that hydration improved position-based forecasts of departure from a 1 nm channel region in three of four within-species comparisons. Repeated visits by a few ions limit generalization to other trajectories or whole-pump exit.
+
+## Findings through Phase 14158
+
+[Phases 14059–14158 · What does a dream report measure?](notes/DREAM_CODING_14059_14158.md) shows that 70 of 308 Zhang/Wamsley records leave an experience-without-recall judgment unresolved. Either model could rank first in 40 of 50 comparisons under the allowed labels. The stage/eye baseline gave the lowest recalled-content error in both primary cohort transfers.
+
+## Findings through Phase 15158
+
+[Phases 14159–15158 · Can EEG distinguish a forgotten dream from a report of no experience?](notes/DREAM_PROBE_14159_15158.md) found 22 impressions of dreaming among 32 reports without content. Two scalp EEG readings did not improve on sleep stage and eye activity consistently across the two cohorts.
+
+## Findings through Phase 16158
+
+[Phases 15159–16158 · How long do two ions stay paired?](notes/ION_PAIR_LIFETIMES_15159_16158.md) found sphere recovery within a factor of two in 135/200 moderate-interference simulations, versus 137/200 for ordinary fitting. Identical relaxation spectra can arise from different breakup lifetimes when rotation and the association constant are unknown. The experimental paper checks reconstruct fitted quantities and supply no independently observed breakup times.
+
+## Findings through Phase 17158
+
+[Phases 16159–17158 · Ion-pair clocks and seen/unseen reports](notes/KINETICS_VISIBILITY_16159_17158.md) — Both representations recovered the model lifetime in all 40 primary cohorts. Across two open vision datasets, the task condition improved forecasts of reported visibility and the choice of geometry had little effect.
+
+## Findings through Phase 17166
+
+[Phases 17159–17166 · Can sphere math predict ion-contact duration?](notes/NACL_CONTACTS_17159_17166.md) found a primary mean error of 0.85 ps for ordinary fitting and 1.21 ps for the sphere. For 224 matched cluster entries, inspecting every 10 ps increased the mean time to first recorded separation from 6.72 to 14.55 ps.
+
+## Findings through Phase 17167
+
+[Phase 17167 · What happens between an ion’s detachment and return?](notes/PHASE_17167_ION_RETURNS.md) found single-ion clusters on both sides of 15 of 23 first splits. In two selected pump runs, a tracked sodium regained a protein contact after 14 of 16 interruptions.
+
+## Findings through Phase 18167
+
+[Phases 17168–18167 · Does motor rotation predict sodium contact return?](notes/PUMP_STATE_17168_18167.md) found that the frequency baseline beat both full return models. An exploratory interruption-age rule performed better in both runs, although its longest group comprised just two ongoing interruptions.
+
+## Findings through Phase 19167
+
+[Phases 18168–19167 · Could ions help make an experience possible?](notes/FOCAL_VIEW_18168_19167.md) found 45 contacts with a named chloride versus 146 with any chloride across 500 simulated checkpoints. In a separate visual study, 407 of 919 closely matched within-person pairs gave different reports. The human study supplies no ionic measurements, and neither branch showed a consistent forecast advantage for sphere math.
+
+## Findings through Phase 19170
+
+[Phases 19168–19170 · What can we compress without losing the answer?](notes/ION_SHAPE_COMPRESSION_19168_19170.md) found replacements in 170 of 218 equal-count primary checkpoints. The improvement in contact forecasts did not repeat on the other 673 cases. The public results archive saved 54.1% and the trajectory saved 82.8% with exact recovery.
+
+## Findings through Phase 19171
+
+[The question-dependent compression study](notes/QUESTION_CODES_19171.md) verified exact minima for specified readouts and found that retaining the entire sodium contact replay requires 3,957 codes for 4,021 states. A geometric derivation gives a finite conflict bound on a circle and no uniform bound on a two-sphere at the same ±120° tolerance. Mathematical priority is unestablished.
+
+## Findings through Phase 19172
+
+[Phase 19172 · Can a question have a definitive answer?](notes/DEFINITIVE_ANSWERS_19172.md) found that the number of replaced waters was determined by a pair of counts in 44 of 500 primary checkpoints. Measuring overlap resolved all 500. At ±25°, the pump angles admit a definite range with multiple fitting representatives.
+
+## Findings through Phase 20172
+
+[The 1,000-question study](notes/DISTINCT_QUESTIONS_19173_20172.md) returned 240 affirmative decisions, 653 negative, 13 ties and 94 with insufficient support. A 494-row table preserved all registered decisions. Across 200 paired comparisons the spherical midpoint had lower evaluation error 102 times and the ordinary midpoint 98 times.
+
+## Findings through Phase 23172
+
+[The 3,000-question series](notes/QUESTION_SERIES_20173_23172.md) includes 12,000 checks. The water-occupancy rule survived matching and single-case removal within the original trajectory. Spherical pooling improved both losses in both directions for 143 of 600 series. Overall, 416 series passed all four checks and 1,306 gave mixed results.
+
+## Findings through Phase 26172
+
+[The 600 question trees](notes/QUESTION_TREE_23173_26172.md) include 3,000 conclusions, 12,000 checks and 24,000 perspective questions and answers. In the independent sodium trajectory the late high-occupancy difference was +28.1 percentage points and the within-ion comparison gave +15.2 points. These are simulation-derived hydration results.
+
+## Findings through Phase 29172
+
+[The ion and experience study](notes/ION_EXPERIENCE_26173_29172.md) found a positive high-minus-low saltiness rating difference in all 68 participants in the prespecified control comparison. The present molecular and sensory studies have no same-trial local hydration measurement. An exact counterexample and prospective paired-study analysis specify the unresolved link.
+
+## Findings through Phase 32172
+
+The primary starting-distance clue ranked waters at 51.7% in the NavMs sodium cone. A nearby-water clue in the full shell improved forecasts inside NavMs, then performed worse than starting occupancy in every time block of the independent bulk simulation. [Full findings and next work](notes/FIRST_SNAPSHOT_29173_32172.md)
+
+## Findings through Phase 33172
+
+At the same 50 ps endpoints, fine sampling exposed returns in 667 of 945 retained water observations, compared with 216 on the coarse grid. The frozen neighbor clue met the forecast and ranking criteria in two of four independently started simulations. [Results and limits](notes/MATCHED_WATER_32173_33172.md)
+
+## Phases 36173–46172
+
+In 360 paired tastings, adding two blood-oxygen measures reduced held-out error in predicting within-person saltiness differences from 1.110 to 1.097 points. The uncertainty interval included zero. Transferring the fitted signal terms to an odor task increased error for both soups. Individual oral sodium activity and the origin of a point of view remain unmeasured. [Report and uncertainty](notes/TASTE_SIGNAL_36173_46172.md)
+
+## Phases 50201–55200
+
+In four repeated recipes, adding the remembered sweet finish of the original tasting changed held-out Brier error for a remembered salty beginning on the repeat from 0.07414 to 0.07313. The 95% interval for the gain included zero in both directions. The workbook records sensory reports and leaves same-trial oral delivery and neural activity unmeasured. [Forecasts, uncertainty and pilot implication](results/taste_branches/direction/README.md)
+
+## Phases 55201–55204
+
+In one panel of 68 people, using three prior ratings reduced held-out fourth-rating error compared with two. The fourth differed in 44 of 58 person–dose combinations with matching first ratings. In four simulated NaCl solutions, 352 of 591 equal-count windows ended with different water identities. In 132 of the 239 identical-set windows an original water was outside at an intermediate snapshot. These results support testing repeat schedules and recording molecular identities over time. A link between these measurements and subjective experience remains untested. [Taste](results/taste_branches/reference_ratings/README.md) · [Hydration](results/bridge_water/shell_identity/README.md) · [Reproduce](reproducibility/repeats_and_shells/README.md)
+
+## Phases 55205–60204
+
+Naming a simple salt sample tracked a stronger early-salt contrast in retrospective reports from 29 people. Two live panels gave uncertain estimates, and naming salt added little to forecasts for an unseen person. A separate 68-person threshold task did not show a clear association with adjacent-dose ordering. [Phases 55,205–60,204 · Can naming salt alone predict what someone reports in a mixture?](results/taste_branches/recognition/README.md)
+
+## Phases 60205–65204
+
+Among the same 49 people, 27 named a salty beginning for S13 versus 18 for S12. The salt total matched while the salt schedule, acid and lemon changed. Every one of the ten eligible recipe pairs changed other channels. Missing crossed recipes prevent a salt-only interpretation. [Report, unusual combinations and tested mathematical bound](results/taste_branches/redistribution/README.md)
+
+## Phases 65205–70204
+
+The assistant followed 12/12 side switches. Copying its first answers recovered 0/12 switches and reading the darker circle center recovered 12/12. Five thousand finite-model calculations identify which records separate two proposed ways to produce answers. This measures input tracking and leaves subjective experience unresolved. [Changed-card experiment and model grid](results/assistant_comparison/report_replay/README.md)
+
+## Phases 70205–75204
+
+The assistant gave the designated search location on 96 of 96 named questions, including 48 answers on name-swapped stories where witnesses disagreed. A last-observation-per-person program also scored 96. In the finite observer model, two attendance questions could jointly settle agreement even when either alone left the odds unchanged. The behavioral task tests tracking named histories. [Study, limits and 5,000 results](results/assistant_comparison/witness_history/README.md)
+
+## Phases 75205–80204
+
+The session scored 128/128 named search answers following explicit testimony rules. It followed four trusted current messages even when they contradicted both the last direct sighting and the true location. A two-condition program matched every answer. The grid separates predicting a search from finding the token. [Report, source and checks](results/assistant_comparison/testimony/README.md)
