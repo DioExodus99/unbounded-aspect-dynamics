@@ -7236,3 +7236,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 32173–33172
 
 [Report](notes/MATCHED_WATER_32173_33172.md) · [1,000 phase cards](results/matched_water/README.md) · [Matched-start trajectories](results/matched_water/trajectories) · [Replay](reproducibility/matched_water/README.md)
+
+## Phases 33173–36172
+
+[Shared-water study](notes/BRIDGE_WATER_33173_36172.md) · [3,000 phase records](results/bridge_water/README.md) · [Primary results](results/bridge_water/primary.tsv) · [Lean proofs](reproducibility/lean/README.md)
