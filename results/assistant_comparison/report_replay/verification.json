@@ -1,0 +1,6 @@
+{
+  "phases": 5000,
+  "prior_checks": 20000,
+  "full_view_formula_checks": 250,
+  "largest_release_rounding_or_numeric_error": 1.4361845046551025e-12
+}

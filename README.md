@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 65,205–70,204 · When the picture changes, does the answer follow?](results/assistant_comparison/report_replay/README.md)
+
 [Phases 60,205–65,204 · Same total salt, different timing and background](results/taste_branches/redistribution/README.md)
 
 [Phases 55,205–60,204 · Can naming salt alone predict what someone reports in a mixture?](results/taste_branches/recognition/README.md)

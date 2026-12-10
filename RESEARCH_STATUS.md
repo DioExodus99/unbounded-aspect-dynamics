@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Phases 65205–70204
+
+The assistant followed 12/12 side switches. Copying its first answers recovered 0/12 switches and reading the darker circle center recovered 12/12. Five thousand finite-model calculations identify which records separate two proposed ways to produce answers. This measures input tracking and leaves subjective experience unresolved. [Changed-card experiment and model grid](results/assistant_comparison/report_replay/README.md)
+
 ## Phases 60205–65204
 
 Among the same 49 people, 27 named a salty beginning for S13 versus 18 for S12. The salt total matched while the salt schedule, acid and lemon changed. Every one of the ten eligible recipe pairs changed other channels. Missing crossed recipes prevent a salt-only interpretation. [Report, unusual combinations and tested mathematical bound](results/taste_branches/redistribution/README.md)

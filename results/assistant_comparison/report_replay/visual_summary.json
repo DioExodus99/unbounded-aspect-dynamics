@@ -1,0 +1,21 @@
+{
+  "round_a_correct": 24,
+  "all": {
+    "n": 24,
+    "b_answer": 24,
+    "b_frozen": 12,
+    "b_pixel": 24
+  },
+  "changed": {
+    "n": 12,
+    "b_answer": 12,
+    "b_frozen": 0,
+    "b_pixel": 12
+  },
+  "unchanged": {
+    "n": 12,
+    "b_answer": 12,
+    "b_frozen": 12,
+    "b_pixel": 12
+  }
+}

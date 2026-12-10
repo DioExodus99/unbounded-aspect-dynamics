@@ -7284,3 +7284,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 60205–65204
 
 [All 5,000 paired taste questions](results/taste_branches/redistribution/README.md#browse-the-5000-phases) · [Unusual standpoints](results/taste_branches/redistribution/README.md#look-from-four-unusual-standpoints) · [Frozen protocol and independent replay](reproducibility/taste_redistribution/README.md)
+
+## Phases 65205–70204
+
+[Changed-card experiment and 5,000 observer questions](results/assistant_comparison/report_replay/README.md) · [Frozen protocol](reproducibility/report_replay/PROTOCOL.md) · [Independent replay](reproducibility/report_replay/README.md)
