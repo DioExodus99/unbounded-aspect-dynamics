@@ -1,0 +1,217 @@
+{
+  "matching": {
+    "total_pairs": 91,
+    "different_later_salt": 89,
+    "exact_prefix_histogram": {
+      "0": 68,
+      "2": 10,
+      "3": 3,
+      "4": 3,
+      "7": 5
+    },
+    "checks": [
+      8,
+      5,
+      0,
+      0
+    ],
+    "eligible_pairs": [
+      [
+        [
+          "S01",
+          "S03"
+        ],
+        [
+          "S01",
+          "S14"
+        ],
+        [
+          "S02",
+          "S03"
+        ],
+        [
+          "S02",
+          "S14"
+        ],
+        [
+          "S03",
+          "S14"
+        ],
+        [
+          "S10",
+          "S12"
+        ],
+        [
+          "S10",
+          "S13"
+        ],
+        [
+          "S12",
+          "S13"
+        ]
+      ],
+      [
+        [
+          "S01",
+          "S03"
+        ],
+        [
+          "S02",
+          "S03"
+        ],
+        [
+          "S10",
+          "S12"
+        ],
+        [
+          "S10",
+          "S13"
+        ],
+        [
+          "S12",
+          "S13"
+        ]
+      ],
+      [],
+      []
+    ],
+    "longest_common_prefix_seconds": 7,
+    "longest_matches": [
+      {
+        "pair": [
+          "S01",
+          "S03"
+        ],
+        "first_different_second": 8,
+        "different_channels": [
+          "Sweet",
+          "Acid"
+        ]
+      },
+      {
+        "pair": [
+          "S02",
+          "S03"
+        ],
+        "first_different_second": 8,
+        "different_channels": [
+          "Acid"
+        ]
+      },
+      {
+        "pair": [
+          "S10",
+          "S12"
+        ],
+        "first_different_second": 8,
+        "different_channels": [
+          "Salty",
+          "Acid",
+          "Lemon"
+        ]
+      },
+      {
+        "pair": [
+          "S10",
+          "S13"
+        ],
+        "first_different_second": 8,
+        "different_channels": [
+          "Salty",
+          "Lemon"
+        ]
+      },
+      {
+        "pair": [
+          "S12",
+          "S13"
+        ],
+        "first_different_second": 8,
+        "different_channels": [
+          "Acid",
+          "Lemon"
+        ]
+      }
+    ],
+    "participant_comparisons": [],
+    "sphere_4s_6s": [
+      0.17395459976105138,
+      0.1087216248506571,
+      -0.9787335722819593
+    ]
+  },
+  "reporters": {
+    "people": 49,
+    "late_salt_selections": 38,
+    "late_salt_trials": 392,
+    "people_any": 17,
+    "people_multiple_recipes": 8,
+    "people_by_positive_trials": [
+      32,
+      9,
+      3,
+      2,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "people_by_distinct_positive_recipes": [
+      32,
+      9,
+      4,
+      2,
+      2
+    ],
+    "positive_people_by_recipe": {
+      "S02": 6,
+      "S08": 9,
+      "S11": 10,
+      "S14": 6
+    },
+    "shuffle": {
+      "simulations": 20000,
+      "seed": 50199,
+      "expected_people": 5.8377206776088215,
+      "simulated_mean": 5.84165,
+      "central_95": [
+        3.0,
+        9.0
+      ],
+      "upper_hits": 2623,
+      "plus_one_upper_tail": 0.1311934403279836
+    },
+    "no_added_salt_recipes": [
+      "S04",
+      "S05"
+    ],
+    "no_added_salt_selections": 5,
+    "no_added_salt_trials": 98,
+    "cross_rows_late_no_yes_cols_background_no_yes": [
+      [
+        31,
+        1
+      ],
+      [
+        13,
+        4
+      ]
+    ],
+    "late_salt_selections_from_overlap": 8,
+    "leave_one_out_denominator": 384,
+    "leave_one_out_positive_count_range": [
+      31,
+      38
+    ],
+    "leave_one_out_rate_range": [
+      0.08072916666666667,
+      0.09895833333333333
+    ],
+    "sphere_any_multiple": [
+      0.6049382716049382,
+      0.2846768336964415,
+      -0.7436456063907043
+    ]
+  }
+}

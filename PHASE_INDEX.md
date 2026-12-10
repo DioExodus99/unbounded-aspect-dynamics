@@ -7260,3 +7260,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 46198–50197
 
 [When people remember tasting salt and whether their answer repeats](results/taste_repeats/README.md) · [Browse all 4,000 phases](results/taste_repeats/README.md#browse-the-phases) · [Frozen protocol](reproducibility/taste_repeats/PROTOCOL.md) · [Independent replay](reproducibility/taste_repeats/README.md)
+
+## Phases 50198–50199
+
+[Matched beginnings and recurrence of early reports](results/taste_branches/README.md) · [Fixed checks](reproducibility/taste_branches/PROTOCOL.md) · [All counts](results/taste_branches/summary.json)
