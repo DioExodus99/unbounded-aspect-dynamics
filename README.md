@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 46173–46182 · Salt delivery, reporting, and conscious sensory access](results/taste_awareness/README.md) Ten distinct questions, two participant-held-out analyses and [two prospective experiments](reproducibility/taste_awareness/LAB_DESIGNS.md).
+
 [Phases 36173–46172 · Can a tasting signal predict a change in reported saltiness?](notes/TASTE_SIGNAL_36173_46172.md) Paired human recordings and ratings, participant-held-out prediction, a second odor task and two new Lean proofs. [Browse 10,000 phase records](results/taste_signal/README.md)
 
 [Phases 33173–36172 · Does a shared water leave sodium sooner?](notes/BRIDGE_WATER_33173_36172.md) Four new simulations, a human salt-rating control analysis, and [twelve Lean proofs of spherical DNE and its limits](reproducibility/lean/README.md).

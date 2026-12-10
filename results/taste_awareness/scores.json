@@ -1,0 +1,141 @@
+{
+  "crystals": {
+    "group_means": {
+      "peak_sodium_mg_per_kg": [
+        4847,
+        3481,
+        2713
+      ],
+      "sodium_area_mg_s_per_kg": [
+        150000,
+        100000,
+        90000
+      ],
+      "peak_rating": [
+        9.48,
+        8.1,
+        6.01
+      ],
+      "rating_area": [
+        476,
+        358,
+        257
+      ]
+    },
+    "small_minus_large": {
+      "peak_sodium_mg_per_kg": 2134,
+      "sodium_area_mg_s_per_kg": 60000,
+      "peak_rating": 3.4700000000000006,
+      "rating_area": 219
+    },
+    "sodium_peak_s": [
+      20,
+      40,
+      50
+    ],
+    "perception_peak_s": [
+      17,
+      22,
+      20
+    ],
+    "sodium_minus_perception_s": [
+      3,
+      18,
+      30
+    ],
+    "matching_rank_order": false
+  },
+  "water": {
+    "people": 68,
+    "reference_rmse": 0.46676496589178407,
+    "augmented_rmse": 0.3534032019746032,
+    "mean_mse_gain": 0.09297571021805613,
+    "fold_mse_gains": [
+      0.12350650102570307,
+      0.06050412409577803,
+      0.11420175801195886,
+      0.07369045773878455
+    ],
+    "evaluable_differences": 3261,
+    "observed_ratings": 2175
+  },
+  "latencies": {
+    "VAN": {
+      "valid_channels": 2,
+      "listed_channels": 24,
+      "median_ms": 200.0,
+      "span_ms": [
+        180.0,
+        220.0
+      ]
+    },
+    "N2": {
+      "valid_channels": 3,
+      "listed_channels": 24,
+      "median_ms": 280.0,
+      "span_ms": [
+        276.0,
+        320.0
+      ]
+    },
+    "TAP": {
+      "valid_channels": 13,
+      "listed_channels": 28,
+      "median_ms": 428.0,
+      "span_ms": [
+        348.0,
+        560.0
+      ]
+    },
+    "P3": {
+      "valid_channels": 13,
+      "listed_channels": 24,
+      "median_ms": 488.0,
+      "span_ms": [
+        372.0,
+        652.0
+      ]
+    }
+  },
+  "bilateral": {
+    "people": 30,
+    "reference_rmse": 1.1261585662236377,
+    "augmented_rmse": 1.1364101734481267,
+    "mean_mse_gain": -0.023194966037522188,
+    "fold_mse_gains": [
+      -0.08784186854470266,
+      0.018152427997750444,
+      -0.028326823611557382,
+      0.00856490121869341
+    ],
+    "jackknife_ci95": [
+      -0.1716772694908781,
+      0.12528733741583373
+    ],
+    "median_DNE_chord_over_raw_distance": 1.1107971591236843
+  },
+  "two_causes": {
+    "1": {
+      "joint_X_report": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "P_X_one": "1/2",
+      "P_report_one": "1/2",
+      "P_perfect_sensory_proxy_agrees_with_report": "1"
+    },
+    "2": {
+      "joint_X_report": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "P_X_one": "1/2",
+      "P_report_one": "1/2",
+      "P_perfect_sensory_proxy_agrees_with_report": "1/2"
+    }
+  }
+}

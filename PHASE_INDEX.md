@@ -7244,3 +7244,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 36173–46172
 
 [Paired tasting report](notes/TASTE_SIGNAL_36173_46172.md) · [Browse the 10,000 phases](results/taste_signal/README.md) · [Held-out results](results/taste_signal/summary.json) · [Odor-task transfer](results/taste_signal/transfer.json) · [Replay](reproducibility/taste_signal/README.md)
+
+## Phases 46173–46182
+
+[Ten distinct questions about salt delivery and conscious sensory access](results/taste_awareness/README.md) · [Two experiments to run](reproducibility/taste_awareness/LAB_DESIGNS.md) · [Numeric results](results/taste_awareness/scores.json)
