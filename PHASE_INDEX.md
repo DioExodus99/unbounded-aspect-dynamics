@@ -7240,3 +7240,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 33173–36172
 
 [Shared-water study](notes/BRIDGE_WATER_33173_36172.md) · [3,000 phase records](results/bridge_water/README.md) · [Primary results](results/bridge_water/primary.tsv) · [Lean proofs](reproducibility/lean/README.md)
+
+## Phases 36173–46172
+
+[Paired tasting report](notes/TASTE_SIGNAL_36173_46172.md) · [Browse the 10,000 phases](results/taste_signal/README.md) · [Held-out results](results/taste_signal/summary.json) · [Odor-task transfer](results/taste_signal/transfer.json) · [Replay](reproducibility/taste_signal/README.md)

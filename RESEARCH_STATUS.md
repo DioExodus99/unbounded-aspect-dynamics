@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Phases 36173–46172
+
+In 360 paired tastings, adding two blood-oxygen measures reduced held-out error in predicting within-person saltiness differences from 1.110 to 1.097 points. The uncertainty interval included zero. Transferring the fitted signal terms to an odor task increased error for both soups. Individual oral sodium activity and the origin of a point of view remain unmeasured. [Report and uncertainty](notes/TASTE_SIGNAL_36173_46172.md)
+
 ## Findings through Phase 33172
 
 At the same 50 ps endpoints, fine sampling exposed returns in 667 of 945 retained water observations, compared with 216 on the coarse grid. The frozen neighbor clue met the forecast and ranking criteria in two of four independently started simulations. [Results and limits](notes/MATCHED_WATER_32173_33172.md)

@@ -11,3 +11,5 @@ import UADSphericalDNE
 #print axioms UAD.joint_bounds
 #print axioms UAD.joint_margins
 #print axioms UAD.opposite_dependence_same_readings
+#print axioms UAD.chord_distance_sq
+#print axioms UAD.cue_contrast_closure

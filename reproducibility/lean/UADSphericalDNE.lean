@@ -105,5 +105,21 @@ theorem opposite_dependence_same_readings :
     (0:ℝ) - (1/2)*(1/2) < 0 ∧ (0:ℝ) < (1/2) - (1/2)*(1/2) := by
   norm_num [feasible]
 
+/-! The squared chord length between two encoded tastings is the squared
+distance in the plane times a factor depending on both original readings. -/
+theorem chord_distance_sq (a b c d : ℝ) :
+    (X a b - X c d)^2 + (Y a b - Y c d)^2 + (Z a b - Z c d)^2 =
+      4 * ((a-c)^2 + (b-d)^2) / (denom a b * denom c d) := by
+  have h₁ := ne_of_gt (denom_pos a b)
+  have h₂ := ne_of_gt (denom_pos c d)
+  unfold X Y Z
+  field_simp [h₁, h₂]
+  unfold denom
+  ring
+
+/-! Three within-recipe cue contrasts use only two free differences. -/
+theorem cue_contrast_closure (regular reduced plain : ℝ) :
+    (regular - plain) - (reduced - plain) = regular - reduced := by ring
+
 end
 end UAD

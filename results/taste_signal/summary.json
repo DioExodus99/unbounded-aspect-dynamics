@@ -1,0 +1,177 @@
+{
+  "audit": {
+    "people": 30,
+    "matched_trials": 360,
+    "native_sites": 34,
+    "different_condition_codes": 360,
+    "missing_values_per_chromophore": 108,
+    "input_sha256": {
+      "BehavioralData_Exp2.csv": "aac7f2df3fc115bcc100dd5776007b893f958053e59b54b7312999ffb407cae5",
+      "Neural_behavior_Exp2.csv": "63540418d7b9783c2f3b0698fa39fd09510ca20597fe7b690da6eeec7349f87e",
+      "allbetaHbO.csv": "760821c77cf301e7e3b40a96cb64c6c2cfe24bbd9add1f2738a5f7c0b191608c",
+      "allbetaHbR.csv": "5e7638908c1f7972970fef9dc893ec266bbadad656cc4c041120fc4775c0b328"
+    }
+  },
+  "primary": {
+    "model": "linear_pair",
+    "people": 30,
+    "context_rmse": 1.109994119254763,
+    "signal_rmse": 1.0970624991249278,
+    "mse_gain": 0.028540817793924554,
+    "fold_mse_gain": [
+      0.048185956374553175,
+      0.00348060343101652,
+      -0.016247236427928215,
+      0.07951753005266808
+    ],
+    "jackknife_se": 0.07294561244694102,
+    "ci95": [
+      -0.12064971104608346,
+      0.17773134663393259
+    ]
+  },
+  "median_signal_models": [
+    {
+      "model": "HbO",
+      "people": 30,
+      "context_rmse": 1.109994119254763,
+      "signal_rmse": 1.119765259067334,
+      "mse_gain": -0.021787290633976476,
+      "fold_mse_gain": [
+        -0.009890305155046488,
+        -0.0799674734480289,
+        -0.00251494204037761,
+        0.011835443441136026
+      ],
+      "jackknife_se": 0.047584951936980056,
+      "ci95": [
+        -0.11910944485494807,
+        0.07553486358699513
+      ]
+    },
+    {
+      "model": "HbR",
+      "people": 30,
+      "context_rmse": 1.109994119254763,
+      "signal_rmse": 1.084116578035812,
+      "mse_gain": 0.056778190008078204,
+      "fold_mse_gain": [
+        0.07263671785889378,
+        0.08598643896582354,
+        -0.008428421287282686,
+        0.07047991352222661
+      ],
+      "jackknife_se": 0.05961879263271044,
+      "ci95": [
+        -0.06515593191250402,
+        0.1787123119286604
+      ]
+    },
+    {
+      "model": "linear_pair",
+      "people": 30,
+      "context_rmse": 1.109994119254763,
+      "signal_rmse": 1.0970624991249278,
+      "mse_gain": 0.028540817793924554,
+      "fold_mse_gain": [
+        0.048185956374553175,
+        0.00348060343101652,
+        -0.016247236427928215,
+        0.07951753005266808
+      ],
+      "jackknife_se": 0.07294561244694102,
+      "ci95": [
+        -0.12064971104608346,
+        0.17773134663393259
+      ]
+    },
+    {
+      "model": "DNE",
+      "people": 30,
+      "context_rmse": 1.109994119254763,
+      "signal_rmse": 1.1177729556751848,
+      "mse_gain": -0.017329435658682,
+      "fold_mse_gain": [
+        -0.03837355910787618,
+        -0.07494920336317748,
+        -0.02539910486114059,
+        0.08064182343370764
+      ],
+      "jackknife_se": 0.06753467049905758,
+      "ci95": [
+        -0.15545334563501956,
+        0.12079447431765555
+      ]
+    },
+    {
+      "model": "quadratic_pair",
+      "people": 30,
+      "context_rmse": 1.109994119254763,
+      "signal_rmse": 1.1690177432840554,
+      "mse_gain": -0.13451553933278843,
+      "fold_mse_gain": [
+        -0.18406481737963382,
+        -0.10569976801772736,
+        -0.2701511057414577,
+        0.02481546334077716
+      ],
+      "jackknife_se": 0.315597305366002,
+      "ci95": [
+        -0.779984503244542,
+        0.5109534245789653
+      ]
+    }
+  ],
+  "within_recipe": [
+    {
+      "soup": "Egg",
+      "formulation": "Reduced-salt",
+      "people": 30,
+      "people_with_different_ratings": 26,
+      "mean_within_person_range": 1.2333333333333334,
+      "different_pairs": 59,
+      "pairs": 90
+    },
+    {
+      "soup": "Egg",
+      "formulation": "Regular",
+      "people": 30,
+      "people_with_different_ratings": 28,
+      "mean_within_person_range": 1.2666666666666666,
+      "different_pairs": 60,
+      "pairs": 90
+    },
+    {
+      "soup": "Corn",
+      "formulation": "Reduced-salt",
+      "people": 30,
+      "people_with_different_ratings": 25,
+      "mean_within_person_range": 0.9333333333333333,
+      "different_pairs": 52,
+      "pairs": 90
+    },
+    {
+      "soup": "Corn",
+      "formulation": "Regular",
+      "people": 30,
+      "people_with_different_ratings": 26,
+      "mean_within_person_range": 1.1333333333333333,
+      "different_pairs": 57,
+      "pairs": 90
+    }
+  ],
+  "dose_check": {
+    "Egg": {
+      "mean_regular_minus_reduced": 1.0555555555555556,
+      "people_higher": 24,
+      "people_tied": 5
+    },
+    "Corn": {
+      "mean_regular_minus_reduced": 1.1111111111111112,
+      "people_higher": 27,
+      "people_tied": 1
+    }
+  },
+  "numbered_phases": 10000,
+  "heldout_checks": 40000
+}

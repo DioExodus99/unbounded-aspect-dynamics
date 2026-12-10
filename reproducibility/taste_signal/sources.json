@@ -1,0 +1,18 @@
+{
+  "BehavioralData_Exp2.csv": {
+    "sha256": "aac7f2df3fc115bcc100dd5776007b893f958053e59b54b7312999ffb407cae5",
+    "url": "https://osf.io/download/6ae52dadb01311d016f8a70d/"
+  },
+  "Neural_behavior_Exp2.csv": {
+    "sha256": "63540418d7b9783c2f3b0698fa39fd09510ca20597fe7b690da6eeec7349f87e",
+    "url": "https://osf.io/download/6ae53020b2cb76722ef8a724/"
+  },
+  "allbetaHbO.csv": {
+    "sha256": "760821c77cf301e7e3b40a96cb64c6c2cfe24bbd9add1f2738a5f7c0b191608c",
+    "url": "https://osf.io/download/6ae52e111a1b39a76132cc58/"
+  },
+  "allbetaHbR.csv": {
+    "sha256": "5e7638908c1f7972970fef9dc893ec266bbadad656cc4c041120fc4775c0b328",
+    "url": "https://osf.io/download/6ae52e441527a4596e248055/"
+  }
+}

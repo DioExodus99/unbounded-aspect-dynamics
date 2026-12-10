@@ -1,6 +1,6 @@
 # Lean proofs for spherical Dual Numerical Equivalency
 
-The twelve theorems in [UADSphericalDNE.lean](UADSphericalDNE.lean) formalize the established UAD chart for two scaled readings and the bounds on what two separate binary frequencies determine. Each theorem has a proof term checked by Lean 4.19.0 against the pinned mathlib release. [The original UAD relation](../../notes/PHASE_1353_SPHERICAL_DNE.md) uses direct readings. Decode any historical base-2 second reading and declare physical units or scales before applying the chart.
+The original twelve theorems in [UADSphericalDNE.lean](UADSphericalDNE.lean) formalize the established UAD chart for two scaled readings and the bounds on what two separate binary frequencies determine. Each theorem has a proof term checked by Lean 4.19.0 against the pinned mathlib release. [The original UAD relation](../../notes/PHASE_1353_SPHERICAL_DNE.md) uses direct readings. Decode any historical base-2 second reading and declare physical units or scales before applying the chart.
 
 | Statement | Lean declaration |
 |---|---|
@@ -22,6 +22,10 @@ lake build
 lake env lean Audit.lean
 ```
 
-The audit prints the axioms of each declaration. All twelve use at most the standard mathlib foundations `propext`, `Classical.choice` and `Quot.sound`; none uses a proof placeholder or a UAD-specific axiom. The theorems concern real numbers. The empirical program separately checks the recorded coordinates to numerical tolerance. The square-root probability averaging model is a different map, evaluated by held-out prediction in this release.
+The audit prints the axioms of each declaration. The original twelve use at most the standard mathlib foundations `propext`, `Classical.choice` and `Quot.sound`; none uses a proof placeholder or a UAD-specific axiom. The theorems concern real numbers. The empirical program separately checks the recorded coordinates to numerical tolerance. The square-root probability averaging model is a different map, evaluated by held-out prediction in this release.
 
 [Lean language reference](https://lean-lang.org/doc/reference/latest/) · [Mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/) · [Versioned mathlib](https://github.com/leanprover-community/mathlib4/tree/c44e0c8ee63ca166450922a373c7409c5d26b00b)
+
+## Paired tastings
+
+Phases 36,173–46,172 add two checked theorems to the same module. `chord_distance_sq` gives the exact factor by which the chart changes squared distances between two pairs of readings. This matters when using Euclidean regression on chart coordinates. `cue_contrast_closure` proves that the regular-minus-plain and reduced-minus-plain differences determine the regular-minus-reduced difference. Treating the three comparisons as three independent pieces of evidence would count the same tasting more than once. Both declarations passed the axiom audit above. [Paired tasting report](../../notes/TASTE_SIGNAL_36173_46172.md)
