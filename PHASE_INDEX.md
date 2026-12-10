@@ -7276,3 +7276,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 55201–55204
 
 [55,201–55,202 · Salt reference repeats and agreement](results/taste_branches/reference_ratings/README.md) · [55,203–55,204 · Sodium shell counts, identities and returns](results/bridge_water/shell_identity/README.md) · [Sixteen checks and independent replay](reproducibility/repeats_and_shells/README.md)
+
+## Phases 55205–60204
+
+[Phases 55,205–60,204 · Can naming salt alone predict what someone reports in a mixture?](results/taste_branches/recognition/README.md) · [All 5,000 phase records](results/taste_branches/recognition/README.md#browse-all-5000-phases) · [Protocol and replay](reproducibility/taste_recognition/README.md)

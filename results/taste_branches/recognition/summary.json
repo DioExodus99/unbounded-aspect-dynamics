@@ -1,0 +1,237 @@
+{
+  "malformed_live_trials_including_duplicates": {
+    "TDS": [
+      "TDS_21/S10"
+    ],
+    "TCATA": []
+  },
+  "panels": {
+    "recalled any": {
+      "phases": [
+        {
+          "phase": 55205,
+          "component_a": 0.4772727272727273,
+          "component_b": 0.07142857142857142,
+          "estimate": 0.4058441558441559,
+          "n_rec": 22,
+          "n_other": 7
+        },
+        {
+          "phase": 55206,
+          "component_a": 0.11363636363636363,
+          "component_b": 0.13095238095238096,
+          "estimate": -0.017316017316017326,
+          "n_rec": 22,
+          "n_other": 7
+        },
+        {
+          "phase": 55207,
+          "component_a": 0.36363636363636365,
+          "component_b": -0.059523809523809514,
+          "estimate": 0.4231601731601732,
+          "n_rec": 22,
+          "n_other": 7
+        },
+        {
+          "phase": 55208,
+          "component_a": 0.1270250210686582,
+          "component_b": 0.12645619605527597,
+          "estimate": 0.0005688250133822348,
+          "n_rec": 22,
+          "n_other": 7
+        },
+        {
+          "phase": 55209,
+          "component_a": 0.12898927732788207,
+          "component_b": 0.1324816263504543,
+          "estimate": -0.0034923490225722276,
+          "n_rec": 22,
+          "n_other": 7
+        }
+      ],
+      "interval": [
+        0.15157890831647164,
+        0.6947414380038748
+      ],
+      "people_in_panel": 49,
+      "cue_tested": 29,
+      "once": 19,
+      "recipes_present": 2,
+      "recipes_absent": 12
+    },
+    "live dominant": {
+      "phases": [
+        {
+          "phase": 55265,
+          "component_a": 0.6521739130434783,
+          "component_b": 0.2857142857142857,
+          "estimate": 0.36645962732919257,
+          "n_rec": 23,
+          "n_other": 7
+        },
+        {
+          "phase": 55266,
+          "component_a": 0.09420289855072463,
+          "component_b": 0.023809523809523808,
+          "estimate": 0.07039337474120082,
+          "n_rec": 23,
+          "n_other": 7
+        },
+        {
+          "phase": 55267,
+          "component_a": 0.5579710144927537,
+          "component_b": 0.2619047619047619,
+          "estimate": 0.29606625258799174,
+          "n_rec": 23,
+          "n_other": 7
+        },
+        {
+          "phase": 55268,
+          "component_a": 0.10097166094634905,
+          "component_b": 0.09734251654819275,
+          "estimate": 0.0036291443981563004,
+          "n_rec": 23,
+          "n_other": 7
+        },
+        {
+          "phase": 55269,
+          "component_a": 0.09903729501500938,
+          "component_b": 0.09935171865775981,
+          "estimate": -0.00031442364275043044,
+          "n_rec": 23,
+          "n_other": 7
+        }
+      ],
+      "interval": [
+        -0.09144699719712929,
+        0.6835795023731128
+      ],
+      "people_in_panel": 50,
+      "cue_tested": 30,
+      "once": 20,
+      "recipes_present": 2,
+      "recipes_absent": 12
+    },
+    "live applicable": {
+      "phases": [
+        {
+          "phase": 55285,
+          "component_a": 0.78,
+          "component_b": 0.9,
+          "estimate": -0.12,
+          "n_rec": 25,
+          "n_other": 5
+        },
+        {
+          "phase": 55286,
+          "component_a": 0.07333333333333333,
+          "component_b": 0.03333333333333333,
+          "estimate": 0.04,
+          "n_rec": 25,
+          "n_other": 5
+        },
+        {
+          "phase": 55287,
+          "component_a": 0.7066666666666666,
+          "component_b": 0.8666666666666666,
+          "estimate": -0.16000000000000003,
+          "n_rec": 25,
+          "n_other": 5
+        },
+        {
+          "phase": 55288,
+          "component_a": 0.0774148677248677,
+          "component_b": 0.07656181808600442,
+          "estimate": 0.0008530496388632902,
+          "n_rec": 25,
+          "n_other": 5
+        },
+        {
+          "phase": 55289,
+          "component_a": 0.07697270447816361,
+          "component_b": 0.07805567851160229,
+          "estimate": -0.0010829740334386828,
+          "n_rec": 25,
+          "n_other": 5
+        }
+      ],
+      "interval": [
+        -0.47125138493622853,
+        0.15125138493622847
+      ],
+      "people_in_panel": 50,
+      "cue_tested": 30,
+      "once": 20,
+      "recipes_present": 2,
+      "recipes_absent": 12
+    }
+  },
+  "primary": {
+    "phases": [
+      {
+        "phase": 55205,
+        "component_a": 0.4772727272727273,
+        "component_b": 0.07142857142857142,
+        "estimate": 0.4058441558441559,
+        "n_rec": 22,
+        "n_other": 7
+      },
+      {
+        "phase": 55206,
+        "component_a": 0.11363636363636363,
+        "component_b": 0.13095238095238096,
+        "estimate": -0.017316017316017326,
+        "n_rec": 22,
+        "n_other": 7
+      },
+      {
+        "phase": 55207,
+        "component_a": 0.36363636363636365,
+        "component_b": -0.059523809523809514,
+        "estimate": 0.4231601731601732,
+        "n_rec": 22,
+        "n_other": 7
+      },
+      {
+        "phase": 55208,
+        "component_a": 0.1270250210686582,
+        "component_b": 0.12645619605527597,
+        "estimate": 0.0005688250133822348,
+        "n_rec": 22,
+        "n_other": 7
+      },
+      {
+        "phase": 55209,
+        "component_a": 0.12898927732788207,
+        "component_b": 0.1324816263504543,
+        "estimate": -0.0034923490225722276,
+        "n_rec": 22,
+        "n_other": 7
+      }
+    ],
+    "interval": [
+      0.15157890831647164,
+      0.6947414380038748
+    ],
+    "people_in_panel": 49,
+    "cue_tested": 29,
+    "once": 19,
+    "recipes_present": 2,
+    "recipes_absent": 12,
+    "once_only": {
+      "recognized": 16,
+      "other": 3,
+      "estimate": 0.4913194444444444,
+      "interval": [
+        0.14282163756225397,
+        0.8398172513266349
+      ]
+    }
+  },
+  "sources": {
+    "mixture_workbook_sha256": "446e267f41bbd794556db39026d3776c5757144ebbe6604e58a04d69b9bf9fe3"
+  },
+  "phase_count": 5000,
+  "supported_phases": 4800,
+  "supported_checks": 17160
+}

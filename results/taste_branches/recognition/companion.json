@@ -1,0 +1,16 @@
+{
+  "people": 68,
+  "recognized_threshold_levels": 13,
+  "pairs": 1902,
+  "correct": 1821,
+  "ties": 46,
+  "reversed": 35,
+  "mean_order_score": 0.969477213962508,
+  "rho": -0.08569264450461697,
+  "ci95": [
+    -0.3310603726191199,
+    0.16356458224987838
+  ],
+  "defined_draws": 5000,
+  "sha256": "1e86a4674524f4b67ad18dc223a9d2391b60202806546279dcc7e72d6a3130d5"
+}
