@@ -1,0 +1,48 @@
+{
+  "panels": {
+    "all": {
+      "stories": 48,
+      "session_named": 96,
+      "session_joint": 48,
+      "world_named": 64,
+      "world_joint": 20,
+      "start_named": 56,
+      "start_joint": 16,
+      "recent_named": 72,
+      "recent_joint": 24,
+      "tracker_named": 96,
+      "tracker_joint": 48,
+      "erased_named_ceiling": 72
+    },
+    "opposite": {
+      "stories": 24,
+      "session_named": 48,
+      "session_joint": 24,
+      "world_named": 24,
+      "world_joint": 0,
+      "start_named": 24,
+      "start_joint": 0,
+      "recent_named": 32,
+      "recent_joint": 8,
+      "tracker_named": 48,
+      "tracker_joint": 24,
+      "erased_named_ceiling": 24
+    },
+    "same": {
+      "stories": 24,
+      "session_named": 48,
+      "session_joint": 24,
+      "world_named": 40,
+      "world_joint": 20,
+      "start_named": 32,
+      "start_joint": 16,
+      "recent_named": 40,
+      "recent_joint": 16,
+      "tracker_named": 48,
+      "tracker_joint": 24,
+      "erased_named_ceiling": 48
+    }
+  },
+  "opposite_twin_pairs": 12,
+  "swapped_both_correct": 12
+}

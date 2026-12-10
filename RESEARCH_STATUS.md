@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Phases 70205–75204
+
+The assistant gave the designated search location on 96 of 96 named questions, including 48 answers on name-swapped stories where witnesses disagreed. A last-observation-per-person program also scored 96. In the finite observer model, two attendance questions could jointly settle agreement even when either alone left the odds unchanged. The behavioral task tests tracking named histories. [Study, limits and 5,000 results](results/assistant_comparison/witness_history/README.md)
+
 ## Phases 65205–70204
 
 The assistant followed 12/12 side switches. Copying its first answers recovered 0/12 switches and reading the darker circle center recovered 12/12. Five thousand finite-model calculations identify which records separate two proposed ways to produce answers. This measures input tracking and leaves subjective experience unresolved. [Changed-card experiment and model grid](results/assistant_comparison/report_replay/README.md)

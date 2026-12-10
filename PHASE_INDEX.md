@@ -7288,3 +7288,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 65205–70204
 
 [Changed-card experiment and 5,000 observer questions](results/assistant_comparison/report_replay/README.md) · [Frozen protocol](reproducibility/report_replay/PROTOCOL.md) · [Independent replay](reproducibility/report_replay/README.md)
+
+## Phases 70205–75204
+
+[Named witness histories, 96 observed answers and 5,000 calculations](results/assistant_comparison/witness_history/README.md) · [Independent verification](reproducibility/witness_history/README.md)

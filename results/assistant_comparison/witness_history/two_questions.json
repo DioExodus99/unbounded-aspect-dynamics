@@ -1,0 +1,16 @@
+{
+  "settings": 125,
+  "single_query_conditional_independence_checks": 25600,
+  "any_single_improved": 0,
+  "two_improved": 100,
+  "two_perfect": 125,
+  "balanced": {
+    "p": 0.5,
+    "q": 0.5,
+    "r": 0.5,
+    "baseline": 0.9375,
+    "best_one": 0.9375,
+    "ask_M1_and_M2": 1.0,
+    "gain": 0.0625
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "unique_questions": 5000,
+  "conditional_calculations": 20000,
+  "adaptive_selection_distributions": 1000,
+  "largest_rounding_or_numeric_error": 1.6929513346752856e-12
+}
