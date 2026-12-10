@@ -7248,3 +7248,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 46173–46182
 
 [Ten distinct questions about salt delivery and conscious sensory access](results/taste_awareness/README.md) · [Two experiments to run](reproducibility/taste_awareness/LAB_DESIGNS.md) · [Numeric results](results/taste_awareness/scores.json)
+
+## Phases 46183–46192
+
+[Two question trees and all 40 checks](results/bridge_and_pungency/README.md) · [Original test definitions](reproducibility/bridge_and_pungency/PROTOCOL.md) · [Reproduce from molecular coordinates and the sensory workbook](reproducibility/bridge_and_pungency/README.md)

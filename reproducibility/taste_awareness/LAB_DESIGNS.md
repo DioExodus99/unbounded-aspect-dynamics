@@ -2,6 +2,8 @@
 
 Both experiments are proposals for a human sensory laboratory. No participants were enrolled by UAD. Fix sensory-relevant effect and equivalence margins with a separate calibration pilot and power the participant-level primary contrasts before opening confirmatory data. An individual is the replication unit. The order and blind labels belong in a randomization file separate from response scoring.
 
+For both experiments, give every presentation its own randomly assigned three-digit code, including identical repeats. Use distinct codes within each participant session, independently of dose, position and repeat status. Balance interval order separately. Only the sample preparer sees the allocation key. Identical pairs have no objectively correct choice, so score first- versus second-interval preference. In a separate intensity block, train participants on the generalized Labeled Magnitude Scale (gLMS) before comparing ratings of the repeated references. Calibrate the rinse and wait intervals separately before locking the schedule.
+
 ## Experiment A · Change the time course of salt reaching the mouth
 
 **Prediction.** At equal delivered sodium, moving more of the salt into the first part of a tasting interval will raise the chance that a participant chooses that interval as saltier early on. A change in measured early sodium without a corresponding change in judgment would weaken that prediction at the experiment’s sensitivity.

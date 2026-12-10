@@ -1,0 +1,182 @@
+{
+  "33173": {
+    "entries": 489,
+    "strict": {
+      "median_ps": 1.0,
+      "survival_through_1ps": 0.4759687034277198,
+      "censored": 6
+    },
+    "tolerant": {
+      "median_ps": 1.75,
+      "survival_through_1ps": 0.6101363898315938,
+      "censored": 9
+    },
+    "routes": {
+      "Cl": 424,
+      "Na": 48,
+      "both": 11,
+      "censored": 6
+    },
+    "angle_groups": {
+      "1": {
+        "entries": 386,
+        "survival": 0.5181347150259067
+      },
+      "0": {
+        "entries": 98,
+        "survival": 0.3163265306122449
+      }
+    },
+    "matched": {
+      "oriented": 0.4141520671319248,
+      "other": 0.32646520146520147,
+      "difference": 0.08768686566672335,
+      "group_support": [
+        266,
+        96
+      ],
+      "overlap_weight": 91,
+      "bins": 29,
+      "DNE": [
+        0.6480738490497747,
+        0.5108596008213772,
+        -0.5648209932593093
+      ]
+    }
+  },
+  "33923": {
+    "entries": 570,
+    "strict": {
+      "median_ps": 1.0,
+      "survival_through_1ps": 0.4441463611443831,
+      "censored": 14
+    },
+    "tolerant": {
+      "median_ps": 1.75,
+      "survival_through_1ps": 0.5904210626309891,
+      "censored": 25
+    },
+    "routes": {
+      "Cl": 478,
+      "Na": 69,
+      "both": 9,
+      "censored": 14
+    },
+    "angle_groups": {
+      "1": {
+        "entries": 452,
+        "survival": 0.4823008849557522
+      },
+      "0": {
+        "entries": 110,
+        "survival": 0.2909090909090909
+      }
+    },
+    "matched": {
+      "oriented": 0.428619483651011,
+      "other": 0.29365079365079366,
+      "difference": 0.13496869000021733,
+      "group_support": [
+        323,
+        108
+      ],
+      "overlap_weight": 105,
+      "bins": 31,
+      "DNE": [
+        0.675020306618319,
+        0.46246205860829614,
+        -0.574870794179603
+      ]
+    }
+  },
+  "34673": {
+    "entries": 452,
+    "strict": {
+      "median_ps": 0.75,
+      "survival_through_1ps": 0.4158625540411357,
+      "censored": 6
+    },
+    "tolerant": {
+      "median_ps": 1.75,
+      "survival_through_1ps": 0.6123416400994809,
+      "censored": 21
+    },
+    "routes": {
+      "Cl": 388,
+      "Na": 51,
+      "both": 7,
+      "censored": 6
+    },
+    "angle_groups": {
+      "1": {
+        "entries": 355,
+        "survival": 0.4591549295774648
+      },
+      "0": {
+        "entries": 88,
+        "survival": 0.25
+      }
+    },
+    "matched": {
+      "oriented": 0.44868337588925816,
+      "other": 0.25334620334620334,
+      "difference": 0.19533717254305483,
+      "group_support": [
+        281,
+        81
+      ],
+      "overlap_weight": 74,
+      "bins": 32,
+      "DNE": [
+        0.7090999546835591,
+        0.40038876179888677,
+        -0.5804016658254255
+      ]
+    }
+  },
+  "35423": {
+    "entries": 415,
+    "strict": {
+      "median_ps": 1.0,
+      "survival_through_1ps": 0.48482008995502246,
+      "censored": 9
+    },
+    "tolerant": {
+      "median_ps": 2.0,
+      "survival_through_1ps": 0.624590586047306,
+      "censored": 14
+    },
+    "routes": {
+      "Cl": 350,
+      "Na": 45,
+      "both": 11,
+      "censored": 9
+    },
+    "angle_groups": {
+      "1": {
+        "entries": 319,
+        "survival": 0.5109717868338558
+      },
+      "0": {
+        "entries": 93,
+        "survival": 0.3870967741935484
+      }
+    },
+    "matched": {
+      "oriented": 0.482070162217221,
+      "other": 0.41621621621621624,
+      "difference": 0.06585394600100475,
+      "group_support": [
+        189,
+        84
+      ],
+      "overlap_weight": 74,
+      "bins": 27,
+      "DNE": [
+        0.6859144898640794,
+        0.5922140717152746,
+        -0.42285199048475053
+      ]
+    }
+  }
+}
