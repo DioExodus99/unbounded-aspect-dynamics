@@ -1,5 +1,9 @@
 # Research status and claim boundaries
 
+## Phases 60205–65204
+
+Among the same 49 people, 27 named a salty beginning for S13 versus 18 for S12. The salt total matched while the salt schedule, acid and lemon changed. Every one of the ten eligible recipe pairs changed other channels. Missing crossed recipes prevent a salt-only interpretation. [Report, unusual combinations and tested mathematical bound](results/taste_branches/redistribution/README.md)
+
 ## Phases 55205–60204
 
 Naming a simple salt sample tracked a stronger early-salt contrast in retrospective reports from 29 people. Two live panels gave uncertain estimates, and naming salt added little to forecasts for an unseen person. A separate 68-person threshold task did not show a clear association with adjacent-dose ordering. [Phases 55,205–60,204 · Can naming salt alone predict what someone reports in a mixture?](results/taste_branches/recognition/README.md)

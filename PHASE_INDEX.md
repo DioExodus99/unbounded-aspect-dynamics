@@ -7280,3 +7280,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 55205–60204
 
 [Phases 55,205–60,204 · Can naming salt alone predict what someone reports in a mixture?](results/taste_branches/recognition/README.md) · [All 5,000 phase records](results/taste_branches/recognition/README.md#browse-all-5000-phases) · [Protocol and replay](reproducibility/taste_recognition/README.md)
+
+## Phases 60205–65204
+
+[All 5,000 paired taste questions](results/taste_branches/redistribution/README.md#browse-the-5000-phases) · [Unusual standpoints](results/taste_branches/redistribution/README.md#look-from-four-unusual-standpoints) · [Frozen protocol and independent replay](reproducibility/taste_redistribution/README.md)

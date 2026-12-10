@@ -1,0 +1,1352 @@
+{
+  "pairs": {
+    "S01-S11": {
+      "redistributed": [
+        "Sweet"
+      ],
+      "changed": [
+        "Salty",
+        "Sweet",
+        "Acid",
+        "Lemon",
+        "Basil"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            450.0,
+            540.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            450.0,
+            450.0
+          ],
+          "first_ten": [
+            450.0,
+            450.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "Acid": {
+          "totals": [
+            0.0,
+            140.0
+          ],
+          "first_ten": [
+            0.0,
+            50.0
+          ],
+          "changed_seconds": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            450.0,
+            350.0
+          ],
+          "first_ten": [
+            50.0,
+            250.0
+          ],
+          "changed_seconds": [
+            6,
+            7,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            350.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S01-S14": {
+      "redistributed": [
+        "Lemon"
+      ],
+      "changed": [
+        "Salty",
+        "Acid",
+        "Lemon",
+        "Basil"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            450.0,
+            500.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            18
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            450.0,
+            450.0
+          ],
+          "first_ten": [
+            450.0,
+            450.0
+          ],
+          "changed_seconds": []
+        },
+        "Acid": {
+          "totals": [
+            0.0,
+            400.0
+          ],
+          "first_ten": [
+            0.0,
+            50.0
+          ],
+          "changed_seconds": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            450.0,
+            450.0
+          ],
+          "first_ten": [
+            50.0,
+            300.0
+          ],
+          "changed_seconds": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            450.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S02-S09": {
+      "redistributed": [
+        "Sweet",
+        "Lemon"
+      ],
+      "changed": [
+        "Salty",
+        "Sweet",
+        "Acid",
+        "Lemon"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            450.0,
+            350.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            350.0,
+            350.0
+          ],
+          "first_ten": [
+            350.0,
+            0.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "Acid": {
+          "totals": [
+            0.0,
+            250.0
+          ],
+          "first_ten": [
+            0.0,
+            250.0
+          ],
+          "changed_seconds": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            300.0,
+            300.0
+          ],
+          "first_ten": [
+            50.0,
+            100.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": []
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S03-S09": {
+      "redistributed": [
+        "Salty",
+        "Sweet"
+      ],
+      "changed": [
+        "Salty",
+        "Sweet",
+        "Acid",
+        "Lemon"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            350.0,
+            350.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            350.0,
+            350.0
+          ],
+          "first_ten": [
+            350.0,
+            0.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "Acid": {
+          "totals": [
+            350.0,
+            250.0
+          ],
+          "first_ten": [
+            150.0,
+            250.0
+          ],
+          "changed_seconds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            350.0,
+            300.0
+          ],
+          "first_ten": [
+            0.0,
+            100.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": []
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S03-S11": {
+      "redistributed": [
+        "Lemon"
+      ],
+      "changed": [
+        "Salty",
+        "Sweet",
+        "Acid",
+        "Lemon",
+        "Basil"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            350.0,
+            540.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            350.0,
+            450.0
+          ],
+          "first_ten": [
+            350.0,
+            450.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "Acid": {
+          "totals": [
+            350.0,
+            140.0
+          ],
+          "first_ten": [
+            150.0,
+            50.0
+          ],
+          "changed_seconds": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            350.0,
+            350.0
+          ],
+          "first_ten": [
+            0.0,
+            250.0
+          ],
+          "changed_seconds": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            350.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S04-S05": {
+      "redistributed": [
+        "Lemon"
+      ],
+      "changed": [
+        "Sweet",
+        "Acid",
+        "Lemon"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            0.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": []
+        },
+        "Sweet": {
+          "totals": [
+            630.0,
+            870.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            13,
+            14,
+            15,
+            19,
+            20,
+            21,
+            25,
+            26,
+            27
+          ]
+        },
+        "Acid": {
+          "totals": [
+            630.0,
+            870.0
+          ],
+          "first_ten": [
+            80.0,
+            320.0
+          ],
+          "changed_seconds": [
+            7,
+            8,
+            9,
+            13,
+            14,
+            15,
+            19,
+            20,
+            21
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            600.0,
+            600.0
+          ],
+          "first_ten": [
+            500.0,
+            500.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": []
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S06-S07": {
+      "redistributed": [
+        "Acid"
+      ],
+      "changed": [
+        "Salty",
+        "Sweet",
+        "Acid",
+        "Lemon",
+        "Basil"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            610.0,
+            560.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            610.0,
+            560.0
+          ],
+          "first_ten": [
+            560.0,
+            0.0
+          ],
+          "changed_seconds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "Acid": {
+          "totals": [
+            560.0,
+            560.0
+          ],
+          "first_ten": [
+            0.0,
+            560.0
+          ],
+          "changed_seconds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            0.0,
+            720.0
+          ],
+          "first_ten": [
+            0.0,
+            240.0
+          ],
+          "changed_seconds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        "Basil": {
+          "totals": [
+            820.0,
+            0.0
+          ],
+          "first_ten": [
+            240.0,
+            0.0
+          ],
+          "changed_seconds": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S10-S13": {
+      "redistributed": [
+        "Lemon"
+      ],
+      "changed": [
+        "Salty",
+        "Sweet",
+        "Acid",
+        "Lemon"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            40.0,
+            800.0
+          ],
+          "first_ten": [
+            0.0,
+            270.0
+          ],
+          "changed_seconds": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            40.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        "Acid": {
+          "totals": [
+            40.0,
+            0.0
+          ],
+          "first_ten": [
+            20.0,
+            0.0
+          ],
+          "changed_seconds": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            800.0,
+            800.0
+          ],
+          "first_ten": [
+            150.0,
+            30.0
+          ],
+          "changed_seconds": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": []
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S11-S14": {
+      "redistributed": [
+        "Sweet"
+      ],
+      "changed": [
+        "Salty",
+        "Sweet",
+        "Acid",
+        "Lemon",
+        "Basil"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            540.0,
+            500.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            450.0,
+            450.0
+          ],
+          "first_ten": [
+            450.0,
+            450.0
+          ],
+          "changed_seconds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "Acid": {
+          "totals": [
+            140.0,
+            400.0
+          ],
+          "first_ten": [
+            50.0,
+            50.0
+          ],
+          "changed_seconds": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            350.0,
+            450.0
+          ],
+          "first_ten": [
+            250.0,
+            300.0
+          ],
+          "changed_seconds": [
+            5,
+            13
+          ]
+        },
+        "Basil": {
+          "totals": [
+            350.0,
+            450.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": [
+            13,
+            20,
+            21,
+            22
+          ]
+        }
+      },
+      "other_channels_fixed": false
+    },
+    "S12-S13": {
+      "redistributed": [
+        "Salty"
+      ],
+      "changed": [
+        "Salty",
+        "Acid",
+        "Lemon"
+      ],
+      "channels": {
+        "Salty": {
+          "totals": [
+            800.0,
+            800.0
+          ],
+          "first_ten": [
+            190.0,
+            270.0
+          ],
+          "changed_seconds": [
+            10,
+            11,
+            12,
+            16,
+            20,
+            21
+          ]
+        },
+        "Sweet": {
+          "totals": [
+            0.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": []
+        },
+        "Acid": {
+          "totals": [
+            800.0,
+            0.0
+          ],
+          "first_ten": [
+            110.0,
+            0.0
+          ],
+          "changed_seconds": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "Lemon": {
+          "totals": [
+            0.0,
+            800.0
+          ],
+          "first_ten": [
+            0.0,
+            30.0
+          ],
+          "changed_seconds": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "Basil": {
+          "totals": [
+            0.0,
+            0.0
+          ],
+          "first_ten": [
+            0.0,
+            0.0
+          ],
+          "changed_seconds": []
+        }
+      },
+      "other_channels_fixed": false
+    }
+  },
+  "panels": {
+    "recalled any": {
+      "phase": 64705,
+      "people": 49,
+      "table_A_rows_B_columns": [
+        [
+          21,
+          10
+        ],
+        [
+          1,
+          17
+        ]
+      ],
+      "mean_a": 0.3673469387755102,
+      "mean_b": 0.5510204081632653,
+      "difference": 0.18367346938775503,
+      "ci95": [
+        0.0569231021882734,
+        0.3104238365872368
+      ],
+      "fold_differences": [
+        0.23076923076923078,
+        0.16666666666666669,
+        0.08333333333333331,
+        0.25000000000000006
+      ],
+      "forward_gain": 0.0793919249738978,
+      "reverse_gain": 0.07548264255737713
+    },
+    "live dominant": {
+      "phase": 64765,
+      "people": 50,
+      "table_A_rows_B_columns": [
+        [
+          13,
+          11
+        ],
+        [
+          4,
+          22
+        ]
+      ],
+      "mean_a": 0.52,
+      "mean_b": 0.66,
+      "difference": 0.14,
+      "ci95": [
+        -0.01201807723363263,
+        0.29201807723363266
+      ],
+      "fold_differences": [
+        -0.07692307692307687,
+        0.07692307692307698,
+        0.16666666666666663,
+        0.4166666666666667
+      ],
+      "forward_gain": 0.030609692787172377,
+      "reverse_gain": 0.034845554456690825
+    },
+    "live applicable": {
+      "phase": 64785,
+      "people": 50,
+      "table_A_rows_B_columns": [
+        [
+          6,
+          13
+        ],
+        [
+          2,
+          29
+        ]
+      ],
+      "mean_a": 0.62,
+      "mean_b": 0.84,
+      "difference": 0.21999999999999997,
+      "ci95": [
+        0.0760003127388138,
+        0.3639996872611862
+      ],
+      "fold_differences": [
+        0.15384615384615385,
+        0.15384615384615385,
+        0.25,
+        0.33333333333333326
+      ],
+      "forward_gain": 0.013193455264099874,
+      "reverse_gain": 0.02221240033584354
+    }
+  },
+  "excluded_live_trials_including_duplicate_presentations": {
+    "TDS": [
+      "TDS_21/S10"
+    ],
+    "TCATA": []
+  },
+  "completion_range": [
+    -0.40816326530612246,
+    0.5918367346938775
+  ],
+  "recognition_split": {
+    "named": {
+      "n": 22,
+      "selected_A": 7,
+      "selected_B": 14
+    },
+    "other": {
+      "n": 7,
+      "selected_A": 0,
+      "selected_B": 1
+    },
+    "unexposed": {
+      "n": 20,
+      "selected_A": 11,
+      "selected_B": 12
+    }
+  },
+  "supported_phases": 5000,
+  "supported_fold_checks": 20000
+}
