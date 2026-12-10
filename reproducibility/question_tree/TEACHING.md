@@ -1,18 +1,6 @@
-# Teaching research with Joe Lewis’s question tree
+# Question-tree perspectives on the two-sip study
 
-Start with one real uncertainty. Apply **Who, What, Where, Why, When, How, If and Can** to that question. In UAD, every distinct research question gets its own series of four checks, evidence status and conclusion. Repeat the eight prompts when a new question branches off. An unanswered prompt or failed check stays in the record. The [eight perspectives](PERSPECTIVES.md) and the [historical branching protocol](PROTOCOL.md) document the project convention. The classroom exercise below is a proposal.
-
-## When can a branch grow?
-
-A branch can be named as soon as someone thinks of it. Its investigation opens when a particular earlier answer supplies what it needs. Write the condition on the link between the questions, before seeing the result. More than one branch can open. An unanswered prerequisite can open a measurement or source-finding question while the original branch waits.
-
-| If the parent question yields this answer… | …then this branch can grow | Record in the tree |
-|---|---|---|
-| The target starts match to the prespecified tolerance and early answers are locked before the endings diverge. | Compare delayed and early reports to evaluate a later influence. | Open for analysis when ratings from both conditions are available. Cite the matching and timing records. |
-| The starts differ or a cue reveals the ending during the early window. | Identify the mismatch or cue, correct it and repeat the verification. | Open the diagnostic branch. Park the later-influence interpretation until verification passes. |
-| Calibration or timing evidence is missing, or too imprecise to decide equivalence. | Obtain the missing trace, timestamps or sufficient repeats. | Leave the matched-start interpretation waiting. A wide interval leaves the gate unanswered. |
-
-For example, observing two waters near an ion before and two afterward settles the count in those snapshots. Asking which waters stayed requires identity records at both times. If only counts survive, the identity branch waits. Finding the identifiers becomes the next question. This is the same research move in a different setting. [Count and identity example](../../notes/DEFINITIVE_ANSWERS_19172.md)
+Apply [Joe Lewis’s eight question prompts](PERSPECTIVES.md) to each question in the [taste experiment](../taste_awareness/LAB_DESIGNS.md#separating-the-previous-sip-from-the-current-ending). Record the answer that opens each follow-up.
 
 ## Who gets a say in the two-sip study?
 
@@ -43,18 +31,10 @@ These roles suggest whom to ask. Assigning the AI a role yields a proposed objec
 
 All five nodes are proposed. No taste outcome for this 16-condition block has been recorded here. For each node, pair the four checks with actual records when available, intervals for estimates and a separate conclusion. A wide interval is inconclusive. Correlated checks on the same people do not multiply the sample size. [Existing human data and limits](../../results/taste_repeats/README.md)
 
-## A 40-minute teaching exercise
+## Which answer opens the next investigation?
 
-1. **Minutes 0–5.** Each learner writes a claim, its unit and one outcome that matters. A partner names someone who might define success differently.
-2. **Minutes 5–13.** Ask all eight questions about the root. Ask one apparently obvious question. Mark which answers require a person, a record or an instrument.
-3. **Minutes 13–23.** Use AI to suggest two explanations that fit what is known. Draw one child for each and a follow-up under each child. Write the prerequisite answer on each branch. Ask for one observation on which the explanations predict different results.
-4. **Minutes 23–33.** Pick one child. Write four distinct checks and their decision rules. Open one primary source, locate the relevant passage or data, and record what a second reader could verify. Mark any unsupplied evidence as missing.
-5. **Minutes 33–40.** Exchange trees. A peer challenges the weakest link. Close the AI, write a conclusion in one sentence and say which observation could change it.
-
-**A prompt to try**
-
-> My question is ___. My evidence so far is ___. Ask me Who, What, Where, Why, When, How, If and Can about it. Preserve the question that seems obvious. Suggest two plausible answers and one observation where they disagree. Name the answer each branch requires before it can open. For the branch I choose, propose four checks and what each outcome would mean. Label suggestions, supplied evidence and missing evidence. Wait for my source check before drawing a conclusion.
-
-**Practice outside UAD.** A library wants to know whether reminder emails increase on-time returns. A librarian cares about items returned by the deadline. A reader may care about receiving notice in time to act. A large number of opened messages can coexist with the same return rate. Ask for assigned-group return counts, denominators, deadlines and uncertainty. Check renewals and repeat borrowers. A learner should be able to explain which conclusion survives even if the email dashboard looks encouraging.
-
-**How to judge learning.** Have the learner tackle a fresh topic unaided. Score four dimensions from 0–2 each: a measurable claim, two explanations making different predictions, verified evidence with its limits, and a justified decision about what to do next. A complete and accurate answer earns 2, a partial one 1 and a missing or incorrect one 0. To test effectiveness, compare the lesson with equal-time ordinary AI-assisted research on the same material, and have graders score the unaided transfer task blind to assignment. The project archive demonstrates use of the method. Its effect on learners remains an empirical question.
+| If the parent question yields this answer… | …then this branch can grow | Record in the tree |
+|---|---|---|
+| The target starts match to the prespecified tolerance and early answers are locked before the endings diverge. | Compare delayed and early reports to evaluate a later influence. | Open for analysis when ratings from both conditions are available. Cite the matching and timing records. |
+| The starts differ or a cue reveals the ending during the early window. | Identify the mismatch or cue, correct it and repeat the verification. | Open the diagnostic branch. Park the later-influence interpretation until verification passes. |
+| Calibration or timing evidence is missing, or too imprecise to decide equivalence. | Obtain the missing trace, timestamps or sufficient repeats. | Leave the matched-start interpretation waiting. A wide interval leaves the gate unanswered. |
