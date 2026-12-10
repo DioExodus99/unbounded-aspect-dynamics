@@ -1,0 +1,18 @@
+# Two follow-ups to the matched-start taste question
+
+These exploratory secondary analyses use version 1 of the [Visalli and Béno workbook](https://doi.org/10.17632/3j6h7mrxnf.1) and the [published study methods](https://doi.org/10.1016/j.dib.2023.109271). The earlier ten-second audit and 38 beginning selections were already known. Fix the following comparisons before calculating the new results. Use the workbook checksum, delivered channels and missing-selection rules in the [existing reader](../taste_repeats/data.py).
+
+## Phase 50198. Any usable matched starts at the proposed shorter windows?
+
+Compare all 91 unordered pairs of the 14 distinct complex programs. Four duplicates provide a reading check and do not qualify as different endings. Require different salt time courses somewhere after second six in all four counts. Count pairs with (1) identical first four seconds across all five compounds, (2) identical first six seconds, (3) that six-second match plus identical non-salt profiles for all 30 seconds, and (4) all preceding criteria plus equal total programmed salt and peak across 30 seconds. Compare exact entries at the workbook's one-second resolution. Equal total means equal sums at the programmed common flow. The four checks are nested. Publish the eligible pair names and the longest common five-compound prefix among all pairs with different later salt. A qualifying pair would open a descriptive comparison of retrospective selections with a fixed presentation order. Verified oral arrival, locked early ratings and random order require new observations. No match opens a delivery-design branch.
+
+## Phase 50199. Any repeat reporters across distinct late-salt recipes?
+
+The known existence of early salt selections opens this question independently of the recipe-matching result. Use all 49 retrospective panelists, four distinct previously defined late-salt recipes and two presentations per recipe. Positive means the participant selected Salty for period A with score above zero. Four checks follow.
+
+1. Count participants with any early selection and with selections on two or more distinct recipes. Show both distributions by number of positive trials and distinct recipes.
+2. Compare the number positive on at least two distinct recipes with independently shuffled participant labels for each recipe, keeping its two presentations together. Use 20,000 random permutations with NumPy default_rng seed 50199. Report expected count under independence, simulated central 95% range and the plus-one upper-tail fraction. A high observed count suggests clustering by person under this reference. A modest or low count supplies no such support.
+3. Cross whether a person ever made a positive beginning selection in the eight late-salt presentations with whether they did so in either of the two no-added-salt recipes. Report the four counts and the number of late-salt selections attributable to overlapping people. Opportunity counts differ across recipe sets.
+4. Recompute the pooled early-selection rate after leaving out each person, reporting the full range. These are sensitivity bounds for this panel. They do not form a confidence interval.
+
+Record the original counts and UAD's direct sphere encoding of the four- and six-second match rates and of the person-level any- and multiple-recipe rates. Invert the coordinates as an arithmetic check. These encodings add no measurements. Neither phase estimates an effect on consciousness. The archive contains no same-trial oral sodium measurement or independently locked early report. No new participants are involved.
