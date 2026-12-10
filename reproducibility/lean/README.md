@@ -29,3 +29,7 @@ The audit prints the axioms of each declaration. The original twelve use at most
 ## Paired tastings
 
 Phases 36,173–46,172 add two checked theorems to the same module. `chord_distance_sq` gives the exact factor by which the chart changes squared distances between two pairs of readings. This matters when using Euclidean regression on chart coordinates. `cue_contrast_closure` proves that the regular-minus-plain and reduced-minus-plain differences determine the regular-minus-reduced difference. Treating the three comparisons as three independent pieces of evidence would count the same tasting more than once. Both declarations passed the axiom audit above. [Paired tasting report](../../notes/TASTE_SIGNAL_36173_46172.md)
+
+## Agreement on a repeated tasting
+
+For phases 46,198–50,197, `distinct_pair_agreement` proves the difference between same-person agreement and agreement across all different-person pairings. For joint counts a (neither), b (repeat only), c (first only), d (both), with n = a+b+c+d and n greater than one, the difference equals 2(ad−bc)/[n(n−1)]. A point on the direct UAD sphere encodes the first and repeat rates. To recover this agreement difference, the observed joint counts or equivalent additional information are needed. The audit also checks this theorem under Lean 4.19.0 using the pinned mathlib. [Taste repeatability results](../../results/taste_repeats/README.md)

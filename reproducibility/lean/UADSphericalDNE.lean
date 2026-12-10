@@ -121,5 +121,16 @@ theorem chord_distance_sq (a b c d : ℝ) :
 theorem cue_contrast_closure (regular reduced plain : ℝ) :
     (regular - plain) - (reduced - plain) = regular - reduced := by ring
 
+/-! Paired binary reports. Subtract agreement under all distinct-person
+pairings from the observed same-person agreement. The gain is twice the
+two-by-two determinant divided by n(n-1). This requires joint counts. -/
+theorem distinct_pair_agreement (a b c d n : ℝ)
+    (hn : n = a+b+c+d) (hzero : n ≠ 0) (hone : n-1 ≠ 0) :
+    (a+d)/n - (((a+b)*(a+c)+(c+d)*(b+d))-(a+d))/(n*(n-1)) =
+      2*(a*d-b*c)/(n*(n-1)) := by
+  field_simp [hzero, hone]
+  rw [hn]
+  ring
+
 end
 end UAD

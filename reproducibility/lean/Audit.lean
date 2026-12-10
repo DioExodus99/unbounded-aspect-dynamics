@@ -13,3 +13,4 @@ import UADSphericalDNE
 #print axioms UAD.opposite_dependence_same_readings
 #print axioms UAD.chord_distance_sq
 #print axioms UAD.cue_contrast_closure
+#print axioms UAD.distinct_pair_agreement

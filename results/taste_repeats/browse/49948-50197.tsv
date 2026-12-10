@@ -1,0 +1,251 @@
+phase	parent	root	program	attribute	rule	pattern	question	node	signs	group1	group2	group3	group4	denominators
+49948	46197	49948	S14	Mint	recalled any	beginning	Does selection become more common on repeat?	repeat shift	+-++	0.0769230769231	-0.0833333333333	0.0833333333333	0.0833333333333	13,12,12,12
+49949	49948	49948	S14	Mint	recalled any	beginning	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49950	49948	49948	S14	Mint	recalled any	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.5	1,1,1,1
+49951	49949	49948	S14	Mint	recalled any	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+--	-0.000303689255319	0.00330090218206	-0.000616370808678	-0.000616370808678	13,12,12,12
+49952	49950	49948	S14	Mint	recalled any	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	----	-0.000321380937724	-0.00174243894557	-0.00267571656222	-0.00257486619097	13,12,12,12
+49953	46197	49953	S14	Mint	recalled any	middle	Does selection become more common on repeat?	repeat shift	+--+	0.0769230769231	-0.0833333333333	-0.166666666667	0.0833333333333	13,12,12,12
+49954	49953	49953	S14	Mint	recalled any	middle	Does pairing the same person improve agreement?	personal agreement	-0+0	-0.025641025641	0	0.136363636364	0	13,12,12,12
+49955	49953	49953	S14	Mint	recalled any	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.166666666667	-0.5	3,1,3,1
+49956	49954	49953	S14	Mint	recalled any	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+-+	-0.0101267599103	0.00519391270268	-0.00208207168456	0.00010146021542	13,12,12,12
+49957	49955	49953	S14	Mint	recalled any	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+--+	0.000694747783836	-0.0127736921141	-0.00383665427202	0.00156252867922	13,12,12,12
+49958	46197	49958	S14	Mint	recalled any	finish	Does selection become more common on repeat?	repeat shift	+--+	0.0769230769231	-0.0833333333333	-0.0833333333333	0.0833333333333	13,12,12,12
+49959	49958	49958	S14	Mint	recalled any	finish	Does pairing the same person improve agreement?	personal agreement	00-0	0	0	-0.030303030303	0	13,12,12,12
+49960	49958	49958	S14	Mint	recalled any	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.5	1,1,3,1
+49961	49959	49958	S14	Mint	recalled any	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+--	-0.000201370737419	0.00312078414794	-0.000692800788955	-0.00046987602922	13,12,12,12
+49962	49960	49958	S14	Mint	recalled any	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+--	-0.00409621726755	9.52775128195e-05	-0.000501242040584	-0.0019515993189	13,12,12,12
+49963	46197	49963	S14	Mint	recalled any	finish only	Does selection become more common on repeat?	repeat shift	00-0	0	0	-0.0833333333333	0	13,12,12,12
+49964	49963	49963	S14	Mint	recalled any	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49965	49963	49963	S14	Mint	recalled any	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+49966	49964	49963	S14	Mint	recalled any	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685235875945	0.000650887573964	0.000596937344752	0.000650887573964	13,12,12,12
+49967	49965	49963	S14	Mint	recalled any	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.3252542395e-06	6.50546091299e-06	5.96646942801e-06	6.50546091299e-06	13,12,12,12
+49968	46197	49968	S14	Mint	recalled any	beginning and finish	Does selection become more common on repeat?	repeat shift	+000	0.0769230769231	0	0	0	13,12,12,12
+49969	49968	49968	S14	Mint	recalled any	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49970	49968	49968	S14	Mint	recalled any	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	-???	-0.5				1,0,0,0
+49971	49969	49968	S14	Mint	recalled any	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.00295812912849	0.00176587853337	0.00176587853337	0.00176587853337	13,12,12,12
+49972	49970	49968	S14	Mint	recalled any	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+++	-0.000365442370426	0.000110896217494	0.000122990631164	0.000122990631164	13,12,12,12
+49973	46197	49973	S14	Mint	recalled moderate or strong	beginning	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+49974	49973	49973	S14	Mint	recalled moderate or strong	beginning	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49975	49973	49973	S14	Mint	recalled moderate or strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+49976	49974	49973	S14	Mint	recalled moderate or strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+49977	49975	49973	S14	Mint	recalled moderate or strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.85595567867e-06	6.19825700029e-06	6.19825700029e-06	6.19825700029e-06	13,12,12,12
+49978	46197	49978	S14	Mint	recalled moderate or strong	middle	Does selection become more common on repeat?	repeat shift	+--+	0.0769230769231	-0.0833333333333	-0.25	0.0833333333333	13,12,12,12
+49979	49978	49978	S14	Mint	recalled moderate or strong	middle	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49980	49978	49978	S14	Mint	recalled moderate or strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.5	1,1,3,1
+49981	49979	49978	S14	Mint	recalled moderate or strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-++-	-0.00128458329059	0.00237549985655	0.00247411242604	-0.00154952649755	13,12,12,12
+49982	49980	49978	S14	Mint	recalled moderate or strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	----	-0.000795790609145	-0.0081780318241	-0.00208537125861	-0.00178690396424	13,12,12,12
+49983	46197	49983	S14	Mint	recalled moderate or strong	finish	Does selection become more common on repeat?	repeat shift	0--+	0	-0.0833333333333	-0.0833333333333	0.0833333333333	13,12,12,12
+49984	49983	49983	S14	Mint	recalled moderate or strong	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49985	49983	49983	S14	Mint	recalled moderate or strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	?---		-0.5	-0.5	-0.5	0,1,1,1
+49986	49984	49983	S14	Mint	recalled moderate or strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+++-	0.00175528119029	0.001657523833	0.001657523833	-0.00318465005159	13,12,12,12
+49987	49985	49983	S14	Mint	recalled moderate or strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	2.87990336424e-05	2.46423113161e-05	2.46423113161e-05	5.67599207161e-06	13,12,12,12
+49988	46197	49988	S14	Mint	recalled moderate or strong	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+49989	49988	49988	S14	Mint	recalled moderate or strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49990	49988	49988	S14	Mint	recalled moderate or strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+49991	49989	49988	S14	Mint	recalled moderate or strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+49992	49990	49988	S14	Mint	recalled moderate or strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.85595567867e-06	6.19825700029e-06	6.19825700029e-06	6.19825700029e-06	13,12,12,12
+49993	46197	49993	S14	Mint	recalled moderate or strong	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+49994	49993	49993	S14	Mint	recalled moderate or strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+49995	49993	49993	S14	Mint	recalled moderate or strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+49996	49994	49993	S14	Mint	recalled moderate or strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+49997	49995	49993	S14	Mint	recalled moderate or strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.85595567867e-06	6.19825700029e-06	6.19825700029e-06	6.19825700029e-06	13,12,12,12
+49998	46197	49998	S14	Mint	recalled strong	beginning	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+49999	49998	49998	S14	Mint	recalled strong	beginning	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50000	49998	49998	S14	Mint	recalled strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50001	49999	49998	S14	Mint	recalled strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+50002	50000	49998	S14	Mint	recalled strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.85595567867e-06	6.19825700029e-06	6.19825700029e-06	6.19825700029e-06	13,12,12,12
+50003	46197	50003	S14	Mint	recalled strong	middle	Does selection become more common on repeat?	repeat shift	000+	0	0	0	0.0833333333333	13,12,12,12
+50004	50003	50003	S14	Mint	recalled strong	middle	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50005	50003	50003	S14	Mint	recalled strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	???-				-0.5	0,0,0,1
+50006	50004	50003	S14	Mint	recalled strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+++-	0.00185422437673	0.00176587853337	0.00176587853337	-0.00320537265122	13,12,12,12
+50007	50005	50003	S14	Mint	recalled strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	2.88330677584e-05	2.60355029586e-05	2.60355029586e-05	5.6817355836e-06	13,12,12,12
+50008	46197	50008	S14	Mint	recalled strong	finish	Does selection become more common on repeat?	repeat shift	000+	0	0	0	0.0833333333333	13,12,12,12
+50009	50008	50008	S14	Mint	recalled strong	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50010	50008	50008	S14	Mint	recalled strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	???-				-0.5	0,0,0,1
+50011	50009	50008	S14	Mint	recalled strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+++-	0.00185422437673	0.00176587853337	0.00176587853337	-0.00320537265122	13,12,12,12
+50012	50010	50008	S14	Mint	recalled strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	2.88330677584e-05	2.60355029586e-05	2.60355029586e-05	5.6817355836e-06	13,12,12,12
+50013	46197	50013	S14	Mint	recalled strong	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+50014	50013	50013	S14	Mint	recalled strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50015	50013	50013	S14	Mint	recalled strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50016	50014	50013	S14	Mint	recalled strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+50017	50015	50013	S14	Mint	recalled strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.85595567867e-06	6.19825700029e-06	6.19825700029e-06	6.19825700029e-06	13,12,12,12
+50018	46197	50018	S14	Mint	recalled strong	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+50019	50018	50018	S14	Mint	recalled strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50020	50018	50018	S14	Mint	recalled strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50021	50019	50018	S14	Mint	recalled strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+50022	50020	50018	S14	Mint	recalled strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.85595567867e-06	6.19825700029e-06	6.19825700029e-06	6.19825700029e-06	13,12,12,12
+50023	46197	50023	S14	Mint	live dominant	beginning	Does selection become more common on repeat?	repeat shift	+0++	0.0769230769231	0	0.0833333333333	0.0833333333333	13,13,12,12
+50024	50023	50023	S14	Mint	live dominant	beginning	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50025	50023	50023	S14	Mint	live dominant	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	-?--	-0.5		-0.5	-0.5	1,0,1,1
+50026	50024	50023	S14	Mint	live dominant	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+--	-0.000425922862202	0.00360098419861	-0.000746882086168	-0.000746882086168	13,13,12,12
+50027	50025	50023	S14	Mint	live dominant	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++-+	9.85093309058e-05	0.000240401689368	-8.27771272317e-05	5.74594907407e-06	13,13,12,12
+50028	46197	50028	S14	Mint	live dominant	middle	Does selection become more common on repeat?	repeat shift	-0+0	-0.0769230769231	0	0.0833333333333	0	13,13,12,12
+50029	50028	50028	S14	Mint	live dominant	middle	Does pairing the same person improve agreement?	personal agreement	+000	0.141025641026	0	0	0	13,13,12,12
+50030	50028	50028	S14	Mint	live dominant	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	0?-?	0		-0.5		2,0,1,0
+50031	50029	50028	S14	Mint	live dominant	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.00149420491285	0.0047928605052	-0.005025	0.00456875	13,13,12,12
+50032	50030	50028	S14	Mint	live dominant	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	0.00012822637689	0.00229405245912	0.000209020497848	0.00241048096796	13,13,12,12
+50033	46197	50033	S14	Mint	live dominant	finish	Does selection become more common on repeat?	repeat shift	+0+0	0.0769230769231	0	0.0833333333333	0	13,13,12,12
+50034	50033	50033	S14	Mint	live dominant	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50035	50033	50033	S14	Mint	live dominant	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	-?-?	-0.5		-0.5		1,0,1,0
+50036	50034	50033	S14	Mint	live dominant	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+-+	-0.00160161076282	0.00274913847421	-0.00188775510204	0.00262613378685	13,13,12,12
+50037	50035	50033	S14	Mint	live dominant	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+-+	-0.000202453155819	0.000205478018345	-0.000222795440473	0.000203502702458	13,13,12,12
+50038	46197	50038	S14	Mint	live dominant	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+50039	50038	50038	S14	Mint	live dominant	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50040	50038	50038	S14	Mint	live dominant	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50041	50039	50038	S14	Mint	live dominant	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000651204376093	0.000651204376093	0.00061933106576	0.00061933106576	13,13,12,12
+50042	50040	50038	S14	Mint	live dominant	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.19825700029e-06	6.19825700029e-06	5.61751533569e-06	5.61751533569e-06	13,13,12,12
+50043	46197	50043	S14	Mint	live dominant	beginning and finish	Does selection become more common on repeat?	repeat shift	00+0	0	0	0.0833333333333	0	13,13,12,12
+50044	50043	50043	S14	Mint	live dominant	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50045	50043	50043	S14	Mint	live dominant	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+50046	50044	50043	S14	Mint	live dominant	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.00176587853337	0.00176587853337	-0.00315051020408	0.00168367346939	13,13,12,12
+50047	50045	50043	S14	Mint	live dominant	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++-+	0.000120977691812	0.000120977691812	-0.000353414986554	0.000112453144523	13,13,12,12
+50048	46197	50048	S14	Mint	live applicable	beginning	Does selection become more common on repeat?	repeat shift	+0-+	0.0769230769231	0	-0.0833333333333	0.0833333333333	13,13,12,12
+50049	50048	50048	S14	Mint	live applicable	beginning	Does pairing the same person improve agreement?	personal agreement	0--+	0	-0.0512820512821	-0.030303030303	0.0909090909091	13,13,12,12
+50050	50048	50048	S14	Mint	live applicable	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.25	1,4,3,4
+50051	50049	50048	S14	Mint	live applicable	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-+-	0.00304633095842	-0.00472605789554	0.000182291666667	-0.00932197887812	13,13,12,12
+50052	50050	50048	S14	Mint	live applicable	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+-+	-0.00602316554545	0.00176381772416	-0.00540893290451	0.000653869281716	13,13,12,12
+50053	46197	50053	S14	Mint	live applicable	middle	Does selection become more common on repeat?	repeat shift	0-0-	0	-0.153846153846	0	-0.0833333333333	13,13,12,12
+50054	50053	50053	S14	Mint	live applicable	middle	Does pairing the same person improve agreement?	personal agreement	+-0+	0.282051282051	-0.0384615384615	0	0.0909090909091	13,13,12,12
+50055	50053	50053	S14	Mint	live applicable	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	+-?-	0.5	-0.5		-0.25	2,4,0,4
+50056	50054	50053	S14	Mint	live applicable	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.0152812586118	-0.0333370951659	0.0166522491349	0.00856586316046	13,13,12,12
+50057	50055	50053	S14	Mint	live applicable	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	--+-	-0.0112445962674	-0.0368587700983	0.00416892600245	-0.00173115967164	13,13,12,12
+50058	46197	50058	S14	Mint	live applicable	finish	Does selection become more common on repeat?	repeat shift	--0-	-0.153846153846	-0.0769230769231	0	-0.166666666667	13,13,12,12
+50059	50058	50058	S14	Mint	live applicable	finish	Does pairing the same person improve agreement?	personal agreement	0+00	0	0.141025641026	0	0	13,13,12,12
+50060	50058	50058	S14	Mint	live applicable	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	-0?-	-0.5	0		-0.5	2,2,0,2
+50061	50059	50058	S14	Mint	live applicable	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	--+-	-0.000887346076655	-0.001346713245	0.00246913580247	-0.00127308402585	13,13,12,12
+50062	50060	50058	S14	Mint	live applicable	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	2.27179793559e-05	5.87376600964e-06	2.46734693878e-05	2.33959690523e-05	13,13,12,12
+50063	46197	50063	S14	Mint	live applicable	finish only	Does selection become more common on repeat?	repeat shift	0+00	0	0.0769230769231	0	0	13,13,12,12
+50064	50063	50063	S14	Mint	live applicable	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50065	50063	50063	S14	Mint	live applicable	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	?-??		-0.5			0,1,0,0
+50066	50064	50063	S14	Mint	live applicable	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.00176587853337	-0.00290871287988	0.00168367346939	0.00168367346939	13,13,12,12
+50067	50065	50063	S14	Mint	live applicable	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-++	0.000120977691812	-0.000341110743583	0.000112453144523	0.000112453144523	13,13,12,12
+50068	46197	50068	S14	Mint	live applicable	beginning and finish	Does selection become more common on repeat?	repeat shift	0-0-	0	-0.0769230769231	0	-0.0833333333333	13,13,12,12
+50069	50068	50068	S14	Mint	live applicable	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50070	50068	50068	S14	Mint	live applicable	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	?-?-		-0.5		-0.5	0,1,0,1
+50071	50069	50068	S14	Mint	live applicable	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000650546091299	0.00061902594447	0.00061875	0.000586213563355	13,13,12,12
+50072	50070	50068	S14	Mint	live applicable	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.50546091299e-06	5.71868458341e-06	5.88935157644e-06	5.40119988916e-06	13,13,12,12
+50073	46197	50073	S14	Licorice	recalled any	beginning	Does selection become more common on repeat?	repeat shift	+-00	0.0769230769231	-0.0833333333333	0	0	13,12,12,12
+50074	50073	50073	S14	Licorice	recalled any	beginning	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.30303030303	0	13,12,12,12
+50075	50073	50073	S14	Licorice	recalled any	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	--+?	-0.5	-0.5	0.5		1,1,2,0
+50076	50074	50073	S14	Licorice	recalled any	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	---+	-0.00467285173806	-0.00412675317849	-0.00182589579224	0.00914209378944	13,12,12,12
+50077	50075	50073	S14	Licorice	recalled any	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	0.0002065748524	0.000460369986408	6.0419001997e-05	0.00204962904401	13,12,12,12
+50078	46197	50078	S14	Licorice	recalled any	middle	Does selection become more common on repeat?	repeat shift	0+-0	0	0.0833333333333	-0.0833333333333	0	13,12,12,12
+50079	50078	50078	S14	Licorice	recalled any	middle	Does pairing the same person improve agreement?	personal agreement	-0+0	-0.0128205128205	0	0.151515151515	0	13,12,12,12
+50080	50078	50078	S14	Licorice	recalled any	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	--0?	-0.5	-0.5	0		2,1,2,0
+50081	50079	50078	S14	Licorice	recalled any	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	---+	-0.0053920769078	-0.00235211198348	-5.1775147929e-05	0.0064963092877	13,12,12,12
+50082	50080	50078	S14	Licorice	recalled any	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+++	-0.0011230650368	0.000153964158934	0.000234571032467	0.000329639016995	13,12,12,12
+50083	46197	50083	S14	Licorice	recalled any	finish	Does selection become more common on repeat?	repeat shift	+000	0.153846153846	0	0	0	13,12,12,12
+50084	50083	50083	S14	Licorice	recalled any	finish	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.166666666667	0	13,12,12,12
+50085	50083	50083	S14	Licorice	recalled any	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	-?+?	-0.5		0.5		2,0,1,0
+50086	50084	50083	S14	Licorice	recalled any	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.0117924313535	0.00688856015779	0.00252004360136	0.00688856015779	13,12,12,12
+50087	50085	50083	S14	Licorice	recalled any	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-++-	-0.00198104765922	0.000463912904968	0.000255428658933	-0.00805912753892	13,12,12,12
+50088	46197	50088	S14	Licorice	recalled any	finish only	Does selection become more common on repeat?	repeat shift	+000	0.0769230769231	0	0	0	13,12,12,12
+50089	50088	50088	S14	Licorice	recalled any	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50090	50088	50088	S14	Licorice	recalled any	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	-???	-0.5				1,0,0,0
+50091	50089	50088	S14	Licorice	recalled any	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.00295812912849	0.00176587853337	0.00176587853337	0.00176587853337	13,12,12,12
+50092	50090	50088	S14	Licorice	recalled any	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.32857447262e-06	2.60355029586e-05	2.60355029586e-05	2.60355029586e-05	13,12,12,12
+50093	46197	50093	S14	Licorice	recalled any	beginning and finish	Does selection become more common on repeat?	repeat shift	+000	0.0769230769231	0	0	0	13,12,12,12
+50094	50093	50093	S14	Licorice	recalled any	beginning and finish	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.166666666667	0	13,12,12,12
+50095	50093	50093	S14	Licorice	recalled any	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	-?+?	-0.5		0.5		1,0,1,0
+50096	50094	50093	S14	Licorice	recalled any	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.00452574392485	0.00484837278107	0.00161872198892	0.00484837278107	13,12,12,12
+50097	50095	50093	S14	Licorice	recalled any	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+++	-0.000716468206973	0.000269637573964	0.000110896217494	0.000269637573964	13,12,12,12
+50098	46197	50098	S14	Licorice	recalled moderate or strong	beginning	Does selection become more common on repeat?	repeat shift	00+0	0	0	0.0833333333333	0	13,12,12,12
+50099	50098	50098	S14	Licorice	recalled moderate or strong	beginning	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.151515151515	0	13,12,12,12
+50100	50098	50098	S14	Licorice	recalled moderate or strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	??0?			0		0,0,2,0
+50101	50099	50098	S14	Licorice	recalled moderate or strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.00509442140595	0.00484837278107	-0.00325963968256	0.00484837278107	13,12,12,12
+50102	50100	50098	S14	Licorice	recalled moderate or strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+-+	-0.00304825829683	6.83477431001e-05	-0.000653632478632	6.83477431001e-05	13,12,12,12
+50103	46197	50103	S14	Licorice	recalled moderate or strong	middle	Does selection become more common on repeat?	repeat shift	++-0	0.0769230769231	0.0833333333333	-0.0833333333333	0	13,12,12,12
+50104	50103	50103	S14	Licorice	recalled moderate or strong	middle	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.151515151515	0	13,12,12,12
+50105	50103	50103	S14	Licorice	recalled moderate or strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	--0?	-0.5	-0.5	0		1,1,2,0
+50106	50104	50103	S14	Licorice	recalled moderate or strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	--++	-0.00178494167951	-0.00243922364997	0.00229094872851	0.00669997635557	13,12,12,12
+50107	50105	50103	S14	Licorice	recalled moderate or strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+++	-0.0011193541981	0.000194629942668	0.000239962779208	0.000379383916034	13,12,12,12
+50108	46197	50108	S14	Licorice	recalled moderate or strong	finish	Does selection become more common on repeat?	repeat shift	+000	0.0769230769231	0	0	0	13,12,12,12
+50109	50108	50108	S14	Licorice	recalled moderate or strong	finish	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.166666666667	0	13,12,12,12
+50110	50108	50108	S14	Licorice	recalled moderate or strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	-?+?	-0.5		0.5		1,0,1,0
+50111	50109	50108	S14	Licorice	recalled moderate or strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.00452574392485	0.00484837278107	0.00161872198892	0.00484837278107	13,12,12,12
+50112	50110	50108	S14	Licorice	recalled moderate or strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+++	-0.000732260623493	0.000278649446108	0.0001127414119	0.000247167776134	13,12,12,12
+50113	46197	50113	S14	Licorice	recalled moderate or strong	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+50114	50113	50113	S14	Licorice	recalled moderate or strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50115	50113	50113	S14	Licorice	recalled moderate or strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50116	50114	50113	S14	Licorice	recalled moderate or strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+50117	50115	50113	S14	Licorice	recalled moderate or strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.85595567867e-06	6.19825700029e-06	6.19825700029e-06	6.19825700029e-06	13,12,12,12
+50118	46197	50118	S14	Licorice	recalled moderate or strong	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+50119	50118	50118	S14	Licorice	recalled moderate or strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.166666666667	0	13,12,12,12
+50120	50118	50118	S14	Licorice	recalled moderate or strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	??+?			0.5		0,0,1,0
+50121	50119	50118	S14	Licorice	recalled moderate or strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.00274094350378	0.00260355029586	0.000596937344752	0.00260355029586	13,12,12,12
+50122	50120	50118	S14	Licorice	recalled moderate or strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	2.88330677584e-05	2.60355029586e-05	5.6817355836e-06	2.60355029586e-05	13,12,12,12
+50123	46197	50123	S14	Licorice	recalled strong	beginning	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+50124	50123	50123	S14	Licorice	recalled strong	beginning	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50125	50123	50123	S14	Licorice	recalled strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50126	50124	50123	S14	Licorice	recalled strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+50127	50125	50123	S14	Licorice	recalled strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	7.2082669396e-06	6.50887573964e-06	5.6817355836e-06	6.50887573964e-06	13,12,12,12
+50128	46197	50128	S14	Licorice	recalled strong	middle	Does selection become more common on repeat?	repeat shift	00-0	0	0	-0.0833333333333	0	13,12,12,12
+50129	50128	50128	S14	Licorice	recalled strong	middle	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50130	50128	50128	S14	Licorice	recalled strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+50131	50129	50128	S14	Licorice	recalled strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685235875945	0.000650887573964	0.000596937344752	0.000650887573964	13,12,12,12
+50132	50130	50128	S14	Licorice	recalled strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	7.58833701084e-06	6.84335138776e-06	5.96646942801e-06	5.96646942801e-06	13,12,12,12
+50133	46197	50133	S14	Licorice	recalled strong	finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+50134	50133	50133	S14	Licorice	recalled strong	finish	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.166666666667	0	13,12,12,12
+50135	50133	50133	S14	Licorice	recalled strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	??+?			0.5		0,0,1,0
+50136	50134	50133	S14	Licorice	recalled strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.00274094350378	0.00260355029586	0.000596937344752	0.00260355029586	13,12,12,12
+50137	50135	50133	S14	Licorice	recalled strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	3.03533480434e-05	2.7373405551e-05	5.96646942801e-06	2.3865877712e-05	13,12,12,12
+50138	46197	50138	S14	Licorice	recalled strong	finish only	Does selection become more common on repeat?	repeat shift	00+0	0	0	0.0833333333333	0	13,12,12,12
+50139	50138	50138	S14	Licorice	recalled strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50140	50138	50138	S14	Licorice	recalled strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+50141	50139	50138	S14	Licorice	recalled strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.00185422437673	0.00176587853337	-0.00320537265122	0.00176587853337	13,12,12,12
+50142	50140	50138	S14	Licorice	recalled strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++-+	0.00013038434903	0.000120977691812	-0.000370053160298	0.000120977691812	13,12,12,12
+50143	46197	50143	S14	Licorice	recalled strong	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+50144	50143	50143	S14	Licorice	recalled strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+50145	50143	50143	S14	Licorice	recalled strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50146	50144	50143	S14	Licorice	recalled strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+50147	50145	50143	S14	Licorice	recalled strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	7.2082669396e-06	6.50887573964e-06	5.6817355836e-06	6.50887573964e-06	13,12,12,12
+50148	46197	50148	S14	Licorice	live dominant	beginning	Does selection become more common on repeat?	repeat shift	-++-	-0.230769230769	0.0769230769231	0.166666666667	-0.166666666667	13,13,12,12
+50149	50148	50148	S14	Licorice	live dominant	beginning	Does pairing the same person improve agreement?	personal agreement	000+	0	0	0	0.136363636364	13,13,12,12
+50150	50148	50148	S14	Licorice	live dominant	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.166666666667	3,1,2,3
+50151	50149	50148	S14	Licorice	live dominant	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+--	-0.000915474301134	0.000592521032081	-0.00864197530864	-0.00365938091213	13,13,12,12
+50152	50150	50148	S14	Licorice	live dominant	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-++-	-0.00452658896066	0.00143042766485	0.00101250884233	-0.00137140658664	13,13,12,12
+50153	46197	50153	S14	Licorice	live dominant	middle	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+50154	50153	50153	S14	Licorice	live dominant	middle	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.166666666667	0	13,13,12,12
+50155	50153	50153	S14	Licorice	live dominant	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	??+?			0.5		0,0,1,0
+50156	50154	50153	S14	Licorice	live dominant	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.00260355029586	0.00260355029586	0.000567720143613	0.0024762046401	13,13,12,12
+50157	50155	50153	S14	Licorice	live dominant	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	0.0011059913044	0.000930064202144	1.54726867936e-05	0.000871841243625	13,13,12,12
+50158	46197	50158	S14	Licorice	live dominant	finish	Does selection become more common on repeat?	repeat shift	00-0	0	0	-0.0833333333333	0	13,13,12,12
+50159	50158	50158	S14	Licorice	live dominant	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50160	50158	50158	S14	Licorice	live dominant	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+50161	50159	50158	S14	Licorice	live dominant	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000650887573964	0.000650887573964	0.000567720143613	0.000619051160024	13,13,12,12
+50162	50160	50158	S14	Licorice	live dominant	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.19524163202e-06	6.19524163202e-06	5.14938905771e-06	5.61497650815e-06	13,13,12,12
+50163	46197	50163	S14	Licorice	live dominant	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+50164	50163	50163	S14	Licorice	live dominant	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50165	50163	50163	S14	Licorice	live dominant	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50166	50164	50163	S14	Licorice	live dominant	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000651204376093	0.000651204376093	0.00061933106576	0.00061933106576	13,13,12,12
+50167	50165	50163	S14	Licorice	live dominant	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.19825700029e-06	6.19825700029e-06	5.61751533569e-06	5.61751533569e-06	13,13,12,12
+50168	46197	50168	S14	Licorice	live dominant	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+50169	50168	50168	S14	Licorice	live dominant	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50170	50168	50168	S14	Licorice	live dominant	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50171	50169	50168	S14	Licorice	live dominant	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000651204376093	0.000651204376093	0.00061933106576	0.00061933106576	13,13,12,12
+50172	50170	50168	S14	Licorice	live dominant	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.19825700029e-06	6.19825700029e-06	5.61751533569e-06	5.61751533569e-06	13,13,12,12
+50173	46197	50173	S14	Licorice	live applicable	beginning	Does selection become more common on repeat?	repeat shift	-+0-	-0.0769230769231	0.0769230769231	0	-0.0833333333333	13,13,12,12
+50174	50173	50173	S14	Licorice	live applicable	beginning	Does pairing the same person improve agreement?	personal agreement	00-0	0	0	-0.0151515151515	0	13,13,12,12
+50175	50173	50173	S14	Licorice	live applicable	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.5	1,1,2,1
+50176	50174	50173	S14	Licorice	live applicable	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+--+	0.00248291481091	-0.00138640746994	-0.00175092592593	0.0023859375	13,13,12,12
+50177	50175	50173	S14	Licorice	live applicable	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-++-	-2.27558072976e-05	6.83028894067e-05	1.34007868943e-05	-0.000161755102041	13,13,12,12
+50178	46197	50178	S14	Licorice	live applicable	middle	Does selection become more common on repeat?	repeat shift	-0++	-0.0769230769231	0	0.166666666667	0.0833333333333	13,13,12,12
+50179	50178	50178	S14	Licorice	live applicable	middle	Does pairing the same person improve agreement?	personal agreement	0-0+	0	-0.0128205128205	0	0.151515151515	13,13,12,12
+50180	50178	50178	S14	Licorice	live applicable	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	---0	-0.5	-0.5	-0.5	0	1,2,2,2
+50181	50179	50178	S14	Licorice	live applicable	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+---	0.00516505832321	-0.00180920143165	-0.00660749506903	-0.00504884259259	13,13,12,12
+50182	50180	50178	S14	Licorice	live applicable	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++--	0.00103524151409	0.00012802176593	-0.00459627173309	-0.0139586758939	13,13,12,12
+50183	46197	50183	S14	Licorice	live applicable	finish	Does selection become more common on repeat?	repeat shift	0++-	0	0.0769230769231	0.0833333333333	-0.166666666667	13,13,12,12
+50184	50183	50183	S14	Licorice	live applicable	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50185	50183	50183	S14	Licorice	live applicable	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	?---		-0.5	-0.5	-0.5	0,1,1,2
+50186	50184	50183	S14	Licorice	live applicable	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+--+	0.00241588179686	-0.00146059484551	-0.00173333333333	0.00218844482237	13,13,12,12
+50187	50185	50183	S14	Licorice	live applicable	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.83022166044e-05	0.0130257971311	0.0117539475126	4.87909568474e-05	13,13,12,12
+50188	46197	50188	S14	Licorice	live applicable	finish only	Does selection become more common on repeat?	repeat shift	000-	0	0	0	-0.0833333333333	13,13,12,12
+50189	50188	50188	S14	Licorice	live applicable	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50190	50188	50188	S14	Licorice	live applicable	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	???-				-0.5	0,0,0,1
+50191	50189	50188	S14	Licorice	live applicable	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000650887573964	0.000650887573964	0.000619051160024	0.000567720143613	13,13,12,12
+50192	50190	50188	S14	Licorice	live applicable	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.50546091299e-06	6.50546091299e-06	5.88935157644e-06	4.68126277974e-06	13,13,12,12
+50193	46197	50193	S14	Licorice	live applicable	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+50194	50193	50193	S14	Licorice	live applicable	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+50195	50193	50193	S14	Licorice	live applicable	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+50196	50194	50193	S14	Licorice	live applicable	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000651204376093	0.000651204376093	0.00061933106576	0.00061933106576	13,13,12,12
+50197	50195	50193	S14	Licorice	live applicable	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.50887573964e-06	5.72146800027e-06	5.8922180609e-06	5.8922180609e-06	13,13,12,12

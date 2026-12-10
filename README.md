@@ -4,6 +4,8 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
+[Phases 46198–50197 · When people remember tasting salt](results/taste_repeats/README.md) compares 30-second delivery programs with reports from 149 consumers, including four repeated mixtures and held-out predictions.
+
 [Phases 46193–46197 · Five controls for the salt-timing pilot](results/taste_pilot_controls/README.md) tests timing, memory of the beginning, apparatus signals and the effect of missing choices in 20 design checks.
 
 [Phases 46183–46192 · Shared water, salt recognition and perceived intensity](results/bridge_and_pungency/README.md) follows 1,926 molecular episodes and compares two distinct taste measurements in 68 people.

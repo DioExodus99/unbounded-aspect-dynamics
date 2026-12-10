@@ -1,0 +1,251 @@
+phase	parent	root	program	attribute	rule	pattern	question	node	signs	group1	group2	group3	group4	denominators
+47448	46197	47448	S08	Acid	recalled any	beginning	Does selection become more common on repeat?	repeat shift	000+	0	0	0	0.166666666667	13,12,12,12
+47449	47448	47448	S08	Acid	recalled any	beginning	Does pairing the same person improve agreement?	personal agreement	++-0	0.128205128205	0.166666666667	-0.0151515151515	0	13,12,12,12
+47450	47448	47448	S08	Acid	recalled any	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	++--	0.136363636364	0.0555555555556	-0.1	-0.1	11,9,10,10
+47451	47449	47448	S08	Acid	recalled any	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++--	0.00979885822857	0.00832348484405	-0.00913750031535	-0.00746036963986	13,12,12,12
+47452	47450	47448	S08	Acid	recalled any	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+++-	0.0129027362678	0.00924835942732	0.0024046557156	-0.0129583337206	13,12,12,12
+47453	46197	47453	S08	Acid	recalled any	middle	Does selection become more common on repeat?	repeat shift	0-++	0	-0.166666666667	0.0833333333333	0.333333333333	13,12,12,12
+47454	47453	47453	S08	Acid	recalled any	middle	Does pairing the same person improve agreement?	personal agreement	+-+0	0.217948717949	-0.0454545454545	0.181818181818	0	13,12,12,12
+47455	47453	47453	S08	Acid	recalled any	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	0---	0	-0.5	-0.1	-0.357142857143	4,4,5,7
+47456	47454	47453	S08	Acid	recalled any	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-+-	0.0142366290219	-0.0165411605898	0.013206060591	-0.0298192173477	13,12,12,12
+47457	47455	47453	S08	Acid	recalled any	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	0.00553030934552	0.00242728165704	0.0141602545297	0.00329806894813	13,12,12,12
+47458	46197	47458	S08	Acid	recalled any	finish	Does selection become more common on repeat?	repeat shift	+-++	0.0769230769231	-0.166666666667	0.0833333333333	0.25	13,12,12,12
+47459	47458	47458	S08	Acid	recalled any	finish	Does pairing the same person improve agreement?	personal agreement	0-+0	0	-0.0454545454545	0.272727272727	0	13,12,12,12
+47460	47458	47458	S08	Acid	recalled any	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	--+-	-0.5	-0.5	0.166666666667	-0.5	1,4,3,3
+47461	47459	47458	S08	Acid	recalled any	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+---	0.00975086646634	-0.0391868649341	-0.018807069616	-0.01312641537	13,12,12,12
+47462	47460	47458	S08	Acid	recalled any	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+---	0.000480726348356	-0.0175206325137	-0.0128316063328	-0.0246027335884	13,12,12,12
+47463	46197	47463	S08	Acid	recalled any	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+47464	47463	47463	S08	Acid	recalled any	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47465	47463	47463	S08	Acid	recalled any	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+47466	47464	47463	S08	Acid	recalled any	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+47467	47465	47463	S08	Acid	recalled any	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	3.05744000888e-05	1.66013415428e-05	1.76214056236e-05	1.76214056236e-05	13,12,12,12
+47468	46197	47468	S08	Acid	recalled any	beginning and finish	Does selection become more common on repeat?	repeat shift	+-++	0.0769230769231	-0.166666666667	0.0833333333333	0.25	13,12,12,12
+47469	47468	47468	S08	Acid	recalled any	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0-+0	0	-0.0454545454545	0.151515151515	0	13,12,12,12
+47470	47468	47468	S08	Acid	recalled any	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	--0-	-0.5	-0.5	0	-0.5	1,4,2,3
+47471	47469	47468	S08	Acid	recalled any	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+---	0.00471529043782	-0.0187133259369	-0.00899375920113	-0.00920927324254	13,12,12,12
+47472	47470	47468	S08	Acid	recalled any	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+---	0.00262689582806	-0.0128900622835	-0.00868877924575	-0.00840615129495	13,12,12,12
+47473	46197	47473	S08	Acid	recalled moderate or strong	beginning	Does selection become more common on repeat?	repeat shift	0+-+	0	0.0833333333333	-0.0833333333333	0.166666666667	13,12,12,12
+47474	47473	47473	S08	Acid	recalled moderate or strong	beginning	Does pairing the same person improve agreement?	personal agreement	+++0	0.205128205128	0.0909090909091	0.0909090909091	0	13,12,12,12
+47475	47473	47473	S08	Acid	recalled moderate or strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	0---	0	-0.125	-0.125	-0.25	8,8,8,8
+47476	47474	47473	S08	Acid	recalled moderate or strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+++-	0.0142630080871	0.00653190335306	0.00515770762484	-0.0114028599606	13,12,12,12
+47477	47475	47473	S08	Acid	recalled moderate or strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+++-	0.0125394637894	0.00272083634213	0.00959278462254	-0.0143233482394	13,12,12,12
+47478	46197	47478	S08	Acid	recalled moderate or strong	middle	Does selection become more common on repeat?	repeat shift	--++	-0.230769230769	-0.166666666667	0.0833333333333	0.0833333333333	13,12,12,12
+47479	47478	47478	S08	Acid	recalled moderate or strong	middle	Does pairing the same person improve agreement?	personal agreement	0-+-	0	-0.0454545454545	0.272727272727	-0.0909090909091	13,12,12,12
+47480	47478	47478	S08	Acid	recalled moderate or strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	--+-	-0.5	-0.5	0.166666666667	-0.5	3,4,3,5
+47481	47479	47478	S08	Acid	recalled moderate or strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+---	0.004807582244	-0.00427600484464	-0.0265176419023	-0.0217330045419	13,12,12,12
+47482	47480	47478	S08	Acid	recalled moderate or strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++--	0.00290064021614	0.00220708740577	-0.00893180694887	-0.0221725048282	13,12,12,12
+47483	46197	47483	S08	Acid	recalled moderate or strong	finish	Does selection become more common on repeat?	repeat shift	0-0+	0	-0.0833333333333	0	0.0833333333333	13,12,12,12
+47484	47483	47483	S08	Acid	recalled moderate or strong	finish	Does pairing the same person improve agreement?	personal agreement	0-+0	0	-0.030303030303	0.121212121212	0	13,12,12,12
+47485	47483	47483	S08	Acid	recalled moderate or strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	?---		-0.5	-0.166666666667	-0.5	0,3,3,1
+47486	47484	47483	S08	Acid	recalled moderate or strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+--+	0.00771818679252	-0.00866474442184	-0.00467096416118	3.89002468005e-05	13,12,12,12
+47487	47485	47483	S08	Acid	recalled moderate or strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	----	-0.00415839380233	-0.00623640398603	-0.00264427714235	-0.0124402569086	13,12,12,12
+47488	46197	47488	S08	Acid	recalled moderate or strong	finish only	Does selection become more common on repeat?	repeat shift	0+0+	0	0.0833333333333	0	0.0833333333333	13,12,12,12
+47489	47488	47488	S08	Acid	recalled moderate or strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47490	47488	47488	S08	Acid	recalled moderate or strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	?-?-		-0.5		-0.5	0,1,0,1
+47491	47489	47488	S08	Acid	recalled moderate or strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-+-	0.00288088642659	-0.00188223487084	0.00274913847421	-0.00188223487084	13,12,12,12
+47492	47490	47488	S08	Acid	recalled moderate or strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	----	-0.00392764889024	-0.00198926205483	-0.00105307395377	-0.00226772052792	13,12,12,12
+47493	46197	47493	S08	Acid	recalled moderate or strong	beginning and finish	Does selection become more common on repeat?	repeat shift	0-00	0	-0.166666666667	0	0	13,12,12,12
+47494	47493	47493	S08	Acid	recalled moderate or strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	00-0	0	0	-0.0151515151515	0	13,12,12,12
+47495	47493	47493	S08	Acid	recalled moderate or strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	?--?		-0.5	-0.5		0,2,2,0
+47496	47494	47493	S08	Acid	recalled moderate or strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.00169968576048	0.00159290762656	-0.00320842416124	0.00162407732193	13,12,12,12
+47497	47495	47493	S08	Acid	recalled moderate or strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	3.0292547648e-05	2.10942920092e-05	5.72252478164e-06	2.73228824695e-05	13,12,12,12
+47498	46197	47498	S08	Acid	recalled strong	beginning	Does selection become more common on repeat?	repeat shift	-00+	-0.0769230769231	0	0	0.0833333333333	13,12,12,12
+47499	47498	47498	S08	Acid	recalled strong	beginning	Does pairing the same person improve agreement?	personal agreement	+-00	0.141025641026	-0.0151515151515	0	0	13,12,12,12
+47500	47498	47498	S08	Acid	recalled strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	0-?-	0	-0.5		-0.333333333333	2,2,0,6
+47501	47499	47498	S08	Acid	recalled strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-+-	0.0116109854972	-0.0015169570458	0.0140450026164	-0.00663586297014	13,12,12,12
+47502	47500	47498	S08	Acid	recalled strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-++	0.00796270172112	-0.00362220092179	0.00935453798786	0.00172364889177	13,12,12,12
+47503	46197	47503	S08	Acid	recalled strong	middle	Does selection become more common on repeat?	repeat shift	--+-	-0.0769230769231	-0.166666666667	0.0833333333333	-0.0833333333333	13,12,12,12
+47504	47503	47503	S08	Acid	recalled strong	middle	Does pairing the same person improve agreement?	personal agreement	0-00	0	-0.0454545454545	0	0	13,12,12,12
+47505	47503	47503	S08	Acid	recalled strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.5	1,4,1,1
+47506	47504	47503	S08	Acid	recalled strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+--+	0.00229311188452	-0.00177538567009	-0.00145849059667	0.00222802964487	13,12,12,12
+47507	47505	47503	S08	Acid	recalled strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+--+	0.000155881715864	-0.000846380726885	-0.000145564318087	0.000279903825261	13,12,12,12
+47508	46197	47508	S08	Acid	recalled strong	finish	Does selection become more common on repeat?	repeat shift	0-00	0	-0.0833333333333	0	0	13,12,12,12
+47509	47508	47508	S08	Acid	recalled strong	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47510	47508	47508	S08	Acid	recalled strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	?-??		-0.5			0,1,0,0
+47511	47509	47508	S08	Acid	recalled strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685235875945	0.000596937344752	0.000650887573964	0.000650887573964	13,12,12,12
+47512	47510	47508	S08	Acid	recalled strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	8.9270283273e-06	3.03790618643e-05	1.69003040825e-05	6.96134420464e-06	13,12,12,12
+47513	46197	47513	S08	Acid	recalled strong	finish only	Does selection become more common on repeat?	repeat shift	0-00	0	-0.0833333333333	0	0	13,12,12,12
+47514	47513	47513	S08	Acid	recalled strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47515	47513	47513	S08	Acid	recalled strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	?-??		-0.5			0,1,0,0
+47516	47514	47513	S08	Acid	recalled strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685235875945	0.000596937344752	0.000650887573964	0.000650887573964	13,12,12,12
+47517	47515	47513	S08	Acid	recalled strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	7.99914721878e-06	1.80473372781e-05	7.20418056782e-06	1.50392347178e-05	13,12,12,12
+47518	46197	47518	S08	Acid	recalled strong	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+47519	47518	47518	S08	Acid	recalled strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47520	47518	47518	S08	Acid	recalled strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+47521	47519	47518	S08	Acid	recalled strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+47522	47520	47518	S08	Acid	recalled strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	7.2082669396e-06	6.50887573964e-06	5.6817355836e-06	6.50887573964e-06	13,12,12,12
+47523	46197	47523	S08	Acid	live dominant	beginning	Does selection become more common on repeat?	repeat shift	+0+-	0.0769230769231	0	0.166666666667	-0.0833333333333	13,13,12,12
+47524	47523	47523	S08	Acid	live dominant	beginning	Does pairing the same person improve agreement?	personal agreement	++++	0.179487179487	0.115384615385	0.0151515151515	0.181818181818	13,13,12,12
+47525	47523	47523	S08	Acid	live dominant	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	++-+	0.227272727273	0.333333333333	-0.166666666667	0.2	11,12,9,10
+47526	47524	47523	S08	Acid	live dominant	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.0299705725081	0.0363277173977	0.00161524243692	0.0233251756847	13,13,12,12
+47527	47525	47523	S08	Acid	live dominant	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	0.0217444000331	0.0293500385361	0.00674111632716	0.0152216683668	13,13,12,12
+47528	46197	47528	S08	Acid	live dominant	middle	Does selection become more common on repeat?	repeat shift	+-0+	0.0769230769231	-0.0769230769231	0	0.0833333333333	13,13,12,12
+47529	47528	47528	S08	Acid	live dominant	middle	Does pairing the same person improve agreement?	personal agreement	--0-	-0.025641025641	-0.025641025641	0	-0.030303030303	13,13,12,12
+47530	47528	47528	S08	Acid	live dominant	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	--?-	-0.5	-0.5		-0.5	3,3,0,3
+47531	47529	47528	S08	Acid	live dominant	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-++-	-0.00112398168189	0.0020612319318	0.000782548476454	-0.00151252085318	13,13,12,12
+47532	47530	47528	S08	Acid	live dominant	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	----	-0.0036433760304	-0.00256179767446	-0.00354959778392	-0.00268683035714	13,13,12,12
+47533	46197	47533	S08	Acid	live dominant	finish	Does selection become more common on repeat?	repeat shift	-+--	-0.0769230769231	0.0769230769231	-0.0833333333333	-0.166666666667	13,13,12,12
+47534	47533	47533	S08	Acid	live dominant	finish	Does pairing the same person improve agreement?	personal agreement	0-00	0	-0.025641025641	0	0	13,13,12,12
+47535	47533	47533	S08	Acid	live dominant	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.5	-0.5	-0.5	-0.5	1,3,1,2
+47536	47534	47533	S08	Acid	live dominant	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.00221257621705	-0.00639889665158	0.00214966383887	0.00242056503732	13,13,12,12
+47537	47535	47533	S08	Acid	live dominant	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	---+	-0.000335392902197	-0.00136927996395	-0.00382847764328	0.000131267265408	13,13,12,12
+47538	46197	47538	S08	Acid	live dominant	finish only	Does selection become more common on repeat?	repeat shift	00-0	0	0	-0.0833333333333	0	13,13,12,12
+47539	47538	47538	S08	Acid	live dominant	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+47540	47538	47538	S08	Acid	live dominant	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+47541	47539	47538	S08	Acid	live dominant	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000650887573964	0.000650887573964	0.000567720143613	0.000619051160024	13,13,12,12
+47542	47540	47538	S08	Acid	live dominant	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	1.72137525656e-05	8.0108016616e-06	1.71606228098e-05	3.11383087444e-05	13,13,12,12
+47543	46197	47543	S08	Acid	live dominant	beginning and finish	Does selection become more common on repeat?	repeat shift	-00-	-0.0769230769231	0	0	-0.0833333333333	13,13,12,12
+47544	47543	47543	S08	Acid	live dominant	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0-00	0	-0.0128205128205	0	0	13,13,12,12
+47545	47543	47543	S08	Acid	live dominant	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	--?-	-0.5	-0.5		-0.5	1,2,0,1
+47546	47544	47543	S08	Acid	live dominant	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.0016585350899	-0.00291158029566	0.00155325443787	0.00158240740741	13,13,12,12
+47547	47545	47543	S08	Acid	live dominant	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+--+	0.000117735745152	-0.000335518669369	-1.62892622352e-05	7.03601108033e-05	13,13,12,12
+47548	46197	47548	S08	Acid	live applicable	beginning	Does selection become more common on repeat?	repeat shift	-0-+	-0.0769230769231	0	-0.333333333333	0.0833333333333	13,13,12,12
+47549	47548	47548	S08	Acid	live applicable	beginning	Does pairing the same person improve agreement?	personal agreement	++++	0.0897435897436	0.294871794872	0.181818181818	0.0909090909091	13,13,12,12
+47550	47548	47548	S08	Acid	live applicable	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	++++	0.25	0.3	0.1	0.227272727273	12,10,10,11
+47551	47549	47548	S08	Acid	live applicable	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.0211693739569	0.0518935049215	0.0127225953275	0.0089395905421	13,13,12,12
+47552	47550	47548	S08	Acid	live applicable	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+++-	0.0173600756922	0.0374168564927	0.0118590796321	-0.00273532439581	13,13,12,12
+47553	46197	47553	S08	Acid	live applicable	middle	Does selection become more common on repeat?	repeat shift	++--	0.153846153846	0.153846153846	-0.0833333333333	-0.0833333333333	13,13,12,12
+47554	47553	47553	S08	Acid	live applicable	middle	Does pairing the same person improve agreement?	personal agreement	++++	0.141025641026	0.128205128205	0.0606060606061	0.272727272727	13,13,12,12
+47555	47553	47553	S08	Acid	live applicable	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	---+	-0.166666666667	-0.166666666667	-0.214285714286	0.166666666667	6,3,7,3
+47556	47554	47553	S08	Acid	live applicable	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.0150593388061	0.033036969605	-0.0106172668241	0.0526722068724	13,13,12,12
+47557	47555	47553	S08	Acid	live applicable	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-++	0.034542446596	-0.00539719029045	0.00712577577115	0.0440055905469	13,13,12,12
+47558	46197	47558	S08	Acid	live applicable	finish	Does selection become more common on repeat?	repeat shift	+0+0	0.153846153846	0	0.0833333333333	0	13,13,12,12
+47559	47558	47558	S08	Acid	live applicable	finish	Does pairing the same person improve agreement?	personal agreement	0--+	0	-0.0128205128205	-0.030303030303	0.166666666667	13,13,12,12
+47560	47558	47558	S08	Acid	live applicable	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	---+	-0.5	-0.5	-0.5	0.5	2,2,3,1
+47561	47559	47558	S08	Acid	live applicable	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	----	-0.00311292869358	-0.000296935304463	-0.0091015625	-0.00463333333333	13,13,12,12
+47562	47560	47558	S08	Acid	live applicable	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	----	-0.00887376218404	-0.0138324890514	-0.00914773823302	-0.0114680631164	13,13,12,12
+47563	46197	47563	S08	Acid	live applicable	finish only	Does selection become more common on repeat?	repeat shift	0-00	0	-0.0769230769231	0	0	13,13,12,12
+47564	47563	47563	S08	Acid	live applicable	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+47565	47563	47563	S08	Acid	live applicable	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	?-??		-0.5			0,1,0,0
+47566	47564	47563	S08	Acid	live applicable	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000650887573964	0.000601111731779	0.000619051160024	0.000619051160024	13,13,12,12
+47567	47565	47563	S08	Acid	live applicable	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	2.40867081171e-05	2.53523804492e-05	2.36207011665e-05	3.08875262456e-05	13,13,12,12
+47568	46197	47568	S08	Acid	live applicable	beginning and finish	Does selection become more common on repeat?	repeat shift	++00	0.153846153846	0.0769230769231	0	0	13,13,12,12
+47569	47568	47568	S08	Acid	live applicable	beginning and finish	Does pairing the same person improve agreement?	personal agreement	00-+	0	0	-0.0151515151515	0.166666666667	13,13,12,12
+47570	47568	47568	S08	Acid	live applicable	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	---+	-0.5	-0.5	-0.5	0.5	2,1,2,1
+47571	47569	47568	S08	Acid	live applicable	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+--	-0.00584237938205	0.00245694616807	-0.00516074261352	-0.00041753420583	13,13,12,12
+47572	47570	47568	S08	Acid	live applicable	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+--	-0.00362115487747	0.00127572095551	-0.00559338090663	-0.00299966723586	13,13,12,12
+47573	46197	47573	S08	Lemon	recalled any	beginning	Does selection become more common on repeat?	repeat shift	+++0	0.230769230769	0.25	0.0833333333333	0	13,12,12,12
+47574	47573	47573	S08	Lemon	recalled any	beginning	Does pairing the same person improve agreement?	personal agreement	-+++	-0.0641025641026	0.121212121212	0.272727272727	0.30303030303	13,12,12,12
+47575	47573	47573	S08	Lemon	recalled any	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	--++	-0.375	-0.25	0.0714285714286	0.1	8,4,7,5
+47576	47574	47573	S08	Lemon	recalled any	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.066087790326	0.0345135038709	0.0498184677599	0.050346219252	13,12,12,12
+47577	47575	47573	S08	Lemon	recalled any	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+++	-0.0143687548186	0.0122460300719	0.0103970648035	0.0309045088957	13,12,12,12
+47578	46197	47578	S08	Lemon	recalled any	middle	Does selection become more common on repeat?	repeat shift	--0-	-0.153846153846	-0.25	0	-0.0833333333333	13,12,12,12
+47579	47578	47578	S08	Lemon	recalled any	middle	Does pairing the same person improve agreement?	personal agreement	+0++	0.128205128205	0	0.227272727273	0.151515151515	13,12,12,12
+47580	47578	47578	S08	Lemon	recalled any	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	--00	-0.166666666667	-0.5	0	0	3,3,4,2
+47581	47579	47578	S08	Lemon	recalled any	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.020601521992	-0.0151107633625	0.0238014219658	0.02607317095	13,12,12,12
+47582	47580	47578	S08	Lemon	recalled any	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	0.00584596264025	0.0116346694637	0.0299732135947	0.0104992721532	13,12,12,12
+47583	46197	47583	S08	Lemon	recalled any	finish	Does selection become more common on repeat?	repeat shift	0++0	0	0.166666666667	0.0833333333333	0	13,12,12,12
+47584	47583	47583	S08	Lemon	recalled any	finish	Does pairing the same person improve agreement?	personal agreement	+0++	0.153846153846	0	0.272727272727	0.166666666667	13,12,12,12
+47585	47583	47583	S08	Lemon	recalled any	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	+-++	0.5	-0.5	0.166666666667	0.5	1,2,3,1
+47586	47584	47583	S08	Lemon	recalled any	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.0563848332835	-0.014966509769	0.0699814691622	0.0585398811461	13,12,12,12
+47587	47585	47583	S08	Lemon	recalled any	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-++	0.00217934689703	-0.00932919957421	0.00938535010817	0.0193052729459	13,12,12,12
+47588	46197	47588	S08	Lemon	recalled any	finish only	Does selection become more common on repeat?	repeat shift	0+00	0	0.0833333333333	0	0	13,12,12,12
+47589	47588	47588	S08	Lemon	recalled any	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47590	47588	47588	S08	Lemon	recalled any	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	?-??		-0.5			0,1,0,0
+47591	47589	47588	S08	Lemon	recalled any	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.00185422437673	-0.00320537265122	0.00176587853337	0.00176587853337	13,12,12,12
+47592	47590	47588	S08	Lemon	recalled any	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-++	0.0001768127074	-0.000395286526632	0.000126406126266	0.00020347838593	13,12,12,12
+47593	46197	47593	S08	Lemon	recalled any	beginning and finish	Does selection become more common on repeat?	repeat shift	+++0	0.0769230769231	0.0833333333333	0.0833333333333	0	13,12,12,12
+47594	47593	47593	S08	Lemon	recalled any	beginning and finish	Does pairing the same person improve agreement?	personal agreement	00++	0	0	0.272727272727	0.166666666667	13,12,12,12
+47595	47593	47593	S08	Lemon	recalled any	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	--++	-0.5	-0.5	0.166666666667	0.5	1,1,3,1
+47596	47594	47593	S08	Lemon	recalled any	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.00652277757915	0.00476159255192	0.0470126561473	0.0469657536112	13,12,12,12
+47597	47595	47593	S08	Lemon	recalled any	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	--++	-0.00211867690211	-0.00152846721235	0.0185141482596	0.0123409639932	13,12,12,12
+47598	46197	47598	S08	Lemon	recalled moderate or strong	beginning	Does selection become more common on repeat?	repeat shift	++00	0.230769230769	0.0833333333333	0	0	13,12,12,12
+47599	47598	47598	S08	Lemon	recalled moderate or strong	beginning	Does pairing the same person improve agreement?	personal agreement	++++	0.0384615384615	0.151515151515	0.121212121212	0.121212121212	13,12,12,12
+47600	47598	47598	S08	Lemon	recalled moderate or strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	-0--	-0.333333333333	0	-0.166666666667	-0.166666666667	6,2,6,3
+47601	47599	47598	S08	Lemon	recalled moderate or strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.0147784236805	0.0334708027016	0.0168748630287	0.0251879968863	13,12,12,12
+47602	47600	47598	S08	Lemon	recalled moderate or strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-++	0.00174248953972	-0.00116784498332	0.0208830556737	0.0216826474439	13,12,12,12
+47603	46197	47603	S08	Lemon	recalled moderate or strong	middle	Does selection become more common on repeat?	repeat shift	0--0	0	-0.166666666667	-0.0833333333333	0	13,12,12,12
+47604	47603	47603	S08	Lemon	recalled moderate or strong	middle	Does pairing the same person improve agreement?	personal agreement	+0++	0.153846153846	0	0.151515151515	0.166666666667	13,12,12,12
+47605	47603	47603	S08	Lemon	recalled moderate or strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	+-0+	0.5	-0.5	0	0.5	1,2,2,1
+47606	47604	47603	S08	Lemon	recalled moderate or strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.0285049840504	-0.019869122731	0.0272475968292	0.030285874303	13,12,12,12
+47607	47605	47603	S08	Lemon	recalled moderate or strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++-+	0.00393018898673	0.00864481243316	-0.00508795895844	0.00281000415945	13,12,12,12
+47608	46197	47608	S08	Lemon	recalled moderate or strong	finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+47609	47608	47608	S08	Lemon	recalled moderate or strong	finish	Does pairing the same person improve agreement?	personal agreement	00+0	0	0	0.166666666667	0	13,12,12,12
+47610	47608	47608	S08	Lemon	recalled moderate or strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	??+?			0.5		0,0,1,0
+47611	47609	47608	S08	Lemon	recalled moderate or strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.00274094350378	0.00260355029586	0.000596937344752	0.00260355029586	13,12,12,12
+47612	47610	47608	S08	Lemon	recalled moderate or strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	9.12085309665e-05	8.88215250105e-05	1.37650054309e-05	0.000129641228534	13,12,12,12
+47613	46197	47613	S08	Lemon	recalled moderate or strong	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+47614	47613	47613	S08	Lemon	recalled moderate or strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47615	47613	47613	S08	Lemon	recalled moderate or strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+47616	47614	47613	S08	Lemon	recalled moderate or strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+47617	47615	47613	S08	Lemon	recalled moderate or strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	1.89273838445e-05	6.84335138776e-06	6.84335138776e-06	1.85897435897e-05	13,12,12,12
+47618	46197	47618	S08	Lemon	recalled moderate or strong	beginning and finish	Does selection become more common on repeat?	repeat shift	00+0	0	0	0.0833333333333	0	13,12,12,12
+47619	47618	47618	S08	Lemon	recalled moderate or strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47620	47618	47618	S08	Lemon	recalled moderate or strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+47621	47619	47618	S08	Lemon	recalled moderate or strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.00185422437673	0.00176587853337	-0.00320537265122	0.00176587853337	13,12,12,12
+47622	47620	47618	S08	Lemon	recalled moderate or strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	3.37763524157e-05	0.000123797364586	1.92308215458e-05	3.03767747112e-05	13,12,12,12
+47623	46197	47623	S08	Lemon	recalled strong	beginning	Does selection become more common on repeat?	repeat shift	-000	-0.0769230769231	0	0	0	13,12,12,12
+47624	47623	47623	S08	Lemon	recalled strong	beginning	Does pairing the same person improve agreement?	personal agreement	00-+	0	0	-0.0151515151515	0.166666666667	13,12,12,12
+47625	47623	47623	S08	Lemon	recalled strong	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	-?-+	-0.5		-0.5	0.5	1,0,2,1
+47626	47624	47623	S08	Lemon	recalled strong	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++--	0.00142658919065	0.00473290825944	-0.00842778679033	-0.00119183934235	13,12,12,12
+47627	47625	47623	S08	Lemon	recalled strong	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	0.000293559554299	0.000283002826506	0.00162291198212	0.000124093793705	13,12,12,12
+47628	46197	47628	S08	Lemon	recalled strong	middle	Does selection become more common on repeat?	repeat shift	-000	-0.0769230769231	0	0	0	13,12,12,12
+47629	47628	47628	S08	Lemon	recalled strong	middle	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47630	47628	47628	S08	Lemon	recalled strong	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	-???	-0.5				1,0,0,0
+47631	47629	47628	S08	Lemon	recalled strong	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000632857447262	0.000650887573964	0.000650887573964	0.000650887573964	13,12,12,12
+47632	47630	47628	S08	Lemon	recalled strong	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	3.28020345576e-05	1.93916882595e-05	3.099600688e-05	1.99665090182e-05	13,12,12,12
+47633	46197	47633	S08	Lemon	recalled strong	finish	Does selection become more common on repeat?	repeat shift	00-0	0	0	-0.0833333333333	0	13,12,12,12
+47634	47633	47633	S08	Lemon	recalled strong	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47635	47633	47633	S08	Lemon	recalled strong	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+47636	47634	47633	S08	Lemon	recalled strong	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685235875945	0.000650887573964	0.000596937344752	0.000650887573964	13,12,12,12
+47637	47635	47633	S08	Lemon	recalled strong	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	2.05371192869e-05	2.01318609099e-05	6.60383218717e-06	2.01318609099e-05	13,12,12,12
+47638	46197	47638	S08	Lemon	recalled strong	finish only	Does selection become more common on repeat?	repeat shift	00-0	0	0	-0.0833333333333	0	13,12,12,12
+47639	47638	47638	S08	Lemon	recalled strong	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47640	47638	47638	S08	Lemon	recalled strong	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	??-?			-0.5		0,0,1,0
+47641	47639	47638	S08	Lemon	recalled strong	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685235875945	0.000650887573964	0.000596937344752	0.000650887573964	13,12,12,12
+47642	47640	47638	S08	Lemon	recalled strong	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	7.58833701084e-06	6.84335138776e-06	5.96646942801e-06	5.96646942801e-06	13,12,12,12
+47643	46197	47643	S08	Lemon	recalled strong	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,12,12,12
+47644	47643	47643	S08	Lemon	recalled strong	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,12,12,12
+47645	47643	47643	S08	Lemon	recalled strong	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+47646	47644	47643	S08	Lemon	recalled strong	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000685595567867	0.000651204376093	0.000651204376093	0.000651204376093	13,12,12,12
+47647	47645	47643	S08	Lemon	recalled strong	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	7.58833701084e-06	1.85897435897e-05	1.85897435897e-05	6.84335138776e-06	13,12,12,12
+47648	46197	47648	S08	Lemon	live dominant	beginning	Does selection become more common on repeat?	repeat shift	+++0	0.153846153846	0.0769230769231	0.0833333333333	0	13,13,12,12
+47649	47648	47648	S08	Lemon	live dominant	beginning	Does pairing the same person improve agreement?	personal agreement	-+-+	-0.025641025641	0.179487179487	-0.030303030303	0.348484848485	13,13,12,12
+47650	47648	47648	S08	Lemon	live dominant	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	---+	-0.357142857143	-0.1	-0.5	0.166666666667	7,5,3,6
+47651	47649	47648	S08	Lemon	live dominant	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	-+++	-0.0371753921852	0.0290740332461	0.0113466633908	0.0373064147973	13,13,12,12
+47652	47650	47648	S08	Lemon	live dominant	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+++	-0.021596657263	0.022260753856	0.00148564435765	0.0313431702475	13,13,12,12
+47653	46197	47653	S08	Lemon	live dominant	middle	Does selection become more common on repeat?	repeat shift	+000	0.0769230769231	0	0	0	13,13,12,12
+47654	47653	47653	S08	Lemon	live dominant	middle	Does pairing the same person improve agreement?	personal agreement	0-0+	0	-0.0128205128205	0	0.166666666667	13,13,12,12
+47655	47653	47653	S08	Lemon	live dominant	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	--?+	-0.5	-0.5		0.5	1,2,0,1
+47656	47654	47653	S08	Lemon	live dominant	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	--+-	-0.00188290948418	-0.00713586709149	0.0064	-5.96916517946e-05	13,13,12,12
+47657	47655	47653	S08	Lemon	live dominant	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-+-	0.00122967931187	-0.00357474618864	0.0032060208098	-0.0011820661546	13,13,12,12
+47658	46197	47658	S08	Lemon	live dominant	finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+47659	47658	47658	S08	Lemon	live dominant	finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+47660	47658	47658	S08	Lemon	live dominant	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+47661	47659	47658	S08	Lemon	live dominant	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000651204376093	0.000651204376093	0.00061933106576	0.00061933106576	13,13,12,12
+47662	47660	47658	S08	Lemon	live dominant	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	1.88043508712e-05	1.88043508712e-05	6.50546091299e-06	1.85319573045e-05	13,13,12,12
+47663	46197	47663	S08	Lemon	live dominant	finish only	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+47664	47663	47663	S08	Lemon	live dominant	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+47665	47663	47663	S08	Lemon	live dominant	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+47666	47664	47663	S08	Lemon	live dominant	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000651204376093	0.000651204376093	0.00061933106576	0.00061933106576	13,13,12,12
+47667	47665	47663	S08	Lemon	live dominant	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.50887573964e-06	6.50887573964e-06	5.8922180609e-06	5.14938905771e-06	13,13,12,12
+47668	46197	47668	S08	Lemon	live dominant	beginning and finish	Does selection become more common on repeat?	repeat shift	0000	0	0	0	0	13,13,12,12
+47669	47668	47668	S08	Lemon	live dominant	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+47670	47668	47668	S08	Lemon	live dominant	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	????					0,0,0,0
+47671	47669	47668	S08	Lemon	live dominant	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000651204376093	0.000651204376093	0.00061933106576	0.00061933106576	13,13,12,12
+47672	47670	47668	S08	Lemon	live dominant	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.50887573964e-06	5.72146800027e-06	5.8922180609e-06	5.8922180609e-06	13,13,12,12
+47673	46197	47673	S08	Lemon	live applicable	beginning	Does selection become more common on repeat?	repeat shift	-+--	-0.0769230769231	0.0769230769231	-0.333333333333	-0.0833333333333	13,13,12,12
+47674	47673	47673	S08	Lemon	live applicable	beginning	Does pairing the same person improve agreement?	personal agreement	++++	0.115384615385	0.115384615385	0.0606060606061	0.181818181818	13,13,12,12
+47675	47673	47673	S08	Lemon	live applicable	beginning	Of those selecting at least once, did at least half select twice?	positive repeatability	00--	0	0	-0.166666666667	-0.1	10,10,9,5
+47676	47674	47673	S08	Lemon	live applicable	beginning	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++-+	0.0160195531457	0.00954049120786	-0.0144380119723	0.0342897529724	13,13,12,12
+47677	47675	47673	S08	Lemon	live applicable	beginning	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-+-+	-0.0107571605912	0.0034921251634	-0.0257745424639	0.00382160333631	13,13,12,12
+47678	46197	47678	S08	Lemon	live applicable	middle	Does selection become more common on repeat?	repeat shift	++0-	0.153846153846	0.230769230769	0	-0.166666666667	13,13,12,12
+47679	47678	47678	S08	Lemon	live applicable	middle	Does pairing the same person improve agreement?	personal agreement	+0++	0.128205128205	0	0.121212121212	0.136363636364	13,13,12,12
+47680	47678	47678	S08	Lemon	live applicable	middle	Of those selecting at least once, did at least half select twice?	positive repeatability	----	-0.166666666667	-0.5	-0.166666666667	-0.166666666667	3,3,3,3
+47681	47679	47678	S08	Lemon	live applicable	middle	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.0132909760348	-0.0128808920018	0.0172749307479	0.0157881244214	13,13,12,12
+47682	47680	47678	S08	Lemon	live applicable	middle	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+-++	0.00014053278885	-0.00758804066119	0.00855567078189	0.0134778317485	13,13,12,12
+47683	46197	47683	S08	Lemon	live applicable	finish	Does selection become more common on repeat?	repeat shift	+++0	0.0769230769231	0.0769230769231	0.0833333333333	0	13,13,12,12
+47684	47683	47683	S08	Lemon	live applicable	finish	Does pairing the same person improve agreement?	personal agreement	0-00	0	-0.025641025641	0	0	13,13,12,12
+47685	47683	47683	S08	Lemon	live applicable	finish	Of those selecting at least once, did at least half select twice?	positive repeatability	---?	-0.5	-0.5	-0.5		1,3,1,0
+47686	47684	47683	S08	Lemon	live applicable	finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.000588017751479	-0.00381245638894	0.000277612532223	0.00357859904819	13,13,12,12
+47687	47685	47683	S08	Lemon	live applicable	finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	-++-	-0.00263102761526	0.00417500780601	0.00151518274152	-0.0219372058901	13,13,12,12
+47688	46197	47688	S08	Lemon	live applicable	finish only	Does selection become more common on repeat?	repeat shift	0-00	0	-0.0769230769231	0	0	13,13,12,12
+47689	47688	47688	S08	Lemon	live applicable	finish only	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+47690	47688	47688	S08	Lemon	live applicable	finish only	Of those selecting at least once, did at least half select twice?	positive repeatability	?-??		-0.5			0,1,0,0
+47691	47689	47688	S08	Lemon	live applicable	finish only	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	++++	0.000650887573964	0.000601111731779	0.000619051160024	0.000619051160024	13,13,12,12
+47692	47690	47688	S08	Lemon	live applicable	finish only	Does the first answer help beyond selections on three other tastings?	beyond other tastings	++++	6.00504084276e-06	6.31693974254e-06	6.18425378041e-06	5.39857227841e-06	13,13,12,12
+47693	46197	47693	S08	Lemon	live applicable	beginning and finish	Does selection become more common on repeat?	repeat shift	+++0	0.0769230769231	0.153846153846	0.0833333333333	0	13,13,12,12
+47694	47693	47693	S08	Lemon	live applicable	beginning and finish	Does pairing the same person improve agreement?	personal agreement	0000	0	0	0	0	13,13,12,12
+47695	47693	47693	S08	Lemon	live applicable	beginning and finish	Of those selecting at least once, did at least half select twice?	positive repeatability	---?	-0.5	-0.5	-0.5		1,2,1,0
+47696	47694	47693	S08	Lemon	live applicable	beginning and finish	Does the first answer help forecast the repeat for unseen people?	first-answer forecast	+-++	0.000618350821984	-0.00360098419861	0.000272108843537	0.00414540816327	13,13,12,12
+47697	47695	47693	S08	Lemon	live applicable	beginning and finish	Does the first answer help beyond selections on three other tastings?	beyond other tastings	+++-	0.000502638654019	0.00305912502652	0.00422980411396	-0.010737748274	13,13,12,12

@@ -7256,3 +7256,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 46193–46197
 
 [Five pilot design questions and 20 quantitative checks](results/taste_pilot_controls/README.md) · [Digital checks](results/taste_pilot_controls/checks.json) · [Updated lab protocol](reproducibility/taste_awareness/LAB_DESIGNS.md)
+
+## Phases 46198–50197
+
+[When people remember tasting salt and whether their answer repeats](results/taste_repeats/README.md) · [Browse all 4,000 phases](results/taste_repeats/README.md#browse-the-phases) · [Frozen protocol](reproducibility/taste_repeats/PROTOCOL.md) · [Independent replay](reproducibility/taste_repeats/README.md)
