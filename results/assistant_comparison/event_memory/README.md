@@ -69,3 +69,5 @@ For example, suppose both later records are 75% accurate with independent errors
 | [89,455–89,704](../../../phases/089455-089704.md) |
 | [89,705–89,954](../../../phases/089705-089954.md) |
 | [89,955–90,204](../../../phases/089955-090204.md) |
+
+[Follow-up pilot using a trained network and a separately decoded retained state](../retained_state_pilot/README.md)

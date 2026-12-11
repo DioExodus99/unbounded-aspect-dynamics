@@ -257,3 +257,7 @@ In 78 people's archived ratings, a ten-point change toward consensus was 5.64 pe
 ## Phases 85205–90204
 
 Both an original-record lookup and the assistant recovered both endpoints on 32/32 episodes while the original board remained available. Two competing programs with identical ordinary answers gave different recollections after a controlled working-log edit. A blinded observer's information determines which distinctions it can detect. Subjective experience remains unmeasured. [Study and controls](results/assistant_comparison/event_memory/README.md)
+
+### Retained-state pilot following phase 90,204
+
+A decoder received an eight-number state and a new routing rule after a small recurrent network saw an event. Swapping that state with the one from the opposite event reversed both answers on all 576 matched cases for each of three training seeds. Restoring the same state preserved both answers. A blank state gave 50% accuracy. This validates a controlled test of functional retention in the purpose-trained networks. [Protocol, observations and reproduction](results/assistant_comparison/retained_state_pilot/README.md)
