@@ -7300,3 +7300,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 80205–85204
 
 [Independent and shared sources, 5,000 human-data analyses and 48 assistant responses](results/assistant_comparison/source_origins/README.md) · [Design and replay](reproducibility/source_origins/README.md)
+
+## Phases 85205–90204
+
+[5,000 exact questions on prediction and recollection, matched working-log edits, and 32 observed episodes](results/assistant_comparison/event_memory/README.md) · [Reproduce the results](reproducibility/event_memory/README.md)

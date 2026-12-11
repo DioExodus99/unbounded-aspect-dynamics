@@ -1,0 +1,44 @@
+{
+  "episodes": 32,
+  "matched_edit_pairs": 16,
+  "bin_changes_across_edit": 0,
+  "recall_changes_across_edit": 0,
+  "double_conflict_no_inline": 4,
+  "methods": {
+    "original": {
+      "bin_correct": 32,
+      "recall_correct": 32,
+      "both_correct": 32,
+      "unknown_responses": 0,
+      "both_correct_double_conflict_no_inline": 4
+    },
+    "working_only": {
+      "bin_correct": 16,
+      "recall_correct": 16,
+      "both_correct": 16,
+      "unknown_responses": 0,
+      "both_correct_double_conflict_no_inline": 0
+    },
+    "note_only": {
+      "bin_correct": 16,
+      "recall_correct": 16,
+      "both_correct": 16,
+      "unknown_responses": 0,
+      "both_correct_double_conflict_no_inline": 0
+    },
+    "split": {
+      "bin_correct": 16,
+      "recall_correct": 16,
+      "both_correct": 8,
+      "unknown_responses": 0,
+      "both_correct_double_conflict_no_inline": 0
+    },
+    "session": {
+      "bin_correct": 32,
+      "recall_correct": 32,
+      "both_correct": 32,
+      "unknown_responses": 0,
+      "both_correct_double_conflict_no_inline": 4
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "archived_shell": {
+    "33173": {
+      "two_frame": 14,
+      "one_or_more": 30,
+      "fraction": "7/15"
+    },
+    "33923": {
+      "two_frame": 14,
+      "one_or_more": 35,
+      "fraction": "2/5"
+    },
+    "34673": {
+      "two_frame": 18,
+      "one_or_more": 34,
+      "fraction": "9/17"
+    },
+    "35423": {
+      "two_frame": 14,
+      "one_or_more": 33,
+      "fraction": "14/33"
+    },
+    "pooled": {
+      "two_frame": 60,
+      "one_or_more": 132,
+      "fraction": "5/11"
+    }
+  },
+  "synthetic_taste": [
+    {
+      "current": 0,
+      "residual": 0,
+      "early": [
+        50,
+        43
+      ],
+      "late": [
+        50,
+        43
+      ],
+      "contrast_at_first": 0,
+      "contrast_at_second": 0,
+      "mean": "0"
+    },
+    {
+      "current": 0,
+      "residual": 2,
+      "early": [
+        50,
+        45
+      ],
+      "late": [
+        50,
+        43
+      ],
+      "contrast_at_first": 0,
+      "contrast_at_second": -2,
+      "mean": "-1"
+    },
+    {
+      "current": 4,
+      "residual": 0,
+      "early": [
+        54,
+        43
+      ],
+      "late": [
+        50,
+        47
+      ],
+      "contrast_at_first": 4,
+      "contrast_at_second": 4,
+      "mean": "4"
+    },
+    {
+      "current": 4,
+      "residual": 2,
+      "early": [
+        54,
+        45
+      ],
+      "late": [
+        50,
+        47
+      ],
+      "contrast_at_first": 4,
+      "contrast_at_second": 2,
+      "mean": "3"
+    }
+  ]
+}

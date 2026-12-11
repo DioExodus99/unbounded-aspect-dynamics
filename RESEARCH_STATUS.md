@@ -253,3 +253,7 @@ The session scored 128/128 named search answers following explicit testimony rul
 ## Phases 80205–85204
 
 In 78 people's archived ratings, a ten-point change toward consensus was 5.64 percentage points more frequent with independent sources (paired 95% interval 2.14–9.15). A source-aware program and the assistant both solved 48/48 fictional items. Shared errors can produce apparent corroboration even when witnesses observe separately. The evidence measures belief change and conditional inference. The mechanism of subjective experience remains open. [Data, limits and proposed intervention](results/assistant_comparison/source_origins/README.md)
+
+## Phases 85205–90204
+
+Both an original-record lookup and the assistant recovered both endpoints on 32/32 episodes while the original board remained available. Two competing programs with identical ordinary answers gave different recollections after a controlled working-log edit. A blinded observer's information determines which distinctions it can detect. Subjective experience remains unmeasured. [Study and controls](results/assistant_comparison/event_memory/README.md)

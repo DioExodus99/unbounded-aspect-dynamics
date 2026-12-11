@@ -1,0 +1,77 @@
+{
+  "phases": 5000,
+  "settings": 1000,
+  "settings_with_positive_paired_information": 192,
+  "worked": {
+    "hidden": {
+      "first_phase": 85695,
+      "components": [
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/16",
+          "1/16"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ]
+    },
+    "visible": {
+      "first_phase": 85700,
+      "components": [
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/16",
+          "1/16"
+        ],
+        [
+          "11/16",
+          "1/2"
+        ],
+        [
+          "11/16",
+          "1/2"
+        ]
+      ]
+    }
+  },
+  "intervention": {
+    "sham": {
+      "best_single_episode_classifier": "1/2",
+      "total_variation": "0",
+      "split_recall_correct": "5/8",
+      "single_recall_correct": "5/8"
+    },
+    "flip": {
+      "best_single_episode_classifier": "3/4",
+      "total_variation": "1/2",
+      "split_recall_correct": "5/8",
+      "single_recall_correct": "3/8"
+    },
+    "changed_across_16_matched_latent_worlds": {
+      "split_prediction": 16,
+      "single_prediction": 16,
+      "split_recall": 0,
+      "single_recall": 16
+    }
+  }
+}

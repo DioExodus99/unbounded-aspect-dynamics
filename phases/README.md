@@ -68,3 +68,23 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [84,455–84,704](084455-084704.md) | Individual questions, counts and results |
 | [84,705–84,954](084705-084954.md) | Individual questions, counts and results |
 | [84,955–85,204](084955-085204.md) | Individual questions, counts and results |
+| [85,205–85,454](085205-085454.md) | Individual model questions and exact results |
+| [85,455–85,704](085455-085704.md) | Individual model questions and exact results |
+| [85,705–85,954](085705-085954.md) | Individual model questions and exact results |
+| [85,955–86,204](085955-086204.md) | Individual model questions and exact results |
+| [86,205–86,454](086205-086454.md) | Individual model questions and exact results |
+| [86,455–86,704](086455-086704.md) | Individual model questions and exact results |
+| [86,705–86,954](086705-086954.md) | Individual model questions and exact results |
+| [86,955–87,204](086955-087204.md) | Individual model questions and exact results |
+| [87,205–87,454](087205-087454.md) | Individual model questions and exact results |
+| [87,455–87,704](087455-087704.md) | Individual model questions and exact results |
+| [87,705–87,954](087705-087954.md) | Individual model questions and exact results |
+| [87,955–88,204](087955-088204.md) | Individual model questions and exact results |
+| [88,205–88,454](088205-088454.md) | Individual model questions and exact results |
+| [88,455–88,704](088455-088704.md) | Individual model questions and exact results |
+| [88,705–88,954](088705-088954.md) | Individual model questions and exact results |
+| [88,955–89,204](088955-089204.md) | Individual model questions and exact results |
+| [89,205–89,454](089205-089454.md) | Individual model questions and exact results |
+| [89,455–89,704](089455-089704.md) | Individual model questions and exact results |
+| [89,705–89,954](089705-089954.md) | Individual model questions and exact results |
+| [89,955–90,204](089955-090204.md) | Individual model questions and exact results |
