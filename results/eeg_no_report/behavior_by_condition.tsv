@@ -1,0 +1,11 @@
+endpoint	delay_ms	size	mean
+face hit rate	17	40	0.010221579
+face hit rate	33	40	0.037947458
+face hit rate	50	40	0.51900445
+face hit rate	67	40	0.8684568
+face hit rate	83	40	0.9379137
+ring hit rate	17	40	0.98957009
+ring hit rate	33	40	0.99463294
+ring hit rate	50	39	0.98206152
+ring hit rate	67	40	0.9121656
+ring hit rate	83	40	0.43169402

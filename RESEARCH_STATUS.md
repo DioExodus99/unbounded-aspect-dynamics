@@ -261,3 +261,7 @@ Both an original-record lookup and the assistant recovered both endpoints on 32/
 ### Retained-state pilot following phase 90,204
 
 A decoder received an eight-number state and a new routing rule after a small recurrent network saw an event. Swapping that state with the one from the opposite event reversed both answers on all 576 matched cases for each of three training seeds. Restoring the same state preserved both answers. A blank state gave 50% accuracy. This validates a controlled test of functional retention in the purpose-trained networks. [Protocol, observations and reproduction](results/assistant_comparison/retained_state_pilot/README.md)
+
+## Masked-face EEG with and without a face report
+
+In a secondary analysis of public recordings, the early visual signal distinguished easier from harder masking in both tasks. At 250–290 ms, the mean shift was −2.88 µV during ring detection and −0.28 µV during face reporting in the later 25 participants. An N2 template learned from face-report trials correctly ordered 10/25 held-out ring-task participants. Single-trial face experience during ring detection remains unknown. [Results, source checks and code](results/eeg_no_report/README.md)
