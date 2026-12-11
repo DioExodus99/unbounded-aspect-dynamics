@@ -1,0 +1,27 @@
+series	native_category	phases
+matched_water	repeated	172
+matched_water	mixed	613
+matched_water	failed throughout	80
+matched_water	unresolved	135
+bridge_water	opposes	424
+bridge_water	mixed	2508
+bridge_water	supports	68
+taste_signal	numeric comparison	10000
+taste_repeats	0 of 4 missing	3520
+taste_repeats	2 of 4 missing	101
+taste_repeats	4 of 4 missing	137
+taste_repeats	3 of 4 missing	135
+taste_repeats	1 of 4 missing	107
+taste_branches/direction	tie	1000
+taste_branches/direction	forecast improved	1402
+taste_branches/direction	forecast worsened	2598
+taste_branches/recognition	positive	2067
+taste_branches/recognition	negative	2714
+taste_branches/recognition	tie	19
+taste_branches/recognition	unsupported	200
+taste_branches/redistribution	numeric comparison	5000
+assistant_comparison/report_replay	numeric comparison	5000
+assistant_comparison/witness_history	numeric comparison	5000
+assistant_comparison/testimony	numeric comparison	5000
+assistant_comparison/source_origins	numeric comparison	5000
+assistant_comparison/event_memory	numeric comparison	5000

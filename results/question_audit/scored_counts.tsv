@@ -1,0 +1,6 @@
+series	total	yes	no	tie	unresolved
+distinct_questions	1000	240	653	13	94
+question_series	3000	416	2408	0	176
+question_tree	3000	1215	1318	0	467
+experience_bridge	3000	1348	1652	0	0
+first_snapshot	3000	899	2054	0	47

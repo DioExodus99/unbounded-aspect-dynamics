@@ -1,6 +1,6 @@
 # Research status and claim boundaries
 
-[Browse the numbered phase records](phases/README.md)
+[Browse the numbered phase records](phases/README.md) · [Which open questions now have answers?](results/question_audit/README.md)
 
 ## Established within mathematical models
 - State aggregation can discard histories; equally expressive full-state mathematics recovers them.
