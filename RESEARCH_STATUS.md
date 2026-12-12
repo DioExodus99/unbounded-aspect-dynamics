@@ -265,3 +265,7 @@ A decoder received an eight-number state and a new routing rule after a small re
 ## Masked-face EEG with and without a face report
 
 In a secondary analysis of public recordings, the early visual signal distinguished easier from harder masking in both tasks. At 250–290 ms, the mean shift was −2.88 µV during ring detection and −0.28 µV during face reporting in the later 25 participants. An N2 template learned from face-report trials correctly ordered 10/25 held-out ring-task participants. Single-trial face experience during ring detection remains unknown. [Results, source checks and code](results/eeg_no_report/README.md)
+
+## Phases 90205–95204
+
+In the public S12 and S13 comparison, 2 of 49 recall panelists gave opposite nonzero salt-label directions for the beginning and finish. The same total can make a beginning and the integrated remainder mathematically interchangeable as clues. A shortened trial tests discrimination before any ending is available. No new sensory experiment has been conducted. [Paired counts, missing information and pilot options](results/taste_branches/endings/README.md)
