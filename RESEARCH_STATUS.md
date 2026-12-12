@@ -277,3 +277,9 @@ A strong-start rule and a weak-finish rule make identical predictions on the mat
 ## Phases 105205–205204
 
 A live-label comparison never reversed in the tested timing and occupancy definitions, though it tied in 38 of 100 settings in the check-all panel. Recipe differences remain confounded. The spherical forecast had mixed results across the two panels. A balanced pulse sequence can reset a single modeled filter and can overshoot when mistuned. The first request for a lab is a delivery check. [Findings, counterexamples and limitations](results/taste_branches/stress/README.md)
+
+## Phases 205205–305204
+
+[Ion gradients, chemical work, timing, scalp patterns, dream reports and memory](results/ion_trigger/README.md) · [Methods, counting correction and verification](reproducibility/ion_trigger/README.md) · [First page](phases/205205-206204.md)
+
+The 100,000 parameterized comparisons reuse human EEG data and illustrative models. Matched voltage can conceal different transport work. An early signal ordered two physical conditions across tasks. Neither scalp forecast improved the primary experience-report comparison in either cohort. The role of fields in conscious experience is unresolved.

@@ -7316,3 +7316,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 105205–205204
 
 [Live taste records, sphere forecasts and pilot design checks](results/taste_branches/stress/README.md) · [Bench proposal](reproducibility/taste_stress/BENCH.md) · [Replay and phase reader](reproducibility/taste_stress/README.md)
+
+## Phases 205205–305204
+
+[Ion gradients, chemical work, timing, scalp patterns, dream reports and memory](results/ion_trigger/README.md) · [Methods, counting correction and verification](reproducibility/ion_trigger/README.md) · [First page](phases/205205-206204.md)
+
+The 100,000 parameterized comparisons reuse human EEG data and illustrative models. Matched voltage can conceal different transport work. An early signal ordered two physical conditions across tasks. Neither scalp forecast improved the primary experience-report comparison in either cohort. The role of fields in conscious experience is unresolved.

@@ -4,7 +4,7 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
-[Browse phases 1–205,204 from lowest to highest](phases/README.md)
+[Browse phases 1–305,204 from lowest to highest](phases/README.md)
 
 ## Research fields and discoverability
 
@@ -418,3 +418,9 @@ We welcome detailed criticism and counterexamples via GitHub issues. Do not uplo
 ## Attribution, licensing and transparency
 
 Research assembled and coordinated by **Joe Lewis**, with substantial AI assistance in mathematical model generation, experimental-code drafting and literature synthesis. Independent verification remains essential. Individual scripts and reports retain their original provenance. **No license granting broad reuse has yet been chosen**; see [`LICENSE_NOTICE.md`](LICENSE_NOTICE.md). Repository publication does not imply endorsement by any researcher contacted by email.
+
+## Phases 205,205–305,204 · Do ions start a state or help sustain it?
+
+[Chemical energy, fields, visual EEG, dream reports and memory](results/ion_trigger/README.md) · [Replay and evidence checks](reproducibility/ion_trigger/README.md)
+
+Different ion conditions produced the same voltage in a model. The early EEG response distinguished physical delays across tasks. Two additional scalp electrodes did not improve forecasts of an experience report in the primary comparisons. These 100,000 overlapping comparisons leave the origin of a point of view open.

@@ -1,0 +1,4 @@
+scenario	K_out_mM	Na_out_mM	PNa_over_PK	voltage_mV	work_kJ_per_mol	half_ratio_voltage_mV
+external K changed	3.9	145.0	0.04	-71.438736014	44.637187505	-80.886433188
+external Na changed	3.5	155.0	0.04	-71.438736014	45.711232126	-81.684303158
+relative permeability changed	3.5	145.0	0.0427744751447	-71.438736014	45.195294865	-81.682821216

@@ -7,3 +7,5 @@ Doubling the illustrative outside concentration from 4 to 8 mM moved the equilib
 This exploratory series tests successive levels of the idea proposed in Phase 82. The first three phases use physical equations and membrane simulations. The human tests use reports during ambiguous vision, repeated sessions, intracranial recording summaries and a separate scalp EEG experiment with physical replay. Several tests reuse participants. The results should be interpreted at the level actually measured.
 
 Run `python reproducibility/phase83_ion_gradient.py` from the repository root. [Calculation](../reproducibility/phase83_ion_gradient.py) · [Numerical results](../results/phase83_ion_gradient.json)
+
+[Follow-up on voltage and reversible work](../results/ion_trigger/README.md) · Phases 205,205–305,204.

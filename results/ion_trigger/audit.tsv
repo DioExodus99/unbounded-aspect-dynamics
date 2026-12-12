@@ -1,0 +1,6 @@
+section	phases	max_recovery_error	strict_sign_flips_under_stress
+ions	20000	7.2475e-13	0
+time	20000	1.7586e-13	2974
+space	20000	2.6716e-12	4764
+dreams	20000	5.5511e-17	2474
+memory	20000	2.2204e-16	240
