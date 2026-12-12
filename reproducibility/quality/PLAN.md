@@ -1,0 +1,34 @@
+# Can a quality warning survive the disappearance of a shared error?
+
+UAD 36,005,205–136,005,204. Internal advance plan for one new simulation study. [Previous result](../../results/fault_check/README.md). Earlier EEG work is known. The prior clean vote was equally reliable in every group, so any reversal with positive clean frequency necessarily incurred a loss. We now let a warning predict ordinary errors even when the paired fault is gone. A rival explanation is that the warning only tracks the fault or loses its meaning when the task changes.
+
+## Experimental unit
+
+Cross four unflagged reliability levels and four warning effects, ten choices per parameter. More precisely, read the zero-based index as eight decimal digits with leading zeros. The first four specify unflagged correct-vote counts b = 144 + 8 times the digit out of 256. The last four specify decrements k = 16 times the digit. Use b when quiet and b − k when flagged in each of four groups, all three local readings agree, or local 1, 2 or 3 is the odd one out. The profile alone determines a conditional correctness law. Both good and bad readings can trigger the warning. Quality has no effect in a group when k = 0. A theoretically useful warning could identify votes that are worse than guessing.
+
+These 100 million settings have distinct clean probability tables with fixed group labels. This is a stratified experiment. In each of ten environments use exactly 1,250 test cases per cell (625 per hypothetical binary label), 10,000 per environment and 100,000 per phase. The separate vote agrees with the label with the probability in that cell. Its sign reverses otherwise. Generate 64 additional independent calibration cases per cell in each of the first four environments. Calibration labels are available only in training. Score all ten rules on the same test cases. The grid and equal weights are artificial. The experiment does not estimate the prevalence of any brain state.
+
+## Ten questions per setting
+
+1. **Can a quality flag help when a shared reversal occurs?** Start with the clean table. Reverse vote correctness with probability m/16 where m in order of the four quiet then four flagged groups is 0, 1, 2, 3, 1, 3, 6, 10. These are conditional fault probabilities in the balanced design. Sample the resulting marginal law.
+2. **What survives removal of that fault?** Use the clean table.
+3. **When the fault is rare, does the correction still help?** Use m = 0, 0, 0, 1, 0, 1, 2, 3.
+4. **How much does imperfect quality calibration cost?** Exchange one quarter of clean flagged and quiet populations within each group, keeping the cell counts balanced in expectation.
+5. **Without quality information, does the rule still work?** Exchange half. This erases the association.
+6. **Suppose the warning changes meaning?** Exchange all. Group success rates and all flag frequencies match the clean environment.
+7. **Where might a new shared fault matter?** Reverse the group order of the original m within each flag state.
+8. **After improving the instrument, is correction still helpful?** Add 24/256 to clean reliability in every cell.
+9. **Could a hidden reversal escape detection?** Complement all original probabilities. With the balanced labels the observable vote, pattern and flag have the same population distribution as in the original environment when labels are hidden.
+10. **Does an uninformative vote stay at chance?** Use 1/2 throughout.
+
+## Frozen actions and endpoints
+
+Keep the separate vote, use pattern alone, use warning alone, use joint likelihood via square-root probabilities, use a local guard or use a pooled guard. Except for keep, the first three corrections invert when the relevant marginal or joint vote is more often wrong in the original environment. Ties keep. A local guard inverts only where the vote is below half originally and at most half in each of tests 2–4. The pooled guard searches all 256 inversion masks for maximum original accuracy subject to no overall loss against keep in each of tests 2–4. Break ties by fewer inversions then smaller unsigned mask, quiet group 0 in the low bit. Compare the exact joint, local and pooled rules with their versions learned from the same 64 labeled calibration cases per cell and environment. A tenth rule defers where learned joint and learned local disagree, otherwise follows both. Half credit for deferral and zero coverage there.
+
+Primary question. How often does the exact pooled rule improve original accuracy by at least one percentage point over both keep and pattern alone, with at least 90% original coverage and no expected loss against keep in tests 2–4? Apply the same screen to the other rules including the learned pooled rule. Also count how many primary successes have no net loss in each of tests 5–8 and all four together. Count how often pooled success masks a subgroup loss in at least one of tests 2–4, and whether any rule improves the worst individual cell relative to keep. Report expected wins, ties, losses, mean and minimum across environments 1–8. Report the mirror and null separately. Use the known law to judge learned actions once trained, and compare to sampled outcomes. These counts depend on the grid and training draw. They are not independent discoveries. Check square-root versus ordinary decisions and recovery and order of the UAD sphere coordinates on joint and pattern scores.
+
+## Verification and evidence limits
+
+Use disjoint counters for timing tests. Compare all sample digests across two runs with different thread counts. Compare vectorized and scalar draws on predetermined endpoints. Independently reconstruct at least the first and last setting per million and each 10-million milestone. Retain ordered score ledgers and a replay reader with the UAD perspectives, four checks and branch conditions. Report distinct action tables. Flag sampled null departures greater than three percentage points. Stop interpretation on an unresolved audit inconsistency or a pooled null departure above 0.1 point. Report sampling, scoring and validation separately. Do not infer account credits or a maximum from speed.
+
+As a separate retrospective check, use the same [EEG summaries](../../results/eeg_no_report/README.md) and 15/25 calibration split. Ask if low absolute cosine similarity to the training N2 spatial template identifies wrong physical delay orderings. Define low as at or below the median absolute similarity in the training leave-one-out predictions. Invert on low similarity only if a strict majority in that training subgroup is wrong. Test within and across report and ring tasks. Report conditional errors, uncertainty and leave-one-training-person-out sensitivity. Do not treat these cases as observations of consciousness, a direct measurement of a paired fault, or a new participant sample.
