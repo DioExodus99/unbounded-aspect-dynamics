@@ -148,3 +148,103 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [104,455–104,704](104455-104704.md) | Repeated judgments and power |
 | [104,705–104,954](104705-104954.md) | Repeated judgments and power |
 | [104,955–105,204](104955-105204.md) | Repeated judgments and power |
+| [105,205–106,204](105205-106204.md) | Live reporting windows |
+| [106,205–107,204](106205-107204.md) | Live reporting windows |
+| [107,205–108,204](107205-108204.md) | Live reporting windows |
+| [108,205–109,204](108205-109204.md) | Live reporting windows |
+| [109,205–110,204](109205-110204.md) | Live reporting windows |
+| [110,205–111,204](110205-111204.md) | Live reporting windows |
+| [111,205–112,204](111205-112204.md) | Live reporting windows |
+| [112,205–113,204](112205-113204.md) | Live reporting windows |
+| [113,205–114,204](113205-114204.md) | Live reporting windows |
+| [114,205–115,204](114205-115204.md) | Live reporting windows |
+| [115,205–116,204](115205-116204.md) | Identical recipe repeats |
+| [116,205–117,204](116205-117204.md) | Identical recipe repeats |
+| [117,205–118,204](117205-118204.md) | Identical recipe repeats |
+| [118,205–119,204](118205-119204.md) | Identical recipe repeats |
+| [119,205–120,204](119205-120204.md) | Identical recipe repeats |
+| [120,205–121,204](120205-121204.md) | Identical recipe repeats |
+| [121,205–122,204](121205-122204.md) | Identical recipe repeats |
+| [122,205–123,204](122205-123204.md) | Identical recipe repeats |
+| [123,205–124,204](123205-124204.md) | Identical recipe repeats |
+| [124,205–125,204](124205-125204.md) | Identical recipe repeats |
+| [125,205–126,204](125205-126204.md) | Delivery and residuals |
+| [126,205–127,204](126205-127204.md) | Delivery and residuals |
+| [127,205–128,204](127205-128204.md) | Delivery and residuals |
+| [128,205–129,204](128205-129204.md) | Delivery and residuals |
+| [129,205–130,204](129205-130204.md) | Delivery and residuals |
+| [130,205–131,204](130205-131204.md) | Delivery and residuals |
+| [131,205–132,204](131205-132204.md) | Delivery and residuals |
+| [132,205–133,204](132205-133204.md) | Delivery and residuals |
+| [133,205–134,204](133205-134204.md) | Delivery and residuals |
+| [134,205–135,204](134205-135204.md) | Delivery and residuals |
+| [135,205–136,204](135205-136204.md) | Oral and sensor models |
+| [136,205–137,204](136205-137204.md) | Oral and sensor models |
+| [137,205–138,204](137205-138204.md) | Oral and sensor models |
+| [138,205–139,204](138205-139204.md) | Oral and sensor models |
+| [139,205–140,204](139205-140204.md) | Oral and sensor models |
+| [140,205–141,204](140205-141204.md) | Oral and sensor models |
+| [141,205–142,204](141205-142204.md) | Oral and sensor models |
+| [142,205–143,204](142205-143204.md) | Oral and sensor models |
+| [143,205–144,204](143205-144204.md) | Oral and sensor models |
+| [144,205–145,204](144205-145204.md) | Oral and sensor models |
+| [145,205–146,204](145205-146204.md) | Recall and late cues |
+| [146,205–147,204](146205-147204.md) | Recall and late cues |
+| [147,205–148,204](147205-148204.md) | Recall and late cues |
+| [148,205–149,204](148205-149204.md) | Recall and late cues |
+| [149,205–150,204](149205-150204.md) | Recall and late cues |
+| [150,205–151,204](150205-151204.md) | Recall and late cues |
+| [151,205–152,204](151205-152204.md) | Recall and late cues |
+| [152,205–153,204](152205-153204.md) | Recall and late cues |
+| [153,205–154,204](153205-154204.md) | Recall and late cues |
+| [154,205–155,204](154205-155204.md) | Recall and late cues |
+| [155,205–156,204](155205-156204.md) | Assay and recovery |
+| [156,205–157,204](156205-157204.md) | Assay and recovery |
+| [157,205–158,204](157205-158204.md) | Assay and recovery |
+| [158,205–159,204](158205-159204.md) | Assay and recovery |
+| [159,205–160,204](159205-160204.md) | Assay and recovery |
+| [160,205–161,204](160205-161204.md) | Assay and recovery |
+| [161,205–162,204](161205-162204.md) | Assay and recovery |
+| [162,205–163,204](162205-163204.md) | Assay and recovery |
+| [163,205–164,204](163205-164204.md) | Assay and recovery |
+| [164,205–165,204](164205-165204.md) | Assay and recovery |
+| [165,205–166,204](165205-166204.md) | Hidden subgroups |
+| [166,205–167,204](166205-167204.md) | Hidden subgroups |
+| [167,205–168,204](167205-168204.md) | Hidden subgroups |
+| [168,205–169,204](168205-169204.md) | Hidden subgroups |
+| [169,205–170,204](169205-170204.md) | Hidden subgroups |
+| [170,205–171,204](170205-171204.md) | Hidden subgroups |
+| [171,205–172,204](171205-172204.md) | Hidden subgroups |
+| [172,205–173,204](172205-173204.md) | Hidden subgroups |
+| [173,205–174,204](173205-174204.md) | Hidden subgroups |
+| [174,205–175,204](174205-175204.md) | Hidden subgroups |
+| [175,205–176,204](175205-176204.md) | Incomplete sessions |
+| [176,205–177,204](176205-177204.md) | Incomplete sessions |
+| [177,205–178,204](177205-178204.md) | Incomplete sessions |
+| [178,205–179,204](178205-179204.md) | Incomplete sessions |
+| [179,205–180,204](179205-180204.md) | Incomplete sessions |
+| [180,205–181,204](180205-181204.md) | Incomplete sessions |
+| [181,205–182,204](181205-182204.md) | Incomplete sessions |
+| [182,205–183,204](182205-183204.md) | Incomplete sessions |
+| [183,205–184,204](183205-184204.md) | Incomplete sessions |
+| [184,205–185,204](184205-185204.md) | Incomplete sessions |
+| [185,205–186,204](185205-186204.md) | Spherical forecasts |
+| [186,205–187,204](186205-187204.md) | Spherical forecasts |
+| [187,205–188,204](187205-188204.md) | Spherical forecasts |
+| [188,205–189,204](188205-189204.md) | Spherical forecasts |
+| [189,205–190,204](189205-190204.md) | Spherical forecasts |
+| [190,205–191,204](190205-191204.md) | Spherical forecasts |
+| [191,205–192,204](191205-192204.md) | Spherical forecasts |
+| [192,205–193,204](192205-193204.md) | Spherical forecasts |
+| [193,205–194,204](193205-194204.md) | Spherical forecasts |
+| [194,205–195,204](194205-195204.md) | Spherical forecasts |
+| [195,205–196,204](195205-196204.md) | Detection and equivalence |
+| [196,205–197,204](196205-197204.md) | Detection and equivalence |
+| [197,205–198,204](197205-198204.md) | Detection and equivalence |
+| [198,205–199,204](198205-199204.md) | Detection and equivalence |
+| [199,205–200,204](199205-200204.md) | Detection and equivalence |
+| [200,205–201,204](200205-201204.md) | Detection and equivalence |
+| [201,205–202,204](201205-202204.md) | Detection and equivalence |
+| [202,205–203,204](202205-203204.md) | Detection and equivalence |
+| [203,205–204,204](203205-204204.md) | Detection and equivalence |
+| [204,205–205,204](204205-205204.md) | Detection and equivalence |

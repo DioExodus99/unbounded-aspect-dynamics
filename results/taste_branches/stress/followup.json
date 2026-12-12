@@ -1,0 +1,56 @@
+{
+ "TDS": {
+  "gain": 0.0006577421143968384,
+  "refit_jackknife_se": 0.001151676768856826,
+  "refit_interval": [
+   -0.001656639001474854,
+   0.002972123230268531
+  ],
+  "deleted_range": [
+   -0.00038149736054549955,
+   0.0009556052049108565
+  ]
+ },
+ "TCATA": {
+  "gain": -0.0025044763601893686,
+  "refit_jackknife_se": 0.0030636532156652014,
+  "refit_interval": [
+   -0.008661117997541523,
+   0.003652165277162785
+  ],
+  "deleted_range": [
+   -0.0039827246726321895,
+   -0.0007799548970897921
+  ]
+ },
+ "carry_intervals": [
+  {
+   "lower": 0.1,
+   "upper": 0.9,
+   "coefficient": 0.01975609756097561,
+   "max_relative_residue": 0.975609756097561,
+   "min_fraction_removed": 0.024390243902439046
+  },
+  {
+   "lower": 0.3,
+   "upper": 0.7,
+   "coefficient": 0.15206896551724136,
+   "max_relative_residue": 0.689655172413793,
+   "min_fraction_removed": 0.31034482758620696
+  },
+  {
+   "lower": 0.4,
+   "upper": 0.6,
+   "coefficient": 0.22153846153846157,
+   "max_relative_residue": 0.3846153846153845,
+   "min_fraction_removed": 0.6153846153846154
+  },
+  {
+   "lower": 0.45,
+   "upper": 0.55,
+   "coefficient": 0.2425990099009901,
+   "max_relative_residue": 0.19801980198019803,
+   "min_fraction_removed": 0.801980198019802
+  }
+ ]
+}

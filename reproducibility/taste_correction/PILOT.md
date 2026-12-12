@@ -6,6 +6,8 @@
 
 The immediate decision is whether the equipment can deliver and verify these comparisons. Ask for the smallest practical bench check, a price range, and a referral if a separate group would need to measure sodium. No laboratory has approved this design or committed to running it. Physical levels and timing require local review.
 
+[Later bench review](../taste_stress/BENCH.md) adds an optional within-window order test and control precision checks. The equal-total comparison below remains primary.
+
 ## 1. Separate the questions
 
 - **Primary.** At matched total delivered salt, how often do people choose the early-high profile as saltier at the beginning? A difference concerns a report about a complete sip.

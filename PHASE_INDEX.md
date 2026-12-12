@@ -7312,3 +7312,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 95205–105204
 
 [Four delivery profiles, simulated decision rules, missing answers and correlated repeats](results/taste_branches/correction/README.md) · [Revised study plan](reproducibility/taste_correction/PILOT.md) · [Reproduce 10,000 questions](reproducibility/taste_correction/README.md)
+
+## Phases 105205–205204
+
+[Live taste records, sphere forecasts and pilot design checks](results/taste_branches/stress/README.md) · [Bench proposal](reproducibility/taste_stress/BENCH.md) · [Replay and phase reader](reproducibility/taste_stress/README.md)

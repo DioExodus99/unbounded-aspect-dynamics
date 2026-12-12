@@ -273,3 +273,7 @@ In the public S12 and S13 comparison, 2 of 49 recall panelists gave opposite non
 ## Phases 95205–105204
 
 A strong-start rule and a weak-finish rule make identical predictions on the matched-total mirror pair in a worked model. They differ on matched-start and matched-finish control pairs. The correction preserves the original primary outcome, labels the extra comparisons as unequal in total salt, and adds explicit delivery, missing-answer and participant-level checks. All results in this batch are computational. [Revised proposal](reproducibility/taste_correction/PILOT.md) · [Results and limits](results/taste_branches/correction/README.md)
+
+## Phases 105205–205204
+
+A live-label comparison never reversed in the tested timing and occupancy definitions, though it tied in 38 of 100 settings in the check-all panel. Recipe differences remain confounded. The spherical forecast had mixed results across the two panels. A balanced pulse sequence can reset a single modeled filter and can overshoot when mistuned. The first request for a lab is a delivery check. [Findings, counterexamples and limitations](results/taste_branches/stress/README.md)
