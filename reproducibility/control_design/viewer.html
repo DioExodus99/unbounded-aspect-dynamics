@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UAD · Five observations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2eb;color:#1d3239;font:16px/1.5 system-ui,sans-serif}
+main{width:min(920px,94%);margin:auto;padding:2em 0}h1,h2,p{margin:.35em 0 .75em}h1{font:clamp(2.1rem,6vw,3.4rem)/1.05 Georgia;letter-spacing:-.035em}
+h2{font-size:1.22rem;line-height:1.25}small,header{font-size:.78rem;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:#38605b}
+article,section{margin:1em 0;background:white;border:1px solid #d7d9d4;border-radius:12px;padding:clamp(14px,3vw,25px)}
+input,button{padding:.62em .75em;border:1px solid #496d69;background:white;border-radius:7px;font:inherit}input{max-width:9em}
+button{background:#154941;color:white;cursor:pointer;font-weight:600}button:hover{background:#216c61}button:disabled{background:#798781}form,.legend{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+label{font-weight:bold}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.9em}
+td,th{text-align:right;border-bottom:1px solid #e3e7e6;padding:.45em}th:first-child,td:first-child{text-align:left}tr:nth-child(7) td{background:#fff1e7}td:nth-child(5),th:nth-child(5){font-weight:bold}
+.pair{display:grid;grid-template-columns:minmax(94px,24%) 1fr;gap:14px;margin:14px 0;align-items:center}
+.track{background:#eef0f1;position:relative;margin:5px 0;border-radius:4px}
+.track:after{content:'';position:absolute;left:50%;height:100%;top:0;border-left:1px dashed #39474c}
+.bar{height:26px;border-radius:4px}.val{position:absolute;top:0;line-height:26px;font-weight:600;right:5px;background:#fff;padding:0 6px;font-size:.88rem}
+.b{background:#126859}.a{background:#5755a1}.tag{padding:2px 8px;border-radius:4px;color:white;font-weight:600;font-size:.87rem}
+.note{font-size:.89em;color:#456069}#verdict{border-left:4px solid #126859;padding-left:1em}details{padding:.4em 0}summary{cursor:pointer;font-weight:600}li{margin-bottom:.5em}
+</style><main>
+<header>Unbounded Aspect Dynamics &nbsp; / &nbsp; Design study 01</header>
+<h1>When an answer goes missing</h1>
+<p>Can we tell why an imagined change failed? Choose a phase to replay 100,000 simulated cases. All 500,000 designs use the same model. No patient or dreamer was tested here.</p>
+<form id="choose"><label for="id">Phase</label><input type="number" id="id" min="405205" max="905204" value="595205" required>
+<button id="go" type="submit" disabled>Replay</button><button type="button" id="prev" disabled>← Back</button><button type="button" id="next" disabled>Next →</button></form>
+<p class="note" id="status" role="status">Loading the offline model…</p>
+<div id="result"></div>
+<details><summary>What does each method do?</summary><p>Ordinary compares squared errors. Conditional compares square roots of answer probabilities among reports. Joint includes the chance of no report. Half gives these last two rules equal votes by score. Log and conditional log use ordinary likelihood with and without response probabilities. Each rule chooses between two model explanations. Ties count halfway.</p>
+<p>The experiment changes the probabilities of five steps. The illustrative shifts do not predict how an actual person would respond. Reversing availability swaps the two explanations’ response rates while leaving their answer patterns intact. The equal-evidence control draws the same distribution for each explanation.</p></details>
+<p class="note">Range 405,205–905,204 · Opens offline in a modern browser with BigInt and gzip support. Each replay uses the original probability tables and case numbers.</p>
+</main>
+<script>
+const [cause,pairs,formats,readings,probes,worlds]=__INFO__;
+const $=s=>document.getElementById(s), fmt=n=>n.toFixed(3), titles=['Ordinary','Conditional','Half','Joint','Log','Cond. log'];
+let data;
+function replay(n){
+ let index=n-405205,f=Math.floor(index/10000),i=index%10000,offset=f*6642;
+ let ids=[0,1+Math.floor(i/1000),11+Math.floor(i/100)%10,21+Math.floor(i/10)%10,31+i%10];
+ const G=0x9e3779b97f4a7c15n,M=0xffffffffffffffffn;
+ let counter=(0x390be290450a657dn+BigInt(index*500000)*G)&M;
+ let rows=[],acc=new Int32Array(30000),counts=[];
+ for(let w=0;w<10;w++){
+    let hit=[0,0,0,0,0,0];
+    for(let y=0;y<2;y++){
+      let side=[0,0,0,0,0,0];
+      acc.fill(0);
+      for(const id of ids){
+        let ptr=offset+((w*2+y)*41+id)*6;
+        for(let j=0;j<5000;j++){
+          counter=(counter+G)&M;
+          let z=counter;
+          z=((z^(z>>30n))*0xbf58476d1ce4e5b9n)&M;
+          z=((z^(z>>27n))*0x94d049bb133111ebn)&M;
+          let u=Number((z^(z>>31n))>>32n);
+          let k=0;
+          while(k<6 && u>=data[ptr+k])k++;
+          let p=offset+4920+id*42+k;
+          for(let m=0;m<6;m++)acc[j*6+m]+=(data[p+7*m]|0);
+        }
+      }
+      for(let j=0;j<30000;j++)side[j%6]+=1+(1-2*y)*Math.sign(acc[j]);
+      for(let m=0;m<6;m++)hit[m]+=side[m];
+      counts.push(side);
+    }
+    rows.push(hit.map(v=>v/200));
+ }
+ return {rows,ids,f,counts};
+}
+function present(n){
+ const {rows,ids,f,counts}=replay(n), [a,b]=pairs[Math.floor(f/5)],k=f%5;
+ const worst=t=>Math.min(...rows.slice(0,9).map(r=>r[t]));
+ const pass=[0,1].every(t=>rows[0][3]-rows[0][t]>=.9999999&&worst(3)-worst(t)>=.9999999);
+ let chart='',table='';
+ for(let w of [0,6,8,9]){
+   let bars='';
+   for(let [t,cls] of [[3,'b'],[1,'a']]){
+     bars+='<div class="track"><div class="bar '+cls+'" style="width:'+rows[w][t]+'%"></div><span class="val">'+fmt(rows[w][t])+'%</span></div>';
+   }
+   chart+='<div class="pair"><strong>'+['Original','','','','','','Reversed','','Matched','Equal evidence'][w]+'</strong><div>'+bars+'</div></div>';
+ }
+ rows.forEach((r,w)=>{table+='<tr><td>'+worlds[w]+'</td>'+r.map(v=>'<td>'+fmt(v)+'</td>').join('')+'</tr>'});
+ let header='<thead><tr><th>Condition</th>'+titles.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead>';
+ let side=counts.map((r,i)=>'<tr><td>'+worlds[i>>1]+' '+(i%2?'B':'A')+'</td>'+r.map(v=>'<td>'+fmt(v/100)+'</td>').join('')+'</tr>').join('');
+ $('result').innerHTML='<article><small>Phase '+n.toLocaleString('en-US')+' · '+formats[k]+'</small><h2>A · '+cause[a]+' &nbsp; or &nbsp; B · '+cause[b]+'?</h2><p>Imagine trying to change the color of one object while leaving a second alone. Both explanations predict the same 28.05% selective success with a report at baseline. Can a different procedure separate them?</p><p><b>Five observations</b> &nbsp; '+ids.map(t=>probes[t]).join(' · ')+'</p><p><b>Recorded outcomes</b> &nbsp; '+readings[k]+'</p></article>'+
+ '<section><h2>How often did the rule pick the right cause?</h2><div class="legend"><span class="tag b">Joint · includes availability</span><span class="tag a">Conditional · content only</span></div>'+chart+
+ '<p class="note">The dashed line marks chance at 50%. Each row tests 5,000 cases per explanation. The same rules are used even when response rates change.</p><p id="verdict">The joint rule’s advantage was <b>'+fmt(rows[0][3]-rows[0][1])+'</b> percentage points originally and <b>'+fmt(rows[6][3]-rows[6][1])+'</b> when response rates were reversed. It '+(pass?'met':'missed')+' the one-point improvement requirement against both benchmarks in the original and worst conditions.</p></section>'+
+ '<section><h2>All ten conditions · percent correct</h2><div class="scroll"><table>'+header+'<tbody>'+table+'</tbody></table></div><p>Joint’s lowest score outside the equal-evidence control was '+fmt(worst(3))+'%. Conditional’s was '+fmt(worst(1))+'%. The joint score in the control was '+fmt(rows[9][3])+'%.</p><details><summary>See each explanation separately</summary><div class="scroll"><table>'+header+'<tbody>'+side+'</tbody></table></div></details></section>';
+ $('status').textContent='Replayed phase '+n.toLocaleString('en-US')+' · 500,000 observations · six methods.';
+ $('prev').disabled=n<=405205;$('next').disabled=n>=905204;
+}
+function go(n){$('id').value=n;$('status').textContent='Calculating…'; setTimeout(()=>present(n),10)}
+$('choose').onsubmit=e=>{e.preventDefault();go(+$('id').value)};
+for(const [button,change] of [['prev',-1],['next',1]])$(button).onclick=()=>go(Math.min(905204,Math.max(405205,+$('id').value+change)));
+(async()=>{
+ const buf=Uint8Array.from(atob('__MODEL__'),c=>c.charCodeAt(0));
+ const raw=new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip')));
+ data=new Uint32Array(await raw.arrayBuffer());
+ if(data.length!==332100)throw Error('Table size mismatch');
+ $('go').disabled=false;go(595205);
+})().catch(e=>{$('status').textContent='Unable to read tables. Open the downloaded file in a recent browser. '+e});
+</script></html>

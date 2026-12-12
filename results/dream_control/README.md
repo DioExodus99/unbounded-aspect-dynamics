@@ -72,3 +72,5 @@ Suppose a signal requires one operation that succeeds with probability 1/5. Anot
 ## The next useful question
 
 **When someone intends to change just one feature, can they keep the rest of the imagined scene intact?** Count a selective change, a whole-scene change, the disappearance of the scene and an unremembered result separately. Also ask whether the person actually tried. The [two-object study proposal](../../reproducibility/dream_control/TEST.md) compares deliberate and spontaneous changes and shows why three different mechanisms could yield the same apparent success rate. No personal anecdotes entered the evidence tables.
+
+The [follow-up simulation study](../control_design/README.md) tests when missing answers could reverse a comparison between explanations for failed selective control.

@@ -1,0 +1,15 @@
+{
+  "first": 405205,
+  "last": 905204,
+  "experiments": 500000,
+  "families": 50,
+  "cases_per_phase": 100000,
+  "cases": 50000000000,
+  "observations": 250000000000,
+  "decisions": 300000000000,
+  "raw_sha256": "0447244469d84a484d429be4df7f9b83e673d27e51b44b19cb2dbaa837771593",
+  "null_flags": 0,
+  "max_hellinger_error": 4.718447854656915e-16,
+  "max_chart_error": 6.661338147750939e-16,
+  "chart_checks": 5000000
+}

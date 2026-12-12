@@ -7328,3 +7328,9 @@ The 100,000 parameterized comparisons reuse human EEG data and illustrative mode
 [Dream awareness, voluntary influence and recall](results/dream_control/README.md) · [First 1,000 questions](phases/305205-306204.md) · [Methods and count bound](reproducibility/dream_control/README.md) · [Proposed comparison](reproducibility/dream_control/TEST.md)
 
 The 100,000 parameterized questions reuse published summaries and previously archived report codes. An exploratory calculation on ten frequent lucid dreamers bounds how many rated planning higher awake and intention enactment higher during lucid dreaming. No layer count or consciousness threshold has been established.
+
+## Phases 405,205–905,204 · Can a missing answer mislead us about control?
+
+[Results and human check](results/control_design/README.md) · [Worked example](phases/595205-605204.md) · [First phase](phases/405205-415204.md) · [Last phase](phases/895205-905204.md) · [Reproduce the study](reproducibility/control_design/README.md)
+
+The counting unit changes here. Each phase is a simulated five-observation experiment with 100,000 cases. The 500,000 designs share 50 families and a common model. Including answer availability helped when it was informative and stable. Swapping the two response rates reversed that benefit. The revised sphere score failed the planned test for consistent improvement against both benchmarks. The existing human report data cannot tell which cause changed a person's imagery.
