@@ -4,7 +4,7 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
-[Browse phases 1–905,204 from lowest to highest](phases/README.md)
+[Browse phases 1–1,005,204 from lowest to highest](phases/README.md)
 
 ## Research fields and discoverability
 
@@ -436,3 +436,9 @@ Planning and carrying out an intention can move in opposite directions in people
 [Results and human check](results/control_design/README.md) · [Worked example](phases/595205-605204.md) · [First phase](phases/405205-415204.md) · [Last phase](phases/895205-905204.md) · [Reproduce the study](reproducibility/control_design/README.md)
 
 The counting unit changes here. Each phase is a simulated five-observation experiment with 100,000 cases. The 500,000 designs share 50 families and a common model. Including answer availability helped when it was informative and stable. Swapping the two response rates reversed that benefit. The revised sphere score failed the planned test for consistent improvement against both benchmarks. The existing human report data cannot tell which cause changed a person's imagery.
+
+## Phases 905,205–1,005,204 · What if every measured voluntary signal is absent?
+
+[Evidence and limits](results/silent_state/README.md) · [Phase 1,000,000](phases/silent_state/Million.md) · [First block](phases/silent_state/0905205-0915204.md) · [Final block](phases/silent_state/0995205-1005204.md) · [Code and proof](reproducibility/silent_state/README.md)
+
+A published question-by-question table shows that an initially uninformative response can be followed by either a yes or a no. In 100,000 further computational experiments with 100,000 cases each, two silent worlds exchanged the meanings of all surviving observations. No fixed decision rule can guarantee better than chance across that pair. The premise is a deliberately hard model test. The direction of real human signals remains an empirical question.

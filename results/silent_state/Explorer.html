@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UAD · What if nobody can answer?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3eb;color:#152f3b;font:16px/1.48 system-ui,sans-serif}main{margin:auto;width:min(930px,94%);padding:30px 0}
+h1{font:normal clamp(2.3rem,6vw,3.5rem)/1.07 Georgia;margin:.25em 0;letter-spacing:-.04em}h2{font-size:1.24rem;margin:6px 0 14px}p{margin:.65em 0}section{padding:clamp(14px,3vw,24px);border-radius:12px;border:1px solid #deddd6;background:white;margin:16px 0}
+label,header,small{font-weight:bold;color:#1b625b}header,small{letter-spacing:.07em;text-transform:uppercase;font-size:.79rem}
+button,input{padding:.56em .72em;font:inherit;border:1px solid #28665d;border-radius:6px}button{cursor:pointer;background:#14554e;color:white;font-weight:bold}button:hover{background:#227e73}button:disabled{background:#637c80}input[type=number]{max-width:8em}form{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:16px 0}
+.scroll{overflow:auto}table{border-collapse:collapse;font-size:.9rem;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px;border-bottom:1px solid #e3e6e8}td:first-child,th:first-child{text-align:left}th{font-size:.82em}
+tr:nth-child(6) td{background:#e3f4ec}tr:nth-child(9) td{background:#fbe8d8}
+.note{font-size:.89rem;color:#46616c}output{font-size:1.4rem;font-weight:bold;color:#194d46}input[type=range]{accent-color:#086454;width:100%;padding:0}summary{cursor:pointer;font-weight:bold}
+.row{display:grid;grid-template-columns:minmax(100px,24%) 1fr;gap:8px;align-items:center;margin:12px 0}
+.track{background:#edf1f1;position:relative;border-radius:4px}.track:after{content:'';position:absolute;height:105%;top:-2%;left:50%;border-left:1px dashed #1b2b35}.bar{height:30px;background:#12685d;border-radius:4px}.number{position:absolute;right:2px;top:2px;background:#fff;padding:0 4px;font-weight:650}
+</style>
+<main><header>UAD · 905,205 through 1,005,204</header>
+<h1>What if nobody can answer?</h1>
+<p>A simulator assigns two possible states and hides the labels. It tests whether three passive signals and two later questions can tell them apart. Explore how the answer depends on what the signals mean.</p>
+<form id="select"><label for="phase">Phase</label><input type="number" id="phase" value="1000000" min="905205" max="1005204" required><button>Replay</button><button type="button" id="prev">← Previous</button><button type="button" id="next">Next →</button></form>
+<div id="record"></div>
+<section><h2>Try an independent reference</h2><label for="ref">Chance that it gets the direction right · <span id="weight"></span></label>
+<input id="ref" type="range" min="0" max="100" value="50" step="1">
+<div>Expected accuracy without either report &nbsp; <output id="ans"></output></div>
+<p class="note" id="limit"></p><p class="note">An illustrative calculation. No such independently verified reference is supplied for human experience.</p></section>
+<section id="scores"></section>
+<details><summary>What do the rules mean?</summary><p>Ordinary compares squared error. Reports uses only later answers. Passive uses the three traces. Independent multiplies channel likelihoods. Marginal adds square-root votes from the five channels. Joint uses the joint square-root profile and ties full likelihood. Agreement picks a state only if both assumed directions favor it. Mixture weights both directions equally.</p>
+<p>The copied condition repeats one signal before a shared failure. The null makes both hidden states look identical. Each case belongs to A (experience in the model) or B (absence in the model). No measured biological signal is assumed to have this meaning outside the simulation.</p></details>
+<p class="note">Offline replay · no network requests · requires a browser with BigInt.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id), pct=x=>(x*100).toFixed(2)+'%', tags=['local trace','distributed trace','temporal trace','open recall','directed question'], pairs=[];
+for(let j=0;j<5;j++)for(let k=j+1;k<5;k++)pairs.push([j,k]);
+const paths=Array.from({length:72},(_,k)=>[Math.floor(k/36),Math.floor(k/18)%2,Math.floor(k/9)%2,Math.floor(k/3)%3,k%3]);
+function solve(n){
+ const id=n-905205,i=id%10000,pair=pairs[Math.floor(id/10000)],a=.10+.09*Math.floor(i/1000),r=.55+.04*(Math.floor(i/100)%10),g=.025+.025*(Math.floor(i/10)%10),d=.05+.05*(i%10);
+ function profile(w,y){
+   const arr=Array(72).fill(0),s=(y?-1:1)*([4,8].includes(w)?-1:1)*([1,7].includes(w)?.25:1);
+   for(const [h,o] of paths.entries()){
+     let p=1;
+     for(let j=0;j<3;j++){
+       let t=.5+s*g*[1,.8,.6][j];
+       p*=w===6&&j>0?+(o[0]===o[j]):(o[j]?t:1-t);
+     }
+     for(let j=3;j<5;j++){
+       let avail=w>=5&&w<=8?0:(j===3?a:.1+.9*a);
+       let yes=.5+(y?-1:1)*(j===3?r-.5:.85*(r-.5));
+       if(w===2)yes+=(j===3?.25:.60)*(1-yes);
+       p*=[1-avail,avail*(1-yes),avail*yes][o[j]];
+     }
+     let idx=h;for(let j of pair)idx-=o[j]*[36,18,9,3,1][j];
+     arr[h]+=p*(1-d);arr[idx]+=p*d;
+   }
+   if(w===3){for(let j=0;j<72;j++)arr[j]*=.6;arr[0]+=.4}
+   return arr;
+ }
+ const p=[profile(0,0),profile(0,1)],q=[profile(4,0),profile(4,1)],sg=x=>Math.abs(x)<=1e-12?0:Math.sign(x);
+ let scores=p.map((v,y)=>{
+   const norm=v.reduce((z,x)=>z+x*x,0);
+   return v.map((x,h)=>{
+     let ch=paths[h].map((u,j)=>v.reduce((s,b,k)=>s+(paths[k][j]===u?b:0),0));
+     return [x-.5*norm,v.reduce((s,b,k)=>s+(k%9===h%9?b:0),0),v.reduce((s,b,k)=>s+(Math.floor(k/9)===Math.floor(h/9)?b:0),0),ch.reduce((s,b)=>s+Math.log(b),0),ch.reduce((s,b)=>s+Math.sqrt(b),0),Math.sqrt(x),Math.sqrt(q[y][h]),.5*(x+q[y][h])];
+   })
+ });
+ let actions=scores[0].map((row,h)=>row.map((x,m)=>sg(x-scores[1][h][m])));
+ for(let act of actions)if(act[6]!==act[5])act[6]=0;
+ const mask=(1n<<64n)-1n,G=0x9e3779b97f4a7c15n;
+ let z=(0x513344ac8052dd2dn+BigInt(id*100000)*G)&mask;
+ let counts=[],rows=[],exact=[],cover=[];
+ for(let w=0;w<10;w++){
+   let totals=Array(8).fill(0),e=Array(8).fill(.5),cov=0;
+   for(let y=0;y<2;y++){
+     let v=w===9?p[0].map((x,h)=>(x+p[1][h])/2):profile(w,y),cum=0;
+     let cuts=v.map(x=>Math.floor((cum+=x)*4294967296)),bins=Array(72).fill(0);
+     for(let j=0;j<5000;j++){
+       z=(z+G)&mask;
+       let x=((z^(z>>30n))*0xbf58476d1ce4e5b9n)&mask;
+       x=((x^(x>>27n))*0x94d049bb133111ebn)&mask;
+       const u=Number((x^(x>>31n))>>32n);
+       let lo=0,hi=71;
+       while(lo<hi){let m=(lo+hi)>>1;if(u<cuts[m])hi=m;else lo=m+1}
+       bins[lo]++;
+     }
+     for(let m=0;m<8;m++){
+       let used=0,score=5000;
+       for(let k=0;k<72;k++){
+         const vote=actions[k][m]*(1-2*y);
+         used+=Math.abs(vote)*bins[k];score+=vote*bins[k];e[m]+=.25*vote*v[k];
+       }
+       counts.push(score,used);totals[m]+=score/20000;if(m===6)cov+=used/10000;
+     }
+   }
+   rows.push(totals);exact.push(e);cover.push(cov);
+ }
+ return {n,pair,a,r,g,d,counts,rows,exact,cover}
+}
+let current;
+function update(){
+ let w=+$('ref').value/100,t=current.exact[5][2];
+ $('weight').textContent=Math.round(w*100)+'%';
+ $('ans').textContent=pct(w*t+(1-w)*(1-t));
+ $('limit').textContent=t<.6-1e-12?'With these traces, even perfect orientation falls short of 60%.':'Reaching 60% expected accuracy requires a reference that gets the direction right at least '+pct(.5+.05/(t-.5))+' of the time.';
+}
+function play(n){
+ n=Math.max(905205,Math.min(1005204,n));
+ current=solve(n);
+ let {pair,a,r,g,d,rows,exact,cover}=current;
+ $('phase').value=n;$('prev').disabled=n===905205;$('next').disabled=n===1005204;
+ const bar=(label,v,color)=>'<div class="row"><strong>'+label+'</strong><div class="track"><div class="bar" style="width:'+pct(v)+';background:'+color+'"></div><span class="number">'+pct(v)+'</span></div></div>';
+ $('record').innerHTML='<section><small>Experiment '+n.toLocaleString('en-US')+' · 100,000 simulated cases</small><h2>When both later answers are unavailable</h2>'+bar('Expected direction',exact[5][2],'#136657')+bar('Reversed',exact[8][2],'#c25a33')+'<p class="note">Expected passive accuracy. A dashed line marks 50% chance. If either direction is equally plausible, the average is 50%.</p><p>In this design, '+tags[pair[0]]+' and '+tags[pair[1]]+' fail together in '+pct(d)+' of cases. Before shared failures, the open response has '+pct(a)+' availability and '+pct(r)+' fidelity. The strongest signal is high in '+pct(.5+g)+' of A cases and '+pct(.5-g)+' of B cases in the original setting.</p></section>';
+ update();draw(false);
+}
+function draw(ex){
+ const worlds=['Original','Weak traces','Yes bias','Common failure','Reversed','No recall','Copied','Weak and silent','Reversed and silent','Null'];
+ let data=ex?current.exact:current.rows;
+ $('scores').innerHTML='<h2>All ten tests · scores in percent</h2><p>Correct earns one. Wrong earns zero. Undecided earns half. The agreement rule chose a side in '+pct(current.cover[0])+' of original cases and '+pct(current.cover[5])+' without either report in the simulation.</p><button id="mode">'+(ex?'Show simulated scores':'Show exact expectations')+'</button><p class="note">'+(ex?'Computed over all 72 records.':'10,000 cases per setting, 5,000 per state.')+'</p><div class="scroll"><table><thead><tr><th>Setting</th>'+['Ordinary','Reports','Passive','Independent','Marginal','Joint','Agreement','Mixture'].map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+data.map((row,k)=>'<tr><td>'+worlds[k]+'</td>'+row.map(x=>'<td>'+(x*100).toFixed(2)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ $('mode').onclick=()=>draw(!ex)
+}
+$('ref').oninput=update;
+$('select').onsubmit=e=>{e.preventDefault();play(+$('phase').value)};
+$('prev').onclick=()=>play(current.n-1);$('next').onclick=()=>play(current.n+1);
+play(1000000);
+</script></html>

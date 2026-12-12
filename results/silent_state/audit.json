@@ -1,0 +1,20 @@
+{
+  "start": 905205,
+  "end": 1005204,
+  "experiments": 100000,
+  "cases": 10000000000,
+  "readings": 50000000000,
+  "decisions": 80000000000,
+  "design_world_truth_outcomes": 144000000,
+  "raw_sha256": "4ab11575597d6cb441bd3d0c4ce5a5363f98e5ffb6f9c985084222cacccf42b2",
+  "flags": 0,
+  "max_abs_null_mean_error": 4.0547999999029916e-05,
+  "max_abs_sample_score_error": 0.024775000000000047,
+  "max_abs_sample_coverage_error": 0.021772970083788756,
+  "chart_recovery_error": 5.551115123125783e-16,
+  "max_exact_swap_error": 0.0,
+  "mean_known_direction": 0.644384792125,
+  "mean_direction_reversed": 0.35561520787500006,
+  "both_thresholds": 0,
+  "max_observed_no_report_agreement_coverage": 0.0
+}

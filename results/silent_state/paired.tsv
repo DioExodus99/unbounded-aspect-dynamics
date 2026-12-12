@@ -1,0 +1,81 @@
+world	rival	joint_minus_rival	wins	ties	losses
+nominal	ordinary	0.0089905003	85836	14164	0
+weaker traces	ordinary	0.0078535092	74700	14164	11136
+yes bias	ordinary	0.0138441446	85836	14164	0
+common failure	ordinary	0.0053943002	85836	14164	0
+reversed traces	ordinary	0.0043576573	49582	14164	36254
+no recall	ordinary	0.0093207067	34496	65504	0
+copied traces	ordinary	0.0041662500	3721	93578	2701
+weak and silent	ordinary	0.0025165378	34496	65504	0
+reversed and silent	ordinary	-0.0093207067	0	65504	34496
+null	ordinary	0.0000000000	0	100000	0
+nominal	reports	0.0764223548	100000	0	0
+weaker traces	reports	0.0031249399	58491	0	41509
+yes bias	reports	0.0809267405	97023	0	2977
+common failure	reports	0.0458534129	100000	0	0
+reversed traces	reports	-0.1263736435	0	0	100000
+no recall	reports	0.1434905133	100000	0	0
+copied traces	reports	0.1355750000	100000	0	0
+weak and silent	reports	0.0364978879	100000	0	0
+reversed and silent	reports	-0.1434905133	0	0	100000
+null	reports	0.0000000000	0	100000	0
+nominal	passive	0.0781907173	100000	0	0
+weaker traces	passive	0.1124920235	100000	0	0
+yes bias	passive	0.0311839352	84327	0	15673
+common failure	passive	0.0469144304	100000	0	0
+reversed traces	passive	0.1641643032	99681	0	319
+no recall	passive	-0.0008942788	0	82470	17530
+copied traces	passive	0.0000000000	0	100000	0
+weak and silent	passive	-0.0002881831	0	82470	17530
+reversed and silent	passive	0.0008942788	17530	82470	0
+null	passive	0.0000000000	0	100000	0
+nominal	independent	0.0010954227	70966	29034	0
+weaker traces	independent	0.0005319639	40386	29034	30580
+yes bias	independent	0.0012598100	59510	29034	11456
+common failure	independent	0.0006572536	70966	29034	0
+reversed traces	independent	-0.0004425796	21251	29034	49715
+no recall	independent	0.0001313122	10400	72070	17530
+copied traces	independent	0.0029237500	7700	92300	0
+weak and silent	independent	-0.0000390430	10400	72070	17530
+reversed and silent	independent	-0.0001313122	17530	72070	10400
+null	independent	0.0000000000	0	100000	0
+nominal	marginal_sphere	0.0047861431	97116	2884	0
+weaker traces	marginal_sphere	0.0120800800	91935	2884	5181
+yes bias	marginal_sphere	-0.0013605122	41800	2884	55316
+common failure	marginal_sphere	0.0028716858	97116	2884	0
+reversed traces	marginal_sphere	0.0256586577	85875	2884	11241
+no recall	marginal_sphere	0.0007633946	19000	63470	17530
+copied traces	marginal_sphere	0.0048687500	11800	88200	0
+weak and silent	marginal_sphere	0.0000638216	17600	63470	18930
+reversed and silent	marginal_sphere	-0.0007633946	17530	63470	19000
+null	marginal_sphere	0.0000000000	0	100000	0
+nominal	joint_sphere	0.0000000000	0	100000	0
+weaker traces	joint_sphere	0.0000000000	0	100000	0
+yes bias	joint_sphere	0.0000000000	0	100000	0
+common failure	joint_sphere	0.0000000000	0	100000	0
+reversed traces	joint_sphere	0.0000000000	0	100000	0
+no recall	joint_sphere	0.0000000000	0	100000	0
+copied traces	joint_sphere	0.0000000000	0	100000	0
+weak and silent	joint_sphere	0.0000000000	0	100000	0
+reversed and silent	joint_sphere	0.0000000000	0	100000	0
+null	joint_sphere	0.0000000000	0	100000	0
+nominal	agreement	0.1013979991	100000	0	0
+weaker traces	agreement	0.0256543615	100000	0	0
+yes bias	agreement	0.1021218644	99660	0	340
+common failure	agreement	0.0608387995	100000	0	0
+reversed traces	agreement	-0.1013979991	0	0	100000
+no recall	agreement	0.1434905133	100000	0	0
+copied traces	agreement	0.1355750000	100000	0	0
+weak and silent	agreement	0.0364978879	100000	0	0
+reversed and silent	agreement	-0.1434905133	0	0	100000
+null	agreement	0.0000000000	0	100000	0
+nominal	mixture	0.0764223548	100000	0	0
+weaker traces	mixture	0.0031249399	58491	0	41509
+yes bias	mixture	0.0809267405	97023	0	2977
+common failure	mixture	0.0458534129	100000	0	0
+reversed traces	mixture	-0.1263736435	0	0	100000
+no recall	mixture	0.1434905133	100000	0	0
+copied traces	mixture	0.1355750000	100000	0	0
+weak and silent	mixture	0.0364978879	100000	0	0
+reversed and silent	mixture	-0.1434905133	0	0	100000
+null	mixture	0.0000000000	0	100000	0

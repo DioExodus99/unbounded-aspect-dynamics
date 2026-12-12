@@ -1,0 +1,6 @@
+open_category	directed_no	directed_missing	directed_maybe	directed_yes	total
+nothing	1	0	0	0	1
+missing	4	16	0	8	28
+impression	1	0	1	0	2
+vague	2	4	2	1	9
+vivid	0	2	1	9	12

@@ -1,6 +1,6 @@
 # UAD phase directory
 
-Start with the lowest phase at the top. Choose a range to see its records in numerical order. The six-digit filenames also sort correctly in the GitHub file list.
+Start with the lowest phase at the top. Choose a range to see its records in numerical order. Earlier files retain their six-digit names. Starting at 905,205, category folders use seven-digit endpoints to keep the millionth experiment in order.
 
 [Project overview](../README.md)
 
@@ -498,3 +498,13 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [875,205–885,204](875205-885204.md) | Spread versus report · scene detail |
 | [885,205–895,204](885205-895204.md) | Spread versus report · attempt history |
 | [895,205–905,204](895205-905204.md) | Spread versus report · full account |
+| [905,205–915,204](silent_state/0905205-0915204.md) | Joint failure of local trace and distributed trace |
+| [915,205–925,204](silent_state/0915205-0925204.md) | Joint failure of local trace and temporal trace |
+| [925,205–935,204](silent_state/0925205-0935204.md) | Joint failure of local trace and open recall |
+| [935,205–945,204](silent_state/0935205-0945204.md) | Joint failure of local trace and directed question |
+| [945,205–955,204](silent_state/0945205-0955204.md) | Joint failure of distributed trace and temporal trace |
+| [955,205–965,204](silent_state/0955205-0965204.md) | Joint failure of distributed trace and open recall |
+| [965,205–975,204](silent_state/0965205-0975204.md) | Joint failure of distributed trace and directed question |
+| [975,205–985,204](silent_state/0975205-0985204.md) | Joint failure of temporal trace and open recall |
+| [985,205–995,204](silent_state/0985205-0995204.md) | Joint failure of temporal trace and directed question |
+| [995,205–1,005,204](silent_state/0995205-1005204.md) | Joint failure of open recall and directed question |

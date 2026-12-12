@@ -21,4 +21,15 @@ File each new result under its research category and link it from that categoryâ
 
 ## Adding numbered research
 
-Append new batches to the [phase directory](phases/README.md) in ascending order. Name browse pages with six-digit endpoints such as `075205-075454.md`, sort records by integer phase ID, and link the underlying study. Keep existing published paths valid. Record missing material explicitly.
+Append new batches to the [phase directory](phases/README.md) in ascending order. Keep the six-digit historical pages. From 905,205 on, use an indexed category folder and seven-digit endpoints such as `0905205-0915204.md`. Sort records by integer phase ID and link the underlying study. Keep existing published paths valid. Record missing material explicitly.
+
+## Standing experimental format from phase 905,205
+
+Joe Lewis requests the full experiment format for each future UAD phase. See the [millionth experiment](phases/silent_state/Million.md) and its [replay instructions](reproducibility/silent_state/README.md).
+
+1. State a distinct question and at least two competing explanations. Specify what would change the conclusion. Freeze the plan and decision thresholds before scoring. Identify prior knowledge and later exploratory additions.
+2. For each computational phase, run a complete experiment with at least 100,000 independently indexed simulated cases, a reference, multiple readings, paired stress comparisons, shared failures or dependence checks and an indistinguishable negative control. Declare shared assumptions, families and settings. A single equation, case, wording change, sensitivity row or unrun proposal does not earn a phase number.
+3. Compare standard and spherical mathematics on identical inputs. Test what the representation preserves and what would reverse the decision. Record accuracy, abstentions, uncertainty, ties and losses. A simpler rule may win.
+4. Use the eight perspectives and four checks above. Give each branch its prerequisite, evidence status and next action or stopping reason. Distinguish new human evidence, reanalysis, exact mathematical consequences and artificial observations. Never inflate a human sample through simulation.
+5. Keep an ordered score ledger, a full report reader, a plain-language summary and an independently checked replay. For finite models compare with exact enumeration when feasible. Check new algebra with Lean where practical and say exactly what it verifies.
+6. Report the number completed and the count of genuinely different questions or families. Link all results under their UAD category, protect existing links, and keep general question-writing lessons in their separate repository. If a check fails, report the failure and its resolution. Do not count a pending batch as completed.

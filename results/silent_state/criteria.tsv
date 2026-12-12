@@ -1,0 +1,10 @@
+criterion	count
+gain_vs_joint	59283
+nominal_cost_ok	34616
+coverage_ok	6539
+gain_and_cost	2822
+gain_and_coverage	0
+cost_and_coverage	6518
+all_vs_joint	0
+gain_vs_reports	0
+all_vs_reports	0

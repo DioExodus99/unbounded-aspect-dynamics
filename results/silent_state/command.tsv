@@ -1,0 +1,11 @@
+behavior	assessment	positive	total	fraction	weight
+no_observable_command	fMRI_only	11	61	0.1803278689	0.2634560907
+no_observable_command	EEG_only	13	101	0.1287128713	0.3909348442
+no_observable_command	both_assessed	36	79	0.4556962025	0.3456090652
+no_observable_command	all	60	241	0.2489626556	NA
+no_observable_command	standardized	NA	NA	0.2553195602	NA
+observable_command	fMRI_only	10	32	0.3125000000	0.2634560907
+observable_command	EEG_only	8	37	0.2162162162	0.3909348442
+observable_command	both_assessed	25	43	0.5813953488	0.3456090652
+observable_command	all	43	112	0.3839285714	NA
+observable_command	standardized	NA	NA	0.3677919841	NA

@@ -66,3 +66,5 @@ No part of this result establishes a hierarchy of consciousness, the source of a
 - [First design](../../phases/405205-415204.md) · [Final designs](../../phases/895205-905204.md) · [Numerical ledgers](ledgers) · [Offline explorer](Explorer.html)
 
 Prepared with AI assistance for Joe Lewis's UAD project. This is a computational design study. Independent replication and human validation remain open.
+
+[Continue to the silent-state study](../silent_state/README.md) for correlated failures, an explicit undecided outcome and phase 1,000,000.
