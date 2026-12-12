@@ -16,6 +16,81 @@ Here “alone” means no other ion shared the cluster label. Water is present i
 
 Thermal motion in water lets ions move apart and encounter one another again. The local arrangement of water affects how easily this happens. Independent molecular-dynamics work found that a water molecule coordinating both ions could lower the barrier to separation. This is a candidate physical route for an aqueous ion pair. The cluster labels alone cannot single it out for our 23 cases. [Yonetani, *Journal of Chemical Physics* (2015)](https://doi.org/10.1063/1.4927093)
 
+## Can a pair leave one group together and join a larger group?
+
+In the 23 selected reunions above, only two pairs first reunited in a group larger than the one just before their split. Both pairs separated into single ions. We therefore asked a different question across **all 2,001 snapshots** of the same salt-water simulation, including events outside that selection.
+
+We tracked sets of atom IDs. A fragment is a group of at least two ions that formed a proper subset of one group at the preceding snapshot. We followed each fragment until its membership first changed. For a match, all fragment members had to join exactly one pre-existing group that was larger than the fragment and contained no members of its original group.
+
+Of **511 departures**, 284 fragments split at the next membership change, 142 expanded with at least one former partner present, 84 expanded with entirely new partners, and one remained unchanged at the end. **Three** of the 84 met the full rule. All three fragments were pairs.
+
+| First frame apart → joined (ps from file start) | Pair IDs | Original size | Receiving group IDs just before joining | Combined size |
+|---|---|---:|---|---:|
+| 812 → 818 | 686, 699 | 7 | 670, 690, 704 | 5 |
+| 838 → 839 | 679, 688 | 3 | 670, 686, 699, 704 | 6 |
+| 847 → 854 | 681, 694 | 3 | 670, 686, 688, 699 | 6 |
+
+The receiving group was larger than the traveling pair in each case. Only the last two combined groups were larger than the original group. Every receiving group included ion 670, and the first pair appeared in both later receiving groups. These events overlap in one trajectory. They cannot establish a general transfer rate or a special role for ion 670.
+
+The observations show shared group membership at 1 ps intervals. A pair could separate and reunite between samples or connect through another ion. This exploratory check has no neural measurements and no readout of information or subjective experience.
+
+<details>
+<summary>Reproduce the fragment counts</summary>
+
+Run from the repository root with the pinned <code>aggregates.txt</code> linked above. The printed columns give the first frame apart, joining frame, original group, fragment and receiving group. Frame zero is simulation step 4,000,000.
+
+```sh
+PYTHONPATH=reproducibility/nacl_contacts python -B - /path/to/aggregates.txt <<'PY'
+from pathlib import Path
+from collections import defaultdict, Counter
+from hashlib import sha256
+from inputs import frames, HASHES
+import sys
+
+path = Path(sys.argv[1])
+assert sha256(path.read_bytes()).hexdigest() == HASHES["aggregates.txt"]
+groups = []
+for step, _, data in frames(path):
+    assert step == 4000000 + 1000 * len(groups)
+    by_label = defaultdict(set)
+    for atom, label in zip(data["id"], data["c_cc2"]):
+        by_label[int(label)].add(int(atom))
+    groups.append({a: frozenset(s) for s in by_label.values() for a in s})
+assert len(groups) == 2001
+counts = Counter()
+for i in range(1, len(groups)):
+    for part in set(groups[i].values()):
+        a = min(part)
+        parent = groups[i-1][a]
+        if len(part) < 2 or not part < parent:
+            continue
+        counts["departures"] += 1
+        j = i + 1
+        while j < len(groups) and groups[j][a] == part:
+            j += 1
+        if j == len(groups):
+            counts["end of file"] += 1
+            continue
+        dest = groups[j][a]
+        if not part < dest:
+            counts["split"] += 1
+            continue
+        added = dest - part
+        if added & parent:
+            counts["included former partners"] += 1
+            continue
+        counts["new partners only"] += 1
+        if len(dest) > len(parent):
+            counts["result larger than parent"] += 1
+        if groups[j-1][min(added)] == added and len(added) > len(part):
+            counts["one larger host"] += 1
+            print(i, j, sorted(parent), sorted(part), sorted(added))
+print(counts)
+PY
+```
+
+</details>
+
 ## What did a known pump record?
 
 Yasuda et al. supplied water-oxygen and protein-oxygen contact histories for an individual tracked release ion in each of two selected simulations of a rotary sodium pump. We retained the Phase 10058 definition of an interruption as three or more consecutive 1 ns samples with zero protein-oxygen contacts. Of 16 interruptions, 14 showed protein contact again before the trajectory ended (2 of 3 in run 5 and 12 of 13 in run 35). One interruption in each run was still in progress at the last sample. Multiple interruptions come from the same ion. The contacts are counted by category, so the receiving residue and whether it was the original binding site remain unknown. [Source study](https://doi.org/10.1038/s42003-026-11442-y) · [All 16 contact sequences](../results/ion_returns/pump_contact_returns.tsv)
