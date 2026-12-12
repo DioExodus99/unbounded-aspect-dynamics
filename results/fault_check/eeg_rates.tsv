@@ -1,0 +1,13 @@
+training	test	statistic	count	denominator	fraction	low	high
+report	report	error_detection	0	2	0.000000000000	0.000000000000	0.841886116992
+report	report	false_alarm	0	23	0.000000000000	0.000000000000	0.148185128915
+report	report	alarm_precision	0	0	NA	NA	NA
+report	no_report	error_detection	0	15	0.000000000000	0.000000000000	0.218019360911
+report	no_report	false_alarm	0	10	0.000000000000	0.000000000000	0.308497107819
+report	no_report	alarm_precision	0	0	NA	NA	NA
+no_report	report	error_detection	2	7	0.285714285714	0.036692566176	0.709579136263
+no_report	report	false_alarm	8	18	0.444444444444	0.215301507387	0.692428341001
+no_report	report	alarm_precision	2	10	0.200000000000	0.025210726327	0.556095462308
+no_report	no_report	error_detection	1	2	0.500000000000	0.012579117094	0.987420882906
+no_report	no_report	false_alarm	1	23	0.043478260870	0.001100168630	0.219486607453
+no_report	no_report	alarm_precision	1	2	0.500000000000	0.012579117094	0.987420882906

@@ -1,0 +1,22 @@
+{
+  "first": 6005205,
+  "last": 36005204,
+  "designs": 30000000,
+  "cases": 3000000000000,
+  "model_case_scores": 24000000000000,
+  "categories": 4800000000,
+  "block_count": 50,
+  "columns": [
+    "joint_minus_separate",
+    "joint_minus_pattern",
+    "absent_minus_separate",
+    "rare_minus_separate",
+    "absent_extra_false_minus_separate"
+  ],
+  "sha256": "d2a394c3077a6571650faef1903f3d77f6d93c7bef9593247c6075e86b4e064a",
+  "largest_accuracy_error": 0.030319140624999963,
+  "largest_coverage_error": 0.025118749999999967,
+  "max_chart_error": 6.661338147750939e-16,
+  "max_overall_null_gap": 1.3358566666177296e-06,
+  "null_flags": 0
+}

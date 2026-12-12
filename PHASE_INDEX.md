@@ -7346,3 +7346,9 @@ A published question-by-question table shows that an initially uninformative res
 [Results and EEG reanalysis](results/orientation/README.md) · [First block](phases/orientation/1005205-1105204.md) · [Phase 6,000,000 and final designs](phases/orientation/5905205-6005204.md) · [Plan, math and replay](reproducibility/orientation/README.md)
 
 Five million configurations share one simulation model. Three local references can agree or disagree in an informative way even when their common direction is unknown. A correction improved on the separate reference in 609,600 designs under the assumed fault. All those gains became losses when that fault was absent. In a separate EEG reanalysis, physical timing predictions depended on the calibration task. No silent person's experience was identified.
+
+## Phases 6,005,205–36,005,204 · When should a warning change a decision?
+
+[Results and EEG check](results/fault_check/README.md) · [First block](phases/fault_check/06005205-06605204.md) · [Last block](phases/fault_check/35405205-36005204.md) · [Methods and replay](reproducibility/fault_check/README.md) · [Interactive reader](results/fault_check/Explorer.html)
+
+In 30 million variants of one model, a warning helped identify paired errors. A total of 5,779,500 settings passed the initial joint test. All assumed zero false alarms. None preserved the clean-case score once the false-alarm probability rose by 6.25 percentage points. In earlier human EEG data, the proposed warning never improved the count of correct timing decisions across the four task comparisons. Experience remains unmeasured.

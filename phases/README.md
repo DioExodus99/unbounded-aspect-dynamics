@@ -1,6 +1,6 @@
 # UAD phase directory
 
-Start with the lowest phase at the top. Choose a range to see its records in numerical order. Earlier files retain their six-digit names. Starting at 905,205, category folders use seven-digit endpoints to keep the millionth experiment in order.
+Start with the lowest phase at the top. Choose a range to see its records in numerical order. Earlier files retain their six-digit names. Starting at 905,205, category folders use seven-digit endpoints to keep the millionth experiment in order. From 6,005,205 each endpoint has eight digits.
 
 [Project overview](../README.md)
 
@@ -558,3 +558,53 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [5,705,205–5,805,204](orientation/5705205-5805204.md) | Local 3 with separate at 18.75% |
 | [5,805,205–5,905,204](orientation/5805205-5905204.md) | Local 3 with separate at 25.00% |
 | [5,905,205–6,005,204](orientation/5905205-6005204.md) | Local 3 with separate at 31.25% |
+| [6,005,205–6,605,204](fault_check/06005205-06605204.md) | Target with local 1 at 6.25% |
+| [6,605,205–7,205,204](fault_check/06605205-07205204.md) | Target with local 1 at 12.50% |
+| [7,205,205–7,805,204](fault_check/07205205-07805204.md) | Target with local 1 at 18.75% |
+| [7,805,205–8,405,204](fault_check/07805205-08405204.md) | Target with local 1 at 25.00% |
+| [8,405,205–9,005,204](fault_check/08405205-09005204.md) | Target with local 1 at 31.25% |
+| [9,005,205–9,605,204](fault_check/09005205-09605204.md) | Target with local 2 at 6.25% |
+| [9,605,205–10,205,204](fault_check/09605205-10205204.md) | Target with local 2 at 12.50% |
+| [10,205,205–10,805,204](fault_check/10205205-10805204.md) | Target with local 2 at 18.75% |
+| [10,805,205–11,405,204](fault_check/10805205-11405204.md) | Target with local 2 at 25.00% |
+| [11,405,205–12,005,204](fault_check/11405205-12005204.md) | Target with local 2 at 31.25% |
+| [12,005,205–12,605,204](fault_check/12005205-12605204.md) | Target with local 3 at 6.25% |
+| [12,605,205–13,205,204](fault_check/12605205-13205204.md) | Target with local 3 at 12.50% |
+| [13,205,205–13,805,204](fault_check/13205205-13805204.md) | Target with local 3 at 18.75% |
+| [13,805,205–14,405,204](fault_check/13805205-14405204.md) | Target with local 3 at 25.00% |
+| [14,405,205–15,005,204](fault_check/14405205-15005204.md) | Target with local 3 at 31.25% |
+| [15,005,205–15,605,204](fault_check/15005205-15605204.md) | Target with separate at 6.25% |
+| [15,605,205–16,205,204](fault_check/15605205-16205204.md) | Target with separate at 12.50% |
+| [16,205,205–16,805,204](fault_check/16205205-16805204.md) | Target with separate at 18.75% |
+| [16,805,205–17,405,204](fault_check/16805205-17405204.md) | Target with separate at 25.00% |
+| [17,405,205–18,005,204](fault_check/17405205-18005204.md) | Target with separate at 31.25% |
+| [18,005,205–18,605,204](fault_check/18005205-18605204.md) | Local 1 with local 2 at 6.25% |
+| [18,605,205–19,205,204](fault_check/18605205-19205204.md) | Local 1 with local 2 at 12.50% |
+| [19,205,205–19,805,204](fault_check/19205205-19805204.md) | Local 1 with local 2 at 18.75% |
+| [19,805,205–20,405,204](fault_check/19805205-20405204.md) | Local 1 with local 2 at 25.00% |
+| [20,405,205–21,005,204](fault_check/20405205-21005204.md) | Local 1 with local 2 at 31.25% |
+| [21,005,205–21,605,204](fault_check/21005205-21605204.md) | Local 1 with local 3 at 6.25% |
+| [21,605,205–22,205,204](fault_check/21605205-22205204.md) | Local 1 with local 3 at 12.50% |
+| [22,205,205–22,805,204](fault_check/22205205-22805204.md) | Local 1 with local 3 at 18.75% |
+| [22,805,205–23,405,204](fault_check/22805205-23405204.md) | Local 1 with local 3 at 25.00% |
+| [23,405,205–24,005,204](fault_check/23405205-24005204.md) | Local 1 with local 3 at 31.25% |
+| [24,005,205–24,605,204](fault_check/24005205-24605204.md) | Local 1 with separate at 6.25% |
+| [24,605,205–25,205,204](fault_check/24605205-25205204.md) | Local 1 with separate at 12.50% |
+| [25,205,205–25,805,204](fault_check/25205205-25805204.md) | Local 1 with separate at 18.75% |
+| [25,805,205–26,405,204](fault_check/25805205-26405204.md) | Local 1 with separate at 25.00% |
+| [26,405,205–27,005,204](fault_check/26405205-27005204.md) | Local 1 with separate at 31.25% |
+| [27,005,205–27,605,204](fault_check/27005205-27605204.md) | Local 2 with local 3 at 6.25% |
+| [27,605,205–28,205,204](fault_check/27605205-28205204.md) | Local 2 with local 3 at 12.50% |
+| [28,205,205–28,805,204](fault_check/28205205-28805204.md) | Local 2 with local 3 at 18.75% |
+| [28,805,205–29,405,204](fault_check/28805205-29405204.md) | Local 2 with local 3 at 25.00% |
+| [29,405,205–30,005,204](fault_check/29405205-30005204.md) | Local 2 with local 3 at 31.25% |
+| [30,005,205–30,605,204](fault_check/30005205-30605204.md) | Local 2 with separate at 6.25% |
+| [30,605,205–31,205,204](fault_check/30605205-31205204.md) | Local 2 with separate at 12.50% |
+| [31,205,205–31,805,204](fault_check/31205205-31805204.md) | Local 2 with separate at 18.75% |
+| [31,805,205–32,405,204](fault_check/31805205-32405204.md) | Local 2 with separate at 25.00% |
+| [32,405,205–33,005,204](fault_check/32405205-33005204.md) | Local 2 with separate at 31.25% |
+| [33,005,205–33,605,204](fault_check/33005205-33605204.md) | Local 3 with separate at 6.25% |
+| [33,605,205–34,205,204](fault_check/33605205-34205204.md) | Local 3 with separate at 12.50% |
+| [34,205,205–34,805,204](fault_check/34205205-34805204.md) | Local 3 with separate at 18.75% |
+| [34,805,205–35,405,204](fault_check/34805205-35405204.md) | Local 3 with separate at 25.00% |
+| [35,405,205–36,005,204](fault_check/35405205-36005204.md) | Local 3 with separate at 31.25% |

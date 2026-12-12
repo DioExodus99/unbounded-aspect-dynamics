@@ -1,0 +1,47 @@
+rule	flag_off	flag_on	designs
+joint sphere	KKKK	IIII	13528200
+joint sphere	KKKK	KKKK	12824400
+joint sphere	KKKK	KIII	965400
+joint sphere	KKKK	KIKI	569200
+joint sphere	KKKK	KIIK	569200
+joint sphere	KKKK	KKII	569200
+joint sphere	KKKK	KIKK	186400
+joint sphere	KKKK	KKIK	186400
+joint sphere	KKKK	KKKI	186400
+joint sphere	KIKK	IIII	82200
+joint sphere	KKIK	IIII	82200
+joint sphere	KKKI	IIII	82200
+joint sphere	KIKK	KIII	20600
+joint sphere	KKIK	KIII	20600
+joint sphere	KKKI	KIII	20600
+joint sphere	KIKK	KIKI	11200
+joint sphere	KIKK	KIIK	11200
+joint sphere	KKIK	KKII	11200
+joint sphere	KKIK	KIIK	11200
+joint sphere	KKKI	KKII	11200
+joint sphere	KKKI	KIKI	11200
+joint sphere	KIKI	IIII	10000
+joint sphere	KIIK	IIII	10000
+joint sphere	KKII	IIII	10000
+joint sphere	KIKI	KIKI	2000
+joint sphere	KIIK	KIIK	2000
+joint sphere	KKII	KKII	2000
+joint sphere	KIKK	KIKK	400
+joint sphere	KKKK	KIDI	400
+joint sphere	KKKK	KIID	400
+joint sphere	KKIK	KKIK	400
+joint sphere	KKKK	KDII	400
+joint sphere	KKKI	KKKI	400
+joint sphere	KKKK	KIKD	200
+joint sphere	KKKK	KIDK	200
+joint sphere	KKKK	KKID	200
+joint sphere	KKKK	KDIK	200
+joint sphere	KKKK	KKDI	200
+joint sphere	KKKK	KDKI	200
+guarded	KKKK	KKKK	29016600
+guarded	KKKK	KIKK	280600
+guarded	KKKK	KKIK	280600
+guarded	KKKK	KKKI	280600
+guarded	KKKK	KIKI	47200
+guarded	KKKK	KIIK	47200
+guarded	KKKK	KKII	47200

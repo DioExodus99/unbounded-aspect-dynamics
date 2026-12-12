@@ -81,3 +81,5 @@ We also tried learning when to reverse the spatial vote using the three amplitud
 - [Primary ledgers](ledger) · [Checksums](checksums.tsv) · [Null flags](null_flags.tsv) · [Audit](audit.json) · [Offline viewer](Explorer.html)
 
 Prepared with AI assistance for Joe Lewis's UAD project. The findings describe a mathematical model and a secondary analysis of human data. They do not establish a consciousness detector in humans or AI.
+
+[Next study · Can a warning tell us when to stop correcting?](../fault_check/README.md)

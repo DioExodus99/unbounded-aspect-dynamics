@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UAD · Testing a warning</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3eb;color:#152f3b;font:16px/1.48 system-ui,sans-serif}main{margin:auto;width:min(930px,94%);padding:30px 0}
+h1{font:normal clamp(2.3rem,6vw,3.5rem)/1.07 Georgia;margin:.25em 0;letter-spacing:-.04em}h2{font-size:1.24rem;margin:6px 0 14px}p{margin:.65em 0}section{padding:clamp(14px,3vw,24px);border-radius:12px;border:1px solid #deddd6;background:white;margin:16px 0}
+label,header,small{font-weight:bold;color:#1b625b}header,small{letter-spacing:.07em;text-transform:uppercase;font-size:.79rem}
+button,input{padding:.56em .72em;font:inherit;border:1px solid #28665d;border-radius:6px}button{cursor:pointer;background:#14554e;color:white;font-weight:bold}button:hover{background:#227e73}button:disabled{background:#637c80}input[type=number]{max-width:8em}form{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:16px 0}
+.scroll{overflow:auto}table{border-collapse:collapse;font-size:.9rem;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px;border-bottom:1px solid #e3e6e8}td:first-child,th:first-child{text-align:left}th{font-size:.82em}
+tr:nth-child(2) td{background:#e3f4ec}tr:nth-child(4) td{background:#fbe8d8}
+.note{font-size:.89rem;color:#46616c}output{font-size:1.4rem;font-weight:bold;color:#194d46}input[type=range]{accent-color:#086454;width:100%;padding:0}summary{cursor:pointer;font-weight:bold}
+.row{display:grid;grid-template-columns:minmax(100px,24%) 1fr;gap:8px;align-items:center;margin:12px 0}
+.track{background:#edf1f1;position:relative;border-radius:4px}.track:after{content:'';position:absolute;height:105%;top:-2%;left:50%;border-left:1px dashed #1b2b35}.bar{height:30px;background:#12685d;border-radius:4px}.number{position:absolute;right:2px;top:2px;background:#fff;padding:0 4px;font-weight:650}
+</style>
+<main><header>UAD · 6,005,205 to 36,005,204</header>
+<h1>When should a warning change a decision?</h1>
+<p>Try a model with three local clues, a separate reference and a warning that a pair of readings flipped together. The warning can be wrong. The underlying state is known only in the simulation.</p>
+<form id="select"><label for="phase">Phase</label><input id="phase" type="number" required min="6005205" max="36005204" value="10000000"><button>Replay</button><button id="prev" type="button">← Previous</button><button id="next" type="button">Next →</button></form>
+<p class="note">Try phase 6,614,695 for a correction made without a warning or 36,005,204 for the final design.</p>
+<div id="record"></div>
+<section><h2>Remove the shared problem</h2>
+<p>In this comparison the pair has stopped flipping. Keep the decision rule fixed and see what happens when a warning is raised in error.</p>
+<label for="rate">False alerts per 100 clean cases · <span id="rateValue"></span></label>
+<input type="range" id="rate" min="0" max="25" value="6.25" step=".0625">
+<div id="comparison"></div>
+<p class="note">Percentages here are exact model averages. When no fault is present, the separate vote has the same reliability in every group. Inverting it can only lower that score.</p></section>
+<section id="scores"></section><details><summary>Reading the eight methods</summary>
+<p>Separate leaves the reference alone. Pattern checks disagreement. Alarm uses only the warning. Flip changes every flagged case if the affected pair can change the vote. Independent treats alarm and pattern as independent given correctness. Joint uses both together. Guarded changes only flagged votes that would still look wrong under lower sensitivity, a rarer problem and more false alarms. Agreement defers when the two rules disagree.</p>
+<p>Correct gives one, incorrect gives zero, ties and deferrals earn half. All methods see the same cases. The neutral control removes useful information. The labels are hypothetical and do not indicate anyone’s mental state.</p></details>
+<p class="note">Each replay generates 100,000 joint cases. Runs offline in browsers that support BigInt. No network or sign-in required.</p></main>
+<script>
+const $=id=>document.getElementById(id),N=Array.from({length:16},(_,x)=>x),pct=v=>(v*100).toFixed(3)+'%',sum=a=>a.reduce((a,b)=>a+b,0);
+const names=['target','local 1','local 2','local 3','separate reference'],pairs=[],masks=[4,1,2,3,4],mon=[[.5,0],[.75,0],[.9375,0],[.75,1/64],[.75,1/16],[.75,3/16]];
+for(let u=0;u<5;u++)for(let v=u+1;v<5;v++)pairs.push([u,v]);
+function solve(n){
+ let id=n-6005205,f=Math.floor(id/600000),pnum=Math.floor(f/5),pair=pairs[pnum],d=(1+f%5)/16;
+ let p=String(id%100000).padStart(5,'0').split('').map(x=>(34+3*Number(x))/64);
+ let [s,r]=mon[Math.floor(id/100000)%6],h=p[0]*p[4]+(1-p[0])*(1-p[4]);
+ let odd=[0,0,0,0];
+ for(let k=0;k<8;k++){
+  let w=1;
+  for(let j=0;j<3;j++)w*=((k>>j)&1)?p[j+1]:1-p[j+1];
+  odd[Math.min(k,7-k)]+=w;
+ }
+ const B=Array.from({length:8},(_,j)=>odd[j%4]*(j&4?h:1-h));
+ const mask=pair=>masks[pair[0]]^masks[pair[1]],delta=mask(pair);
+ const T=B.map((x,j)=>B[j^delta]),alt=B.map((x,j)=>sum(pairs.map((pr,i)=>i===pnum?0:B[j^mask(pr)]))/9);
+ function scene(rate,sens,fp,event=T){
+  return N.map(k=>B[k%8]*(1-rate)*(k>=8?fp:1-fp)+event[k%8]*rate*(k>=8?sens:1-sens));
+ }
+ let orig=scene(d,s,r),z=d*s+(1-d)*r;
+ let worlds=[orig,scene(0,s,r),scene(d/8,s,r),scene(0,s,r+1/16),scene(d,s/2,r),scene(d,z,z),scene(d,s,r,alt),scene(d,s,r+1/16),N.map(k=>orig[k^4]),N.map(k=>(orig[k]+orig[k^4])/2)];
+ let stress=scene(d/8,s/2,r+1/16);
+ function better(wrong,good){return good+wrong===0?1:Math.sign(good-wrong)}
+ const total=flag=>sum(orig.filter((x,i)=>(i&4)===flag));
+ const acts=B.map((_,j)=>{
+  const flag=j>=4?8:0,k=j%4,t=flag+k;
+  const group=b=>orig[k+b]+orig[k+b+8];
+  const alarm=b=>sum(orig.slice(flag+b,flag+b+4));
+  const joint=better(orig[t],orig[t+4]),guard=(flag&&joint===-1&&stress[t]>stress[t+4])?-1:1;
+  return [1,better(group(0),group(4)),better(alarm(0),alarm(4)),(flag&&(delta&4))?-1:1,
+    better(group(0)*alarm(0)*total(4),group(4)*alarm(4)*total(0)),joint,guard,joint===guard?guard:0];
+ });
+ const evaluate=(v,coverage=false)=>B.map((_,m)=>sum(v.map((mass,k)=>{
+   let a=acts[(k>=8?4:0)+k%4][m];
+   return mass*(coverage?Math.abs(a):.5+.5*a*(k&4?1:-1))
+ })));
+ const M=(1n<<64n)-1n,G=0x9e3779b97f4a7c15n;
+ let counter=(0x9469f633385b7c0dn+BigInt(id*50000)*G)&M;
+ let hist=[],exact=[],rows=[],cover=[],ec=[];
+ for(const v of worlds){
+  let accum=0,cuts=v.map(x=>Math.floor((accum+=x)*2147483648)),bins=N.map(()=>0);
+  function tally(u){let j=0;while(j<15&&cuts[j]<=u)j++;bins[j]++}
+  for(let i=0;i<5000;i++){
+   counter=(counter+G)&M;
+   let x=((counter^(counter>>30n))*0xbf58476d1ce4e5b9n)&M;
+   x=((x^(x>>27n))*0x94d049bb133111ebn)&M;x=x^(x>>31n);
+   tally(Number(x&2147483647n));tally(Number((x>>32n)&2147483647n));
+  }
+  hist.push(bins);exact.push(evaluate(v));ec.push(evaluate(v,true));
+  rows.push(evaluate(bins).map(x=>x/10000));cover.push(evaluate(bins,true).map(x=>x/10000));
+ }
+ return {n,p,d,s,r,pair,orig,acts,exact,rows,hist,cover,ec,clean:u=>evaluate(scene(0,s,u))}
+}
+let cur;
+function update(){
+ let u=Number($('rate').value)/100,v=cur.clean(u);
+ $('rateValue').textContent=(100*u).toFixed(4);
+ function bar(t,x,c){return '<div class="row"><strong>'+t+'</strong><div class="track"><div class="bar" style="width:'+pct(x)+';background:'+c+'"></div><span class="number">'+pct(x)+'</span></div></div>'}
+ $('comparison').innerHTML=bar('Separate',v[0],'#585498')+bar('Joint',v[5],'#0e675b')+bar('Guarded',v[6],'#ad552d')+'<p>The joint rule costs <b>'+((v[0]-v[5])*100).toFixed(4)+' percentage points</b> here.</p>';
+}
+function draw(showExact){
+ let settings=['Original','Absent','Rare','Absent + false alerts','Lower sensitivity','Unrelated alarm','Wrong pair','More false alerts','Reversed vote','Null'];
+ let data=showExact?cur.exact:cur.rows,coverage=showExact?cur.ec:cur.cover;
+ $('scores').innerHTML='<h2>Eight rules on the same cases</h2><button id="mode">'+(showExact?'Show simulation':'Show exact results')+'</button><p class="note">'+(showExact?'Exact percentages from all 16 possible outcomes.':'Sampled percentages from 10,000 cases per condition.')+'</p><div class="scroll"><table><thead><tr><th>Condition</th>'+['Separate','Pattern','Alarm','Flip','Independent','Joint','Guarded','Agreement'].map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+data.map((r,k)=>'<tr><td>'+settings[k]+'</td>'+r.map(v=>'<td>'+(100*v).toFixed(3)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p>In the original condition joint decided in '+pct(coverage[0][5])+' of cases. Agreement decided in '+pct(coverage[0][7])+'.</p>';
+ $('mode').onclick=()=>draw(!showExact);
+}
+function play(n){
+ n=Math.max(6005205,Math.min(36005204,n));cur=solve(n);
+ $('phase').value=n;$('prev').disabled=n===6005205;$('next').disabled=n===36005204;
+ const {p,d,s,r,pair,orig,acts,exact}=cur;
+ let rows=acts.map((row,j)=>{
+  let k=j>=4?j+4:j;
+  return '<tr><td>'+['All agree','Local 1 differs','Local 2 differs','Local 3 differs'][j%4]+'</td><td>'+(j<4?'Off':'On')+'</td><td>'+pct(orig[k+4])+'</td><td>'+pct(orig[k])+'</td><td>'+['Invert','Defer','Keep'][1+row[5]]+'</td></tr>'
+ });
+ $('record').innerHTML='<section><small>Phase '+n.toLocaleString('en-US')+' · 100,000 cases</small><h2>'+names[pair[0]]+' and '+names[pair[1]]+' flip together in '+pct(d)+' of cases</h2><p>The flag detects '+pct(s)+' of those events and triggers in '+pct(r)+' of unaffected cases. Before the paired flip, the five reliabilities are '+p.map(pct).join(', ')+'.</p><p>The joint rule scores <b>'+pct(exact[0][5])+'</b> in expectation, compared with '+pct(exact[0][1])+' for disagreement alone.</p><div class="scroll"><table><thead><tr><th>Local pattern</th><th>Flag</th><th>Separate right</th><th>Separate wrong</th><th>Joint rule</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div><p class="note">Expected shares of all cases. A pattern with no probability in training keeps the original vote.</p></section>';
+ $('rate').value=r*100+6.25;update();draw(false);
+}
+$('rate').oninput=update;
+$('select').onsubmit=e=>{e.preventDefault();play(+$('phase').value)};
+$('prev').onclick=()=>play(cur.n-1);$('next').onclick=()=>play(cur.n+1);
+play(10000000)
+</script></html>

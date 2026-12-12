@@ -1,0 +1,5 @@
+training	test	min_net	max_net	losses	ties	gains	min_alerts	max_alerts
+report	report	0	0	0	15	0	0	0
+report	no_report	0	0	0	15	0	0	0
+no_report	report	-6	6	11	3	1	0	10
+no_report	no_report	-2	0	4	11	0	0	5
