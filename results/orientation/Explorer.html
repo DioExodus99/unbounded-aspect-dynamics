@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UAD · When does disagreement help?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3eb;color:#152f3b;font:16px/1.48 system-ui,sans-serif}main{margin:auto;width:min(930px,94%);padding:30px 0}
+h1{font:normal clamp(2.3rem,6vw,3.5rem)/1.07 Georgia;margin:.25em 0;letter-spacing:-.04em}h2{font-size:1.24rem;margin:6px 0 14px}p{margin:.65em 0}section{padding:clamp(14px,3vw,24px);border-radius:12px;border:1px solid #deddd6;background:white;margin:16px 0}
+label,header,small{font-weight:bold;color:#1b625b}header,small{letter-spacing:.07em;text-transform:uppercase;font-size:.79rem}
+button,input{padding:.56em .72em;font:inherit;border:1px solid #28665d;border-radius:6px}button{cursor:pointer;background:#14554e;color:white;font-weight:bold}button:hover{background:#227e73}button:disabled{background:#637c80}input[type=number]{max-width:8em}form{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:16px 0}
+.scroll{overflow:auto}table{border-collapse:collapse;font-size:.9rem;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px;border-bottom:1px solid #e3e6e8}td:first-child,th:first-child{text-align:left}th{font-size:.82em}
+tr:nth-child(7) td{background:#e3f4ec}tr:nth-child(9) td{background:#fbe8d8}
+.note{font-size:.89rem;color:#46616c}output{font-size:1.4rem;font-weight:bold;color:#194d46}input[type=range]{accent-color:#086454;width:100%;padding:0}summary{cursor:pointer;font-weight:bold}
+.row{display:grid;grid-template-columns:minmax(100px,24%) 1fr;gap:8px;align-items:center;margin:12px 0}
+.track{background:#edf1f1;position:relative;border-radius:4px}.track:after{content:'';position:absolute;height:105%;top:-2%;left:50%;border-left:1px dashed #1b2b35}.bar{height:30px;background:#12685d;border-radius:4px}.number{position:absolute;right:2px;top:2px;background:#fff;padding:0 4px;font-weight:650}
+</style>
+<main><header>UAD · 1,005,205 through 6,005,204</header>
+<h1>When does disagreement help?</h1>
+<p>Three local clues can reverse together. A fourth clue is supposed to tell us which way is right. Does the pattern of disagreement warn us when that fourth clue fails?</p>
+<form id="select"><label for="phase">Phase</label><input type="number" id="phase" value="6000000" min="1005205" max="6005204" required><button>Replay</button><button type="button" id="prev">← Previous</button><button type="button" id="next">Next →</button></form>
+<div id="record"></div>
+<section><h2>Change the assumed error</h2>
+<label for="rate">Chance the two channels flip together · <span id="p"></span></label>
+<input type="range" id="rate" min="0" max="100" step="1" value="100">
+<div id="response"></div><p class="note">Slide left to remove the shared error. The decision rules stay fixed. These scores average over every possible record.</p></section>
+<section id="scores"></section>
+<details><summary>How to read these rules</summary>
+<p>Separate uses just the fourth reference. Ordinary fits the average votes by squared error. Local counts the first three signs. Independent combines four individual likelihoods. Marginal sphere adds square-root scores. Joint uses the entire vote pattern. Symmetric averages the two possible local directions before comparing their square-root profiles. Agreement decides only if both directions favor the same label.</p>
+<p>A tie or deferral earns half credit. The control makes the labels indistinguishable. The generator represents 5,000 cases of each label in each condition. Each case uses one joint draw for the four comparisons implied by five readings. Reference reliability is hypothetical.</p></details>
+<p class="note">Offline simulator · no network calls · requires BigInt support · no human labels</p></main>
+<script>
+const $=id=>document.getElementById(id), pct=n=>(n*100).toFixed(2)+'%', names=['target','local 1','local 2','local 3','separate reference'];
+const pairs=[],K=Array.from({length:16},(_,k)=>k),bits=[1,2,4,8],point=(k,m)=>(k&m)?1:-1,sum=a=>a.reduce((s,v)=>s+v,0),sign=x=>Math.abs(x)<1e-12?0:Math.sign(x);
+for(let a=0;a<4;a++)for(let b=a+1;b<5;b++)pairs.push([a,b]);
+function solve(n){
+ let ix=n-1005205,f=Math.floor(ix/100000),pair=pairs[Math.floor(f/5)],d=(1+f%5)/16;
+ let p=String(ix%100000).padStart(5,'0').split('').map(z=>(34+3*Number(z))/64);
+ const masks=[15,1,2,4,8],delta=masks[pair[0]]^masks[pair[1]];
+ let base=K.map(()=>0),copy=base.slice(),top=bits[p.slice(1,4).indexOf(Math.max(...p.slice(1,4)))];
+ for(let k=0;k<32;k++){
+   let t=1;for(let j=0;j<5;j++)t*=k&(1<<j)?p[j]:1-p[j];
+   let i=(k>>1)^((k&1)?0:15);base[i]+=t;copy[(i&8)+7*(i&1)]+=t;
+ }
+ const flip=(v,h)=>K.map(k=>(1-h)*v[k]+h*v[k^delta]);
+ let q=flip(base,d),rev=K.map(k=>q[k^7]);
+ let dist=[q,base,flip(base,d+.125),flip(K.map(k=>(base[k]+base[k^top])/2),d),flip(copy,d),
+  K.map(k=>.75*q[k]+.25*rev[k]),rev,K.map(k=>.625*rev[k]+.375*q[k^15]),K.map(k=>q[k^15]),K.map(k=>(q[k]+q[k^15])/2)];
+ let r=bits.map(b=>sum(q.filter((x,k)=>k&b))),actions=K.map(k=>{
+   let joint=sign(q[k]-q[k^15]),alt=sign(rev[k]-rev[k^15]);
+   let score=fn=>sign(sum(r.map((u,j)=>point(k,bits[j])*fn(u))));
+   return [point(k,8),score(v=>2*v-1),sign(sum(bits.slice(0,3).map(b=>point(k,b)))),
+    score(v=>Math.log(v/(1-v))),score(v=>Math.sqrt(v)-Math.sqrt(1-v)),joint,
+    sign(q[k]+rev[k]-q[k^15]-rev[k^15]),joint===alt?joint:0];
+ });
+ const mask=(1n<<64n)-1n,G=0x9e3779b97f4a7c15n;
+ let z=(0x873ce8f732c94159n+BigInt(ix*50000)*G)&mask,rows=[],exact=[],hist=[],coverage=[];
+ for(let v of dist){
+   let total=0,cuts=v.map(x=>Math.floor((total+=x)*2147483648)),bins=K.map(()=>0);
+   function tally(u){let i=0;while(i<15&&cuts[i]<=u)i++;bins[i]++}
+   for(let j=0;j<5000;j++){
+     z=(z+G)&mask;
+     let x=((z^(z>>30n))*0xbf58476d1ce4e5b9n)&mask;
+     x=((x^(x>>27n))*0x94d049bb133111ebn)&mask;
+     x=x^(x>>31n);
+     tally(Number(x&2147483647n));tally(Number((x>>32n)&2147483647n));
+   }
+   hist.push(bins);
+   let eight=Array.from({length:8},(_,i)=>i);
+   rows.push(eight.map(m=>.5+sum(K.map(k=>bins[k]*actions[k][m]))/20000));
+   exact.push(eight.map(m=>.5+.5*sum(K.map(k=>v[k]*actions[k][m]))));
+   coverage.push(eight.map(m=>sum(K.map(k=>bins[k]*Math.abs(actions[k][m])))/10000));
+ }
+ return {n,p,pair,d,rows,exact,hist,coverage,q}
+}
+let current;
+function update(){
+ let t=+$('rate').value/100;
+ let e=current.exact;
+ let score=m=>t*e[0][m]+(1-t)*e[1][m];
+ let a=score(6),b=score(0),diff=(a-b)*100;
+ $('p').textContent=pct(t*current.d);
+ function bar(label,x,c){return '<div class="row"><strong>'+label+'</strong><div class="track"><div class="bar" style="width:'+pct(x)+';background:'+c+'"></div><span class="number">'+pct(x)+'</span></div></div>'}
+ $('response').innerHTML=bar('Symmetric',a,'#146859')+bar('Separate',b,'#585498')+'<p><b>'+diff.toFixed(3)+' percentage points</b> relative to using the separate clue by itself.</p>'
+}
+function draw(ex){
+ let worlds=['Original','No paired flip','More paired flips','Best local lost','Copied locals','Partial reversal','Local reversal','Weaker separate','All reversed','Null'];
+ let data=ex?current.exact:current.rows;
+ $('scores').innerHTML='<h2>All ten conditions · percent correct</h2><button id="mode">'+(ex?'Show sampled scores':'Show exact expectations')+'</button><p class="note">'+(ex?'Exact scores over all 16 possible comparison records.':'10,000 simulated cases per row. Each rule sees the same cases.')+'</p><div class="scroll"><table><thead><tr><th>Condition</th>'+['Separate','Ordinary','Local','Independent','Marginal','Joint','Symmetric','Agreement'].map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+data.map((r,k)=>'<tr><td>'+worlds[k]+'</td>'+r.map(v=>'<td>'+(100*v).toFixed(2)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p>Original decision coverage in the sample was '+pct(current.coverage[0][6])+' for symmetric and '+pct(current.coverage[0][7])+' for agreement.</p>';
+ $('mode').onclick=()=>draw(!ex)
+}
+function play(n){
+ n=Math.max(1005205,Math.min(6005204,n));
+ current=solve(n);let {p,d,pair,q,exact}=current;
+ $('phase').value=n;$('prev').disabled=n===1005205;$('next').disabled=n===6005204;$('rate').value=100;
+ let rows=['All three agree','Local 1 differs','Local 2 differs','Local 3 differs'].map((label,k)=>{
+   let good=q[8+k]+q[15-k],bad=q[k]+q[7-k];
+   return '<tr><td>'+label+'</td><td>'+pct(good)+'</td><td>'+pct(bad)+'</td><td>'+(good>bad?'Keep':good<bad?'Reverse':'Defer')+'</td></tr>'
+ });
+ $('record').innerHTML='<section><small>Phase '+n.toLocaleString('en-US')+' · 100,000 simulated cases</small><h2>'+names[pair[0]]+' and '+names[pair[1]]+' flip together '+pct(d)+' of the time</h2><p>Before the shared error, the five reliability settings in order are '+p.map(pct).join(', ')+'.</p><p>The symmetric rule asks which local clue differs. That relationship survives even when all three change direction.</p><div class="scroll"><table><thead><tr><th>Pattern</th><th>Separate right</th><th>Separate wrong</th><th>Action</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div><p class="note">Entries are shares of all cases. The larger column determines what to do with the separate vote.</p></section>';
+ update();draw(false)
+}
+$('rate').oninput=update;
+$('select').onsubmit=e=>{e.preventDefault();play(+$('phase').value)};
+$('prev').onclick=()=>play(current.n-1);$('next').onclick=()=>play(current.n+1);
+play(6000000)
+</script></html>

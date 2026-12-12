@@ -25,7 +25,7 @@ Append new batches to the [phase directory](phases/README.md) in ascending order
 
 ## Standing experimental format from phase 905,205
 
-Joe Lewis requests the full experiment format for each future UAD phase. See the [millionth experiment](phases/silent_state/Million.md) and its [replay instructions](reproducibility/silent_state/README.md).
+Joe Lewis requests the full experiment format for each future UAD phase. Starting at phase 1,005,205, the default requested increment is 5,000,000 phases per batch unless a different size is specified. Count only runs completed and verified. Keep the difference between cases, design variants and independent evidence explicit. See the [millionth experiment](phases/silent_state/Million.md) and its [replay instructions](reproducibility/silent_state/README.md), along with the [five-million design release](reproducibility/orientation/README.md).
 
 1. State a distinct question and at least two competing explanations. Specify what would change the conclusion. Freeze the plan and decision thresholds before scoring. Identify prior knowledge and later exploratory additions.
 2. For each computational phase, run a complete experiment with at least 100,000 independently indexed simulated cases, a reference, multiple readings, paired stress comparisons, shared failures or dependence checks and an indistinguishable negative control. Declare shared assumptions, families and settings. A single equation, case, wording change, sensitivity row or unrun proposal does not earn a phase number.

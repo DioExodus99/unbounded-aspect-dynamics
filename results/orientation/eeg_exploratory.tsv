@@ -1,0 +1,17 @@
+training	test	pattern	train_n	train_map_right	invert	test_n	test_map_right
+report	report	0	10	8	False	15	13
+report	report	1	0	0	False	0	0
+report	report	2	5	4	False	10	10
+report	report	3	0	0	False	0	0
+no_report	report	0	8	6	False	0	0
+no_report	report	1	1	0	True	10	8
+no_report	report	2	2	1	False	0	0
+no_report	report	3	4	3	False	15	10
+report	no_report	0	10	8	False	7	2
+report	no_report	1	0	0	False	3	1
+report	no_report	2	5	4	False	2	1
+report	no_report	3	0	0	False	13	6
+no_report	no_report	0	8	6	False	13	13
+no_report	no_report	1	1	0	True	2	1
+no_report	no_report	2	2	1	False	3	2
+no_report	no_report	3	4	3	False	7	7

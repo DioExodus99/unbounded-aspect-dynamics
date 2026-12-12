@@ -4,7 +4,7 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
-[Browse phases 1–1,005,204 from lowest to highest](phases/README.md)
+[Browse phases 1–6,005,204 from lowest to highest](phases/README.md)
 
 ## Research fields and discoverability
 
@@ -442,3 +442,9 @@ The counting unit changes here. Each phase is a simulated five-observation exper
 [Evidence and limits](results/silent_state/README.md) · [Phase 1,000,000](phases/silent_state/Million.md) · [First block](phases/silent_state/0905205-0915204.md) · [Final block](phases/silent_state/0995205-1005204.md) · [Code and proof](reproducibility/silent_state/README.md)
 
 A published question-by-question table shows that an initially uninformative response can be followed by either a yes or a no. In 100,000 further computational experiments with 100,000 cases each, two silent worlds exchanged the meanings of all surviving observations. No fixed decision rule can guarantee better than chance across that pair. The premise is a deliberately hard model test. The direction of real human signals remains an empirical question.
+
+## Phases 1,005,205–6,005,204 · When can disagreement help?
+
+[Results and EEG reanalysis](results/orientation/README.md) · [First block](phases/orientation/1005205-1105204.md) · [Phase 6,000,000 and final designs](phases/orientation/5905205-6005204.md) · [Plan, math and replay](reproducibility/orientation/README.md)
+
+Five million configurations share one simulation model. Three local references can agree or disagree in an informative way even when their common direction is unknown. A correction improved on the separate reference in 609,600 designs under the assumed fault. All those gains became losses when that fault was absent. In a separate EEG reanalysis, physical timing predictions depended on the calibration task. No silent person's experience was identified.

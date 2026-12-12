@@ -508,3 +508,53 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [975,205–985,204](silent_state/0975205-0985204.md) | Joint failure of temporal trace and open recall |
 | [985,205–995,204](silent_state/0985205-0995204.md) | Joint failure of temporal trace and directed question |
 | [995,205–1,005,204](silent_state/0995205-1005204.md) | Joint failure of open recall and directed question |
+| [1,005,205–1,105,204](orientation/1005205-1105204.md) | Target with local 1 at 6.25% |
+| [1,105,205–1,205,204](orientation/1105205-1205204.md) | Target with local 1 at 12.50% |
+| [1,205,205–1,305,204](orientation/1205205-1305204.md) | Target with local 1 at 18.75% |
+| [1,305,205–1,405,204](orientation/1305205-1405204.md) | Target with local 1 at 25.00% |
+| [1,405,205–1,505,204](orientation/1405205-1505204.md) | Target with local 1 at 31.25% |
+| [1,505,205–1,605,204](orientation/1505205-1605204.md) | Target with local 2 at 6.25% |
+| [1,605,205–1,705,204](orientation/1605205-1705204.md) | Target with local 2 at 12.50% |
+| [1,705,205–1,805,204](orientation/1705205-1805204.md) | Target with local 2 at 18.75% |
+| [1,805,205–1,905,204](orientation/1805205-1905204.md) | Target with local 2 at 25.00% |
+| [1,905,205–2,005,204](orientation/1905205-2005204.md) | Target with local 2 at 31.25% |
+| [2,005,205–2,105,204](orientation/2005205-2105204.md) | Target with local 3 at 6.25% |
+| [2,105,205–2,205,204](orientation/2105205-2205204.md) | Target with local 3 at 12.50% |
+| [2,205,205–2,305,204](orientation/2205205-2305204.md) | Target with local 3 at 18.75% |
+| [2,305,205–2,405,204](orientation/2305205-2405204.md) | Target with local 3 at 25.00% |
+| [2,405,205–2,505,204](orientation/2405205-2505204.md) | Target with local 3 at 31.25% |
+| [2,505,205–2,605,204](orientation/2505205-2605204.md) | Target with separate at 6.25% |
+| [2,605,205–2,705,204](orientation/2605205-2705204.md) | Target with separate at 12.50% |
+| [2,705,205–2,805,204](orientation/2705205-2805204.md) | Target with separate at 18.75% |
+| [2,805,205–2,905,204](orientation/2805205-2905204.md) | Target with separate at 25.00% |
+| [2,905,205–3,005,204](orientation/2905205-3005204.md) | Target with separate at 31.25% |
+| [3,005,205–3,105,204](orientation/3005205-3105204.md) | Local 1 with local 2 at 6.25% |
+| [3,105,205–3,205,204](orientation/3105205-3205204.md) | Local 1 with local 2 at 12.50% |
+| [3,205,205–3,305,204](orientation/3205205-3305204.md) | Local 1 with local 2 at 18.75% |
+| [3,305,205–3,405,204](orientation/3305205-3405204.md) | Local 1 with local 2 at 25.00% |
+| [3,405,205–3,505,204](orientation/3405205-3505204.md) | Local 1 with local 2 at 31.25% |
+| [3,505,205–3,605,204](orientation/3505205-3605204.md) | Local 1 with local 3 at 6.25% |
+| [3,605,205–3,705,204](orientation/3605205-3705204.md) | Local 1 with local 3 at 12.50% |
+| [3,705,205–3,805,204](orientation/3705205-3805204.md) | Local 1 with local 3 at 18.75% |
+| [3,805,205–3,905,204](orientation/3805205-3905204.md) | Local 1 with local 3 at 25.00% |
+| [3,905,205–4,005,204](orientation/3905205-4005204.md) | Local 1 with local 3 at 31.25% |
+| [4,005,205–4,105,204](orientation/4005205-4105204.md) | Local 1 with separate at 6.25% |
+| [4,105,205–4,205,204](orientation/4105205-4205204.md) | Local 1 with separate at 12.50% |
+| [4,205,205–4,305,204](orientation/4205205-4305204.md) | Local 1 with separate at 18.75% |
+| [4,305,205–4,405,204](orientation/4305205-4405204.md) | Local 1 with separate at 25.00% |
+| [4,405,205–4,505,204](orientation/4405205-4505204.md) | Local 1 with separate at 31.25% |
+| [4,505,205–4,605,204](orientation/4505205-4605204.md) | Local 2 with local 3 at 6.25% |
+| [4,605,205–4,705,204](orientation/4605205-4705204.md) | Local 2 with local 3 at 12.50% |
+| [4,705,205–4,805,204](orientation/4705205-4805204.md) | Local 2 with local 3 at 18.75% |
+| [4,805,205–4,905,204](orientation/4805205-4905204.md) | Local 2 with local 3 at 25.00% |
+| [4,905,205–5,005,204](orientation/4905205-5005204.md) | Local 2 with local 3 at 31.25% |
+| [5,005,205–5,105,204](orientation/5005205-5105204.md) | Local 2 with separate at 6.25% |
+| [5,105,205–5,205,204](orientation/5105205-5205204.md) | Local 2 with separate at 12.50% |
+| [5,205,205–5,305,204](orientation/5205205-5305204.md) | Local 2 with separate at 18.75% |
+| [5,305,205–5,405,204](orientation/5305205-5405204.md) | Local 2 with separate at 25.00% |
+| [5,405,205–5,505,204](orientation/5405205-5505204.md) | Local 2 with separate at 31.25% |
+| [5,505,205–5,605,204](orientation/5505205-5605204.md) | Local 3 with separate at 6.25% |
+| [5,605,205–5,705,204](orientation/5605205-5705204.md) | Local 3 with separate at 12.50% |
+| [5,705,205–5,805,204](orientation/5705205-5805204.md) | Local 3 with separate at 18.75% |
+| [5,805,205–5,905,204](orientation/5805205-5905204.md) | Local 3 with separate at 25.00% |
+| [5,905,205–6,005,204](orientation/5905205-6005204.md) | Local 3 with separate at 31.25% |

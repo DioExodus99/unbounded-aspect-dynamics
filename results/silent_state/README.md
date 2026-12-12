@@ -89,3 +89,5 @@ In an extra calculation, 101 independent calibration examples with perfectly acc
 [All methods](methods.tsv) · [All conditions](conditions.tsv) · [Families](families.tsv) · [Paired wins and losses](paired.tsv) · [Pass criteria](criteria.tsv) · [Worked cases](examples.tsv) · [Null flags](flags.tsv)
 
 Prepared with AI assistance for Joe Lewis's UAD project. This study provides design tests and aggregate reanalysis. It supplies no diagnosis, validated consciousness detector, or inference about a particular human or AI.
+
+[Continue to the next study](../orientation/README.md) for a test of reference errors, calibration transfer and the limits of a shared correction.

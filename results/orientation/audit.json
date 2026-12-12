@@ -1,0 +1,37 @@
+{
+  "start": 1005205,
+  "end": 6005204,
+  "designs": 5000000,
+  "cases": 500000000000,
+  "readings_represented": 2500000000000,
+  "method_evaluations": 4000000000000,
+  "categorical_cells": 800000000,
+  "fields": [
+    "separate_original",
+    "joint_original",
+    "joint_reversed",
+    "symmetric_original",
+    "symmetric_reversed",
+    "symmetric_weak",
+    "symmetric_full_swap",
+    "symmetric_null",
+    "symmetric_coverage_original",
+    "agreement_coverage_original"
+  ],
+  "full_sha256": "a83155da70f6050fb0c6613369b210b6eb934a425dd6bfd78192b27f42f0e822",
+  "peak_score_error": 0.02843828125000003,
+  "peak_coverage_error": 0.026892187499999998,
+  "max_chart_error": 6.661338147750939e-16,
+  "max_overall_null_departure": 1.667919999004397e-06,
+  "null_flags_by_method": {
+    "separate": 0,
+    "ordinary": 0,
+    "local majority": 0,
+    "independent log": 0,
+    "marginal sphere": 0,
+    "joint": 0,
+    "symmetric": 0,
+    "agreement": 0
+  },
+  "null_flags": 0
+}
