@@ -269,3 +269,7 @@ In a secondary analysis of public recordings, the early visual signal distinguis
 ## Phases 90205–95204
 
 In the public S12 and S13 comparison, 2 of 49 recall panelists gave opposite nonzero salt-label directions for the beginning and finish. The same total can make a beginning and the integrated remainder mathematically interchangeable as clues. A shortened trial tests discrimination before any ending is available. No new sensory experiment has been conducted. [Paired counts, missing information and pilot options](results/taste_branches/endings/README.md)
+
+## Phases 95205–105204
+
+A strong-start rule and a weak-finish rule make identical predictions on the matched-total mirror pair in a worked model. They differ on matched-start and matched-finish control pairs. The correction preserves the original primary outcome, labels the extra comparisons as unequal in total salt, and adds explicit delivery, missing-answer and participant-level checks. All results in this batch are computational. [Revised proposal](reproducibility/taste_correction/PILOT.md) · [Results and limits](results/taste_branches/correction/README.md)

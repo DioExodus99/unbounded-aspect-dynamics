@@ -18,6 +18,8 @@ The [phase 50,200 follow-up](fixed_salt/README.md) examines the two pairs with u
 
 [Phases 90,205–95,204](endings/README.md) compare the beginning and finish for the same people, test four delivery schedules and give a reason to test the opening portion alone.
 
+[Phases 95,205–105,204](correction/README.md) use spherical DNE and four model grids to distinguish the two slots. [Current draft of Experiment A](../../reproducibility/taste_correction/PILOT.md)
+
 ## Phase 50,198. Any recipe pair that could isolate a later salt effect?
 
 The parent question concerned the proposed target sip. Its rated interval is four seconds and its early answer must be locked before the target profiles separate after six seconds. The earlier archive audit found zero ten-second matches with a different later salt profile. A shorter window could allow new comparisons. We checked all 91 pairs of distinct programs across the five delivered channels at one-second resolution. Four duplicate recipes reproduced their originals exactly and were excluded from the 91.

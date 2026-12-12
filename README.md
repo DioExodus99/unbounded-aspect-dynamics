@@ -4,7 +4,7 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
-[Browse phases 1–95,204 from lowest to highest](phases/README.md)
+[Browse phases 1–105,204 from lowest to highest](phases/README.md)
 
 ## Research fields and discoverability
 
@@ -379,6 +379,8 @@ After a cue switched the feature to recall, people still reported the target bar
 [Phases 85,205–90,204 · Which record guides prediction and recollection?](results/assistant_comparison/event_memory/README.md)
 
 [Phases 90,205–95,204 · Can the end of a sip give away the beginning?](results/taste_branches/endings/README.md)
+
+[Phases 95,205–105,204 · Separating a strong beginning from a weak ending](results/taste_branches/correction/README.md) · [Revised Experiment A](reproducibility/taste_correction/PILOT.md)
 
 ## Data and independent research
 

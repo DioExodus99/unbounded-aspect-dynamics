@@ -7308,3 +7308,7 @@ Archive labels reflect recovered files, not independent evidence of completeness
 ## Phases 90205–95204
 
 [Beginning and finish in public taste records, four paired delivery programs and five Lean proofs](results/taste_branches/endings/README.md) · [Reproduce and read the 5,000 phase cards](reproducibility/taste_endings/README.md)
+
+## Phases 95205–105204
+
+[Four delivery profiles, simulated decision rules, missing answers and correlated repeats](results/taste_branches/correction/README.md) · [Revised study plan](reproducibility/taste_correction/PILOT.md) · [Reproduce 10,000 questions](reproducibility/taste_correction/README.md)

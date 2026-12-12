@@ -8,6 +8,8 @@ The [pilot control review](../../results/taste_pilot_controls/README.md) gives t
 
 ## Experiment A · Change the time course of salt reaching the mouth
 
+**Current draft.** Follow the [revised Experiment A protocol](../taste_correction/PILOT.md) for planning. It retains the matched-total mirror pair, adds separate start and finish controls, and specifies what to do when the oral measurement changes the task. The earlier proposal below records the reasoning behind this revision.
+
 **Prediction.** At equal delivered sodium, moving more of the salt into the first part of a tasting interval will raise the chance that a participant chooses that interval as saltier early on. A change in measured early sodium without a corresponding change in judgment would weaken that prediction at the experiment’s sensitivity.
 
 A computer-controlled taste dispenser gives two coded intervals per trial. Use two mirrored profiles with the same total mass, peak and trough. One delivers the higher segment earlier and the other later. Retain the uniform profile as a separate reference. Match the total liquid volume, flow pattern, temperature, sampling contact and sound across arms. Change the timing of the concentration within the liquid. Randomize which interval comes first. The participant chooses which tasted saltier in a prespecified early window, then gives confidence. A separate block collects time-intensity ratings so selecting a peak cannot change the forced-choice outcome. Add identical-profile pairs, water trials, a known dose difference as a positive control and recurring identical reference tastings. Keep the preceding dose, interval, and block order.
