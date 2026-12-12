@@ -1,0 +1,6 @@
+section	phases	max_recovery_error	strict_sign_flips_under_stress
+insight	20000	3.638e-12	305
+volition	20000	4.4409e-15	6946
+timing	20000	1.1102e-16	1300
+dialogue	20000	2.2204e-16	589
+limits	20000	3.3307e-16	356

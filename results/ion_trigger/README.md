@@ -90,3 +90,5 @@ A simple program can remember that a threshold was crossed. A second program can
 **Then separate initiation from maintenance.** Compare matched initial responses to brief and maintained inputs. Track what happens after withdrawal, and whether different input patterns leave distinguishable traces. A passing result could establish persistence or a role for fields in timing. It would still leave open the question of experience.
 
 **Keep the experience branch gated.** The relevant data would also need a measure of arousal, an experience report or independently validated proxy, and separate controls for attention, action and recall. A marker that tracks only arousal or task demands would fail that test. The current mouse, EEG and model results cannot be joined as if they came from the same individual. The origin of a point of view remains unresolved. [Related multi-theory study](https://doi.org/10.1038/s41586-025-08888-1)
+
+[Follow-up on dream awareness, control and missing reports](../dream_control/README.md) · Phases 305,205–405,204.

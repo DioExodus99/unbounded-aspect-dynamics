@@ -4,7 +4,7 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
-[Browse phases 1–305,204 from lowest to highest](phases/README.md)
+[Browse phases 1–405,204 from lowest to highest](phases/README.md)
 
 ## Research fields and discoverability
 
@@ -424,3 +424,9 @@ Research assembled and coordinated by **Joe Lewis**, with substantial AI assista
 [Chemical energy, fields, visual EEG, dream reports and memory](results/ion_trigger/README.md) · [Replay and evidence checks](reproducibility/ion_trigger/README.md)
 
 Different ion conditions produced the same voltage in a model. The early EEG response distinguished physical delays across tasks. Two additional scalp electrodes did not improve forecasts of an experience report in the primary comparisons. These 100,000 overlapping comparisons leave the origin of a point of view open.
+
+## Phases 305,205–405,204 · Can a person experience a dream without directing it?
+
+[Dream recognition, control, timing and recall](results/dream_control/README.md) · [Test of selective control](reproducibility/dream_control/TEST.md) · [Code and verification](reproducibility/dream_control/README.md)
+
+Planning and carrying out an intention can move in opposite directions in people's ratings. The evidence supports distinguishing those abilities. The onset of spontaneous imagery, the cause of experience and a minimum number of layers remain unresolved.

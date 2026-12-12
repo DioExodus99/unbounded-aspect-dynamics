@@ -7322,3 +7322,9 @@ Archive labels reflect recovered files, not independent evidence of completeness
 [Ion gradients, chemical work, timing, scalp patterns, dream reports and memory](results/ion_trigger/README.md) · [Methods, counting correction and verification](reproducibility/ion_trigger/README.md) · [First page](phases/205205-206204.md)
 
 The 100,000 parameterized comparisons reuse human EEG data and illustrative models. Matched voltage can conceal different transport work. An early signal ordered two physical conditions across tasks. Neither scalp forecast improved the primary experience-report comparison in either cohort. The role of fields in conscious experience is unresolved.
+
+## Phases 305205–405204
+
+[Dream awareness, voluntary influence and recall](results/dream_control/README.md) · [First 1,000 questions](phases/305205-306204.md) · [Methods and count bound](reproducibility/dream_control/README.md) · [Proposed comparison](reproducibility/dream_control/TEST.md)
+
+The 100,000 parameterized questions reuse published summaries and previously archived report codes. An exploratory calculation on ten frequent lucid dreamers bounds how many rated planning higher awake and intention enactment higher during lucid dreaming. No layer count or consciousness threshold has been established.

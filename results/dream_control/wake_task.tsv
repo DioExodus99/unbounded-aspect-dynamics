@@ -1,0 +1,3 @@
+task	during	within_5s_after	after_31_to_120s	after_120s	through_5s_share
+visual	4	1	1	0	0.8333333333333334
+fist	1	2	1	4	0.375

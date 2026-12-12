@@ -51,3 +51,5 @@ python3 reproducibility/phase55_dream_continuity.py
 ```
 
 This analysis uses published task counts, examples and sleep scoring. No raw sleep recordings were rescored here.
+
+[Follow-up on dream awareness, control and missing reports](../results/dream_control/README.md) · Phases 305,205–405,204.

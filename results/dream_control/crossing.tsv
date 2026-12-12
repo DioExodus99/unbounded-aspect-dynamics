@@ -1,0 +1,6 @@
+case	planning_t_lower	enactment_t_lower	min_planning	min_enactment	min_both
+printed	6.5	3.9	9	7	6
+rounded_down	6.45	3.85	9	7	6
+minus_0.10	6.4	3.8	9	7	6
+minus_0.25	6.25	3.65	9	6	5
+means_and_SEM_only	1.40/.34	.99/.36	7	5	2
