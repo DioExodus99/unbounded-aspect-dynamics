@@ -1,0 +1,29 @@
+{
+  "first": 36005205,
+  "last": 136005204,
+  "settings": 100000000,
+  "test_cases": 10000000000000,
+  "training_cases": 204800000000,
+  "exact_and_learned_pass": 72777844,
+  "exact_only": 12641803,
+  "learned_only": 0,
+  "pooled_beats_local": 32060791,
+  "pooled_pass_not_local": 906147,
+  "max_absolute_sample_error": 0.03108359375,
+  "max_null_error": 0.0304,
+  "largest_pooled_null_error": 1.4837849999782549e-06,
+  "flag_rows": 8,
+  "flagged_phases": 2,
+  "sphere_max_error": 6.661338147750939e-16,
+  "exploratory": {
+    "pass_count": 17797715,
+    "mean_pass_gain_over_keep": 0.06652679846954722,
+    "mean_pass_cost_vs_pooled": 0.02849283667699758,
+    "first_pass": 36005468,
+    "largest_gain_vs_both": 0.10546875,
+    "first_largest": 100015054,
+    "worst_cell_change": -0.875,
+    "passes_with_cell_loss": 17797715,
+    "margin_sphere_error": 2.220446049250313e-16
+  }
+}

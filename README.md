@@ -4,7 +4,7 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
-[Browse phases 1–36,005,204 from lowest to highest](phases/README.md)
+[Browse phases 1–136,005,204 from lowest to highest](phases/README.md)
 
 ## Research fields and discoverability
 
@@ -454,3 +454,9 @@ Five million configurations share one simulation model. Three local references c
 [Results and EEG check](results/fault_check/README.md) · [First block](phases/fault_check/06005205-06605204.md) · [Last block](phases/fault_check/35405205-36005204.md) · [Methods and replay](reproducibility/fault_check/README.md) · [Interactive reader](results/fault_check/Explorer.html)
 
 In 30 million variants of one model, a warning helped identify paired errors. A total of 5,779,500 settings passed the initial joint test. All assumed zero false alarms. None preserved the clean-case score once the false-alarm probability rose by 6.25 percentage points. In earlier human EEG data, the proposed warning never improved the count of correct timing decisions across the four task comparisons. Experience remains unmeasured.
+
+## Phases 36,005,205–136,005,204 · Can a warning protect every subgroup?
+
+[Results and EEG check](results/quality/README.md) · [First block](phases/quality/036005205-037005204.md) · [Phase 100,000,000](phases/quality/099005205-100005204.md#phase-100000000--reliability-profile-63994795) · [Last block](phases/quality/135005205-136005204.md) · [Methods and replay](reproducibility/quality/README.md) · [Interactive reader](results/quality/Explorer.html)
+
+Across 100 million profiles of one simulated model, protecting the average passed the primary test 85,419,647 times. Of those, 31,708,677 included a loss in at least one subgroup. Protecting each subgroup passed 84,513,500 times. Neither exact rule retained the guarantee in all four further tests. A new search using all seven changed environments in advance found 17,797,715 solutions, each with a subgroup loss. Reanalysis of existing human EEG found no change in physical timing accuracy. Subjective experience remains unmeasured.

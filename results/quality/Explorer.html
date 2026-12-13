@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UAD · When does a warning help?</title>
+<style>
+:root{--paper:#f6f5ef;--ink:#123033;--teal:#006d63;--red:#ae4226;--muted:#486064;--line:#d2dcd7}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1100px;margin:auto;padding:26px 5%}header{color:white;background:#103638;border-top:5px solid #67cdb1}
+small,.tag{font:600 .74rem/1.5 system-ui;letter-spacing:.105em;text-transform:uppercase}header small{color:#9fe2d1}
+h1,h2,h3,p{margin:0 0 12px}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12}h1{font-size:clamp(2.1rem,5vw,3.5rem);margin-top:12px;letter-spacing:-.03em}
+h2{font-size:clamp(1.6rem,4vw,2.05rem)}h3{font-size:1rem}a{color:var(--teal)}button,input,select{font:inherit;border:1px solid #acc1bb;color:var(--ink);padding:8px 10px;border-radius:6px;background:white}
+button{cursor:pointer}button:hover{background:#e7f4ef}button.main{background:var(--teal);border-color:var(--teal);color:white}button.main:hover{background:#0b4845}
+form,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}input[type=text]{font-weight:650;width:10em}input[type=range]{width:100%;accent-color:var(--teal);cursor:pointer;padding:0}
+.row{margin:10px 0}.row button{font-size:.88rem;padding:6px 10px}.muted,p,li{color:var(--muted)}header p{color:#def2ea;max-width:740px}
+section{padding:22px 0;border-bottom:1px solid var(--line)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+.card,.plot{padding:18px;border:1px solid var(--line);border-radius:12px;background:white}
+.num{font:500 clamp(1.8rem,4vw,2.6rem)/1.3 Georgia,serif;display:block}.good,.tag{color:var(--teal)}.bad,#problem{color:var(--red)}
+.table{overflow-x:auto}table{font-size:.89rem;border-collapse:collapse;white-space:nowrap;width:100%}th,td{text-align:right;border-bottom:1px solid var(--line);padding:9px 8px}
+td:first-child,th:first-child{text-align:left}th{color:var(--muted);font-weight:600}tr.highlight{background:#dbf0e9}summary{cursor:pointer;font-weight:650;color:var(--teal);padding:8px 0}
+svg{width:100%;display:block}details{padding:4px 0}code{letter-spacing:.025em}footer{margin:28px 0;font-size:.9rem}#cond{max-width:100%}
+@media(max-width:640px){.stats{grid-template-columns:1fr;gap:6px}.card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:10px 14px}.card .num{font-size:1.65rem}.card div{width:100%;font-size:.88rem}.plot{padding:12px}section{padding:16px 0}main{padding-top:14px}.table{font-size:.9rem}th,td{padding:7px 5px}}
+</style>
+<header><div><small>UAD &nbsp; / &nbsp; 36,005,205 – 136,005,204</small>
+<h1>When does a warning help?</h1>
+<p>Replay one of 100 million simulated settings. Compare the cost of correcting a sensor for the whole group with the cost for each subgroup.</p></div></header>
+<main>
+<form id="lookup"><label for="number"><b>Phase</b></label><input id="number" type="text" inputmode="numeric" value="100,000,000"><button class="main">Replay</button><button id="prev" type="button" aria-label="Previous phase">←</button><button id="next" type="button" aria-label="Next phase">→</button></form>
+<div class="row"><button data-id="36005205">First</button><button data-id="36005468">Redesign example</button><button data-id="97152576">Noise exception</button><button data-id="100000000">100 million</button><button data-id="136005204">Last</button></div>
+<div id="problem" role="alert"></div>
+<section><div class="tag" id="id"></div><h2 id="verdict" aria-live="polite"></h2>
+<p>A sensor gives a yes or no answer. Three other sensors can agree or disagree. A warning flags possible trouble. The pooled rule picks which answers to reverse using average accuracy. The local rule also protects each subgroup in three checks.</p>
+<div class="stats" id="cards"></div>
+<p id="explain"></p>
+<details><summary>Inspect the eight subgroups</summary><p>Read each row as the chance that the sensor was right before correction. Training and test data use separate cases.</p><div class="table" id="groups"></div></details>
+</section>
+<section><h2>Change the warning</h2>
+<p>With the shared fault removed, exchange a fraction of the quiet and flagged cases in each group. The number of warnings stays fixed. At 50% the warning carries no extra information within a group. At 100% its meaning reverses.</p>
+<div class="plot">
+<label for="mix">Cases exchanged &nbsp; <strong id="portion"></strong></label>
+<input id="mix" type="range" min="0" max="100" step=".1" value="25">
+<div id="sweep"></div><div id="line"></div><p id="limit"></p></div>
+<details><summary>See the sphere calculation</summary><p id="sphere"></p></details></section>
+<section><h2>Compare the rules</h2>
+<div class="row"><label for="cond">Condition</label><select id="cond"></select></div>
+<div class="table" id="methods"></div><p>The primary test uses expected scores. It requires at least one percentage point over both original baselines, 90% coverage and no average loss against keeping the vote when the fault disappears, becomes rare or a quarter of the clean groups exchange flags. Deferrals earn half credit and reduce coverage.</p>
+<details><summary>Check all ten conditions</summary><div class="table" id="worlds"></div><p id="measure"></p></details>
+<details><summary>Try an alternative chosen after the study</summary><p id="alt"></p></details>
+</section>
+<section><h2>What held up across the study?</h2>
+<div class="table"><table><thead><tr><th>Rule</th><th>Primary passes</th><th>Passes with subgroup loss</th><th>Passes retaining all four extra checks</th></tr></thead>
+<tbody><tr><td>Pooled</td><td>85,419,647</td><td>31,708,677</td><td>0</td></tr><tr><td>Local</td><td>84,513,500</td><td>0</td><td>0</td></tr><tr><td>Learned pooled</td><td>72,777,844</td><td>30,696,613</td><td>1,045,566</td></tr></tbody></table></div>
+<p>The learned rule used one calibration sample per setting. The extra comparisons erase or swap the warning, move the fault, or improve the instrument. The two controls test a hidden reversal and random answers.</p>
+<p><b>Scope.</b> Each phase uses 100,000 test and 2,048 calibration cases under one model. Replaying uses the same indexed bytes. In the separate reanalysis of earlier EEG data, the learned warning never activated with the full training set. Neither analysis identifies what a person experienced.</p></section>
+<footer><a href="https://github.com/DioExodus99/unbounded-aspect-dynamics/tree/main/results/quality">Results and evidence</a> &nbsp; · &nbsp; <a href="https://github.com/DioExodus99/unbounded-aspect-dynamics/tree/main/reproducibility/quality">Code, plan and proofs</a><p>This reader runs locally. It regenerates the outcomes from the phase number. The Python reader also checks the saved row.</p></footer>
+</main>
+<script>
+"use strict";
+const first=36005205,last=136005204,$=id=>document.getElementById(id),seq=n=>Array.from({length:n},(_,i)=>i),sum=a=>a.reduce((v,x)=>v+x,0),fmt=n=>n.toLocaleString('en-US'),pct=x=>(100*x).toFixed(2)+'%',pp=x=>(x>0?'+':'')+(100*x).toFixed(2),truth=x=>x?'Pass':'Fail';
+const names=['Keep','Pattern','Warning','Joint','Local','Pooled','Learned joint','Learned local','Learned pooled','Agreement'],worlds=['Original','Clean','Rare fault','Quarter swap','Erased','Swapped','Moved fault','Improved','Hidden reversal','Null'],sensors=['All agree','Local 1 differs','Local 2 differs','Local 3 differs'];
+const masks=seq(256).map(k=>seq(8).map(j=>(k>>j)&1)),u64=x=>BigInt.asUintN(64,x),G=0x9e3779b97f4a7c15n;
+function bytes(base,n,p){
+ let z=u64(0xc144ae02f7c8369bn+G*BigInt(base)),hits=0;
+ for(let j=0;j<n;j+=8){
+ let x=u64((z^(z>>30n))*0xbf58476d1ce4e5b9n);
+ x=u64((x^(x>>27n))*0x94d049bb133111ebn);x^=x>>31n;
+ let lo=Number(x&0xffffffffn),hi=Number(x>>32n);
+ for(let k=0;k<Math.min(8,n-j);k++)hits+=(((k<4?lo:hi)>>>(8*(k%4)))&255)<p;
+ z=u64(z+G)}
+ return hits
+}
+function solve(n){
+ const index=n-first,d=String(index).padStart(8,'0').split('').map(Number),b=seq(4).map(j=>144+8*d[j]),c=b.concat(b.map((x,j)=>x-16*d[j+4])),f=[0,1,2,3,1,3,6,10],h=[0,0,0,1,0,1,2,3];
+ const flip=m=>c.map((p,j)=>p+(128-p)*m[j]/8),mix=t=>c.map((p,j)=>p*(1-t)+c[j^4]*t);
+ const p=[flip(f),c,flip(h),mix(.25),mix(.5),mix(1),flip(f.map((_,j)=>f[j^3])),c.map(x=>x+24),flip(f).map(x=>256-x),Array(8).fill(128)];
+ const sample=training=>p.slice(0,training?4:10).map((row,i)=>row.map((x,j)=>bytes(index*16384+168*(i*8+j)+(training?160:0),training?64:1250,x)));
+ const q=sample(true),y=sample(false),sg=x=>x?-1:1;
+ function pool(z,d,nw){
+ let best=0,win=0,size=0;
+ masks.forEach((m,i)=>{let cnt=sum(m),gain=z.slice(0,nw).map(r=>sum(r.map((v,j)=>m[j]*(d-2*v))));
+ if(gain.slice(1).every(x=>x>=0)&&(gain[0]>best||(gain[0]===best&&cnt<size))){best=gain[0];size=cnt;win=i}});
+ return masks[win].map(x=>1-2*x)
+ }
+ function fit(z,d){let u=z[0].map(x=>sg(x<d/2));return [u,u.map((x,j)=>sg(x<0&&z.slice(1,4).every(r=>2*r[j]<=d))),pool(z,d,4)]}
+ const a=[Array(8).fill(1),p[0].map((x,j)=>sg(x+p[0][j^4]<256)),p[0].map((x,j)=>sg(sum(p[0].slice(j&4,(j&4)+4))<512)),...fit(p,256),...fit(q,64)];
+ a.push(a[6].map((x,j)=>x===a[7][j]?x:0));const alt=pool(p,256,8);
+ const score=(r,m,d)=>(8*d+sum(r.map((x,j)=>(2*x-d)*m[j])))/(16*d);
+ const scores=(z,d)=>z.map(r=>a.map(m=>score(r,m,d))),e=scores(p,256),o=scores(y,1250),cv=a.map(m=>sum(m.map(Math.abs))/8);
+ const gap=e[0].map(x=>x-Math.max(e[0][0],e[0][1])),pass=gap.map((x,j)=>x>=.01&&cv[j]>=.9&&e.slice(1,4).every(r=>r[j]>=r[0]));
+ const gain=e.map(r=>r[5]-r[0]),g=gain[1],s=g-gain[5],limit=s>g?g/s:1;
+ const harm=Math.min(0,...p.slice(1,4).flatMap(r=>r.map((x,j)=>(a[5][j]-1)*(x/256-.5))));
+ return {n,p,y,q,a,e,o,cv,pass,gap,gain,g,s,limit,harm,alt,altScore:score(p[0],alt,256)}
+}
+let current;
+const table=(head,rows,hi=-1)=>'<table><thead><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr class="'+(i===hi?'highlight':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const act=x=>x===1?'Keep':x===-1?'Invert':'Defer';
+function update(){
+ let {a,p,e,o,pass,cv}=current,i=Number($('cond').value);
+ $('methods').innerHTML=table(['Rule','Expected','Sampled','Coverage','Primary'],names.map((x,j)=>[x,pct(e[i][j]),pct(o[i][j]),pct(cv[j]),truth(pass[j])]),5);
+ $('worlds').innerHTML=table(['Condition','Keep','Pattern','Local','Pooled','Learned pooled'],worlds.map((w,k)=>[w,...[0,1,4,5,8].map(j=>pct(e[k][j]))]),i)
+}
+function slide(){
+ const {g,s,limit}=current,t=Number($('mix').value)/100,v=g-t*s;
+ $('portion').textContent=(t*100).toFixed(1)+'%';
+ $('sweep').innerHTML='<b class="'+(v>=0?'good':'bad')+'">'+pp(v)+' percentage points</b> relative to keeping the vote';
+ const extent=Math.max(.01,Math.abs(g),Math.abs(g-s)),Y=x=>87-66*x/extent,X=t=>24+552*t;
+ $('line').innerHTML='<svg viewBox="0 0 600 202" role="img" aria-label="Gain over keeping the vote as warning labels exchange"><line x1="24" y1="87" x2="576" y2="87" stroke="#9eaead" stroke-dasharray="4 3"/><path d="M24 '+Y(g)+' L576 '+Y(g-s)+'" stroke="#006d63" stroke-width="4"/><path d="M'+X(t)+' 14 V167" stroke="#18383c"/><circle cx="'+X(t)+'" cy="'+Y(v)+'" r="7" stroke="white" stroke-width="2" fill="'+(v>=0?'#006d63':'#ae4226')+'"/><g font-size="16" fill="#486064" text-anchor="middle">'+[0,.25,.5,.75,1].map(x=>'<text x="'+X(x)+'" y="191">'+x*100+'%</text>').join('')+'</g></svg>';
+ $('limit').textContent=limit<1?'Above '+pct(limit)+' exchanged, the original pooled correction lowers the average score.':'The average score stays at or above the uncorrected score over this entire interval.'
+}
+function show(n){
+ if(!Number.isSafeInteger(n)||n<first||n>last){$('problem').textContent='Enter a whole phase number between 36,005,205 and 136,005,204.';return}
+ $('problem').textContent='';current=solve(n);
+ let {p,e,o,pass,gap,harm,gain,a,alt,altScore,g,s}=current;
+ $('number').value=fmt(n);$('id').textContent='Phase '+fmt(n)+'  /  Synthetic experiment';
+ $('verdict').textContent=pass[5]?'The pooled rule passes the initial test.':'The pooled rule misses the initial target.';
+ $('cards').innerHTML=[['Original advantage',pp(gap[5]),'points over the better baseline',gap[5]>=.01],['Worst subgroup change',pp(harm),'points in the three protection checks',harm>=0],['Extra checks',gain.slice(4,8).filter(x=>x>=0).length+' / 4','score at least as high as keeping',gain.slice(4,8).every(x=>x>=0)]].map(([label,x,y,ok])=>'<div class="card"><small>'+label+'</small><strong class="num '+(ok?'good':'bad')+'">'+x+'</strong><div>'+y+'</div></div>').join('');
+ $('explain').textContent='Original expected accuracy is '+pct(e[0][0])+' for keeping the vote, '+pct(e[0][1])+' using the disagreement pattern, '+pct(e[0][5])+' for pooled correction and '+pct(e[0][4])+' for local correction.';
+ $('groups').innerHTML=table(['Signal','Flag','Original','Clean','Quarter swap','Pooled','Local'],seq(8).map(j=>[sensors[j%4],j>=4?'On':'Off',pct(p[0][j]/256),pct(p[1][j]/256),pct(p[3][j]/256),act(a[5][j]),act(a[4][j])]));
+ $('measure').textContent='Under the random control every rule has expected accuracy of 50%. The largest sampled deviation here is '+(100*Math.max(...o[9].map(x=>Math.abs(x-.5)))).toFixed(3)+' points.';
+ const r=1+g*g+s*s;
+ $('sphere').textContent='For an exchange fraction t, the gain is '+(100*g).toFixed(5)+' − ('+(100*s).toFixed(5)+')t percentage points. Map the fractional gain and slope onto the unit sphere. This gives (X, Y, Z) = ('+[2*g/r,2*s/r,1-2/r].map(x=>x.toFixed(6)).join(', ')+'). The same decision is X ≥ tY. The sphere preserves the comparison.';
+ $('alt').textContent='Knowing all seven transfer laws in advance, a new search reverses '+alt.filter(x=>x<0).length+' cells. Its original score is '+pct(altScore)+'. It '+(altScore-Math.max(...e[0].slice(0,2))>=.01?'passes':'misses')+' the one-point target. This is an exploratory calculation on known conditions.';
+ $('prev').disabled=n===first;$('next').disabled=n===last;update();slide()
+}
+$('cond').innerHTML=worlds.map((w,i)=>'<option value="'+i+'">'+w+'</option>').join('');
+$('cond').onchange=update;$('mix').oninput=slide;
+$('lookup').onsubmit=ev=>{ev.preventDefault();const x=$('number').value.replaceAll(',','').trim();show(/^\d+$/.test(x)?Number(x):NaN)};
+document.querySelectorAll('[data-id]').forEach(el=>el.onclick=()=>show(Number(el.dataset.id)));
+$('prev').onclick=()=>show(current.n-1);$('next').onclick=()=>show(current.n+1);show(100000000)
+</script></html>

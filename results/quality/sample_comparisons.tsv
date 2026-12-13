@@ -1,0 +1,4 @@
+original_comparison	wins	ties	losses	mean_sample_gain
+Pooled minus Keep	89683900	10034001	282099	0.057143903804
+Learned pooled minus Pooled	5936043	44126170	49937787	-0.006888538242
+Learned pooled minus Keep	83020073	13466743	3513184	0.050255365562

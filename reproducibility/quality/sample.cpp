@@ -88,6 +88,7 @@ void run(int id,u16 *row,bool check,bool bench){
         }
     }
 }
+#ifndef QUALITY_HEADER
 int main(int argc,char**argv){
     if(argc<4)return 2;
     int first=atoi(argv[1]),n=atoi(argv[2]);
@@ -110,3 +111,4 @@ int main(int argc,char**argv){
     if(fclose(file))return 6;
     printf("%d %.4f\n",n,omp_get_wtime()-t);
 }
+#endif

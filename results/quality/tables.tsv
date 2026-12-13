@@ -1,0 +1,3308 @@
+rule	action	count
+Keep	KKKKKKKK	100000000
+Pattern	KKKKKKKK	49795200
+Pattern	IKKKIKKK	19364800
+Pattern	KIKKKIKK	15724800
+Pattern	IIKKIIKK	6115200
+Pattern	KKIKKKIK	4924800
+Pattern	IKIKIKIK	1915200
+Pattern	KIIKKIIK	1555200
+Pattern	IIIKIIIK	604800
+Warning	KKKKKKKK	31535180
+Warning	KKKKIIII	68464820
+Joint	KKKKKKKK	4160000
+Joint	KKKKIKKK	6240000
+Joint	KKKKKIKK	6240000
+Joint	KKKKIIKK	9360000
+Joint	KKKKKKIK	6240000
+Joint	KKKKIKIK	9360000
+Joint	KKKKKIIK	9360000
+Joint	KKKKIIIK	14040000
+Joint	KKKKKKKI	2240000
+Joint	KKKKIKKI	3360000
+Joint	KKKKKIKI	3360000
+Joint	KKKKIIKI	5040000
+Joint	KKKKKKII	3360000
+Joint	KKKKIKII	5040000
+Joint	KKKKKIII	5040000
+Joint	KKKKIIII	7560000
+Local	KKKKKKKK	10382300
+Local	KKKKIKKK	11707700
+Local	KKKKKIKK	11707700
+Local	KKKKIIKK	13202300
+Local	KKKKKKIK	11707700
+Local	KKKKIKIK	13202300
+Local	KKKKKIIK	13202300
+Local	KKKKIIIK	14887700
+Pooled	KKKKKKKK	10009493
+Pooled	KKKKIKKK	7642561
+Pooled	KKKIIKKK	31311
+Pooled	KKKKKIKK	7628167
+Pooled	KKKIKIKK	8814
+Pooled	KKKKIIKK	10624963
+Pooled	KKKIIIKK	9338
+Pooled	KKKKKKIK	7613508
+Pooled	KKKKIKIK	10583790
+Pooled	KKKIIKIK	7193
+Pooled	KKKKKIIK	10560252
+Pooled	KKKIKIIK	3810
+Pooled	KKKKIIIK	14951587
+Pooled	KKKIIIIK	1796
+Pooled	KKKKIKKI	1396679
+Pooled	IKKKIKKI	6720
+Pooled	KKKKKIKI	1324531
+Pooled	KIKKKIKI	10200
+Pooled	KKKKIIKI	3388302
+Pooled	IKKKIIKI	3582
+Pooled	KIKKIIKI	5339
+Pooled	KKKKKKII	1234156
+Pooled	KKIKKKII	15080
+Pooled	KKKKIKII	3348948
+Pooled	IKKKIKII	3480
+Pooled	KKIKIKII	6956
+Pooled	KKKKKIII	3320705
+Pooled	KIKKKIII	4999
+Pooled	KKIKKIII	6429
+Pooled	KKKKIIII	6241286
+Pooled	IKKKIIII	1410
+Pooled	KIKKIIII	1959
+Pooled	KKIKIIII	2656
+Learned joint	KKKKKKKK	3845074
+Learned joint	IKKKKKKK	37440
+Learned joint	KIKKKKKK	55511
+Learned joint	IIKKKKKK	558
+Learned joint	KKIKKKKK	101580
+Learned joint	IKIKKKKK	985
+Learned joint	KIIKKKKK	1438
+Learned joint	IIIKKKKK	19
+Learned joint	KKKIKKKK	259273
+Learned joint	IKKIKKKK	2537
+Learned joint	KIKIKKKK	3784
+Learned joint	IIKIKKKK	42
+Learned joint	KKIIKKKK	6929
+Learned joint	IKIIKKKK	76
+Learned joint	KIIIKKKK	100
+Learned joint	KKKKIKKK	5924277
+Learned joint	IKKKIKKK	160160
+Learned joint	KIKKIKKK	85645
+Learned joint	IIKKIKKK	2336
+Learned joint	KKIKIKKK	156517
+Learned joint	IKIKIKKK	4282
+Learned joint	KIIKIKKK	2274
+Learned joint	IIIKIKKK	59
+Learned joint	KKKIIKKK	398684
+Learned joint	IKKIIKKK	10802
+Learned joint	KIKIIKKK	5825
+Learned joint	IIKIIKKK	154
+Learned joint	KKIIIKKK	10690
+Learned joint	IKIIIKKK	290
+Learned joint	KIIIIKKK	132
+Learned joint	IIIIIKKK	4
+Learned joint	KKKKKIKK	5721014
+Learned joint	IKKKKIKK	55670
+Learned joint	KIKKKIKK	211474
+Learned joint	IIKKKIKK	2064
+Learned joint	KKIKKIKK	151268
+Learned joint	IKIKKIKK	1493
+Learned joint	KIIKKIKK	5573
+Learned joint	IIIKKIKK	48
+Learned joint	KKKIKIKK	385386
+Learned joint	IKKIKIKK	3789
+Learned joint	KIKIKIKK	14006
+Learned joint	IIKIKIKK	147
+Learned joint	KKIIKIKK	10135
+Learned joint	IKIIKIKK	95
+Learned joint	KIIIKIKK	389
+Learned joint	IIIIKIKK	7
+Learned joint	KKKKIIKK	8820174
+Learned joint	IKKKIIKK	238376
+Learned joint	KIKKIIKK	325696
+Learned joint	IIKKIIKK	8619
+Learned joint	KKIKIIKK	232128
+Learned joint	IKIKIIKK	6456
+Learned joint	KIIKIIKK	8488
+Learned joint	IIIKIIKK	234
+Learned joint	KKKIIIKK	592919
+Learned joint	IKKIIIKK	16095
+Learned joint	KIKIIIKK	22014
+Learned joint	IIKIIIKK	619
+Learned joint	KKIIIIKK	15792
+Learned joint	IKIIIIKK	417
+Learned joint	KIIIIIKK	563
+Learned joint	IIIIIIKK	12
+Learned joint	KKKKKKIK	4741113
+Learned joint	IKKKKKIK	45982
+Learned joint	KIKKKKIK	68890
+Learned joint	IIKKKKIK	665
+Learned joint	KKIKKKIK	232981
+Learned joint	IKIKKKIK	2273
+Learned joint	KIIKKKIK	3411
+Learned joint	IIIKKKIK	35
+Learned joint	KKKIKKIK	319905
+Learned joint	IKKIKKIK	3141
+Learned joint	KIKIKKIK	4666
+Learned joint	IIKIKKIK	44
+Learned joint	KKIIKKIK	15721
+Learned joint	IKIIKKIK	171
+Learned joint	KIIIKKIK	230
+Learned joint	IIIIKKIK	1
+Learned joint	KKKKIKIK	7307726
+Learned joint	IKKKIKIK	196981
+Learned joint	KIKKIKIK	105738
+Learned joint	IIKKIKIK	2820
+Learned joint	KKIKIKIK	359427
+Learned joint	IKIKIKIK	9704
+Learned joint	KIIKIKIK	5275
+Learned joint	IIIKIKIK	147
+Learned joint	KKKIIKIK	491707
+Learned joint	IKKIIKIK	13344
+Learned joint	KIKIIKIK	7149
+Learned joint	IIKIIKIK	196
+Learned joint	KKIIIKIK	24249
+Learned joint	IKIIIKIK	659
+Learned joint	KIIIIKIK	339
+Learned joint	IIIIIKIK	11
+Learned joint	KKKKKIIK	7056976
+Learned joint	IKKKKIIK	68905
+Learned joint	KIKKKIIK	259442
+Learned joint	IIKKKIIK	2582
+Learned joint	KKIKKIIK	346738
+Learned joint	IKIKKIIK	3314
+Learned joint	KIIKKIIK	12704
+Learned joint	IIIKKIIK	148
+Learned joint	KKKIKIIK	474351
+Learned joint	IKKIKIIK	4623
+Learned joint	KIKIKIIK	17495
+Learned joint	IIKIKIIK	171
+Learned joint	KKIIKIIK	23450
+Learned joint	IKIIKIIK	236
+Learned joint	KIIIKIIK	876
+Learned joint	IIIIKIIK	9
+Learned joint	KKKKIIIK	10869994
+Learned joint	IKKKIIIK	292606
+Learned joint	KIKKIIIK	399640
+Learned joint	IIKKIIIK	10758
+Learned joint	KKIKIIIK	533963
+Learned joint	IKIKIIIK	14649
+Learned joint	KIIKIIIK	19768
+Learned joint	IIIKIIIK	535
+Learned joint	KKKIIIIK	731425
+Learned joint	IKKIIIIK	19671
+Learned joint	KIKIIIIK	27021
+Learned joint	IIKIIIIK	704
+Learned joint	KKIIIIIK	36081
+Learned joint	IKIIIIIK	981
+Learned joint	KIIIIIIK	1350
+Learned joint	IIIIIIIK	31
+Learned joint	KKKKKKKI	2312335
+Learned joint	IKKKKKKI	22289
+Learned joint	KIKKKKKI	33419
+Learned joint	IIKKKKKI	329
+Learned joint	KKIKKKKI	60911
+Learned joint	IKIKKKKI	579
+Learned joint	KIIKKKKI	860
+Learned joint	IIIKKKKI	7
+Learned joint	KKKIKKKI	85441
+Learned joint	IKKIKKKI	831
+Learned joint	KIKIKKKI	1274
+Learned joint	IIKIKKKI	9
+Learned joint	KKIIKKKI	2202
+Learned joint	IKIIKKKI	18
+Learned joint	KIIIKKKI	23
+Learned joint	KKKKIKKI	3561495
+Learned joint	IKKKIKKI	96183
+Learned joint	KIKKIKKI	51233
+Learned joint	IIKKIKKI	1409
+Learned joint	KKIKIKKI	93925
+Learned joint	IKIKIKKI	2551
+Learned joint	KIIKIKKI	1225
+Learned joint	IIIKIKKI	33
+Learned joint	KKKIIKKI	131429
+Learned joint	IKKIIKKI	3483
+Learned joint	KIKIIKKI	1861
+Learned joint	IIKIIKKI	49
+Learned joint	KKIIIKKI	3408
+Learned joint	IKIIIKKI	111
+Learned joint	KIIIIKKI	37
+Learned joint	IIIIIKKI	1
+Learned joint	KKKKKIKI	3440135
+Learned joint	IKKKKIKI	33495
+Learned joint	KIKKKIKI	126575
+Learned joint	IIKKKIKI	1166
+Learned joint	KKIKKIKI	90771
+Learned joint	IKIKKIKI	904
+Learned joint	KIIKKIKI	3333
+Learned joint	IIIKKIKI	29
+Learned joint	KKKIKIKI	127023
+Learned joint	IKKIKIKI	1295
+Learned joint	KIKIKIKI	4665
+Learned joint	IIKIKIKI	51
+Learned joint	KKIIKIKI	3431
+Learned joint	IKIIKIKI	27
+Learned joint	KIIIKIKI	127
+Learned joint	KKKKIIKI	5304795
+Learned joint	IKKKIIKI	143072
+Learned joint	KIKKIIKI	194330
+Learned joint	IIKKIIKI	5319
+Learned joint	KKIKIIKI	140454
+Learned joint	IKIKIIKI	3739
+Learned joint	KIIKIIKI	5103
+Learned joint	IIIKIIKI	124
+Learned joint	KKKIIIKI	195541
+Learned joint	IKKIIIKI	5193
+Learned joint	KIKIIIKI	7283
+Learned joint	IIKIIIKI	205
+Learned joint	KKIIIIKI	5242
+Learned joint	IKIIIIKI	149
+Learned joint	KIIIIIKI	165
+Learned joint	IIIIIIKI	5
+Learned joint	KKKKKKII	2851270
+Learned joint	IKKKKKII	27964
+Learned joint	KIKKKKII	41076
+Learned joint	IIKKKKII	382
+Learned joint	KKIKKKII	140726
+Learned joint	IKIKKKII	1416
+Learned joint	KIIKKKII	2064
+Learned joint	IIIKKKII	18
+Learned joint	KKKIKKII	105115
+Learned joint	IKKIKKII	1013
+Learned joint	KIKIKKII	1507
+Learned joint	IIKIKKII	13
+Learned joint	KKIIKKII	5287
+Learned joint	IKIIKKII	59
+Learned joint	KIIIKKII	85
+Learned joint	KKKKIKII	4396900
+Learned joint	IKKKIKII	118337
+Learned joint	KIKKIKII	63598
+Learned joint	IIKKIKII	1648
+Learned joint	KKIKIKII	215564
+Learned joint	IKIKIKII	5829
+Learned joint	KIIKIKII	3174
+Learned joint	IIIKIKII	78
+Learned joint	KKKIIKII	162346
+Learned joint	IKKIIKII	4431
+Learned joint	KIKIIKII	2351
+Learned joint	IIKIIKII	60
+Learned joint	KKIIIKII	7869
+Learned joint	IKIIIKII	231
+Learned joint	KIIIIKII	117
+Learned joint	IIIIIKII	6
+Learned joint	KKKKKIII	4243498
+Learned joint	IKKKKIII	41278
+Learned joint	KIKKKIII	156772
+Learned joint	IIKKKIII	1570
+Learned joint	KKIKKIII	207764
+Learned joint	IKIKKIII	1974
+Learned joint	KIIKKIII	7589
+Learned joint	IIIKKIII	87
+Learned joint	KKKIKIII	156771
+Learned joint	IKKIKIII	1453
+Learned joint	KIKIKIII	5680
+Learned joint	IIKIKIII	56
+Learned joint	KKIIKIII	7758
+Learned joint	IKIIKIII	87
+Learned joint	KIIIKIII	284
+Learned joint	IIIIKIII	4
+Learned joint	KKKKIIII	6535720
+Learned joint	IKKKIIII	175913
+Learned joint	KIKKIIII	240289
+Learned joint	IIKKIIII	6550
+Learned joint	KKIKIIII	320461
+Learned joint	IKIKIIII	8664
+Learned joint	KIIKIIII	11734
+Learned joint	IIIKIIII	351
+Learned joint	KKKIIIII	241449
+Learned joint	IKKIIIII	6591
+Learned joint	KIKIIIII	9039
+Learned joint	IIKIIIII	224
+Learned joint	KKIIIIII	11851
+Learned joint	IKIIIIII	327
+Learned joint	KIIIIIII	423
+Learned joint	IIIIIIII	14
+Learned local	KKKKKKKK	16450183
+Learned local	IKKKKKKK	1133
+Learned local	KIKKKKKK	1439
+Learned local	KKIKKKKK	2685
+Learned local	KKKIKKKK	9845
+Learned local	KIKIKKKK	2
+Learned local	KKIIKKKK	4
+Learned local	KKKKIKKK	14718194
+Learned local	IKKKIKKK	7541
+Learned local	KIKKIKKK	1361
+Learned local	IIKKIKKK	3
+Learned local	KKIKIKKK	2458
+Learned local	IKIKIKKK	1
+Learned local	KKKIIKKK	8924
+Learned local	IKKIIKKK	4
+Learned local	KIKIIKKK	1
+Learned local	KKIIIKKK	1
+Learned local	KKKKKIKK	13863144
+Learned local	IKKKKIKK	875
+Learned local	KIKKKIKK	9059
+Learned local	IIKKKIKK	3
+Learned local	KKIKKIKK	2263
+Learned local	KIIKKIKK	2
+Learned local	KKKIKIKK	8288
+Learned local	KIKIKIKK	8
+Learned local	KKIIKIKK	4
+Learned local	KKKKIIKK	12405871
+Learned local	IKKKIIKK	6444
+Learned local	KIKKIIKK	7953
+Learned local	IIKKIIKK	2
+Learned local	KKIKIIKK	2020
+Learned local	IKIKIIKK	1
+Learned local	KIIKIIKK	2
+Learned local	KKKIIIKK	7427
+Learned local	IKKIIIKK	3
+Learned local	KIKIIIKK	5
+Learned local	KKIIIIKK	1
+Learned local	KKKKKKIK	10010852
+Learned local	IKKKKKIK	632
+Learned local	KIKKKKIK	853
+Learned local	KKIKKKIK	8552
+Learned local	IKIKKKIK	1
+Learned local	KIIKKKIK	1
+Learned local	KKKIKKIK	5973
+Learned local	IKKIKKIK	1
+Learned local	KIKIKKIK	3
+Learned local	KKIIKKIK	4
+Learned local	KKKKIKIK	8959543
+Learned local	IKKKIKIK	4650
+Learned local	KIKKIKIK	763
+Learned local	KKIKIKIK	7692
+Learned local	IKIKIKIK	8
+Learned local	KKKIIKIK	5337
+Learned local	IKKIIKIK	3
+Learned local	KIKIIKIK	1
+Learned local	KKIIIKIK	3
+Learned local	KKKKKIIK	8436393
+Learned local	IKKKKIIK	611
+Learned local	KIKKKIIK	5483
+Learned local	KKIKKIIK	7123
+Learned local	KIIKKIIK	3
+Learned local	KKKIKIIK	5044
+Learned local	IKKIKIIK	1
+Learned local	KIKIKIIK	5
+Learned local	KKIIKIIK	1
+Learned local	KKKKIIIK	7550350
+Learned local	IKKKIIIK	3863
+Learned local	KIKKIIIK	5043
+Learned local	IIKKIIIK	3
+Learned local	KKIKIIIK	6475
+Learned local	IKIKIIIK	3
+Learned local	KIIKIIIK	6
+Learned local	KKKIIIIK	4605
+Learned local	IKKIIIIK	5
+Learned local	KIKIIIIK	4
+Learned local	KKIIIIIK	3
+Learned local	KKKKKKKI	1324108
+Learned local	IKKKKKKI	78
+Learned local	KIKKKKKI	123
+Learned local	KKIKKKKI	209
+Learned local	KKKIKKKI	922
+Learned local	KKKKIKKI	1184993
+Learned local	IKKKIKKI	613
+Learned local	KIKKIKKI	96
+Learned local	KKIKIKKI	189
+Learned local	KKKIIKKI	839
+Learned local	IKKIIKKI	1
+Learned local	KKKKKIKI	1114652
+Learned local	IKKKKIKI	71
+Learned local	KIKKKIKI	709
+Learned local	KKIKKIKI	170
+Learned local	KKKIKIKI	771
+Learned local	KKKKIIKI	998966
+Learned local	IKKKIIKI	532
+Learned local	KIKKIIKI	618
+Learned local	IIKKIIKI	1
+Learned local	KKIKIIKI	174
+Learned local	KKKIIIKI	780
+Learned local	KKKKKKII	807005
+Learned local	IKKKKKII	57
+Learned local	KIKKKKII	75
+Learned local	KKIKKKII	644
+Learned local	IKIKKKII	1
+Learned local	KKKIKKII	565
+Learned local	KKKKIKII	721243
+Learned local	IKKKIKII	363
+Learned local	KIKKIKII	85
+Learned local	KKIKIKII	593
+Learned local	KKKIIKII	548
+Learned local	KKKKKIII	680296
+Learned local	IKKKKIII	55
+Learned local	KIKKKIII	433
+Learned local	KKIKKIII	558
+Learned local	KKKIKIII	471
+Learned local	KKIIKIII	1
+Learned local	KKKKIIII	608683
+Learned local	IKKKIIII	305
+Learned local	KIKKIIII	410
+Learned local	KKIKIIII	516
+Learned local	KKKIIIII	428
+Learned pooled	KKKKKKKK	13416324
+Learned pooled	IKKKKKKK	658
+Learned pooled	KIKKKKKK	871
+Learned pooled	IIKKKKKK	3
+Learned pooled	KKIKKKKK	1589
+Learned pooled	IKIKKKKK	4
+Learned pooled	KIIKKKKK	6
+Learned pooled	KKKIKKKK	6101
+Learned pooled	IKKIKKKK	8
+Learned pooled	KIKIKKKK	17
+Learned pooled	KKIIKKKK	37
+Learned pooled	KKKKIKKK	7021649
+Learned pooled	IKKKIKKK	155632
+Learned pooled	KIKKIKKK	66699
+Learned pooled	IIKKIKKK	1745
+Learned pooled	KKIKIKKK	115043
+Learned pooled	IKIKIKKK	2890
+Learned pooled	KIIKIKKK	990
+Learned pooled	IIIKIKKK	28
+Learned pooled	KKKIIKKK	299964
+Learned pooled	IKKIIKKK	7132
+Learned pooled	KIKIIKKK	2560
+Learned pooled	IIKIIKKK	63
+Learned pooled	KKIIIKKK	4567
+Learned pooled	IKIIIKKK	124
+Learned pooled	KIIIIKKK	29
+Learned pooled	IIIIIKKK	1
+Learned pooled	KKKKKIKK	6563299
+Learned pooled	IKKKKIKK	43242
+Learned pooled	KIKKKIKK	196471
+Learned pooled	IIKKKIKK	1451
+Learned pooled	KKIKKIKK	108082
+Learned pooled	IKIKKIKK	592
+Learned pooled	KIIKKIKK	3423
+Learned pooled	IIIKKIKK	22
+Learned pooled	KKKIKIKK	277766
+Learned pooled	IKKIKIKK	1657
+Learned pooled	KIKIKIKK	8648
+Learned pooled	IIKIKIKK	62
+Learned pooled	KKIIKIKK	4089
+Learned pooled	IKIIKIKK	17
+Learned pooled	KIIIKIKK	152
+Learned pooled	IIIIKIKK	1
+Learned pooled	KKKKIIKK	9487856
+Learned pooled	IKKKIIKK	242935
+Learned pooled	KIKKIIKK	329472
+Learned pooled	IIKKIIKK	8115
+Learned pooled	KKIKIIKK	206594
+Learned pooled	IKIKIIKK	5551
+Learned pooled	KIIKIIKK	7242
+Learned pooled	IIIKIIKK	198
+Learned pooled	KKKIIIKK	532608
+Learned pooled	IKKIIIKK	13674
+Learned pooled	KIKIIIKK	18585
+Learned pooled	IIKIIIKK	514
+Learned pooled	KKIIIIKK	11296
+Learned pooled	IKIIIIKK	317
+Learned pooled	KIIIIIKK	394
+Learned pooled	IIIIIIKK	6
+Learned pooled	KKKKKKIK	4672601
+Learned pooled	IKKKKKIK	33380
+Learned pooled	KIKKKKIK	48227
+Learned pooled	IIKKKKIK	290
+Learned pooled	KKIKKKIK	210667
+Learned pooled	IKIKKKIK	1547
+Learned pooled	KIIKKKIK	2140
+Learned pooled	IIIKKKIK	11
+Learned pooled	KKKIKKIK	210949
+Learned pooled	IKKIKKIK	1262
+Learned pooled	KIKIKKIK	1799
+Learned pooled	IIKIKKIK	10
+Learned pooled	KKIIKKIK	9177
+Learned pooled	IKIIKKIK	75
+Learned pooled	KIIIKKIK	80
+Learned pooled	KKKKIKIK	7398423
+Learned pooled	IKKKIKIK	192641
+Learned pooled	KIKKIKIK	90674
+Learned pooled	IIKKIKIK	2336
+Learned pooled	KKIKIKIK	355325
+Learned pooled	IKIKIKIK	8941
+Learned pooled	KIIKIKIK	4458
+Learned pooled	IIIKIKIK	125
+Learned pooled	KKKIIKIK	413951
+Learned pooled	IKKIIKIK	10711
+Learned pooled	KIKIIKIK	4901
+Learned pooled	IIKIIKIK	131
+Learned pooled	KKIIIKIK	19894
+Learned pooled	IKIIIKIK	532
+Learned pooled	KIIIIKIK	211
+Learned pooled	IIIIIKIK	7
+Learned pooled	KKKKKIIK	7037668
+Learned pooled	IKKKKIIK	58874
+Learned pooled	KIKKKIIK	248575
+Learned pooled	IIKKKIIK	2050
+Learned pooled	KKIKKIIK	337950
+Learned pooled	IKIKKIIK	2852
+Learned pooled	KIIKKIIK	11522
+Learned pooled	IIIKKIIK	119
+Learned pooled	KKKIKIIK	391762
+Learned pooled	IKKIKIIK	3083
+Learned pooled	KIKIKIIK	13640
+Learned pooled	IIKIKIIK	116
+Learned pooled	KKIIKIIK	18928
+Learned pooled	IKIIKIIK	161
+Learned pooled	KIIIKIIK	675
+Learned pooled	IIIIKIIK	6
+Learned pooled	KKKKIIIK	10686298
+Learned pooled	IKKKIIIK	286543
+Learned pooled	KIKKIIIK	390005
+Learned pooled	IIKKIIIK	10239
+Learned pooled	KKIKIIIK	524594
+Learned pooled	IKIKIIIK	13968
+Learned pooled	KIIKIIIK	18994
+Learned pooled	IIIKIIIK	499
+Learned pooled	KKKIIIIK	655389
+Learned pooled	IKKIIIIK	17620
+Learned pooled	KIKIIIIK	24118
+Learned pooled	IIKIIIIK	621
+Learned pooled	KKIIIIIK	32496
+Learned pooled	IKIIIIIK	866
+Learned pooled	KIIIIIIK	1205
+Learned pooled	IIIIIIIK	26
+Learned pooled	KKKKKKKI	733569
+Learned pooled	IKKKKKKI	6150
+Learned pooled	KIKKKKKI	8852
+Learned pooled	IIKKKKKI	55
+Learned pooled	KKIKKKKI	14784
+Learned pooled	IKIKKKKI	93
+Learned pooled	KIIKKKKI	129
+Learned pooled	IIIKKKKI	2
+Learned pooled	KKKIKKKI	49741
+Learned pooled	IKKIKKKI	471
+Learned pooled	KIKIKKKI	664
+Learned pooled	IIKIKKKI	7
+Learned pooled	KKIIKKKI	971
+Learned pooled	IKIIKKKI	2
+Learned pooled	KIIIKKKI	4
+Learned pooled	KKKKIKKI	2414875
+Learned pooled	IKKKIKKI	76899
+Learned pooled	KIKKIKKI	26686
+Learned pooled	IIKKIKKI	792
+Learned pooled	KKIKIKKI	47555
+Learned pooled	IKIKIKKI	1422
+Learned pooled	KIIKIKKI	440
+Learned pooled	IIIKIKKI	10
+Learned pooled	KKKIIKKI	112689
+Learned pooled	IKKIIKKI	2847
+Learned pooled	KIKIIKKI	1343
+Learned pooled	IIKIIKKI	37
+Learned pooled	KKIIIKKI	2215
+Learned pooled	IKIIIKKI	58
+Learned pooled	KIIIIKKI	24
+Learned pooled	KKKKKIKI	2264428
+Learned pooled	IKKKKIKI	17350
+Learned pooled	KIKKKIKI	94861
+Learned pooled	IIKKKIKI	659
+Learned pooled	KKIKKIKI	44132
+Learned pooled	IKIKKIKI	317
+Learned pooled	KIIKKIKI	1699
+Learned pooled	IIIKKIKI	11
+Learned pooled	KKKIKIKI	105893
+Learned pooled	IKKIKIKI	840
+Learned pooled	KIKIKIKI	3687
+Learned pooled	IIKIKIKI	31
+Learned pooled	KKIIKIKI	2122
+Learned pooled	IKIIKIKI	14
+Learned pooled	KIIIKIKI	67
+Learned pooled	KKKKIIKI	4131614
+Learned pooled	IKKKIIKI	124677
+Learned pooled	KIKKIIKI	166522
+Learned pooled	IIKKIIKI	4544
+Learned pooled	KKIKIIKI	90651
+Learned pooled	IKIKIIKI	2600
+Learned pooled	KIIKIIKI	3527
+Learned pooled	IIIKIIKI	98
+Learned pooled	KKKIIIKI	169474
+Learned pooled	IKKIIIKI	4434
+Learned pooled	KIKIIIKI	6325
+Learned pooled	IIKIIIKI	167
+Learned pooled	KKIIIIKI	3785
+Learned pooled	IKIIIIKI	102
+Learned pooled	KIIIIIKI	112
+Learned pooled	IIIIIIKI	3
+Learned pooled	KKKKKKII	1775223
+Learned pooled	IKKKKKII	13711
+Learned pooled	KIKKKKII	19620
+Learned pooled	IIKKKKII	131
+Learned pooled	KKIKKKII	101391
+Learned pooled	IKIKKKII	686
+Learned pooled	KIIKKKII	1028
+Learned pooled	IIIKKKII	10
+Learned pooled	KKKIKKII	86488
+Learned pooled	IKKIKKII	728
+Learned pooled	KIKIKKII	993
+Learned pooled	IIKIKKII	3
+Learned pooled	KKIIKKII	4133
+Learned pooled	IKIIKKII	29
+Learned pooled	KIIIKKII	46
+Learned pooled	KKKKIKII	3298055
+Learned pooled	IKKKIKII	100399
+Learned pooled	KIKKIKII	39920
+Learned pooled	IIKKIKII	1165
+Learned pooled	KKIKIKII	181180
+Learned pooled	IKIKIKII	4889
+Learned pooled	KIIKIKII	2198
+Learned pooled	IIIKIKII	53
+Learned pooled	KKKIIKII	138574
+Learned pooled	IKKIIKII	3771
+Learned pooled	KIKIIKII	1717
+Learned pooled	IIKIIKII	48
+Learned pooled	KKIIIKII	6838
+Learned pooled	IKIIIKII	182
+Learned pooled	KIIIIKII	81
+Learned pooled	IIIIIKII	5
+Learned pooled	KKKKKIII	3137620
+Learned pooled	IKKKKIII	25997
+Learned pooled	KIKKKIII	128245
+Learned pooled	IIKKKIII	1100
+Learned pooled	KKIKKIII	172239
+Learned pooled	IKIKKIII	1374
+Learned pooled	KIIKKIII	6173
+Learned pooled	IIIKKIII	57
+Learned pooled	KKKIKIII	132483
+Learned pooled	IKKIKIII	1086
+Learned pooled	KIKIKIII	4694
+Learned pooled	IIKIKIII	42
+Learned pooled	KKIIKIII	6641
+Learned pooled	IKIIKIII	54
+Learned pooled	KIIIKIII	232
+Learned pooled	IIIIKIII	2
+Learned pooled	KKKKIIII	5281011
+Learned pooled	IKKKIIII	154836
+Learned pooled	KIKKIIII	209106
+Learned pooled	IIKKIIII	5850
+Learned pooled	KKIKIIII	281512
+Learned pooled	IKIKIIII	7786
+Learned pooled	KIIKIIII	10372
+Learned pooled	IIIKIIII	306
+Learned pooled	KKKIIIII	208509
+Learned pooled	IKKIIIII	5858
+Learned pooled	KIKIIIII	7957
+Learned pooled	IIKIIIII	197
+Learned pooled	KKIIIIII	10575
+Learned pooled	IKIIIIII	263
+Learned pooled	KIIIIIII	378
+Learned pooled	IIIIIIII	15
+Agreement	KKKKKKKK	3845074
+Agreement	IKKKKKKK	194
+Agreement	DKKKKKKK	37246
+Agreement	KIKKKKKK	277
+Agreement	DIKKKKKK	1
+Agreement	KDKKKKKK	55234
+Agreement	IDKKKKKK	5
+Agreement	DDKKKKKK	552
+Agreement	KKIKKKKK	696
+Agreement	DKIKKKKK	6
+Agreement	KDIKKKKK	15
+Agreement	DDIKKKKK	1
+Agreement	KKDKKKKK	100884
+Agreement	IKDKKKKK	4
+Agreement	DKDKKKKK	975
+Agreement	KIDKKKKK	3
+Agreement	KDDKKKKK	1420
+Agreement	IDDKKKKK	1
+Agreement	DDDKKKKK	17
+Agreement	KKKIKKKK	3273
+Agreement	DKKIKKKK	19
+Agreement	KDKIKKKK	57
+Agreement	KKDIKKKK	89
+Agreement	KDDIKKKK	1
+Agreement	KKKDKKKK	256000
+Agreement	IKKDKKKK	15
+Agreement	DKKDKKKK	2503
+Agreement	KIKDKKKK	18
+Agreement	KDKDKKKK	3709
+Agreement	DDKDKKKK	42
+Agreement	KKIDKKKK	45
+Agreement	DKIDKKKK	1
+Agreement	KKDDKKKK	6795
+Agreement	DKDDKKKK	75
+Agreement	KDDDKKKK	99
+Agreement	KKKKIKKK	4568146
+Agreement	IKKKIKKK	2414
+Agreement	DKKKIKKK	136880
+Agreement	KIKKIKKK	338
+Agreement	DIKKIKKK	8
+Agreement	KDKKIKKK	65777
+Agreement	IDKKIKKK	43
+Agreement	DDKKIKKK	2009
+Agreement	KKIKIKKK	846
+Agreement	DKIKIKKK	33
+Agreement	KDIKIKKK	10
+Agreement	KKDKIKKK	119623
+Agreement	IKDKIKKK	72
+Agreement	DKDKIKKK	3604
+Agreement	KIDKIKKK	11
+Agreement	DIDKIKKK	1
+Agreement	KDDKIKKK	1701
+Agreement	DDDKIKKK	52
+Agreement	KKKIIKKK	4078
+Agreement	IKKIIKKK	3
+Agreement	DKKIIKKK	130
+Agreement	KDKIIKKK	73
+Agreement	KKDIIKKK	104
+Agreement	DKDIIKKK	2
+Agreement	KDDIIKKK	1
+Agreement	KKKDIKKK	303780
+Agreement	IKKDIKKK	161
+Agreement	DKKDIKKK	9077
+Agreement	KIKDIKKK	29
+Agreement	IIKDIKKK	1
+Agreement	KDKDIKKK	4378
+Agreement	IDKDIKKK	3
+Agreement	DDKDIKKK	130
+Agreement	KKIDIKKK	54
+Agreement	DKIDIKKK	2
+Agreement	KDIDIKKK	1
+Agreement	KKDDIKKK	8010
+Agreement	IKDDIKKK	2
+Agreement	DKDDIKKK	245
+Agreement	KIDDIKKK	1
+Agreement	KDDDIKKK	105
+Agreement	IDDDIKKK	1
+Agreement	DDDDIKKK	1
+Agreement	KKKKDKKK	1356131
+Agreement	IKKKDKKK	154
+Agreement	DKKKDKKK	20712
+Agreement	KIKKDKKK	72
+Agreement	DIKKDKKK	2
+Agreement	KDKKDKKK	19458
+Agreement	IDKKDKKK	3
+Agreement	DDKKDKKK	271
+Agreement	KKIKDKKK	243
+Agreement	DKIKDKKK	3
+Agreement	KDIKDKKK	2
+Agreement	KKDKDKKK	35805
+Agreement	IKDKDKKK	1
+Agreement	DKDKDKKK	569
+Agreement	KIDKDKKK	3
+Agreement	KDDKDKKK	547
+Agreement	DDDKDKKK	6
+Agreement	KKKIDKKK	1196
+Agreement	DKKIDKKK	15
+Agreement	KDKIDKKK	23
+Agreement	KKIIDKKK	2
+Agreement	KKDIDKKK	21
+Agreement	DKDIDKKK	1
+Agreement	KDDIDKKK	1
+Agreement	KKKDDKKK	89630
+Agreement	IKKDDKKK	8
+Agreement	DKKDDKKK	1408
+Agreement	KIKDDKKK	7
+Agreement	KDKDDKKK	1315
+Agreement	IDKDDKKK	1
+Agreement	DDKDDKKK	19
+Agreement	KKIDDKKK	18
+Agreement	DKIDDKKK	2
+Agreement	KKDDDKKK	2481
+Agreement	DKDDDKKK	36
+Agreement	KDDDDKKK	23
+Agreement	DDDDDKKK	2
+Agreement	KKKKKIKK	4317280
+Agreement	IKKKKIKK	204
+Agreement	DKKKKIKK	41801
+Agreement	KIKKKIKK	2922
+Agreement	DIKKKIKK	31
+Agreement	KDKKKIKK	178398
+Agreement	IDKKKIKK	11
+Agreement	DDKKKIKK	1744
+Agreement	KKIKKIKK	772
+Agreement	DKIKKIKK	8
+Agreement	KIIKKIKK	1
+Agreement	KDIKKIKK	36
+Agreement	KKDKKIKK	113678
+Agreement	IKDKKIKK	5
+Agreement	DKDKKIKK	1144
+Agreement	KIDKKIKK	66
+Agreement	DIDKKIKK	1
+Agreement	KDDKKIKK	4684
+Agreement	DDDKKIKK	37
+Agreement	KKKIKIKK	3798
+Agreement	DKKIKIKK	34
+Agreement	KIKIKIKK	5
+Agreement	KDKIKIKK	169
+Agreement	DDKIKIKK	1
+Agreement	KKIIKIKK	2
+Agreement	KKDIKIKK	105
+Agreement	DKDIKIKK	3
+Agreement	KDDIKIKK	1
+Agreement	DDDIKIKK	1
+Agreement	KKKDKIKK	286980
+Agreement	IKKDKIKK	13
+Agreement	DKKDKIKK	2807
+Agreement	KIKDKIKK	206
+Agreement	DIKDKIKK	7
+Agreement	KDKDKIKK	11697
+Agreement	DDKDKIKK	113
+Agreement	KKIDKIKK	52
+Agreement	DKIDKIKK	1
+Agreement	KDIDKIKK	2
+Agreement	KKDDKIKK	7466
+Agreement	DKDDKIKK	61
+Agreement	KIDDKIKK	2
+Agreement	KDDDKIKK	329
+Agreement	DDDDKIKK	5
+Agreement	KKKKIIKK	5134050
+Agreement	IKKKIIKK	2764
+Agreement	DKKKIIKK	153925
+Agreement	KIKKIIKK	3402
+Agreement	IIKKIIKK	1
+Agreement	DIKKIIKK	96
+Agreement	KDKKIIKK	211829
+Agreement	IDKKIIKK	106
+Agreement	DDKKIIKK	6224
+Agreement	KKIKIIKK	911
+Agreement	IKIKIIKK	1
+Agreement	DKIKIIKK	28
+Agreement	KIIKIIKK	2
+Agreement	KDIKIIKK	43
+Agreement	DDIKIIKK	1
+Agreement	KKDKIIKK	134564
+Agreement	IKDKIIKK	67
+Agreement	DKDKIIKK	4169
+Agreement	KIDKIIKK	85
+Agreement	DIDKIIKK	5
+Agreement	KDDKIIKK	5473
+Agreement	IDDKIIKK	4
+Agreement	DDDKIIKK	166
+Agreement	KKKIIIKK	4458
+Agreement	IKKIIIKK	2
+Agreement	DKKIIIKK	147
+Agreement	KIKIIIKK	4
+Agreement	KDKIIIKK	202
+Agreement	DDKIIIKK	7
+Agreement	KKIIIIKK	1
+Agreement	KKDIIIKK	127
+Agreement	DKDIIIKK	3
+Agreement	KDDIIIKK	4
+Agreement	KKKDIIKK	340386
+Agreement	IKKDIIKK	185
+Agreement	DKKDIIKK	10247
+Agreement	KIKDIIKK	244
+Agreement	DIKDIIKK	4
+Agreement	KDKDIIKK	14098
+Agreement	IDKDIIKK	7
+Agreement	DDKDIIKK	458
+Agreement	KKIDIIKK	67
+Agreement	DKIDIIKK	2
+Agreement	KDIDIIKK	2
+Agreement	KKDDIIKK	9022
+Agreement	IKDDIIKK	3
+Agreement	DKDDIIKK	269
+Agreement	KIDDIIKK	6
+Agreement	KDDDIIKK	384
+Agreement	DDDDIIKK	7
+Agreement	KKKKDIKK	1523001
+Agreement	IKKKDIKK	161
+Agreement	DKKKDIKK	23169
+Agreement	KIKKDIKK	1052
+Agreement	DIKKDIKK	13
+Agreement	KDKKDIKK	63295
+Agreement	IDKKDIKK	9
+Agreement	DDKKDIKK	1002
+Agreement	KKIKDIKK	261
+Agreement	DKIKDIKK	2
+Agreement	KDIKDIKK	19
+Agreement	KKDKDIKK	39886
+Agreement	IKDKDIKK	6
+Agreement	DKDKDIKK	570
+Agreement	KIDKDIKK	34
+Agreement	KDDKDIKK	1656
+Agreement	DDDKDIKK	28
+Agreement	KKKIDIKK	1350
+Agreement	DKKIDIKK	15
+Agreement	KDKIDIKK	53
+Agreement	DDKIDIKK	1
+Agreement	KKIIDIKK	2
+Agreement	KKDIDIKK	34
+Agreement	KDDIDIKK	1
+Agreement	KKKDDIKK	101382
+Agreement	IKKDDIKK	17
+Agreement	DKKDDIKK	1557
+Agreement	KIKDDIKK	78
+Agreement	DIKDDIKK	2
+Agreement	KDKDDIKK	4208
+Agreement	IDKDDIKK	1
+Agreement	DDKDDIKK	59
+Agreement	KKIDDIKK	21
+Agreement	DKIDDIKK	1
+Agreement	KKDDDIKK	2611
+Agreement	DKDDDIKK	30
+Agreement	KIDDDIKK	1
+Agreement	KDDDDIKK	90
+Agreement	DDDDDIKK	2
+Agreement	KKKKKDKK	1403734
+Agreement	IKKKKDKK	92
+Agreement	DKKKKDKK	13573
+Agreement	KIKKKDKK	187
+Agreement	DIKKKDKK	3
+Agreement	KDKKKDKK	29967
+Agreement	IDKKKDKK	3
+Agreement	DDKKKDKK	272
+Agreement	KKIKKDKK	237
+Agreement	DKIKKDKK	1
+Agreement	KDIKKDKK	3
+Agreement	KKDKKDKK	36581
+Agreement	IKDKKDKK	2
+Agreement	DKDKKDKK	333
+Agreement	KIDKKDKK	4
+Agreement	KDDKKDKK	779
+Agreement	DDDKKDKK	10
+Agreement	KKKIKDKK	1217
+Agreement	DKKIKDKK	11
+Agreement	KIKIKDKK	1
+Agreement	KDKIKDKK	26
+Agreement	KKIIKDKK	1
+Agreement	KKDIKDKK	29
+Agreement	DKDIKDKK	3
+Agreement	KKKDKDKK	93391
+Agreement	IKKDKDKK	5
+Agreement	DKKDKDKK	919
+Agreement	KIKDKDKK	16
+Agreement	KDKDKDKK	1886
+Agreement	DDKDKDKK	26
+Agreement	KKIDKDKK	14
+Agreement	KKDDKDKK	2466
+Agreement	DKDDKDKK	27
+Agreement	KIDDKDKK	1
+Agreement	KDDDKDKK	54
+Agreement	DDDDKDKK	1
+Agreement	KKKKIDKK	1667593
+Agreement	IKKKIDKK	883
+Agreement	DKKKIDKK	50029
+Agreement	KIKKIDKK	255
+Agreement	IIKKIDKK	1
+Agreement	DIKKIDKK	6
+Agreement	KDKKIDKK	35302
+Agreement	IDKKIDKK	17
+Agreement	DDKKIDKK	996
+Agreement	KKIKIDKK	309
+Agreement	DKIKIDKK	15
+Agreement	KDIKIDKK	10
+Agreement	KKDKIDKK	43264
+Agreement	IKDKIDKK	34
+Agreement	DKDKIDKK	1365
+Agreement	KIDKIDKK	6
+Agreement	KDDKIDKK	890
+Agreement	DDDKIDKK	27
+Agreement	KKKIIDKK	1480
+Agreement	IKKIIDKK	1
+Agreement	DKKIIDKK	58
+Agreement	KDKIIDKK	37
+Agreement	DDKIIDKK	1
+Agreement	KKDIIDKK	52
+Agreement	DKDIIDKK	1
+Agreement	KKKDIDKK	110784
+Agreement	IKKDIDKK	57
+Agreement	DKKDIDKK	3315
+Agreement	KIKDIDKK	23
+Agreement	DIKDIDKK	1
+Agreement	KDKDIDKK	2376
+Agreement	DDKDIDKK	67
+Agreement	KKIDIDKK	23
+Agreement	KKDDIDKK	2989
+Agreement	DKDDIDKK	91
+Agreement	KDDDIDKK	54
+Agreement	DDDDIDKK	2
+Agreement	KKKKDDKK	495530
+Agreement	IKKKDDKK	57
+Agreement	DKKKDDKK	7388
+Agreement	KIKKDDKK	73
+Agreement	DIKKDDKK	2
+Agreement	KDKKDDKK	10488
+Agreement	DDKKDDKK	146
+Agreement	KKIKDDKK	94
+Agreement	DKIKDDKK	1
+Agreement	KKDKDDKK	12839
+Agreement	IKDKDDKK	2
+Agreement	DKDKDDKK	196
+Agreement	KDDKDDKK	270
+Agreement	DDDKDDKK	3
+Agreement	KKKIDDKK	424
+Agreement	DKKIDDKK	6
+Agreement	KIKIDDKK	1
+Agreement	KDKIDDKK	10
+Agreement	KKDIDDKK	8
+Agreement	DKDIDDKK	1
+Agreement	KDDIDDKK	1
+Agreement	KKKDDDKK	32655
+Agreement	IKKDDDKK	5
+Agreement	DKKDDDKK	483
+Agreement	KIKDDDKK	6
+Agreement	KDKDDDKK	674
+Agreement	DDKDDDKK	11
+Agreement	KKIDDDKK	9
+Agreement	KKDDDDKK	826
+Agreement	DKDDDDKK	16
+Agreement	KDDDDDKK	20
+Agreement	DDDDDDKK	1
+Agreement	KKKKKKIK	3184414
+Agreement	IKKKKKIK	144
+Agreement	DKKKKKIK	30696
+Agreement	KIKKKKIK	232
+Agreement	DIKKKKIK	4
+Agreement	KDKKKKIK	46182
+Agreement	IDKKKKIK	1
+Agreement	DDKKKKIK	436
+Agreement	KKIKKKIK	2885
+Agreement	IKIKKKIK	1
+Agreement	DKIKKKIK	31
+Agreement	KDIKKKIK	40
+Agreement	KKDKKKIK	188101
+Agreement	IKDKKKIK	5
+Agreement	DKDKKKIK	1828
+Agreement	KIDKKKIK	13
+Agreement	DIDKKKIK	2
+Agreement	KDDKKKIK	2726
+Agreement	DDDKKKIK	26
+Agreement	KKKIKKIK	2827
+Agreement	DKKIKKIK	29
+Agreement	KIKIKKIK	1
+Agreement	KDKIKKIK	43
+Agreement	DDKIKKIK	1
+Agreement	KKIIKKIK	2
+Agreement	KKDIKKIK	166
+Agreement	DKDIKKIK	2
+Agreement	KIDIKKIK	1
+Agreement	KDDIKKIK	2
+Agreement	KKKDKKIK	212273
+Agreement	IKKDKKIK	14
+Agreement	DKKDKKIK	2040
+Agreement	KIKDKKIK	24
+Agreement	KDKDKKIK	3060
+Agreement	IDKDKKIK	2
+Agreement	DDKDKKIK	25
+Agreement	KKIDKKIK	200
+Agreement	DKIDKKIK	1
+Agreement	KDIDKKIK	2
+Agreement	KKDDKKIK	12623
+Agreement	DKDDKKIK	142
+Agreement	KIDDKKIK	1
+Agreement	KDDDKKIK	181
+Agreement	DDDDKKIK	1
+Agreement	KKKKIKIK	3786464
+Agreement	IKKKIKIK	1995
+Agreement	DKKKIKIK	113129
+Agreement	KIKKIKIK	298
+Agreement	DIKKIKIK	10
+Agreement	KDKKIKIK	54500
+Agreement	IDKKIKIK	25
+Agreement	DDKKIKIK	1609
+Agreement	KKIKIKIK	3448
+Agreement	IKIKIKIK	4
+Agreement	DKIKIKIK	107
+Agreement	KDIKIKIK	51
+Agreement	KKDKIKIK	223412
+Agreement	IKDKIKIK	118
+Agreement	DKDKIKIK	6709
+Agreement	KIDKIKIK	13
+Agreement	KDDKIKIK	3217
+Agreement	IDDKIKIK	2
+Agreement	DDDKIKIK	110
+Agreement	KKKIIKIK	3289
+Agreement	IKKIIKIK	2
+Agreement	DKKIIKIK	90
+Agreement	KDKIIKIK	51
+Agreement	DDKIIKIK	1
+Agreement	KKIIIKIK	3
+Agreement	KKDIIKIK	233
+Agreement	DKDIIKIK	12
+Agreement	KDDIIKIK	4
+Agreement	KKKDIKIK	251508
+Agreement	IKKDIKIK	158
+Agreement	DKKDIKIK	7589
+Agreement	KIKDIKIK	16
+Agreement	KDKDIKIK	3693
+Agreement	IDKDIKIK	2
+Agreement	DDKDIKIK	97
+Agreement	KKIDIKIK	243
+Agreement	DKIDIKIK	10
+Agreement	KDIDIKIK	8
+Agreement	KKDDIKIK	14806
+Agreement	IKDDIKIK	6
+Agreement	DKDDIKIK	437
+Agreement	KIDDIKIK	1
+Agreement	KDDDIKIK	198
+Agreement	DDDDIKIK	7
+Agreement	KKKKDKIK	1124861
+Agreement	IKKKDKIK	116
+Agreement	DKKKDKIK	17065
+Agreement	KIKKDKIK	74
+Agreement	DIKKDKIK	3
+Agreement	KDKKDKIK	16148
+Agreement	IDKKDKIK	1
+Agreement	DDKKDKIK	224
+Agreement	KKIKDKIK	1003
+Agreement	DKIKDKIK	19
+Agreement	KDIKDKIK	14
+Agreement	KKDKDKIK	66625
+Agreement	IKDKDKIK	10
+Agreement	DKDKDKIK	978
+Agreement	KIDKDKIK	3
+Agreement	KDDKDKIK	1000
+Agreement	DDDKDKIK	10
+Agreement	KKKIDKIK	990
+Agreement	IKKIDKIK	1
+Agreement	DKKIDKIK	10
+Agreement	KDKIDKIK	12
+Agreement	KKDIDKIK	61
+Agreement	DKDIDKIK	2
+Agreement	KKKDDKIK	74462
+Agreement	IKKDDKIK	5
+Agreement	DKKDDKIK	1114
+Agreement	KIKDDKIK	6
+Agreement	KDKDDKIK	1108
+Agreement	DDKDDKIK	26
+Agreement	KKIDDKIK	75
+Agreement	KDIDDKIK	1
+Agreement	KKDDDKIK	4450
+Agreement	DKDDDKIK	88
+Agreement	KDDDDKIK	64
+Agreement	DDDDDKIK	1
+Agreement	KKKKKIIK	3579369
+Agreement	IKKKKIIK	223
+Agreement	DKKKKIIK	34627
+Agreement	KIKKKIIK	2394
+Agreement	DIKKKIIK	33
+Agreement	KDKKKIIK	147212
+Agreement	IDKKKIIK	8
+Agreement	DDKKKIIK	1462
+Agreement	KKIKKIIK	3148
+Agreement	DKIKKIIK	30
+Agreement	KIIKKIIK	2
+Agreement	KDIKKIIK	132
+Agreement	DDIKKIIK	1
+Agreement	KKDKKIIK	211410
+Agreement	IKDKKIIK	14
+Agreement	DKDKKIIK	2033
+Agreement	KIDKKIIK	131
+Agreement	DIDKKIIK	2
+Agreement	KDDKKIIK	8653
+Agreement	DDDKKIIK	100
+Agreement	KKKIKIIK	3197
+Agreement	DKKIKIIK	30
+Agreement	KIKIKIIK	3
+Agreement	KDKIKIIK	130
+Agreement	KKDIKIIK	163
+Agreement	DKDIKIIK	1
+Agreement	KDDIKIIK	11
+Agreement	KKKDKIIK	236970
+Agreement	IKKDKIIK	19
+Agreement	DKKDKIIK	2297
+Agreement	KIKDKIIK	178
+Agreement	DIKDKIIK	4
+Agreement	KDKDKIIK	9830
+Agreement	DDKDKIIK	99
+Agreement	KKIDKIIK	200
+Agreement	DKIDKIIK	3
+Agreement	KDIDKIIK	11
+Agreement	KKDDKIIK	14066
+Agreement	DKDDKIIK	132
+Agreement	KIDDKIIK	11
+Agreement	KDDDKIIK	608
+Agreement	DDDDKIIK	4
+Agreement	KKKKIIIK	4252531
+Agreement	IKKKIIIK	2247
+Agreement	DKKKIIIK	127022
+Agreement	KIKKIIIK	2939
+Agreement	IIKKIIIK	2
+Agreement	DIKKIIIK	88
+Agreement	KDKKIIIK	174698
+Agreement	IDKKIIIK	91
+Agreement	DDKKIIIK	5209
+Agreement	KKIKIIIK	3922
+Agreement	IKIKIIIK	2
+Agreement	DKIKIIIK	121
+Agreement	KIIKIIIK	5
+Agreement	DIIKIIIK	1
+Agreement	KDIKIIIK	153
+Agreement	DDIKIIIK	8
+Agreement	KKDKIIIK	250837
+Agreement	IKDKIIIK	129
+Agreement	DKDKIIIK	7533
+Agreement	KIDKIIIK	172
+Agreement	DIDKIIIK	6
+Agreement	KDDKIIIK	10330
+Agreement	IDDKIIIK	8
+Agreement	DDDKIIIK	308
+Agreement	KKKIIIIK	3814
+Agreement	IKKIIIIK	4
+Agreement	DKKIIIIK	113
+Agreement	KIKIIIIK	4
+Agreement	KDKIIIIK	153
+Agreement	DDKIIIIK	4
+Agreement	KKIIIIIK	2
+Agreement	KKDIIIIK	233
+Agreement	IKDIIIIK	1
+Agreement	DKDIIIIK	6
+Agreement	KDDIIIIK	8
+Agreement	KKKDIIIK	282273
+Agreement	IKKDIIIK	143
+Agreement	DKKDIIIK	8408
+Agreement	KIKDIIIK	211
+Agreement	DIKDIIIK	8
+Agreement	KDKDIIIK	11582
+Agreement	IDKDIIIK	9
+Agreement	DDKDIIIK	347
+Agreement	KKIDIIIK	254
+Agreement	IKIDIIIK	1
+Agreement	DKIDIIIK	4
+Agreement	KDIDIIIK	12
+Agreement	KKDDIIIK	16594
+Agreement	IKDDIIIK	7
+Agreement	DKDDIIIK	504
+Agreement	KIDDIIIK	13
+Agreement	KDDDIIIK	690
+Agreement	DDDDIIIK	16
+Agreement	KKKKDIIK	1260496
+Agreement	IKKKDIIK	148
+Agreement	DKKKDIIK	18967
+Agreement	KIKKDIIK	864
+Agreement	DIKKDIIK	10
+Agreement	KDKKDIIK	51866
+Agreement	IDKKDIIK	7
+Agreement	DDKKDIIK	804
+Agreement	KKIKDIIK	1086
+Agreement	DKIKDIIK	18
+Agreement	KDIKDIIK	55
+Agreement	KKDKDIIK	74553
+Agreement	IKDKDIIK	8
+Agreement	DKDKDIIK	1118
+Agreement	KIDKDIIK	59
+Agreement	KDDKDIIK	3044
+Agreement	DDDKDIIK	53
+Agreement	KKKIDIIK	1112
+Agreement	IKKIDIIK	1
+Agreement	DKKIDIIK	13
+Agreement	KIKIDIIK	1
+Agreement	KDKIDIIK	50
+Agreement	KKIIDIIK	1
+Agreement	KKDIDIIK	56
+Agreement	KDDIDIIK	4
+Agreement	KKKDDIIK	83682
+Agreement	IKKDDIIK	5
+Agreement	DKKDDIIK	1278
+Agreement	KIKDDIIK	56
+Agreement	KDKDDIIK	3494
+Agreement	DDKDDIIK	52
+Agreement	KKIDDIIK	80
+Agreement	KDIDDIIK	1
+Agreement	KKDDDIIK	4905
+Agreement	IKDDDIIK	1
+Agreement	DKDDDIIK	71
+Agreement	KIDDDIIK	1
+Agreement	KDDDDIIK	226
+Agreement	DDDDDIIK	6
+Agreement	KKKKKDIK	1162290
+Agreement	IKKKKDIK	59
+Agreement	DKKKKDIK	11291
+Agreement	KIKKKDIK	151
+Agreement	DIKKKDIK	1
+Agreement	KDKKKDIK	24506
+Agreement	IDKKKDIK	3
+Agreement	DDKKKDIK	236
+Agreement	KKIKKDIK	1020
+Agreement	DKIKKDIK	8
+Agreement	KDIKKDIK	15
+Agreement	DDIKKDIK	1
+Agreement	KKDKKDIK	68797
+Agreement	IKDKKDIK	4
+Agreement	DKDKKDIK	640
+Agreement	KIDKKDIK	10
+Agreement	KDDKKDIK	1503
+Agreement	DDDKKDIK	17
+Agreement	KKKIKDIK	1020
+Agreement	DKKIKDIK	6
+Agreement	KDKIKDIK	21
+Agreement	DDKIKDIK	1
+Agreement	KKDIKDIK	63
+Agreement	DKDIKDIK	1
+Agreement	KDDIKDIK	2
+Agreement	KKKDKDIK	77369
+Agreement	IKKDKDIK	5
+Agreement	DKKDKDIK	734
+Agreement	KIKDKDIK	5
+Agreement	KDKDKDIK	1590
+Agreement	DDKDKDIK	14
+Agreement	KKIDKDIK	72
+Agreement	DKIDKDIK	2
+Agreement	KDIDKDIK	1
+Agreement	KKDDKDIK	4602
+Agreement	IKDDKDIK	1
+Agreement	DKDDKDIK	40
+Agreement	KDDDKDIK	97
+Agreement	KKKKIDIK	1381305
+Agreement	IKKKIDIK	752
+Agreement	DKKKIDIK	41621
+Agreement	KIKKIDIK	173
+Agreement	DIKKIDIK	13
+Agreement	KDKKIDIK	29327
+Agreement	IDKKIDIK	12
+Agreement	DDKKIDIK	870
+Agreement	KKIKIDIK	1268
+Agreement	IKIKIDIK	3
+Agreement	DKIKIDIK	32
+Agreement	KDIKIDIK	20
+Agreement	DDIKIDIK	1
+Agreement	KKDKIDIK	81356
+Agreement	IKDKIDIK	54
+Agreement	DKDKIDIK	2536
+Agreement	KIDKIDIK	10
+Agreement	KDDKIDIK	1764
+Agreement	DDDKIDIK	58
+Agreement	KKKIIDIK	1218
+Agreement	IKKIIDIK	1
+Agreement	DKKIIDIK	26
+Agreement	KIKIIDIK	1
+Agreement	KDKIIDIK	21
+Agreement	KKDIIDIK	62
+Agreement	DKDIIDIK	1
+Agreement	KDDIIDIK	3
+Agreement	KKKDIDIK	91577
+Agreement	IKKDIDIK	56
+Agreement	DKKDIDIK	2714
+Agreement	KIKDIDIK	9
+Agreement	KDKDIDIK	1987
+Agreement	IDKDIDIK	2
+Agreement	DDKDIDIK	55
+Agreement	KKIDIDIK	88
+Agreement	DKIDIDIK	2
+Agreement	KDIDIDIK	3
+Agreement	KKDDIDIK	5533
+Agreement	IKDDIDIK	3
+Agreement	DKDDIDIK	175
+Agreement	KDDDIDIK	119
+Agreement	DDDDIDIK	5
+Agreement	KKKKDDIK	409735
+Agreement	IKKKDDIK	43
+Agreement	DKKKDDIK	6087
+Agreement	KIKKDDIK	55
+Agreement	KDKKDDIK	8514
+Agreement	DDKKDDIK	145
+Agreement	KKIKDDIK	360
+Agreement	DKIKDDIK	13
+Agreement	KIIKDDIK	1
+Agreement	KDIKDDIK	13
+Agreement	KKDKDDIK	23997
+Agreement	IKDKDDIK	2
+Agreement	DKDKDDIK	384
+Agreement	KIDKDDIK	3
+Agreement	KDDKDDIK	520
+Agreement	DDDKDDIK	8
+Agreement	KKKIDDIK	369
+Agreement	DKKIDDIK	2
+Agreement	KDKIDDIK	5
+Agreement	KKIIDDIK	1
+Agreement	KKDIDDIK	16
+Agreement	KKKDDDIK	27415
+Agreement	IKKDDDIK	3
+Agreement	DKKDDDIK	412
+Agreement	KIKDDDIK	3
+Agreement	KDKDDDIK	576
+Agreement	DDKDDDIK	3
+Agreement	KKIDDDIK	27
+Agreement	KKDDDDIK	1586
+Agreement	IKDDDDIK	1
+Agreement	DKDDDDIK	24
+Agreement	KDDDDDIK	40
+Agreement	KKKKKKDK	1556699
+Agreement	IKKKKKDK	85
+Agreement	DKKKKKDK	15057
+Agreement	KIKKKKDK	115
+Agreement	DIKKKKDK	1
+Agreement	KDKKKKDK	22361
+Agreement	IDKKKKDK	1
+Agreement	DDKKKKDK	222
+Agreement	KKIKKKDK	187
+Agreement	DKIKKKDK	2
+Agreement	KDIKKKDK	4
+Agreement	KKDKKKDK	41808
+Agreement	DKDKKKDK	406
+Agreement	KIDKKKDK	5
+Agreement	KDDKKKDK	623
+Agreement	DDDKKKDK	7
+Agreement	KKKIKKDK	1454
+Agreement	DKKIKKDK	14
+Agreement	KDKIKKDK	16
+Agreement	KKDIKKDK	39
+Agreement	KDDIKKDK	1
+Agreement	KKKDKKDK	103351
+Agreement	IKKDKKDK	7
+Agreement	DKKDKKDK	1037
+Agreement	KIKDKKDK	7
+Agreement	KDKDKKDK	1515
+Agreement	DDKDKKDK	16
+Agreement	KKIDKKDK	13
+Agreement	KKDDKKDK	2678
+Agreement	DKDDKKDK	26
+Agreement	KDDDKKDK	42
+Agreement	KKKKIKDK	1849094
+Agreement	IKKKIKDK	1000
+Agreement	DKKKIKDK	55207
+Agreement	KIKKIKDK	161
+Agreement	DIKKIKDK	2
+Agreement	KDKKIKDK	26680
+Agreement	IDKKIKDK	15
+Agreement	DDKKIKDK	814
+Agreement	KKIKIKDK	240
+Agreement	DKIKIKDK	7
+Agreement	KDIKIKDK	5
+Agreement	KKDKIKDK	49828
+Agreement	IKDKIKDK	20
+Agreement	DKDKIKDK	1503
+Agreement	KIDKIKDK	4
+Agreement	KDDKIKDK	747
+Agreement	IDDKIKDK	1
+Agreement	DDDKIKDK	20
+Agreement	KKKIIKDK	1678
+Agreement	DKKIIKDK	51
+Agreement	DIKIIKDK	1
+Agreement	KDKIIKDK	23
+Agreement	KKDIIKDK	41
+Agreement	KKKDIKDK	122648
+Agreement	IKKDIKDK	65
+Agreement	DKKDIKDK	3694
+Agreement	KIKDIKDK	4
+Agreement	KDKDIKDK	1699
+Agreement	IDKDIKDK	2
+Agreement	DDKDIKDK	61
+Agreement	KKIDIKDK	20
+Agreement	DKIDIKDK	1
+Agreement	KKDDIKDK	3275
+Agreement	IKDDIKDK	2
+Agreement	DKDDIKDK	94
+Agreement	KIDDIKDK	1
+Agreement	KDDDIKDK	49
+Agreement	DDDDIKDK	3
+Agreement	KKKKDKDK	547307
+Agreement	IKKKDKDK	64
+Agreement	DKKKDKDK	8405
+Agreement	KIKKDKDK	40
+Agreement	KDKKDKDK	7837
+Agreement	IDKKDKDK	1
+Agreement	DDKKDKDK	116
+Agreement	KKIKDKDK	64
+Agreement	DKIKDKDK	4
+Agreement	KDIKDKDK	1
+Agreement	KKDKDKDK	14807
+Agreement	IKDKDKDK	4
+Agreement	DKDKDKDK	221
+Agreement	KDDKDKDK	220
+Agreement	DDDKDKDK	4
+Agreement	KKKIDKDK	491
+Agreement	DKKIDKDK	6
+Agreement	KDKIDKDK	7
+Agreement	KKDIDKDK	12
+Agreement	KDDIDKDK	1
+Agreement	KKKDDKDK	36641
+Agreement	IKKDDKDK	8
+Agreement	DKKDDKDK	551
+Agreement	KIKDDKDK	4
+Agreement	KDKDDKDK	526
+Agreement	DDKDDKDK	6
+Agreement	KKIDDKDK	3
+Agreement	KKDDDKDK	1027
+Agreement	DKDDDKDK	7
+Agreement	KDDDDKDK	12
+Agreement	KKKKKIDK	1746669
+Agreement	IKKKKIDK	111
+Agreement	DKKKKIDK	16975
+Agreement	KIKKKIDK	1221
+Agreement	DIKKKIDK	14
+Agreement	KDKKKIDK	71890
+Agreement	IDKKKIDK	2
+Agreement	DDKKKIDK	692
+Agreement	KKIKKIDK	241
+Agreement	DKIKKIDK	1
+Agreement	KDIKKIDK	8
+Agreement	KKDKKIDK	46864
+Agreement	DKDKKIDK	420
+Agreement	KIDKKIDK	40
+Agreement	DIDKKIDK	2
+Agreement	KDDKKIDK	1906
+Agreement	DDDKKIDK	21
+Agreement	KKKIKIDK	1579
+Agreement	DKKIKIDK	19
+Agreement	KIKIKIDK	3
+Agreement	KDKIKIDK	51
+Agreement	DDKIKIDK	1
+Agreement	KKDIKIDK	52
+Agreement	KDDIKIDK	3
+Agreement	KKKDKIDK	116048
+Agreement	IKKDKIDK	6
+Agreement	DKKDKIDK	1136
+Agreement	KIKDKIDK	81
+Agreement	KDKDKIDK	4779
+Agreement	DDKDKIDK	40
+Agreement	KKIDKIDK	16
+Agreement	KDIDKIDK	1
+Agreement	KKDDKIDK	3150
+Agreement	DKDDKIDK	46
+Agreement	KIDDKIDK	1
+Agreement	DIDDKIDK	1
+Agreement	KDDDKIDK	111
+Agreement	DDDDKIDK	1
+Agreement	KKKKIIDK	2074794
+Agreement	IKKKIIDK	1095
+Agreement	DKKKIIDK	61896
+Agreement	KIKKIIDK	1411
+Agreement	DIKKIIDK	36
+Agreement	KDKKIIDK	85597
+Agreement	IDKKIIDK	52
+Agreement	DDKKIIDK	2505
+Agreement	KKIKIIDK	267
+Agreement	DKIKIIDK	8
+Agreement	KDIKIIDK	12
+Agreement	KKDKIIDK	55996
+Agreement	IKDKIIDK	28
+Agreement	DKDKIIDK	1727
+Agreement	KIDKIIDK	32
+Agreement	DIDKIIDK	3
+Agreement	KDDKIIDK	2338
+Agreement	IDDKIIDK	2
+Agreement	DDDKIIDK	58
+Agreement	KKKIIIDK	1840
+Agreement	IKKIIIDK	1
+Agreement	DKKIIIDK	62
+Agreement	KIKIIIDK	1
+Agreement	KDKIIIDK	79
+Agreement	DDKIIIDK	1
+Agreement	KKDIIIDK	59
+Agreement	DKDIIIDK	1
+Agreement	KDDIIIDK	1
+Agreement	KKKDIIDK	137759
+Agreement	IKKDIIDK	82
+Agreement	DKKDIIDK	4104
+Agreement	KIKDIIDK	97
+Agreement	DIKDIIDK	2
+Agreement	KDKDIIDK	5693
+Agreement	IDKDIIDK	3
+Agreement	DDKDIIDK	152
+Agreement	KKIDIIDK	20
+Agreement	KDIDIIDK	1
+Agreement	KKDDIIDK	3754
+Agreement	IKDDIIDK	2
+Agreement	DKDDIIDK	123
+Agreement	KIDDIIDK	2
+Agreement	KDDDIIDK	171
+Agreement	DDDDIIDK	3
+Agreement	KKKKDIDK	615977
+Agreement	IKKKDIDK	58
+Agreement	DKKKDIDK	9161
+Agreement	KIKKDIDK	416
+Agreement	DIKKDIDK	9
+Agreement	KDKKDIDK	25386
+Agreement	IDKKDIDK	1
+Agreement	DDKKDIDK	375
+Agreement	KKIKDIDK	71
+Agreement	DKIKDIDK	1
+Agreement	KDIKDIDK	2
+Agreement	KKDKDIDK	16685
+Agreement	DKDKDIDK	253
+Agreement	KIDKDIDK	7
+Agreement	DIDKDIDK	1
+Agreement	KDDKDIDK	703
+Agreement	DDDKDIDK	7
+Agreement	KKKIDIDK	506
+Agreement	DKKIDIDK	6
+Agreement	KDKIDIDK	20
+Agreement	DDKIDIDK	2
+Agreement	KKDIDIDK	18
+Agreement	KKKDDIDK	41033
+Agreement	IKKDDIDK	4
+Agreement	DKKDDIDK	621
+Agreement	KIKDDIDK	32
+Agreement	DIKDDIDK	1
+Agreement	KDKDDIDK	1684
+Agreement	DDKDDIDK	28
+Agreement	KKIDDIDK	8
+Agreement	KKDDDIDK	1112
+Agreement	DKDDDIDK	13
+Agreement	KDDDDIDK	32
+Agreement	DDDDDIDK	1
+Agreement	KKKKKDDK	568648
+Agreement	IKKKKDDK	29
+Agreement	DKKKKDDK	5590
+Agreement	KIKKKDDK	68
+Agreement	KDKKKDDK	12000
+Agreement	DDKKKDDK	131
+Agreement	KKIKKDDK	79
+Agreement	KDIKKDDK	2
+Agreement	KKDKKDDK	15179
+Agreement	DKDKKDDK	164
+Agreement	KIDKKDDK	5
+Agreement	KDDKKDDK	297
+Agreement	DDDKKDDK	4
+Agreement	KKKIKDDK	561
+Agreement	DKKIKDDK	5
+Agreement	KDKIKDDK	13
+Agreement	KKIIKDDK	1
+Agreement	KKDIKDDK	16
+Agreement	KKKDKDDK	37607
+Agreement	IKKDKDDK	3
+Agreement	DKKDKDDK	363
+Agreement	KIKDKDDK	3
+Agreement	KDKDKDDK	808
+Agreement	DDKDKDDK	12
+Agreement	KKIDKDDK	8
+Agreement	KKDDKDDK	1041
+Agreement	DKDDKDDK	10
+Agreement	KDDDKDDK	19
+Agreement	DDDDKDDK	3
+Agreement	KKKKIDDK	674578
+Agreement	IKKKIDDK	329
+Agreement	DKKKIDDK	20150
+Agreement	KIKKIDDK	97
+Agreement	IIKKIDDK	1
+Agreement	DIKKIDDK	1
+Agreement	KDKKIDDK	14084
+Agreement	IDKKIDDK	7
+Agreement	DDKKIDDK	438
+Agreement	KKIKIDDK	101
+Agreement	IKIKIDDK	1
+Agreement	DKIKIDDK	5
+Agreement	KDIKIDDK	2
+Agreement	KKDKIDDK	18043
+Agreement	IKDKIDDK	10
+Agreement	DKDKIDDK	575
+Agreement	KIDKIDDK	3
+Agreement	KDDKIDDK	422
+Agreement	IDDKIDDK	1
+Agreement	DDDKIDDK	11
+Agreement	KKKIIDDK	585
+Agreement	DKKIIDDK	17
+Agreement	KDKIIDDK	14
+Agreement	KKIIIDDK	1
+Agreement	KKDIIDDK	16
+Agreement	DKDIIDDK	3
+Agreement	KKKDIDDK	44825
+Agreement	IKKDIDDK	23
+Agreement	DKKDIDDK	1365
+Agreement	KIKDIDDK	8
+Agreement	KDKDIDDK	961
+Agreement	IDKDIDDK	1
+Agreement	DDKDIDDK	29
+Agreement	KKIDIDDK	7
+Agreement	KKDDIDDK	1280
+Agreement	IKDDIDDK	1
+Agreement	DKDDIDDK	33
+Agreement	KDDDIDDK	14
+Agreement	KKKKDDDK	200578
+Agreement	IKKKDDDK	36
+Agreement	DKKKDDDK	2994
+Agreement	KIKKDDDK	19
+Agreement	DIKKDDDK	1
+Agreement	KDKKDDDK	4194
+Agreement	DDKKDDDK	81
+Agreement	KKIKDDDK	27
+Agreement	DKIKDDDK	1
+Agreement	KKDKDDDK	5394
+Agreement	DKDKDDDK	87
+Agreement	KIDKDDDK	1
+Agreement	KDDKDDDK	97
+Agreement	DDDKDDDK	1
+Agreement	KKKIDDDK	172
+Agreement	DKKIDDDK	3
+Agreement	KDKIDDDK	3
+Agreement	KKDIDDDK	2
+Agreement	KKKDDDDK	13245
+Agreement	IKKDDDDK	3
+Agreement	DKKDDDDK	201
+Agreement	KIKDDDDK	2
+Agreement	KDKDDDDK	274
+Agreement	DDKDDDDK	5
+Agreement	KKIDDDDK	2
+Agreement	KKDDDDDK	364
+Agreement	DKDDDDDK	4
+Agreement	KDDDDDDK	9
+Agreement	KKKKKKKI	453120
+Agreement	IKKKKKKI	18
+Agreement	DKKKKKKI	4396
+Agreement	KIKKKKKI	38
+Agreement	DIKKKKKI	1
+Agreement	KDKKKKKI	6517
+Agreement	DDKKKKKI	65
+Agreement	KKIKKKKI	76
+Agreement	DKIKKKKI	1
+Agreement	KKDKKKKI	11859
+Agreement	IKDKKKKI	2
+Agreement	DKDKKKKI	112
+Agreement	KDDKKKKI	162
+Agreement	DDDKKKKI	1
+Agreement	KKKIKKKI	331
+Agreement	KDKIKKKI	6
+Agreement	KKDIKKKI	16
+Agreement	KKKDKKKI	30911
+Agreement	IKKDKKKI	1
+Agreement	DKKDKKKI	306
+Agreement	KIKDKKKI	6
+Agreement	KDKDKKKI	480
+Agreement	DDKDKKKI	4
+Agreement	KKIDKKKI	4
+Agreement	KKDDKKKI	788
+Agreement	DKDDKKKI	10
+Agreement	KDDDKKKI	8
+Agreement	KKKKIKKI	538218
+Agreement	IKKKIKKI	310
+Agreement	DKKKIKKI	16114
+Agreement	KIKKIKKI	35
+Agreement	DIKKIKKI	2
+Agreement	KDKKIKKI	7733
+Agreement	IDKKIKKI	2
+Agreement	DDKKIKKI	261
+Agreement	KKIKIKKI	93
+Agreement	DKIKIKKI	3
+Agreement	KKDKIKKI	14124
+Agreement	IKDKIKKI	6
+Agreement	DKDKIKKI	425
+Agreement	KDDKIKKI	188
+Agreement	IDDKIKKI	1
+Agreement	DDDKIKKI	4
+Agreement	KKKIIKKI	383
+Agreement	IKKIIKKI	1
+Agreement	DKKIIKKI	16
+Agreement	KDKIIKKI	7
+Agreement	DDKIIKKI	3
+Agreement	KKDIIKKI	8
+Agreement	KKKDIKKI	36847
+Agreement	IKKDIKKI	19
+Agreement	DKKDIKKI	1081
+Agreement	KIKDIKKI	1
+Agreement	KDKDIKKI	529
+Agreement	DDKDIKKI	16
+Agreement	KKIDIKKI	12
+Agreement	KKDDIKKI	956
+Agreement	DKDDIKKI	37
+Agreement	KDDDIKKI	9
+Agreement	KKKKDKKI	159229
+Agreement	IKKKDKKI	16
+Agreement	DKKKDKKI	2464
+Agreement	KIKKDKKI	14
+Agreement	KDKKDKKI	2255
+Agreement	DDKKDKKI	24
+Agreement	KKIKDKKI	31
+Agreement	DKIKDKKI	1
+Agreement	KKDKDKKI	4155
+Agreement	DKDKDKKI	55
+Agreement	KDDKDKKI	66
+Agreement	KKKIDKKI	122
+Agreement	KDKIDKKI	2
+Agreement	DDKIDKKI	1
+Agreement	KKDIDKKI	5
+Agreement	KKKDDKKI	10963
+Agreement	IKKDDKKI	2
+Agreement	DKKDDKKI	140
+Agreement	KIKDDKKI	2
+Agreement	KDKDDKKI	161
+Agreement	DDKDDKKI	2
+Agreement	KKIDDKKI	2
+Agreement	KKDDDKKI	278
+Agreement	DKDDDKKI	10
+Agreement	KDDDDKKI	7
+Agreement	KKKKKIKI	508498
+Agreement	IKKKKIKI	18
+Agreement	DKKKKIKI	4912
+Agreement	KIKKKIKI	365
+Agreement	DIKKKIKI	1
+Agreement	KDKKKIKI	20935
+Agreement	IDKKKIKI	2
+Agreement	DDKKKIKI	196
+Agreement	KKIKKIKI	84
+Agreement	KDIKKIKI	1
+Agreement	KKDKKIKI	13272
+Agreement	DKDKKIKI	138
+Agreement	KIDKKIKI	12
+Agreement	KDDKKIKI	539
+Agreement	DDDKKIKI	5
+Agreement	KKKIKIKI	381
+Agreement	DKKIKIKI	1
+Agreement	KDKIKIKI	17
+Agreement	KKDIKIKI	12
+Agreement	KDDIKIKI	1
+Agreement	KKKDKIKI	34470
+Agreement	IKKDKIKI	1
+Agreement	DKKDKIKI	348
+Agreement	KIKDKIKI	26
+Agreement	DIKDKIKI	1
+Agreement	KDKDKIKI	1416
+Agreement	IDKDKIKI	1
+Agreement	DDKDKIKI	16
+Agreement	KKIDKIKI	5
+Agreement	KKDDKIKI	941
+Agreement	DKDDKIKI	4
+Agreement	KIDDKIKI	1
+Agreement	KDDDKIKI	38
+Agreement	KKKKIIKI	604766
+Agreement	IKKKIIKI	331
+Agreement	DKKKIIKI	18180
+Agreement	KIKKIIKI	393
+Agreement	IIKKIIKI	1
+Agreement	DIKKIIKI	9
+Agreement	KDKKIIKI	24818
+Agreement	IDKKIIKI	13
+Agreement	DDKKIIKI	753
+Agreement	KKIKIIKI	114
+Agreement	DKIKIIKI	4
+Agreement	KDIKIIKI	3
+Agreement	KKDKIIKI	16002
+Agreement	IKDKIIKI	9
+Agreement	DKDKIIKI	435
+Agreement	KIDKIIKI	9
+Agreement	KDDKIIKI	635
+Agreement	DDDKIIKI	19
+Agreement	KKKIIIKI	503
+Agreement	DKKIIIKI	13
+Agreement	KDKIIIKI	15
+Agreement	KKDIIIKI	15
+Agreement	KKKDIIKI	41066
+Agreement	IKKDIIKI	13
+Agreement	DKKDIIKI	1196
+Agreement	KIKDIIKI	27
+Agreement	KDKDIIKI	1716
+Agreement	IDKDIIKI	2
+Agreement	DDKDIIKI	54
+Agreement	KKIDIIKI	8
+Agreement	KKDDIIKI	1042
+Agreement	DKDDIIKI	38
+Agreement	KDDDIIKI	35
+Agreement	DDDDIIKI	1
+Agreement	KKKKDIKI	179079
+Agreement	IKKKDIKI	23
+Agreement	DKKKDIKI	2720
+Agreement	KIKKDIKI	106
+Agreement	DIKKDIKI	1
+Agreement	KDKKDIKI	7240
+Agreement	IDKKDIKI	1
+Agreement	DDKKDIKI	117
+Agreement	KKIKDIKI	35
+Agreement	DKIKDIKI	1
+Agreement	KDIKDIKI	1
+Agreement	KKDKDIKI	4730
+Agreement	IKDKDIKI	1
+Agreement	DKDKDIKI	72
+Agreement	KIDKDIKI	3
+Agreement	KDDKDIKI	190
+Agreement	DDDKDIKI	2
+Agreement	KKKIDIKI	127
+Agreement	DKKIDIKI	1
+Agreement	KDKIDIKI	5
+Agreement	KKDIDIKI	1
+Agreement	KKKDDIKI	12219
+Agreement	DKKDDIKI	191
+Agreement	KIKDDIKI	9
+Agreement	KDKDDIKI	514
+Agreement	DDKDDIKI	5
+Agreement	KKIDDIKI	2
+Agreement	KKDDDIKI	309
+Agreement	DKDDDIKI	4
+Agreement	KDDDDIKI	8
+Agreement	KKKKKDKI	165724
+Agreement	IKKKKDKI	9
+Agreement	DKKKKDKI	1631
+Agreement	KIKKKDKI	18
+Agreement	KDKKKDKI	3460
+Agreement	IDKKKDKI	1
+Agreement	DDKKKDKI	38
+Agreement	KKIKKDKI	33
+Agreement	KKDKKDKI	4277
+Agreement	DKDKKDKI	43
+Agreement	KDDKKDKI	83
+Agreement	KKKIKDKI	119
+Agreement	DKKIKDKI	1
+Agreement	KDKIKDKI	3
+Agreement	KKDIKDKI	5
+Agreement	KKKDKDKI	11649
+Agreement	IKKDKDKI	1
+Agreement	DKKDKDKI	121
+Agreement	KIKDKDKI	2
+Agreement	KDKDKDKI	225
+Agreement	DDKDKDKI	3
+Agreement	KKIDKDKI	1
+Agreement	KKDDKDKI	300
+Agreement	DKDDKDKI	2
+Agreement	KDDDKDKI	10
+Agreement	KKKKIDKI	197094
+Agreement	IKKKIDKI	107
+Agreement	DKKKIDKI	5748
+Agreement	KIKKIDKI	27
+Agreement	DIKKIDKI	1
+Agreement	KDKKIDKI	4177
+Agreement	IDKKIDKI	2
+Agreement	DDKKIDKI	125
+Agreement	KKIKIDKI	35
+Agreement	KKDKIDKI	5139
+Agreement	IKDKIDKI	8
+Agreement	DKDKIDKI	159
+Agreement	KIDKIDKI	2
+Agreement	KDDKIDKI	98
+Agreement	DDDKIDKI	1
+Agreement	KKKIIDKI	175
+Agreement	DKKIIDKI	2
+Agreement	KDKIIDKI	4
+Agreement	KKDIIDKI	1
+Agreement	KKKDIDKI	13533
+Agreement	IKKDIDKI	4
+Agreement	DKKDIDKI	364
+Agreement	KIKDIDKI	2
+Agreement	KDKDIDKI	313
+Agreement	DDKDIDKI	15
+Agreement	KKIDIDKI	1
+Agreement	KKDDIDKI	328
+Agreement	DKDDIDKI	9
+Agreement	KDDDIDKI	15
+Agreement	KKKKDDKI	58283
+Agreement	IKKKDDKI	3
+Agreement	DKKKDDKI	901
+Agreement	KIKKDDKI	7
+Agreement	KDKKDDKI	1202
+Agreement	DDKKDDKI	16
+Agreement	KKIKDDKI	10
+Agreement	KKDKDDKI	1548
+Agreement	DKDKDDKI	25
+Agreement	KIDKDDKI	1
+Agreement	KDDKDDKI	33
+Agreement	KKKIDDKI	50
+Agreement	KKKDDDKI	4061
+Agreement	IKKDDDKI	1
+Agreement	DKKDDDKI	67
+Agreement	KDKDDDKI	87
+Agreement	DDKDDDKI	2
+Agreement	KKDDDDKI	99
+Agreement	DKDDDDKI	2
+Agreement	KDDDDDKI	3
+Agreement	KKKKKKII	375561
+Agreement	IKKKKKII	30
+Agreement	DKKKKKII	3803
+Agreement	KIKKKKII	26
+Agreement	KDKKKKII	5225
+Agreement	IDKKKKII	1
+Agreement	DDKKKKII	45
+Agreement	KKIKKKII	329
+Agreement	DKIKKKII	2
+Agreement	KDIKKKII	4
+Agreement	KKDKKKII	22177
+Agreement	DKDKKKII	195
+Agreement	KIDKKKII	2
+Agreement	KDDKKKII	327
+Agreement	DDDKKKII	5
+Agreement	KKKIKKII	257
+Agreement	DKKIKKII	3
+Agreement	KDKIKKII	6
+Agreement	KKDIKKII	14
+Agreement	KDDIKKII	1
+Agreement	KKKDKKII	25844
+Agreement	DKKDKKII	249
+Agreement	KIKDKKII	3
+Agreement	KDKDKKII	347
+Agreement	DDKDKKII	2
+Agreement	KKIDKKII	25
+Agreement	KDIDKKII	1
+Agreement	KKDDKKII	1579
+Agreement	DKDDKKII	16
+Agreement	KDDDKKII	26
+Agreement	KKKKIKII	446313
+Agreement	IKKKIKII	230
+Agreement	DKKKIKII	13248
+Agreement	KIKKIKII	39
+Agreement	DIKKIKII	2
+Agreement	KDKKIKII	6417
+Agreement	IDKKIKII	3
+Agreement	DDKKIKII	197
+Agreement	KKIKIKII	382
+Agreement	DKIKIKII	8
+Agreement	KDIKIKII	5
+Agreement	KKDKIKII	26187
+Agreement	IKDKIKII	12
+Agreement	DKDKIKII	801
+Agreement	KIDKIKII	3
+Agreement	KDDKIKII	377
+Agreement	DDDKIKII	11
+Agreement	KKKIIKII	362
+Agreement	DKKIIKII	5
+Agreement	KDKIIKII	7
+Agreement	KKDIIKII	28
+Agreement	DKDIIKII	1
+Agreement	KKKDIKII	30681
+Agreement	IKKDIKII	26
+Agreement	DKKDIKII	934
+Agreement	KIKDIKII	3
+Agreement	KDKDIKII	428
+Agreement	IDKDIKII	1
+Agreement	DDKDIKII	18
+Agreement	KKIDIKII	28
+Agreement	DKIDIKII	1
+Agreement	KDIDIKII	1
+Agreement	KKDDIKII	1833
+Agreement	DKDDIKII	62
+Agreement	KIDDIKII	1
+Agreement	KDDDIKII	21
+Agreement	DDDDIKII	1
+Agreement	KKKKDKII	132691
+Agreement	IKKKDKII	15
+Agreement	DKKKDKII	1959
+Agreement	KIKKDKII	10
+Agreement	DIKKDKII	1
+Agreement	KDKKDKII	1881
+Agreement	DDKKDKII	27
+Agreement	KKIKDKII	109
+Agreement	IKIKDKII	1
+Agreement	DKIKDKII	3
+Agreement	KDIKDKII	1
+Agreement	KKDKDKII	7702
+Agreement	DKDKDKII	120
+Agreement	KDDKDKII	110
+Agreement	DDDKDKII	3
+Agreement	KKKIDKII	106
+Agreement	DKKIDKII	1
+Agreement	KDKIDKII	1
+Agreement	KKDIDKII	6
+Agreement	KKKDDKII	9101
+Agreement	DKKDDKII	148
+Agreement	KIKDDKII	2
+Agreement	KDKDDKII	123
+Agreement	DDKDDKII	3
+Agreement	KKIDDKII	4
+Agreement	KKDDDKII	505
+Agreement	DKDDDKII	8
+Agreement	KDDDDKII	8
+Agreement	KKKKKIII	422425
+Agreement	IKKKKIII	20
+Agreement	DKKKKIII	4127
+Agreement	KIKKKIII	293
+Agreement	DIKKKIII	4
+Agreement	KDKKKIII	17508
+Agreement	IDKKKIII	2
+Agreement	DDKKKIII	175
+Agreement	KKIKKIII	381
+Agreement	DKIKKIII	6
+Agreement	KDIKKIII	14
+Agreement	KKDKKIII	24983
+Agreement	IKDKKIII	1
+Agreement	DKDKKIII	245
+Agreement	KIDKKIII	14
+Agreement	KDDKKIII	1027
+Agreement	IDDKKIII	1
+Agreement	DDDKKIII	11
+Agreement	KKKIKIII	317
+Agreement	DKKIKIII	3
+Agreement	KDKIKIII	18
+Agreement	KKIIKIII	1
+Agreement	KKDIKIII	17
+Agreement	DKDIKIII	1
+Agreement	KDDIKIII	1
+Agreement	KKKDKIII	28932
+Agreement	IKKDKIII	1
+Agreement	DKKDKIII	266
+Agreement	KIKDKIII	14
+Agreement	KDKDKIII	1136
+Agreement	IDKDKIII	1
+Agreement	DDKDKIII	11
+Agreement	KKIDKIII	16
+Agreement	DKIDKIII	1
+Agreement	KDIDKIII	1
+Agreement	KKDDKIII	1738
+Agreement	DKDDKIII	18
+Agreement	KIDDKIII	1
+Agreement	KDDDKIII	62
+Agreement	IDDDKIII	1
+Agreement	KKKKIIII	502001
+Agreement	IKKKIIII	251
+Agreement	DKKKIIII	15010
+Agreement	KIKKIIII	347
+Agreement	DIKKIIII	12
+Agreement	KDKKIIII	20604
+Agreement	IDKKIIII	8
+Agreement	DDKKIIII	636
+Agreement	KKIKIIII	447
+Agreement	DKIKIIII	15
+Agreement	KDIKIIII	16
+Agreement	KKDKIIII	29302
+Agreement	IKDKIIII	18
+Agreement	DKDKIIII	881
+Agreement	KIDKIIII	26
+Agreement	KDDKIIII	1237
+Agreement	DDDKIIII	35
+Agreement	KKKIIIII	384
+Agreement	DKKIIIII	6
+Agreement	KDKIIIII	15
+Agreement	KKDIIIII	22
+Agreement	KDDIIIII	1
+Agreement	KKKDIIII	34366
+Agreement	IKKDIIII	27
+Agreement	DKKDIIII	1027
+Agreement	KIKDIIII	24
+Agreement	DIKDIIII	1
+Agreement	KDKDIIII	1397
+Agreement	DDKDIIII	37
+Agreement	KKIDIIII	35
+Agreement	DKIDIIII	1
+Agreement	KDIDIIII	2
+Agreement	KKDDIIII	2014
+Agreement	IKDDIIII	1
+Agreement	DKDDIIII	48
+Agreement	KDDDIIII	87
+Agreement	DDDDIIII	1
+Agreement	KKKKDIII	148632
+Agreement	IKKKDIII	25
+Agreement	DKKKDIII	2263
+Agreement	KIKKDIII	89
+Agreement	DIKKDIII	2
+Agreement	KDKKDIII	6126
+Agreement	IDKKDIII	2
+Agreement	DDKKDIII	91
+Agreement	KKIKDIII	129
+Agreement	DKIKDIII	2
+Agreement	KDIKDIII	5
+Agreement	KKDKDIII	8709
+Agreement	IKDKDIII	1
+Agreement	DKDKDIII	131
+Agreement	KIDKDIII	6
+Agreement	DIDKDIII	1
+Agreement	KDDKDIII	360
+Agreement	DDDKDIII	3
+Agreement	KKKIDIII	101
+Agreement	DKKIDIII	2
+Agreement	KDKIDIII	3
+Agreement	KKDIDIII	8
+Agreement	KKKDDIII	10107
+Agreement	DKKDDIII	158
+Agreement	KIKDDIII	8
+Agreement	KDKDDIII	422
+Agreement	DDKDDIII	7
+Agreement	KKIDDIII	3
+Agreement	KKDDDIII	598
+Agreement	DKDDDIII	6
+Agreement	KIDDDIII	1
+Agreement	KDDDDIII	19
+Agreement	KKKKKDII	137684
+Agreement	IKKKKDII	3
+Agreement	DKKKKDII	1295
+Agreement	KIKKKDII	20
+Agreement	KDKKKDII	2923
+Agreement	DDKKKDII	37
+Agreement	KKIKKDII	104
+Agreement	KDIKKDII	4
+Agreement	KKDKKDII	7939
+Agreement	DKDKKDII	71
+Agreement	KIDKKDII	3
+Agreement	KDDKKDII	162
+Agreement	DDDKKDII	2
+Agreement	KKKIKDII	113
+Agreement	DKKIKDII	1
+Agreement	KDKIKDII	5
+Agreement	KKDIKDII	7
+Agreement	KKKDKDII	9317
+Agreement	DKKDKDII	92
+Agreement	KIKDKDII	1
+Agreement	KDKDKDII	197
+Agreement	DDKDKDII	2
+Agreement	KKIDKDII	10
+Agreement	KDIDKDII	1
+Agreement	KKDDKDII	535
+Agreement	DKDDKDII	4
+Agreement	KDDDKDII	12
+Agreement	KKKKIDII	162654
+Agreement	IKKKIDII	79
+Agreement	DKKKIDII	4946
+Agreement	KIKKIDII	35
+Agreement	KDKKIDII	3593
+Agreement	DDKKIDII	118
+Agreement	KKIKIDII	155
+Agreement	DKIKIDII	6
+Agreement	KDIKIDII	1
+Agreement	KKDKIDII	9587
+Agreement	IKDKIDII	4
+Agreement	DKDKIDII	286
+Agreement	KDDKIDII	206
+Agreement	DDDKIDII	10
+Agreement	KKKIIDII	125
+Agreement	DKKIIDII	3
+Agreement	KDKIIDII	3
+Agreement	KKDIIDII	12
+Agreement	DKDIIDII	1
+Agreement	KDDIIDII	1
+Agreement	KKKDIDII	11058
+Agreement	IKKDIDII	8
+Agreement	DKKDIDII	337
+Agreement	KIKDIDII	1
+Agreement	DIKDIDII	1
+Agreement	KDKDIDII	212
+Agreement	DDKDIDII	10
+Agreement	KKIDIDII	5
+Agreement	DKIDIDII	1
+Agreement	KKDDIDII	654
+Agreement	DKDDIDII	22
+Agreement	KDDDIDII	21
+Agreement	KKKKDDII	48521
+Agreement	IKKKDDII	8
+Agreement	DKKKDDII	724
+Agreement	KIKKDDII	3
+Agreement	KDKKDDII	1087
+Agreement	DDKKDDII	12
+Agreement	KKIKDDII	44
+Agreement	KDIKDDII	1
+Agreement	KKDKDDII	2849
+Agreement	DKDKDDII	44
+Agreement	KIDKDDII	3
+Agreement	KDDKDDII	52
+Agreement	DDDKDDII	1
+Agreement	KKKIDDII	42
+Agreement	KDKIDDII	1
+Agreement	KKDIDDII	1
+Agreement	KKKDDDII	3304
+Agreement	DKKDDDII	60
+Agreement	KIKDDDII	1
+Agreement	KDKDDDII	78
+Agreement	DDKDDDII	3
+Agreement	KKIDDDII	2
+Agreement	KKDDDDII	200
+Agreement	DKDDDDII	5
+Agreement	KDDDDDII	3
+Agreement	KKKKKKDI	183410
+Agreement	IKKKKKDI	10
+Agreement	DKKKKKDI	1857
+Agreement	KIKKKKDI	17
+Agreement	KDKKKKDI	2637
+Agreement	DDKKKKDI	18
+Agreement	KKIKKKDI	23
+Agreement	KKDKKKDI	4947
+Agreement	DKDKKKDI	65
+Agreement	KDDKKKDI	61
+Agreement	KKKIKKDI	134
+Agreement	DKKIKKDI	3
+Agreement	KDKIKKDI	1
+Agreement	KKDIKKDI	3
+Agreement	KDDIKKDI	1
+Agreement	KKKDKKDI	12539
+Agreement	DKKDKKDI	128
+Agreement	KDKDKKDI	178
+Agreement	DDKDKKDI	2
+Agreement	KKIDKKDI	1
+Agreement	KKDDKKDI	341
+Agreement	DKDDKKDI	3
+Agreement	KDDDKKDI	5
+Agreement	KKKKIKDI	218005
+Agreement	IKKKIKDI	107
+Agreement	DKKKIKDI	6511
+Agreement	KIKKIKDI	14
+Agreement	KDKKIKDI	3206
+Agreement	IDKKIKDI	1
+Agreement	DDKKIKDI	79
+Agreement	KKIKIKDI	32
+Agreement	KKDKIKDI	5934
+Agreement	DKDKIKDI	185
+Agreement	KDDKIKDI	100
+Agreement	DDDKIKDI	3
+Agreement	KKKIIKDI	167
+Agreement	DKKIIKDI	6
+Agreement	KDKIIKDI	2
+Agreement	KKDIIKDI	4
+Agreement	KKKDIKDI	14685
+Agreement	IKKDIKDI	6
+Agreement	DKKDIKDI	432
+Agreement	KIKDIKDI	1
+Agreement	KDKDIKDI	208
+Agreement	DDKDIKDI	3
+Agreement	KKIDIKDI	3
+Agreement	KKDDIKDI	388
+Agreement	DKDDIKDI	17
+Agreement	KDDDIKDI	7
+Agreement	DDDDIKDI	1
+Agreement	KKKKDKDI	64805
+Agreement	IKKKDKDI	6
+Agreement	DKKKDKDI	979
+Agreement	KIKKDKDI	7
+Agreement	KDKKDKDI	897
+Agreement	DDKKDKDI	11
+Agreement	KKIKDKDI	11
+Agreement	DKIKDKDI	1
+Agreement	KKDKDKDI	1776
+Agreement	IKDKDKDI	1
+Agreement	DKDKDKDI	26
+Agreement	KDDKDKDI	33
+Agreement	KKKIDKDI	50
+Agreement	KDKIDKDI	1
+Agreement	KKDIDKDI	2
+Agreement	KKKDDKDI	4388
+Agreement	DKKDDKDI	74
+Agreement	KIKDDKDI	1
+Agreement	KDKDDKDI	60
+Agreement	KKDDDKDI	120
+Agreement	KDDDDKDI	3
+Agreement	DDDDDKDI	1
+Agreement	KKKKKIDI	205784
+Agreement	IKKKKIDI	16
+Agreement	DKKKKIDI	1952
+Agreement	KIKKKIDI	111
+Agreement	KDKKKIDI	8542
+Agreement	DDKKKIDI	67
+Agreement	KKIKKIDI	23
+Agreement	KDIKKIDI	1
+Agreement	KKDKKIDI	5580
+Agreement	DKDKKIDI	56
+Agreement	KIDKKIDI	8
+Agreement	KDDKKIDI	207
+Agreement	DDDKKIDI	2
+Agreement	KKKIKIDI	158
+Agreement	KDKIKIDI	5
+Agreement	KKDIKIDI	4
+Agreement	KKKDKIDI	14040
+Agreement	DKKDKIDI	152
+Agreement	KIKDKIDI	10
+Agreement	KDKDKIDI	559
+Agreement	DDKDKIDI	12
+Agreement	KKIDKIDI	3
+Agreement	KKDDKIDI	371
+Agreement	DKDDKIDI	4
+Agreement	KDDDKIDI	22
+Agreement	DDDDKIDI	1
+Agreement	KKKKIIDI	244952
+Agreement	IKKKIIDI	146
+Agreement	DKKKIIDI	7397
+Agreement	KIKKIIDI	160
+Agreement	DIKKIIDI	4
+Agreement	KDKKIIDI	10073
+Agreement	IDKKIIDI	9
+Agreement	DDKKIIDI	317
+Agreement	KKIKIIDI	40
+Agreement	DKIKIIDI	1
+Agreement	KDIKIIDI	1
+Agreement	DDIKIIDI	1
+Agreement	KKDKIIDI	6520
+Agreement	IKDKIIDI	1
+Agreement	DKDKIIDI	204
+Agreement	KIDKIIDI	5
+Agreement	KDDKIIDI	270
+Agreement	DDDKIIDI	8
+Agreement	KKKIIIDI	212
+Agreement	DKKIIIDI	8
+Agreement	KDKIIIDI	11
+Agreement	KKDIIIDI	3
+Agreement	KKKDIIDI	16797
+Agreement	IKKDIIDI	8
+Agreement	DKKDIIDI	525
+Agreement	KIKDIIDI	11
+Agreement	KDKDIIDI	642
+Agreement	DDKDIIDI	21
+Agreement	KKIDIIDI	2
+Agreement	KKDDIIDI	451
+Agreement	DKDDIIDI	20
+Agreement	KDDDIIDI	12
+Agreement	DDDDIIDI	1
+Agreement	KKKKDIDI	72441
+Agreement	IKKKDIDI	6
+Agreement	DKKKDIDI	1073
+Agreement	KIKKDIDI	50
+Agreement	KDKKDIDI	2919
+Agreement	DDKKDIDI	53
+Agreement	KKIKDIDI	11
+Agreement	DKIKDIDI	1
+Agreement	KDIKDIDI	2
+Agreement	KKDKDIDI	1953
+Agreement	DKDKDIDI	36
+Agreement	KDDKDIDI	68
+Agreement	KKKIDIDI	55
+Agreement	KDKIDIDI	3
+Agreement	KKKDDIDI	5172
+Agreement	IKKDDIDI	2
+Agreement	DKKDDIDI	91
+Agreement	KIKDDIDI	5
+Agreement	KDKDDIDI	214
+Agreement	DDKDDIDI	4
+Agreement	KKDDDIDI	143
+Agreement	DKDDDIDI	2
+Agreement	KDDDDIDI	4
+Agreement	KKKKKDDI	66451
+Agreement	IKKKKDDI	1
+Agreement	DKKKKDDI	655
+Agreement	KIKKKDDI	8
+Agreement	KDKKKDDI	1408
+Agreement	DDKKKDDI	16
+Agreement	KKIKKDDI	12
+Agreement	KKDKKDDI	1761
+Agreement	DKDKKDDI	14
+Agreement	KDDKKDDI	45
+Agreement	DDDKKDDI	1
+Agreement	KKKIKDDI	47
+Agreement	KDKIKDDI	1
+Agreement	KKDIKDDI	2
+Agreement	KKKDKDDI	4669
+Agreement	DKKDKDDI	45
+Agreement	KIKDKDDI	1
+Agreement	KDKDKDDI	91
+Agreement	DDKDKDDI	1
+Agreement	KKDDKDDI	109
+Agreement	DKDDKDDI	3
+Agreement	KDDDKDDI	2
+Agreement	KKKKIDDI	79344
+Agreement	IKKKIDDI	38
+Agreement	DKKKIDDI	2372
+Agreement	KIKKIDDI	9
+Agreement	DIKKIDDI	2
+Agreement	KDKKIDDI	1687
+Agreement	DDKKIDDI	52
+Agreement	KKIKIDDI	9
+Agreement	KKDKIDDI	2181
+Agreement	DKDKIDDI	49
+Agreement	KDDKIDDI	38
+Agreement	DDDKIDDI	2
+Agreement	KKKIIDDI	58
+Agreement	DKKIIDDI	2
+Agreement	KDKIIDDI	1
+Agreement	KKKDIDDI	5376
+Agreement	IKKDIDDI	2
+Agreement	DKKDIDDI	164
+Agreement	KDKDIDDI	137
+Agreement	DDKDIDDI	5
+Agreement	KKIDIDDI	1
+Agreement	KKDDIDDI	156
+Agreement	DKDDIDDI	6
+Agreement	KKKKDDDI	23781
+Agreement	IKKKDDDI	5
+Agreement	DKKKDDDI	345
+Agreement	KDKKDDDI	493
+Agreement	DDKKDDDI	12
+Agreement	KKIKDDDI	2
+Agreement	KKDKDDDI	646
+Agreement	DKDKDDDI	5
+Agreement	KDDKDDDI	11
+Agreement	KKKIDDDI	15
+Agreement	DKKIDDDI	1
+Agreement	KKKDDDDI	1624
+Agreement	IKKDDDDI	1
+Agreement	DKKDDDDI	25
+Agreement	KDKDDDDI	36
+Agreement	DDKDDDDI	1
+Agreement	KKDDDDDI	51
+Agreement	KKKKKKKD	1859215
+Agreement	IKKKKKKD	105
+Agreement	DKKKKKKD	17770
+Agreement	KIKKKKKD	148
+Agreement	DIKKKKKD	1
+Agreement	KDKKKKKD	26716
+Agreement	DDKKKKKD	262
+Agreement	KKIKKKKD	349
+Agreement	DKIKKKKD	4
+Agreement	KDIKKKKD	4
+Agreement	KKDKKKKD	48627
+Agreement	IKDKKKKD	2
+Agreement	DKDKKKKD	458
+Agreement	KIDKKKKD	2
+Agreement	KDDKKKKD	692
+Agreement	DDDKKKKD	6
+Agreement	KKKIKKKD	228
+Agreement	DKKIKKKD	2
+Agreement	KDKIKKKD	4
+Agreement	KKDIKKKD	4
+Agreement	KKKDKKKD	53971
+Agreement	IKKDKKKD	1
+Agreement	DKKDKKKD	521
+Agreement	KIKDKKKD	6
+Agreement	KDKDKKKD	772
+Agreement	DDKDKKKD	5
+Agreement	KKIDKKKD	16
+Agreement	KKDDKKKD	1374
+Agreement	DKDDKKKD	8
+Agreement	KDDDKKKD	15
+Agreement	KKKKIKKD	2208745
+Agreement	IKKKIKKD	1160
+Agreement	DKKKIKKD	66181
+Agreement	KIKKIKKD	146
+Agreement	DIKKIKKD	9
+Agreement	KDKKIKKD	31561
+Agreement	IDKKIKKD	12
+Agreement	DDKKIKKD	951
+Agreement	KKIKIKKD	392
+Agreement	DKIKIKKD	14
+Agreement	KDIKIKKD	6
+Agreement	KKDKIKKD	57982
+Agreement	IKDKIKKD	27
+Agreement	DKDKIKKD	1745
+Agreement	KIDKIKKD	4
+Agreement	KDDKIKKD	747
+Agreement	DDDKIKKD	24
+Agreement	KKKIIKKD	233
+Agreement	DKKIIKKD	7
+Agreement	KDKIIKKD	4
+Agreement	KKDIIKKD	6
+Agreement	KKKDIKKD	63742
+Agreement	IKKDIKKD	33
+Agreement	DKKDIKKD	1903
+Agreement	KIKDIKKD	1
+Agreement	KDKDIKKD	887
+Agreement	DDKDIKKD	23
+Agreement	KKIDIKKD	19
+Agreement	DKIDIKKD	1
+Agreement	KKDDIKKD	1660
+Agreement	IKDDIKKD	2
+Agreement	DKDDIKKD	50
+Agreement	KDDDIKKD	15
+Agreement	KKKKDKKD	655303
+Agreement	IKKKDKKD	73
+Agreement	DKKKDKKD	9865
+Agreement	KIKKDKKD	59
+Agreement	DIKKDKKD	2
+Agreement	KDKKDKKD	9430
+Agreement	DDKKDKKD	146
+Agreement	KKIKDKKD	130
+Agreement	DKIKDKKD	1
+Agreement	KKDKDKKD	17018
+Agreement	IKDKDKKD	3
+Agreement	DKDKDKKD	271
+Agreement	KDDKDKKD	214
+Agreement	DDDKDKKD	4
+Agreement	KKKIDKKD	63
+Agreement	KDKIDKKD	2
+Agreement	KKDIDKKD	1
+Agreement	KKKDDKKD	19076
+Agreement	DKKDDKKD	281
+Agreement	KIKDDKKD	2
+Agreement	KDKDDKKD	263
+Agreement	DDKDDKKD	4
+Agreement	KKIDDKKD	8
+Agreement	KKDDDKKD	453
+Agreement	DKDDDKKD	11
+Agreement	KDDDDKKD	6
+Agreement	DDDDDKKD	1
+Agreement	KKKKKIKD	2086760
+Agreement	IKKKKIKD	108
+Agreement	DKKKKIKD	20123
+Agreement	KIKKKIKD	1376
+Agreement	IIKKKIKD	3
+Agreement	DIKKKIKD	12
+Agreement	KDKKKIKD	85959
+Agreement	IDKKKIKD	1
+Agreement	DDKKKIKD	784
+Agreement	KKIKKIKD	414
+Agreement	DKIKKIKD	3
+Agreement	KIIKKIKD	1
+Agreement	KDIKKIKD	17
+Agreement	KKDKKIKD	54714
+Agreement	IKDKKIKD	4
+Agreement	DKDKKIKD	534
+Agreement	KIDKKIKD	36
+Agreement	KDDKKIKD	2271
+Agreement	DDDKKIKD	20
+Agreement	KKKIKIKD	219
+Agreement	DKKIKIKD	5
+Agreement	KDKIKIKD	11
+Agreement	KKDIKIKD	10
+Agreement	KKKDKIKD	60254
+Agreement	IKKDKIKD	4
+Agreement	DKKDKIKD	623
+Agreement	KIKDKIKD	44
+Agreement	KDKDKIKD	2512
+Agreement	DDKDKIKD	24
+Agreement	KKIDKIKD	14
+Agreement	KKDDKIKD	1621
+Agreement	DKDDKIKD	16
+Agreement	KDDDKIKD	63
+Agreement	KKKKIIKD	2480529
+Agreement	IKKKIIKD	1349
+Agreement	DKKKIIKD	74189
+Agreement	KIKKIIKD	1655
+Agreement	DIKKIIKD	48
+Agreement	KDKKIIKD	101740
+Agreement	IDKKIIKD	64
+Agreement	DDKKIIKD	3104
+Agreement	KKIKIIKD	474
+Agreement	DKIKIIKD	13
+Agreement	KDIKIIKD	10
+Agreement	KKDKIIKD	64876
+Agreement	IKDKIIKD	33
+Agreement	DKDKIIKD	1921
+Agreement	KIDKIIKD	38
+Agreement	DIDKIIKD	1
+Agreement	KDDKIIKD	2689
+Agreement	IDDKIIKD	3
+Agreement	DDDKIIKD	68
+Agreement	KKKIIIKD	272
+Agreement	DKKIIIKD	14
+Agreement	KDKIIIKD	15
+Agreement	DDKIIIKD	1
+Agreement	KKDIIIKD	11
+Agreement	KKKDIIKD	71794
+Agreement	IKKDIIKD	35
+Agreement	DKKDIIKD	2116
+Agreement	KIKDIIKD	56
+Agreement	DIKDIIKD	1
+Agreement	KDKDIIKD	2997
+Agreement	IDKDIIKD	1
+Agreement	DDKDIIKD	96
+Agreement	KKIDIIKD	20
+Agreement	DKIDIIKD	1
+Agreement	KKDDIIKD	1972
+Agreement	DKDDIIKD	57
+Agreement	KIDDIIKD	1
+Agreement	KDDDIIKD	72
+Agreement	DDDDIIKD	4
+Agreement	KKKKDIKD	737106
+Agreement	IKKKDIKD	80
+Agreement	DKKKDIKD	11111
+Agreement	KIKKDIKD	484
+Agreement	DIKKDIKD	7
+Agreement	KDKKDIKD	30152
+Agreement	IDKKDIKD	2
+Agreement	DDKKDIKD	452
+Agreement	KKIKDIKD	135
+Agreement	DKIKDIKD	4
+Agreement	KDIKDIKD	9
+Agreement	KKDKDIKD	19446
+Agreement	IKDKDIKD	2
+Agreement	DKDKDIKD	318
+Agreement	KIDKDIKD	8
+Agreement	KDDKDIKD	818
+Agreement	DDDKDIKD	13
+Agreement	KKKIDIKD	82
+Agreement	DKKIDIKD	3
+Agreement	KDKIDIKD	4
+Agreement	KKDIDIKD	3
+Agreement	KKKDDIKD	21420
+Agreement	DKKDDIKD	344
+Agreement	KIKDDIKD	17
+Agreement	KDKDDIKD	903
+Agreement	DDKDDIKD	9
+Agreement	KKIDDIKD	7
+Agreement	KKDDDIKD	586
+Agreement	DKDDDIKD	10
+Agreement	KDDDDIKD	17
+Agreement	KKKKKDKD	679153
+Agreement	IKKKKDKD	38
+Agreement	DKKKKDKD	6656
+Agreement	KIKKKDKD	86
+Agreement	KDKKKDKD	14376
+Agreement	DDKKKDKD	128
+Agreement	KKIKKDKD	131
+Agreement	DKIKKDKD	2
+Agreement	KDIKKDKD	5
+Agreement	KKDKKDKD	17846
+Agreement	IKDKKDKD	3
+Agreement	DKDKKDKD	177
+Agreement	KIDKKDKD	1
+Agreement	KDDKKDKD	367
+Agreement	DDDKKDKD	4
+Agreement	KKKIKDKD	90
+Agreement	DKKIKDKD	1
+Agreement	KDKIKDKD	1
+Agreement	KKDIKDKD	3
+Agreement	KKKDKDKD	19841
+Agreement	IKKDKDKD	1
+Agreement	DKKDKDKD	188
+Agreement	KIKDKDKD	6
+Agreement	DIKDKDKD	1
+Agreement	KDKDKDKD	402
+Agreement	DDKDKDKD	5
+Agreement	KKIDKDKD	5
+Agreement	KKDDKDKD	514
+Agreement	DKDDKDKD	5
+Agreement	KDDDKDKD	14
+Agreement	KKKKIDKD	807774
+Agreement	IKKKIDKD	445
+Agreement	DKKKIDKD	24234
+Agreement	KIKKIDKD	112
+Agreement	DIKKIDKD	4
+Agreement	KDKKIDKD	17076
+Agreement	IDKKIDKD	9
+Agreement	DDKKIDKD	497
+Agreement	KKIKIDKD	151
+Agreement	DKIKIDKD	3
+Agreement	KDIKIDKD	2
+Agreement	KKDKIDKD	21406
+Agreement	IKDKIDKD	6
+Agreement	DKDKIDKD	636
+Agreement	KIDKIDKD	3
+Agreement	KDDKIDKD	420
+Agreement	IDDKIDKD	1
+Agreement	DDDKIDKD	14
+Agreement	KKKIIDKD	82
+Agreement	DKKIIDKD	3
+Agreement	KDKIIDKD	3
+Agreement	KKDIIDKD	1
+Agreement	KKKDIDKD	23447
+Agreement	IKKDIDKD	9
+Agreement	DKKDIDKD	721
+Agreement	KIKDIDKD	2
+Agreement	KDKDIDKD	461
+Agreement	DDKDIDKD	18
+Agreement	KKIDIDKD	5
+Agreement	KKDDIDKD	617
+Agreement	DKDDIDKD	23
+Agreement	KDDDIDKD	13
+Agreement	KKKKDDKD	240164
+Agreement	IKKKDDKD	23
+Agreement	DKKKDDKD	3628
+Agreement	KIKKDDKD	30
+Agreement	DIKKDDKD	1
+Agreement	KDKKDDKD	5111
+Agreement	DDKKDDKD	92
+Agreement	KKIKDDKD	47
+Agreement	KDIKDDKD	2
+Agreement	KKDKDDKD	6306
+Agreement	IKDKDDKD	1
+Agreement	DKDKDDKD	88
+Agreement	KDDKDDKD	129
+Agreement	DDDKDDKD	2
+Agreement	KKKIDDKD	27
+Agreement	DKKIDDKD	1
+Agreement	KKDIDDKD	2
+Agreement	KKKDDDKD	6683
+Agreement	IKKDDDKD	2
+Agreement	DKKDDDKD	93
+Agreement	KDKDDDKD	133
+Agreement	DDKDDDKD	1
+Agreement	KKIDDDKD	4
+Agreement	KKDDDDKD	208
+Agreement	DKDDDDKD	5
+Agreement	KDDDDDKD	1
+Agreement	KKKKKKID	1539972
+Agreement	IKKKKKID	78
+Agreement	DKKKKKID	14777
+Agreement	KIKKKKID	110
+Agreement	DIKKKKID	2
+Agreement	KDKKKKID	22137
+Agreement	IDKKKKID	2
+Agreement	DDKKKKID	225
+Agreement	KKIKKKID	1429
+Agreement	DKIKKKID	13
+Agreement	KDIKKKID	29
+Agreement	DDIKKKID	1
+Agreement	KKDKKKID	91421
+Agreement	IKDKKKID	5
+Agreement	DKDKKKID	938
+Agreement	KIDKKKID	9
+Agreement	KDDKKKID	1315
+Agreement	DDDKKKID	9
+Agreement	KKKIKKID	179
+Agreement	DKKIKKID	1
+Agreement	KDKIKKID	2
+Agreement	KKDIKKID	8
+Agreement	KKKDKKID	44449
+Agreement	IKKDKKID	2
+Agreement	DKKDKKID	423
+Agreement	KIKDKKID	2
+Agreement	KDKDKKID	658
+Agreement	DDKDKKID	5
+Agreement	KKIDKKID	41
+Agreement	DKIDKKID	1
+Agreement	KKDDKKID	2687
+Agreement	DKDDKKID	33
+Agreement	KDDDKKID	42
+Agreement	KKKKIKID	1832532
+Agreement	IKKKIKID	941
+Agreement	DKKKIKID	55017
+Agreement	KIKKIKID	132
+Agreement	DIKKIKID	2
+Agreement	KDKKIKID	26555
+Agreement	IDKKIKID	13
+Agreement	DDKKIKID	743
+Agreement	KKIKIKID	1662
+Agreement	IKIKIKID	1
+Agreement	DKIKIKID	47
+Agreement	KDIKIKID	23
+Agreement	KKDKIKID	107839
+Agreement	IKDKIKID	66
+Agreement	DKDKIKID	3247
+Agreement	KIDKIKID	11
+Agreement	DIDKIKID	1
+Agreement	KDDKIKID	1576
+Agreement	DDDKIKID	37
+Agreement	KKKIIKID	220
+Agreement	DKKIIKID	7
+Agreement	KDKIIKID	4
+Agreement	KKDIIKID	17
+Agreement	KKKDIKID	52958
+Agreement	IKKDIKID	33
+Agreement	DKKDIKID	1627
+Agreement	KIKDIKID	5
+Agreement	KDKDIKID	773
+Agreement	DDKDIKID	22
+Agreement	KKIDIKID	42
+Agreement	DKIDIKID	2
+Agreement	KDIDIKID	1
+Agreement	KKDDIKID	3080
+Agreement	DKDDIKID	100
+Agreement	KDDDIKID	45
+Agreement	DDDDIKID	3
+Agreement	KKKKDKID	543628
+Agreement	IKKKDKID	67
+Agreement	DKKKDKID	8194
+Agreement	KIKKDKID	43
+Agreement	DIKKDKID	1
+Agreement	KDKKDKID	7658
+Agreement	DDKKDKID	122
+Agreement	KKIKDKID	478
+Agreement	DKIKDKID	10
+Agreement	KDIKDKID	6
+Agreement	DDIKDKID	1
+Agreement	KKDKDKID	31955
+Agreement	IKDKDKID	3
+Agreement	DKDKDKID	496
+Agreement	KIDKDKID	2
+Agreement	KDDKDKID	480
+Agreement	DDDKDKID	5
+Agreement	KKKIDKID	51
+Agreement	DIKIDKID	1
+Agreement	KDKIDKID	1
+Agreement	KKDIDKID	2
+Agreement	KKKDDKID	15846
+Agreement	DKKDDKID	226
+Agreement	KIKDDKID	1
+Agreement	KDKDDKID	233
+Agreement	DDKDDKID	2
+Agreement	KKIDDKID	10
+Agreement	KKDDDKID	890
+Agreement	DKDDDKID	15
+Agreement	KDDDDKID	10
+Agreement	KKKKKIID	1729155
+Agreement	IKKKKIID	87
+Agreement	DKKKKIID	16797
+Agreement	KIKKKIID	1179
+Agreement	DIKKKIID	9
+Agreement	KDKKKIID	71402
+Agreement	IDKKKIID	1
+Agreement	DDKKKIID	724
+Agreement	KKIKKIID	1600
+Agreement	DKIKKIID	22
+Agreement	KDIKKIID	55
+Agreement	KKDKKIID	101837
+Agreement	IKDKKIID	5
+Agreement	DKDKKIID	957
+Agreement	KIDKKIID	72
+Agreement	KDDKKIID	4183
+Agreement	IDDKKIID	1
+Agreement	DDDKKIID	53
+Agreement	KKKIKIID	179
+Agreement	KDKIKIID	8
+Agreement	KKDIKIID	12
+Agreement	KDDIKIID	1
+Agreement	KKKDKIID	50111
+Agreement	IKKDKIID	3
+Agreement	DKKDKIID	428
+Agreement	KIKDKIID	33
+Agreement	DIKDKIID	1
+Agreement	KDKDKIID	1985
+Agreement	DDKDKIID	16
+Agreement	KKIDKIID	48
+Agreement	DKIDKIID	1
+Agreement	KDIDKIID	1
+Agreement	KKDDKIID	2968
+Agreement	DKDDKIID	36
+Agreement	KIDDKIID	1
+Agreement	KDDDKIID	122
+Agreement	DDDDKIID	2
+Agreement	KKKKIIID	2055537
+Agreement	IKKKIIID	1060
+Agreement	DKKKIIID	61140
+Agreement	KIKKIIID	1432
+Agreement	IIKKIIID	1
+Agreement	DIKKIIID	41
+Agreement	KDKKIIID	84365
+Agreement	IDKKIIID	50
+Agreement	DDKKIIID	2546
+Agreement	KKIKIIID	1807
+Agreement	DKIKIIID	62
+Agreement	KDIKIIID	74
+Agreement	DDIKIIID	3
+Agreement	KKDKIIID	121513
+Agreement	IKDKIIID	73
+Agreement	DKDKIIID	3615
+Agreement	KIDKIIID	78
+Agreement	DIDKIIID	3
+Agreement	KDDKIIID	4880
+Agreement	IDDKIIID	5
+Agreement	DDDKIIID	157
+Agreement	KKKIIIID	251
+Agreement	DKKIIIID	5
+Agreement	KDKIIIID	6
+Agreement	DDKIIIID	1
+Agreement	KKIIIIID	1
+Agreement	KKDIIIID	10
+Agreement	DKDIIIID	1
+Agreement	KKKDIIID	59593
+Agreement	IKKDIIID	38
+Agreement	DKKDIIID	1792
+Agreement	KIKDIIID	50
+Agreement	DIKDIIID	1
+Agreement	KDKDIIID	2547
+Agreement	IDKDIIID	1
+Agreement	DDKDIIID	61
+Agreement	KKIDIIID	51
+Agreement	DKIDIIID	2
+Agreement	KDIDIIID	2
+Agreement	KKDDIIID	3454
+Agreement	IKDDIIID	1
+Agreement	DKDDIIID	109
+Agreement	KIDDIIID	1
+Agreement	KDDDIIID	152
+Agreement	IDDDIIID	1
+Agreement	DDDDIIID	7
+Agreement	KKKKDIID	609986
+Agreement	IKKKDIID	73
+Agreement	DKKKDIID	9202
+Agreement	KIKKDIID	403
+Agreement	DIKKDIID	6
+Agreement	KDKKDIID	24874
+Agreement	IDKKDIID	1
+Agreement	DDKKDIID	372
+Agreement	KKIKDIID	569
+Agreement	DKIKDIID	10
+Agreement	KIIKDIID	1
+Agreement	KDIKDIID	28
+Agreement	KKDKDIID	35851
+Agreement	IKDKDIID	2
+Agreement	DKDKDIID	576
+Agreement	KIDKDIID	27
+Agreement	KDDKDIID	1486
+Agreement	IDDKDIID	2
+Agreement	DDDKDIID	26
+Agreement	KKKIDIID	71
+Agreement	KIKIDIID	1
+Agreement	KDKIDIID	4
+Agreement	KKDIDIID	2
+Agreement	KKKDDIID	17518
+Agreement	IKKDDIID	2
+Agreement	DKKDDIID	260
+Agreement	KIKDDIID	8
+Agreement	KDKDDIID	786
+Agreement	DDKDDIID	13
+Agreement	KKIDDIID	23
+Agreement	KDIDDIID	1
+Agreement	KKDDDIID	1124
+Agreement	IKDDDIID	1
+Agreement	DKDDDIID	8
+Agreement	KIDDDIID	1
+Agreement	KDDDDIID	48
+Agreement	KKKKKDID	562655
+Agreement	IKKKKDID	29
+Agreement	DKKKKDID	5470
+Agreement	KIKKKDID	61
+Agreement	KDKKKDID	11977
+Agreement	IDKKKDID	1
+Agreement	DDKKKDID	123
+Agreement	KKIKKDID	505
+Agreement	DKIKKDID	2
+Agreement	KDIKKDID	9
+Agreement	KKDKKDID	32804
+Agreement	IKDKKDID	1
+Agreement	DKDKKDID	343
+Agreement	KIDKKDID	4
+Agreement	KDDKKDID	704
+Agreement	IDDKKDID	2
+Agreement	DDDKKDID	4
+Agreement	KKKIKDID	56
+Agreement	KDKIKDID	2
+Agreement	KKIIKDID	1
+Agreement	KKDIKDID	2
+Agreement	KKKDKDID	16399
+Agreement	DKKDKDID	147
+Agreement	KDKDKDID	343
+Agreement	DDKDKDID	1
+Agreement	KKIDKDID	19
+Agreement	KDIDKDID	1
+Agreement	KKDDKDID	1005
+Agreement	DKDDKDID	10
+Agreement	KDDDKDID	16
+Agreement	KKKKIDID	667386
+Agreement	IKKKIDID	375
+Agreement	DKKKIDID	20243
+Agreement	KIKKIDID	60
+Agreement	KDKKIDID	14117
+Agreement	IDKKIDID	5
+Agreement	DDKKIDID	469
+Agreement	KKIKIDID	582
+Agreement	DKIKIDID	14
+Agreement	KDIKIDID	12
+Agreement	DDIKIDID	1
+Agreement	KKDKIDID	39230
+Agreement	IKDKIDID	15
+Agreement	DKDKIDID	1129
+Agreement	KIDKIDID	6
+Agreement	KDDKIDID	799
+Agreement	DDDKIDID	29
+Agreement	KKKIIDID	68
+Agreement	DKKIIDID	4
+Agreement	KDKIIDID	2
+Agreement	KKDIIDID	4
+Agreement	KKKDIDID	19327
+Agreement	IKKDIDID	17
+Agreement	DKKDIDID	563
+Agreement	KIKDIDID	3
+Agreement	KDKDIDID	422
+Agreement	DDKDIDID	10
+Agreement	KKIDIDID	25
+Agreement	KKDDIDID	1120
+Agreement	DKDDIDID	38
+Agreement	KDDDIDID	19
+Agreement	DDDDIDID	1
+Agreement	KKKKDDID	198233
+Agreement	IKKKDDID	20
+Agreement	DKKKDDID	2952
+Agreement	KIKKDDID	27
+Agreement	KDKKDDID	4219
+Agreement	DDKKDDID	76
+Agreement	KKIKDDID	186
+Agreement	KDIKDDID	2
+Agreement	KKDKDDID	11619
+Agreement	DKDKDDID	172
+Agreement	KIDKDDID	1
+Agreement	KDDKDDID	274
+Agreement	DDDKDDID	2
+Agreement	KKKIDDID	14
+Agreement	DKKIDDID	1
+Agreement	KKDIDDID	3
+Agreement	KKKDDDID	5764
+Agreement	IKKDDDID	3
+Agreement	DKKDDDID	86
+Agreement	KDKDDDID	116
+Agreement	DDKDDDID	1
+Agreement	KKIDDDID	6
+Agreement	KKDDDDID	322
+Agreement	DKDDDDID	8
+Agreement	KDDDDDID	5
+Agreement	DDDDDDID	1
+Agreement	KKKKKKDD	752327
+Agreement	IKKKKKDD	36
+Agreement	DKKKKKDD	7373
+Agreement	KIKKKKDD	68
+Agreement	KDKKKKDD	10856
+Agreement	IDKKKKDD	1
+Agreement	DDKKKKDD	88
+Agreement	KKIKKKDD	99
+Agreement	KDIKKKDD	1
+Agreement	KKDKKKDD	20301
+Agreement	DKDKKKDD	198
+Agreement	KDDKKKDD	316
+Agreement	DDDKKKDD	3
+Agreement	KKKIKKDD	86
+Agreement	KKDIKKDD	3
+Agreement	KKKDKKDD	21627
+Agreement	IKKDKKDD	1
+Agreement	DKKDKKDD	203
+Agreement	KDKDKKDD	310
+Agreement	DDKDKKDD	4
+Agreement	KKIDKKDD	3
+Agreement	KKDDKKDD	582
+Agreement	DKDDKKDD	6
+Agreement	KDDDKKDD	9
+Agreement	KKKKIKDD	894017
+Agreement	IKKKIKDD	454
+Agreement	DKKKIKDD	26595
+Agreement	KIKKIKDD	61
+Agreement	KDKKIKDD	12821
+Agreement	IDKKIKDD	9
+Agreement	DDKKIKDD	380
+Agreement	KKIKIKDD	120
+Agreement	DKIKIKDD	8
+Agreement	KDIKIKDD	1
+Agreement	KKDKIKDD	24202
+Agreement	IKDKIKDD	13
+Agreement	DKDKIKDD	688
+Agreement	KIDKIKDD	6
+Agreement	KDDKIKDD	333
+Agreement	DDDKIKDD	15
+Agreement	KKKIIKDD	97
+Agreement	DKKIIKDD	5
+Agreement	KDKIIKDD	1
+Agreement	KKDIIKDD	2
+Agreement	KKKDIKDD	25949
+Agreement	IKKDIKDD	13
+Agreement	DKKDIKDD	775
+Agreement	KIKDIKDD	2
+Agreement	KDKDIKDD	386
+Agreement	DDKDIKDD	10
+Agreement	KKIDIKDD	3
+Agreement	KKDDIKDD	697
+Agreement	DKDDIKDD	24
+Agreement	KDDDIKDD	16
+Agreement	KKKKDKDD	264909
+Agreement	IKKKDKDD	28
+Agreement	DKKKDKDD	3986
+Agreement	KIKKDKDD	18
+Agreement	DIKKDKDD	1
+Agreement	KDKKDKDD	3839
+Agreement	DDKKDKDD	56
+Agreement	KKIKDKDD	31
+Agreement	KKDKDKDD	7144
+Agreement	IKDKDKDD	1
+Agreement	DKDKDKDD	91
+Agreement	KIDKDKDD	1
+Agreement	KDDKDKDD	106
+Agreement	DDDKDKDD	2
+Agreement	KKKIDKDD	35
+Agreement	KKKDDKDD	7650
+Agreement	IKKDDKDD	1
+Agreement	DKKDDKDD	112
+Agreement	KDKDDKDD	108
+Agreement	KKDDDKDD	205
+Agreement	DKDDDKDD	1
+Agreement	KDDDDKDD	4
+Agreement	KKKKKIDD	845001
+Agreement	IKKKKIDD	38
+Agreement	DKKKKIDD	8049
+Agreement	KIKKKIDD	570
+Agreement	DIKKKIDD	10
+Agreement	KDKKKIDD	34838
+Agreement	IDKKKIDD	1
+Agreement	DDKKKIDD	332
+Agreement	KKIKKIDD	87
+Agreement	DKIKKIDD	1
+Agreement	KDIKKIDD	7
+Agreement	KKDKKIDD	22644
+Agreement	DKDKKIDD	184
+Agreement	KIDKKIDD	21
+Agreement	KDDKKIDD	900
+Agreement	DDDKKIDD	7
+Agreement	KKKIKIDD	94
+Agreement	DKKIKIDD	1
+Agreement	KDKIKIDD	3
+Agreement	KKDIKIDD	2
+Agreement	KKKDKIDD	24425
+Agreement	IKKDKIDD	1
+Agreement	DKKDKIDD	215
+Agreement	KIKDKIDD	14
+Agreement	KDKDKIDD	1090
+Agreement	DDKDKIDD	10
+Agreement	KKIDKIDD	2
+Agreement	KKDDKIDD	665
+Agreement	DKDDKIDD	7
+Agreement	KDDDKIDD	34
+Agreement	KKKKIIDD	1002027
+Agreement	IKKKIIDD	511
+Agreement	DKKKIIDD	29841
+Agreement	KIKKIIDD	659
+Agreement	DIKKIIDD	16
+Agreement	KDKKIIDD	41741
+Agreement	IDKKIIDD	19
+Agreement	DDKKIIDD	1189
+Agreement	KKIKIIDD	127
+Agreement	DKIKIIDD	2
+Agreement	KDIKIIDD	4
+Agreement	KKDKIIDD	26811
+Agreement	IKDKIIDD	13
+Agreement	DKDKIIDD	830
+Agreement	KIDKIIDD	26
+Agreement	IIDKIIDD	1
+Agreement	KDDKIIDD	1162
+Agreement	IDDKIIDD	1
+Agreement	DDDKIIDD	41
+Agreement	KKKIIIDD	116
+Agreement	DKKIIIDD	2
+Agreement	KDKIIIDD	2
+Agreement	DDKIIIDD	1
+Agreement	KKDIIIDD	2
+Agreement	KKKDIIDD	29146
+Agreement	IKKDIIDD	15
+Agreement	DKKDIIDD	885
+Agreement	KIKDIIDD	24
+Agreement	DIKDIIDD	2
+Agreement	KDKDIIDD	1201
+Agreement	DDKDIIDD	37
+Agreement	KKIDIIDD	7
+Agreement	KKDDIIDD	732
+Agreement	DKDDIIDD	37
+Agreement	KIDDIIDD	1
+Agreement	KDDDIIDD	26
+Agreement	KKKKDIDD	296668
+Agreement	IKKKDIDD	22
+Agreement	DKKKDIDD	4361
+Agreement	KIKKDIDD	210
+Agreement	DIKKDIDD	1
+Agreement	KDKKDIDD	12037
+Agreement	IDKKDIDD	1
+Agreement	DDKKDIDD	185
+Agreement	KKIKDIDD	36
+Agreement	KDIKDIDD	2
+Agreement	KKDKDIDD	8159
+Agreement	DKDKDIDD	134
+Agreement	KIDKDIDD	4
+Agreement	KDDKDIDD	317
+Agreement	DDDKDIDD	8
+Agreement	KKKIDIDD	25
+Agreement	KDKIDIDD	1
+Agreement	KKDIDIDD	2
+Agreement	KKKDDIDD	8515
+Agreement	IKKDDIDD	2
+Agreement	DKKDDIDD	136
+Agreement	KIKDDIDD	4
+Agreement	KDKDDIDD	361
+Agreement	DDKDDIDD	2
+Agreement	KKIDDIDD	1
+Agreement	KKDDDIDD	274
+Agreement	DKDDDIDD	3
+Agreement	KDDDDIDD	9
+Agreement	DDDDDIDD	2
+Agreement	KKKKKDDD	274343
+Agreement	IKKKKDDD	11
+Agreement	DKKKKDDD	2728
+Agreement	KIKKKDDD	41
+Agreement	DIKKKDDD	2
+Agreement	KDKKKDDD	5891
+Agreement	DDKKKDDD	66
+Agreement	KKIKKDDD	44
+Agreement	KDIKKDDD	1
+Agreement	KKDKKDDD	7460
+Agreement	DKDKKDDD	66
+Agreement	KIDKKDDD	1
+Agreement	KDDKKDDD	147
+Agreement	DDDKKDDD	3
+Agreement	KKKIKDDD	25
+Agreement	KDKIKDDD	1
+Agreement	KKDIKDDD	4
+Agreement	KKKDKDDD	7889
+Agreement	DKKDKDDD	98
+Agreement	KIKDKDDD	2
+Agreement	KDKDKDDD	161
+Agreement	DDKDKDDD	1
+Agreement	KKIDKDDD	1
+Agreement	KKDDKDDD	216
+Agreement	DKDDKDDD	2
+Agreement	KDDDKDDD	6
+Agreement	KKKKIDDD	326623
+Agreement	IKKKIDDD	165
+Agreement	DKKKIDDD	9748
+Agreement	KIKKIDDD	48
+Agreement	DIKKIDDD	2
+Agreement	KDKKIDDD	6804
+Agreement	IDKKIDDD	3
+Agreement	DDKKIDDD	203
+Agreement	KKIKIDDD	39
+Agreement	DKIKIDDD	1
+Agreement	KKDKIDDD	8825
+Agreement	IKDKIDDD	6
+Agreement	DKDKIDDD	282
+Agreement	KIDKIDDD	1
+Agreement	KDDKIDDD	190
+Agreement	IDDKIDDD	1
+Agreement	DDDKIDDD	9
+Agreement	KKKIIDDD	33
+Agreement	KDKIIDDD	2
+Agreement	KKKDIDDD	9407
+Agreement	IKKDIDDD	9
+Agreement	DKKDIDDD	271
+Agreement	KDKDIDDD	205
+Agreement	DDKDIDDD	4
+Agreement	KKIDIDDD	2
+Agreement	KKDDIDDD	245
+Agreement	DKDDIDDD	4
+Agreement	KDDDIDDD	7
+Agreement	KKKKDDDD	96934
+Agreement	IKKKDDDD	8
+Agreement	DKKKDDDD	1504
+Agreement	KIKKDDDD	14
+Agreement	KDKKDDDD	2004
+Agreement	DDKKDDDD	34
+Agreement	KKIKDDDD	9
+Agreement	KKDKDDDD	2514
+Agreement	IKDKDDDD	1
+Agreement	DKDKDDDD	42
+Agreement	KDDKDDDD	52
+Agreement	DDDKDDDD	1
+Agreement	KKKIDDDD	13
+Agreement	DKKIDDDD	1
+Agreement	KKKDDDDD	2792
+Agreement	DKKDDDDD	42
+Agreement	KDKDDDDD	69
+Agreement	KKDDDDDD	80
+Agreement	DKDDDDDD	2
