@@ -1,0 +1,2 @@
+# Preserve exact CSV bytes for the local source hashes.
+*.csv -text whitespace=cr-at-eol

@@ -1,0 +1,38 @@
+{
+  "first": 136005205,
+  "last": 1052093593,
+  "settings": 916088389,
+  "cases": 93807451033600,
+  "blocks": 240,
+  "exact_pass": 168968,
+  "extra": 0,
+  "sample_pass": 309203,
+  "exact_only": 48834,
+  "sample_only": 189069,
+  "both": 120134,
+  "reversals": 405461994,
+  "independent_accuracy": 168968,
+  "shared_accuracy": 168968,
+  "both_dependence_accuracy": 168968,
+  "conditional_primary_rate": 0.0001844450841522455,
+  "matched": 622627,
+  "qualified": 0,
+  "balanced": 42733381,
+  "balanced_pass": 0,
+  "best": [
+    {
+      "phase": 1051733543,
+      "variation": 12,
+      "worst": 0.578125
+    },
+    null,
+    {
+      "phase": 136005205,
+      "variation": 5,
+      "worst": 0.5
+    }
+  ],
+  "mean_nominal_joint": 0.5359812831881663,
+  "mean_nominal_coverage": 0.7983538038271109,
+  "mean_absent_decision": 0.20164619617288915
+}

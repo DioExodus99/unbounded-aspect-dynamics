@@ -1,0 +1,26 @@
+UAD 1000000000 • Distinguishing two ways of choosing a sip
+Parent question — Can reports about an opening be explained by using the ending?
+Who — Simulated E and W observers, balanced by serving order. No human responses.
+What — Can the two rules be separated for A LHHMHMLLLHLH and B MLHHLHLLMHLH ? L, M, H mean −1, 0 and +1 units.
+Where — Matched total and identical histograms at the program source. The delayed trace can extend beyond the last slot.
+When — Evaluate the first and final thirds. Compare short and long waits for each case.
+How — 102,400 cases. Fit by exact nominal likelihood. The UAD sphere preserves all likelihood orders, including ties.
+Why — Rounded opening and weak-end evidence by physical environment [[0, 6], [2, 6], [4, 5], [2, 3]]
+If — Transfer the same rule to different mixing, delay and order effects. Negative controls come last.
+Scores include half credit on ties. Order of columns is exact joint, short, long, joint coverage, sampled joint, independent and shared joint.
+direct                  52.34%  51.17%  52.34% 100.00%  52.85%  52.34%  52.34%
+mix                     51.56%  50.78%  51.56% 100.00%  51.13%  51.56%  51.56%
+mix + delay             50.39%  50.20%  50.39% 100.00%  50.41%  50.39%  50.39%
+strong mix + delay      50.39%  50.20%  50.39% 100.00%  50.32%  50.39%  50.39%
+order bias              51.17%  51.17%  51.17% 100.00%  51.79%  51.17%  51.17%
+scale only              52.34%  51.17%  52.34% 100.00%  53.05%  52.34%  52.34%
+swapped rules           47.66%  48.83%  47.66% 100.00%  47.25%  47.66%  47.66%
+null                    50.00%  50.00%  50.00% 100.00%  49.27%  50.00%  50.00%
+Check 1 • Direct evidence separates the rules
+Check 2 • Worst joint accuracy over the physical settings 50.39%
+Check 3 • Growing order bias 51.17% and shared noise minimum 50.39%
+Check 4 • Scale and recovery are observationally identical. Swapping labels reverses the advantage. Null accuracy is exactly 50%.
+Can — Fails the prespecified screen for this setting.
+Stop here. A pass needs ≥55% accuracy and ≥50% coverage under all four physical settings, and ≥50% accuracy under growing order bias.
+No verdict about sensation, a biological mechanism, or consciousness follows.
+Ledger byte 0

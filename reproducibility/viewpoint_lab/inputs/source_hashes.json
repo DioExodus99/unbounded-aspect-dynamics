@@ -1,0 +1,14 @@
+{
+  "revision": "b5341445d49a78178bae8b40032cb5bab96557cb",
+  "sha256": {
+    "first_snapshot/inputs/Na_0.tsv.gz": "ecae0815ccae8dd85f71b38269b6dca1742bd31088f4f28029de4e5df04258c4",
+    "first_snapshot/inputs/Na_1.tsv.gz": "549c64ed8f6b4ca7951d173c863b628da3955fc63ba20ee5cb6441cd4eae2da4",
+    "first_snapshot/inputs/Na_2.tsv.gz": "dd32972daf7e80d3068b1da36acb3549e1c6f47e8c3da5c9dd9bc4f50a786bc8",
+    "first_snapshot/inputs/Na_3.tsv.gz": "cbb4c1d37de064400465776e4f43833cd7b2f04661abeae1c355ee8fa2c542f2",
+    "first_snapshot/inputs/K_0.tsv.gz": "af33f8c83448e6d2779725b59e9117780de9d3529e0053c9030140c25b34b789",
+    "first_snapshot/inputs/K_1.tsv.gz": "23b420037e370059c66ccddc4e36b791c1a64172df7b4d3938da24b3b26ef525",
+    "first_snapshot/inputs/K_2.tsv.gz": "86cd428ed5ea135ac8d85e6ccafa1c77b4d33158ae3a5f8f175707f68fc33aef",
+    "first_snapshot/inputs/K_3.tsv.gz": "9bb391e68753fa88d5939f057a70ab4fe08d6ef760a8a9918130e1722c1e1ff4",
+    "dream_probe/features.tsv.gz": "a5dfe7f4b3d9acfce4d661323dad480535833d0e9b2d3787ebe80f0cc8d6064c"
+  }
+}

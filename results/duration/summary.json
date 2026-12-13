@@ -1,0 +1,40 @@
+{
+  "first": 1152093594,
+  "last": 1785194878,
+  "settings": 633101285,
+  "cases": 64829571584000,
+  "blocks": 169,
+  "exact_pass": 0,
+  "extra": 0,
+  "sample_pass": 0,
+  "exact_only": 0,
+  "sample_only": 0,
+  "both": 0,
+  "reversals": 265118573,
+  "independent_accuracy": 0,
+  "shared_accuracy": 0,
+  "both_dependence_accuracy": 0,
+  "conditional_primary_rate": 0.0,
+  "longer": 122129,
+  "fixed": 0,
+  "longer_only": 122129,
+  "fixed_only": 0,
+  "both_times": 0,
+  "neither": 632979156,
+  "best": [
+    null,
+    {
+      "phase": 1152309773,
+      "variation": 12,
+      "worst": 0.5390625
+    },
+    {
+      "phase": 1152309773,
+      "variation": 12,
+      "worst": 0.5390625
+    }
+  ],
+  "mean_nominal_joint": 0.5209679687029659,
+  "mean_nominal_coverage": 0.8013725639492265,
+  "mean_absent_decision": 0.1986274360507735
+}

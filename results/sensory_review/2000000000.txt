@@ -1,0 +1,24 @@
+UAD 2000000000 • Does access to a hidden message affect a decision?
+Parent question — Which scenes reveal whether a solver uses the observer’s private evidence?
+Who — 106,496 artificial cases with equal observer and narrator labels.
+What — Weights N E S W, excluded index, heading index, probe and move strengths [17, 16, 13, 14, 0, 3, 28, 20]
+Where — Four cells cover two headings and two access states. Zero indexes north, then clockwise.
+When — Set the classifier using the nominal law, then reuse it unchanged in all environments.
+How — Compare exact and simulated likelihood decisions. The spherical chart preserves all nominal orders. Ties abstain with half credit.
+Why — Exact joint, probe, move, joint coverage, sampled joint, independent and shared accuracy in order
+nominal                 55.47%  55.47%  53.91%  50.00%  55.32%  55.47%  55.47%
+extra half-turn         55.47%  55.47%  53.91%  50.00%  55.00%  55.47%  55.47%
+weaker signal           52.73%  52.73%  51.95%  50.00%  53.12%  52.73%  52.73%
+eroded specificity      49.22%  49.22%  47.66%  50.00%  48.70%  49.22%  49.22%
+equalized               50.00%  50.00%  50.00%  50.00%  49.86%  50.00%  50.00%
+table lookup            50.00%  50.00%  50.00%  50.00%  50.19%  50.00%  50.00%
+swapped                 44.53%  44.53%  46.09%  50.00%  44.33%  44.53%  44.53%
+fully revealed          50.00%  50.00%  50.00%  50.00%  50.16%  50.00%  50.00%
+Check 1 • Best single-task accuracy in the nominal setting 55.47%
+Check 2 • Worst joint performance in the first three settings 52.73%
+Check 3 • Eroding control specificity gives 49.22%
+Check 4 • Equalized, lookup and fully revealed tests tie at chance. Exchanging the labels reverses any advantage.
+If — If both mechanisms have the same observable probabilities, the data cannot identify one.
+Can — The prespecified screen fails. Stop before attributing a mechanism.
+A pass still requires independent measures of who saw the message and whether the tasks were understood. No experience labels are known in human data.
+Ledger byte 24

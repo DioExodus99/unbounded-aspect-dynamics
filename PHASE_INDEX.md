@@ -7358,3 +7358,31 @@ In 30 million variants of one model, a warning helped identify paired errors. A 
 [Results and EEG check](results/quality/README.md) · [First block](phases/quality/036005205-037005204.md) · [Phase 100,000,000](phases/quality/099005205-100005204.md#phase-100000000--reliability-profile-63994795) · [Last block](phases/quality/135005205-136005204.md) · [Methods and replay](reproducibility/quality/README.md) · [Interactive reader](results/quality/Explorer.html)
 
 Across 100 million profiles of one simulated model, protecting the average passed the primary test 85,419,647 times. Of those, 31,708,677 included a loss in at least one subgroup. Protecting each subgroup passed 84,513,500 times. Neither exact rule retained the guarantee in all four further tests. A new search using all seven changed environments in advance found 17,797,715 solutions, each with a subgroup loss. Reanalysis of existing human EEG found no change in physical timing accuracy. Subjective experience remains unmeasured.
+
+## Phases 136,005,205–1,052,093,593 · Can a weak finish reveal a strong opening?
+
+[Findings](results/recovery/README.md) · [Ordered blocks](phases/recovery/README.md) · [Methods and replay](reproducibility/recovery/README.md)
+
+Of 622,627 pairs matched on ending, starting level and switching, 18,448 met the target without lag. None met the full screen. The long-wait answer alone made the same classifications as the joint rule.
+
+## Phases 1,052,093,594–1,152,093,593 · Can two controls separate location from cue copying?
+
+[Findings](results/visual_control/README.md) · [Ordered blocks](phases/visual_control/README.md) · [Methods and replay](reproducibility/visual_control/README.md)
+
+The assumed mix of common and independent noise admitted 410,788 passes. None reached all three accuracy requirements under independent noise alone.
+
+## Phases 1,152,093,594–1,785,194,878 · Does a finer grid help at a fixed duration?
+
+[Findings](results/duration/README.md) · [Ordered blocks](phases/duration/README.md) · [Methods and replay](reproducibility/duration/README.md)
+
+The fixed-duration filter bound rules out a full pass. Stretching the timing produced two 21-slot candidates at ±15% calibration perturbations. They had the same difference trace. Neither survived ±20%.
+
+## Phases 1,785,194,879–2,041,194,878 · Whose information determined the answer?
+
+[Findings](results/observer_access/README.md) · [Ordered blocks](phases/observer_access/README.md) · [Methods and replay](reproducibility/observer_access/README.md)
+
+The two optimal decisions were unchanged by a hidden message in 1,141,760 of 2,560,000 starting scenes. A rule-based solver and one assistant session both solved the 48 original demonstration cases. Neither result establishes subjective experience.
+
+### One release, four grids
+
+The update adds 1,905,189,674 verified simulated settings and 196,549,598,617,600 indexed paired cases. The two timing grids share a response model. Many settings generate identical laws. The numbers measure computational coverage, without increasing the biological sample. See the [release audit, controls and limits](results/sensory_review/README.md) and [four companion studies](reproducibility/viewpoint_lab/README.md).

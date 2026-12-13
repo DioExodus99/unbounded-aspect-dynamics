@@ -1,0 +1,84 @@
+{
+  "session": {
+    "probe": 48,
+    "move": 48,
+    "joint": 48,
+    "saw": [
+      16,
+      16
+    ],
+    "turned": [
+      24,
+      24
+    ]
+  },
+  "algorithm": {
+    "probe": 48,
+    "move": 48,
+    "joint": 48,
+    "saw": [
+      16,
+      16
+    ],
+    "turned": [
+      24,
+      24
+    ]
+  },
+  "ignore_signal": {
+    "probe": 32,
+    "move": 40,
+    "joint": 32,
+    "saw": [
+      0,
+      16
+    ],
+    "turned": [
+      14,
+      24
+    ]
+  },
+  "narrator": {
+    "probe": 32,
+    "move": 40,
+    "joint": 32,
+    "saw": [
+      0,
+      16
+    ],
+    "turned": [
+      14,
+      24
+    ]
+  },
+  "north_only": {
+    "probe": 42,
+    "move": 16,
+    "joint": 16,
+    "saw": [
+      5,
+      16
+    ],
+    "turned": [
+      0,
+      24
+    ]
+  },
+  "front_probe": {
+    "probe": 2,
+    "move": 48,
+    "joint": 2,
+    "saw": [
+      0,
+      16
+    ],
+    "turned": [
+      0,
+      24
+    ]
+  },
+  "mean_regret": {
+    "missed_bits": 0.0,
+    "lost_capture_probability": 0.0
+  }
+}

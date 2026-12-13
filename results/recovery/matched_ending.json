@@ -1,0 +1,1255 @@
+{
+  "ordered_pairs_per_order": 9409,
+  "orders": 2,
+  "all_joint_actions_equal_long": true,
+  "by_group": [
+    {
+      "n": 6,
+      "k": 1,
+      "restriction": "matched_last",
+      "all_with_same_tail": 90,
+      "eligible": 64,
+      "pass_full": 0,
+      "pass_no_delay": 1,
+      "full": {
+        "phase": 136005310,
+        "score": 0.515625,
+        "variation": 6
+      },
+      "no_delay": {
+        "phase": 136005311,
+        "score": 0.55859375,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 136005285,
+        "score": 0.59375,
+        "variation": 6
+      }
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "restriction": "same_start",
+      "all_with_same_tail": 90,
+      "eligible": 24,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136005411,
+        "score": 0.5,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 136005421,
+        "score": 0.5390625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136005400,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "restriction": "switches",
+      "all_with_same_tail": 90,
+      "eligible": 12,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136005411,
+        "score": 0.5,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 136005421,
+        "score": 0.5390625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136005401,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "restriction": "variation",
+      "all_with_same_tail": 90,
+      "eligible": 12,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136005411,
+        "score": 0.5,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 136005421,
+        "score": 0.5390625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136005401,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "restriction": "matched_last",
+      "all_with_same_tail": 441,
+      "eligible": 331,
+      "pass_full": 0,
+      "pass_no_delay": 29,
+      "full": {
+        "phase": 136006689,
+        "score": 0.51953125,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 136006153,
+        "score": 0.578125,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 136006153,
+        "score": 0.6875,
+        "variation": 6
+      }
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "restriction": "same_start",
+      "all_with_same_tail": 441,
+      "eligible": 108,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136005907,
+        "score": 0.5,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 136005918,
+        "score": 0.5390625,
+        "variation": 10
+      },
+      "ideal": {
+        "phase": 136006096,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "restriction": "switches",
+      "all_with_same_tail": 441,
+      "eligible": 24,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136005993,
+        "score": 0.5,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 136008330,
+        "score": 0.5390625,
+        "variation": 14
+      },
+      "ideal": {
+        "phase": 136005745,
+        "score": 0.59375,
+        "variation": 10
+      }
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "restriction": "variation",
+      "all_with_same_tail": 441,
+      "eligible": 20,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136005993,
+        "score": 0.5,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 136008330,
+        "score": 0.5390625,
+        "variation": 14
+      },
+      "ideal": {
+        "phase": 136007950,
+        "score": 0.59375,
+        "variation": 10
+      }
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "restriction": "matched_last",
+      "all_with_same_tail": 42,
+      "eligible": 26,
+      "pass_full": 0,
+      "pass_no_delay": 8,
+      "full": {
+        "phase": 136009672,
+        "score": 0.51171875,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 136009695,
+        "score": 0.578125,
+        "variation": 10
+      },
+      "ideal": {
+        "phase": 136009695,
+        "score": 0.6875,
+        "variation": 10
+      }
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "restriction": "same_start",
+      "all_with_same_tail": 42,
+      "eligible": 12,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136009666,
+        "score": 0.48046875,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 136009666,
+        "score": 0.5390625,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 136009648,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "restriction": "switches",
+      "all_with_same_tail": 42,
+      "eligible": 4,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136009666,
+        "score": 0.48046875,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 136009666,
+        "score": 0.5390625,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 136009666,
+        "score": 0.59375,
+        "variation": 12
+      }
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "restriction": "variation",
+      "all_with_same_tail": 42,
+      "eligible": 4,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136009666,
+        "score": 0.48046875,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 136009666,
+        "score": 0.5390625,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 136009666,
+        "score": 0.59375,
+        "variation": 12
+      }
+    },
+    {
+      "n": 9,
+      "k": 1,
+      "restriction": "matched_last",
+      "all_with_same_tail": 525,
+      "eligible": 351,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136010239,
+        "score": 0.51953125,
+        "variation": 6
+      },
+      "no_delay": {
+        "phase": 136010174,
+        "score": 0.546875,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 136010107,
+        "score": 0.5625,
+        "variation": 6
+      }
+    },
+    {
+      "n": 9,
+      "k": 1,
+      "restriction": "same_start",
+      "all_with_same_tail": 525,
+      "eligible": 180,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136010690,
+        "score": 0.51171875,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 136010724,
+        "score": 0.54296875,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136010600,
+        "score": 0.5625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 9,
+      "k": 1,
+      "restriction": "switches",
+      "all_with_same_tail": 525,
+      "eligible": 96,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136010690,
+        "score": 0.51171875,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 136010724,
+        "score": 0.54296875,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136010601,
+        "score": 0.5625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 9,
+      "k": 1,
+      "restriction": "variation",
+      "all_with_same_tail": 525,
+      "eligible": 96,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 136010690,
+        "score": 0.51171875,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 136010724,
+        "score": 0.54296875,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136010601,
+        "score": 0.5625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 9,
+      "k": 2,
+      "restriction": "matched_last",
+      "all_with_same_tail": 17955,
+      "eligible": 12879,
+      "pass_full": 0,
+      "pass_no_delay": 510,
+      "full": {
+        "phase": 136027913,
+        "score": 0.53125,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 136023596,
+        "score": 0.58203125,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 136019881,
+        "score": 0.625,
+        "variation": 6
+      }
+    },
+    {
+      "n": 9,
+      "k": 2,
+      "restriction": "same_start",
+      "all_with_same_tail": 17955,
+      "eligible": 4905,
+      "pass_full": 0,
+      "pass_no_delay": 21,
+      "full": {
+        "phase": 136164641,
+        "score": 0.5234375,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 136133720,
+        "score": 0.5625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136130845,
+        "score": 0.625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 9,
+      "k": 2,
+      "restriction": "switches",
+      "all_with_same_tail": 17955,
+      "eligible": 1347,
+      "pass_full": 0,
+      "pass_no_delay": 7,
+      "full": {
+        "phase": 136164641,
+        "score": 0.5234375,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 136133720,
+        "score": 0.5625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136130850,
+        "score": 0.625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 9,
+      "k": 2,
+      "restriction": "variation",
+      "all_with_same_tail": 17955,
+      "eligible": 1099,
+      "pass_full": 0,
+      "pass_no_delay": 5,
+      "full": {
+        "phase": 136164641,
+        "score": 0.5234375,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 136133720,
+        "score": 0.5625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 136130850,
+        "score": 0.625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 9,
+      "k": 3,
+      "restriction": "matched_last",
+      "all_with_same_tail": 56460,
+      "eligible": 42150,
+      "pass_full": 0,
+      "pass_no_delay": 3279,
+      "full": {
+        "phase": 136518351,
+        "score": 0.53515625,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 136331151,
+        "score": 0.58984375,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 136331151,
+        "score": 0.6875,
+        "variation": 6
+      }
+    },
+    {
+      "n": 9,
+      "k": 3,
+      "restriction": "same_start",
+      "all_with_same_tail": 56460,
+      "eligible": 14724,
+      "pass_full": 0,
+      "pass_no_delay": 216,
+      "full": {
+        "phase": 136409959,
+        "score": 0.5234375,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 136325008,
+        "score": 0.5625,
+        "variation": 10
+      },
+      "ideal": {
+        "phase": 136330041,
+        "score": 0.625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 9,
+      "k": 3,
+      "restriction": "switches",
+      "all_with_same_tail": 56460,
+      "eligible": 3658,
+      "pass_full": 0,
+      "pass_no_delay": 62,
+      "full": {
+        "phase": 136413180,
+        "score": 0.5234375,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 137137746,
+        "score": 0.5625,
+        "variation": 14
+      },
+      "ideal": {
+        "phase": 136310005,
+        "score": 0.625,
+        "variation": 10
+      }
+    },
+    {
+      "n": 9,
+      "k": 3,
+      "restriction": "variation",
+      "all_with_same_tail": 56460,
+      "eligible": 2620,
+      "pass_full": 0,
+      "pass_no_delay": 42,
+      "full": {
+        "phase": 136413180,
+        "score": 0.5234375,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 137137746,
+        "score": 0.5625,
+        "variation": 14
+      },
+      "ideal": {
+        "phase": 137089805,
+        "score": 0.625,
+        "variation": 10
+      }
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "restriction": "matched_last",
+      "all_with_same_tail": 13260,
+      "eligible": 10068,
+      "pass_full": 0,
+      "pass_no_delay": 1264,
+      "full": {
+        "phase": 137762797,
+        "score": 0.53515625,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 137723536,
+        "score": 0.58984375,
+        "variation": 10
+      },
+      "ideal": {
+        "phase": 137723536,
+        "score": 0.6875,
+        "variation": 10
+      }
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "restriction": "same_start",
+      "all_with_same_tail": 13260,
+      "eligible": 3858,
+      "pass_full": 0,
+      "pass_no_delay": 158,
+      "full": {
+        "phase": 137732036,
+        "score": 0.5234375,
+        "variation": 16
+      },
+      "no_delay": {
+        "phase": 137719511,
+        "score": 0.5625,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 137709615,
+        "score": 0.625,
+        "variation": 10
+      }
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "restriction": "switches",
+      "all_with_same_tail": 13260,
+      "eligible": 1038,
+      "pass_full": 0,
+      "pass_no_delay": 36,
+      "full": {
+        "phase": 137733215,
+        "score": 0.5234375,
+        "variation": 16
+      },
+      "no_delay": {
+        "phase": 137719511,
+        "score": 0.5625,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 137712765,
+        "score": 0.625,
+        "variation": 12
+      }
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "restriction": "variation",
+      "all_with_same_tail": 13260,
+      "eligible": 1038,
+      "pass_full": 0,
+      "pass_no_delay": 36,
+      "full": {
+        "phase": 137733215,
+        "score": 0.5234375,
+        "variation": 16
+      },
+      "no_delay": {
+        "phase": 137719511,
+        "score": 0.5625,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 137712765,
+        "score": 0.625,
+        "variation": 12
+      }
+    },
+    {
+      "n": 12,
+      "k": 1,
+      "restriction": "matched_last",
+      "all_with_same_tail": 1764,
+      "eligible": 1152,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 137907287,
+        "score": 0.51953125,
+        "variation": 6
+      },
+      "no_delay": {
+        "phase": 137907164,
+        "score": 0.5390625,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 137906913,
+        "score": 0.546875,
+        "variation": 6
+      }
+    },
+    {
+      "n": 12,
+      "k": 1,
+      "restriction": "same_start",
+      "all_with_same_tail": 1764,
+      "eligible": 696,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 137908391,
+        "score": 0.515625,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 137908462,
+        "score": 0.5390625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 137908214,
+        "score": 0.546875,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 1,
+      "restriction": "switches",
+      "all_with_same_tail": 1764,
+      "eligible": 424,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 137908391,
+        "score": 0.515625,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 137908462,
+        "score": 0.5390625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 137908215,
+        "score": 0.546875,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 1,
+      "restriction": "variation",
+      "all_with_same_tail": 1764,
+      "eligible": 424,
+      "pass_full": 0,
+      "pass_no_delay": 0,
+      "full": {
+        "phase": 137908391,
+        "score": 0.515625,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 137908462,
+        "score": 0.5390625,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 137908215,
+        "score": 0.546875,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 2,
+      "restriction": "matched_last",
+      "all_with_same_tail": 223902,
+      "eligible": 160416,
+      "pass_full": 0,
+      "pass_no_delay": 2761,
+      "full": {
+        "phase": 137997347,
+        "score": 0.53515625,
+        "variation": 8
+      },
+      "no_delay": {
+        "phase": 137997648,
+        "score": 0.578125,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 137959324,
+        "score": 0.59375,
+        "variation": 6
+      }
+    },
+    {
+      "n": 12,
+      "k": 2,
+      "restriction": "same_start",
+      "all_with_same_tail": 223902,
+      "eligible": 69840,
+      "pass_full": 0,
+      "pass_no_delay": 417,
+      "full": {
+        "phase": 139799783,
+        "score": 0.52734375,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 139330683,
+        "score": 0.5703125,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 139298434,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 2,
+      "restriction": "switches",
+      "all_with_same_tail": 223902,
+      "eligible": 19704,
+      "pass_full": 0,
+      "pass_no_delay": 111,
+      "full": {
+        "phase": 139799783,
+        "score": 0.52734375,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 139330683,
+        "score": 0.5703125,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 139298441,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 2,
+      "restriction": "variation",
+      "all_with_same_tail": 223902,
+      "eligible": 16754,
+      "pass_full": 0,
+      "pass_no_delay": 107,
+      "full": {
+        "phase": 139799783,
+        "score": 0.52734375,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 139330683,
+        "score": 0.5703125,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 139298441,
+        "score": 0.59375,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 3,
+      "restriction": "matched_last",
+      "all_with_same_tail": 3294536,
+      "eligible": 2468384,
+      "pass_full": 0,
+      "pass_no_delay": 97825,
+      "full": {
+        "phase": 152944803,
+        "score": 0.546875,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 143357115,
+        "score": 0.6015625,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 142970001,
+        "score": 0.640625,
+        "variation": 6
+      }
+    },
+    {
+      "n": 12,
+      "k": 3,
+      "restriction": "same_start",
+      "all_with_same_tail": 3294536,
+      "eligible": 907976,
+      "pass_full": 0,
+      "pass_no_delay": 14954,
+      "full": {
+        "phase": 223826607,
+        "score": 0.53515625,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 217796865,
+        "score": 0.5859375,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 217506771,
+        "score": 0.640625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 3,
+      "restriction": "switches",
+      "all_with_same_tail": 3294536,
+      "eligible": 208772,
+      "pass_full": 0,
+      "pass_no_delay": 3110,
+      "full": {
+        "phase": 223826607,
+        "score": 0.53515625,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 217796865,
+        "score": 0.5859375,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 217506792,
+        "score": 0.640625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 3,
+      "restriction": "variation",
+      "all_with_same_tail": 3294536,
+      "eligible": 141492,
+      "pass_full": 0,
+      "pass_no_delay": 2316,
+      "full": {
+        "phase": 223826607,
+        "score": 0.53515625,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 217796865,
+        "score": 0.5859375,
+        "variation": 8
+      },
+      "ideal": {
+        "phase": 217506792,
+        "score": 0.640625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 4,
+      "restriction": "matched_last",
+      "all_with_same_tail": 8163225,
+      "eligible": 6295851,
+      "pass_full": 0,
+      "pass_no_delay": 394173,
+      "full": {
+        "phase": 334561360,
+        "score": 0.546875,
+        "variation": 10
+      },
+      "no_delay": {
+        "phase": 315492792,
+        "score": 0.60546875,
+        "variation": 6
+      },
+      "ideal": {
+        "phase": 315492792,
+        "score": 0.6875,
+        "variation": 6
+      }
+    },
+    {
+      "n": 12,
+      "k": 4,
+      "restriction": "same_start",
+      "all_with_same_tail": 8163225,
+      "eligible": 2193660,
+      "pass_full": 0,
+      "pass_no_delay": 65000,
+      "full": {
+        "phase": 334540150,
+        "score": 0.53515625,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 315331156,
+        "score": 0.5859375,
+        "variation": 10
+      },
+      "ideal": {
+        "phase": 315469727,
+        "score": 0.640625,
+        "variation": 8
+      }
+    },
+    {
+      "n": 12,
+      "k": 4,
+      "restriction": "switches",
+      "all_with_same_tail": 8163225,
+      "eligible": 485162,
+      "pass_full": 0,
+      "pass_no_delay": 13108,
+      "full": {
+        "phase": 333961601,
+        "score": 0.53515625,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 652644751,
+        "score": 0.5859375,
+        "variation": 14
+      },
+      "ideal": {
+        "phase": 314154739,
+        "score": 0.640625,
+        "variation": 10
+      }
+    },
+    {
+      "n": 12,
+      "k": 4,
+      "restriction": "variation",
+      "all_with_same_tail": 8163225,
+      "eligible": 309872,
+      "pass_full": 0,
+      "pass_no_delay": 8994,
+      "full": {
+        "phase": 333961601,
+        "score": 0.53515625,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 652644751,
+        "score": 0.5859375,
+        "variation": 14
+      },
+      "ideal": {
+        "phase": 647297164,
+        "score": 0.640625,
+        "variation": 10
+      }
+    },
+    {
+      "n": 12,
+      "k": 5,
+      "restriction": "matched_last",
+      "all_with_same_tail": 2768220,
+      "eligible": 2180844,
+      "pass_full": 0,
+      "pass_no_delay": 196386,
+      "full": {
+        "phase": 924232022,
+        "score": 0.546875,
+        "variation": 12
+      },
+      "no_delay": {
+        "phase": 915764491,
+        "score": 0.60546875,
+        "variation": 10
+      },
+      "ideal": {
+        "phase": 915962425,
+        "score": 0.6875,
+        "variation": 10
+      }
+    },
+    {
+      "n": 12,
+      "k": 5,
+      "restriction": "same_start",
+      "all_with_same_tail": 2768220,
+      "eligible": 809712,
+      "pass_full": 0,
+      "pass_no_delay": 38850,
+      "full": {
+        "phase": 924223580,
+        "score": 0.53515625,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 915655768,
+        "score": 0.5859375,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 913619626,
+        "score": 0.640625,
+        "variation": 10
+      }
+    },
+    {
+      "n": 12,
+      "k": 5,
+      "restriction": "switches",
+      "all_with_same_tail": 2768220,
+      "eligible": 181848,
+      "pass_full": 0,
+      "pass_no_delay": 7846,
+      "full": {
+        "phase": 924303395,
+        "score": 0.53515625,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 915655768,
+        "score": 0.5859375,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 914217346,
+        "score": 0.640625,
+        "variation": 12
+      }
+    },
+    {
+      "n": 12,
+      "k": 5,
+      "restriction": "variation",
+      "all_with_same_tail": 2768220,
+      "eligible": 145940,
+      "pass_full": 0,
+      "pass_no_delay": 6668,
+      "full": {
+        "phase": 924303395,
+        "score": 0.53515625,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 915655768,
+        "score": 0.5859375,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 914217346,
+        "score": 0.640625,
+        "variation": 12
+      }
+    },
+    {
+      "n": 12,
+      "k": 6,
+      "restriction": "matched_last",
+      "all_with_same_tail": 27566,
+      "eligible": 17534,
+      "pass_full": 0,
+      "pass_no_delay": 2484,
+      "full": {
+        "phase": 1051724874,
+        "score": 0.546875,
+        "variation": 14
+      },
+      "no_delay": {
+        "phase": 1051688116,
+        "score": 0.60546875,
+        "variation": 10
+      },
+      "ideal": {
+        "phase": 1051688116,
+        "score": 0.6875,
+        "variation": 10
+      }
+    },
+    {
+      "n": 12,
+      "k": 6,
+      "restriction": "same_start",
+      "all_with_same_tail": 27566,
+      "eligible": 8684,
+      "pass_full": 0,
+      "pass_no_delay": 830,
+      "full": {
+        "phase": 1051724496,
+        "score": 0.53515625,
+        "variation": 16
+      },
+      "no_delay": {
+        "phase": 1051684016,
+        "score": 0.5859375,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 1051670336,
+        "score": 0.640625,
+        "variation": 12
+      }
+    },
+    {
+      "n": 12,
+      "k": 6,
+      "restriction": "switches",
+      "all_with_same_tail": 27566,
+      "eligible": 3256,
+      "pass_full": 0,
+      "pass_no_delay": 280,
+      "full": {
+        "phase": 1051727070,
+        "score": 0.53515625,
+        "variation": 16
+      },
+      "no_delay": {
+        "phase": 1051684016,
+        "score": 0.5859375,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 1051670336,
+        "score": 0.640625,
+        "variation": 12
+      }
+    },
+    {
+      "n": 12,
+      "k": 6,
+      "restriction": "variation",
+      "all_with_same_tail": 27566,
+      "eligible": 3256,
+      "pass_full": 0,
+      "pass_no_delay": 280,
+      "full": {
+        "phase": 1051727070,
+        "score": 0.53515625,
+        "variation": 16
+      },
+      "no_delay": {
+        "phase": 1051684016,
+        "score": 0.5859375,
+        "variation": 12
+      },
+      "ideal": {
+        "phase": 1051670336,
+        "score": 0.640625,
+        "variation": 12
+      }
+    }
+  ]
+}

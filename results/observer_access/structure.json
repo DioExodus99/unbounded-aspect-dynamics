@@ -1,0 +1,10 @@
+{
+  "scenes": 2560000,
+  "probe_changed": 1374840,
+  "move_changed": 640000,
+  "neither_changed": 1141760,
+  "both_changed": 596600,
+  "at_least_one_each_heading": 1002360,
+  "patterns": 52,
+  "max_response_laws": 3301
+}

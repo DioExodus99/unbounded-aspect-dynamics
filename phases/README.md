@@ -708,3 +708,7 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [133,005,205–134,005,204](quality/133005205-134005204.md) | Reliability prefix 97 · 712,787 pooled passes |
 | [134,005,205–135,005,204](quality/134005205-135005204.md) | Reliability prefix 98 · 667,446 pooled passes |
 | [135,005,205–136,005,204](quality/135005205-136005204.md) | Reliability prefix 99 · 625,642 pooled passes |
+| [136,005,205–1,052,093,593](recovery/README.md) | Can a weak finish reveal a strong opening? · 916,088,389 simulated settings |
+| [1,052,093,594–1,152,093,593](visual_control/README.md) | Can two controls separate location from cue copying? · 100,000,000 simulated settings |
+| [1,152,093,594–1,785,194,878](duration/README.md) | Does a finer grid help at a fixed duration? · 633,101,285 simulated settings |
+| [1,785,194,879–2,041,194,878](observer_access/README.md) | Whose information determined the answer? · 256,000,000 simulated settings |
