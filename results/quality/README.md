@@ -2,7 +2,7 @@
 
 **Protecting each subgroup cost less than one percentage point in the share of settings that passed.** The rule that protected the overall average passed in 85.42% of settings. The rule that protected each subgroup passed in 84.51%. Both struggled when a warning changed meaning.
 
-[Replay any phase](Explorer.html) · [Phase 100,000,000](../../phases/quality/099005205-100005204.md#phase-100000000--reliability-profile-63994795) · [Methods and proofs](../../reproducibility/quality/README.md) · [Advance plan](../../reproducibility/quality/PLAN.md) · [Phase directory](../../phases/README.md)
+[Two-page brief](UAD_100M_Report.pdf) · [Replay any phase](Explorer.html) · [Phase 100,000,000](../../phases/quality/099005205-100005204.md#phase-100000000--reliability-profile-63994795) · [Methods and proofs](../../reproducibility/quality/README.md) · [Advance plan](../../reproducibility/quality/PLAN.md) · [Phase directory](../../phases/README.md)
 
 ## A concrete example
 
