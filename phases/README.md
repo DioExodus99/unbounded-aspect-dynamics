@@ -712,3 +712,5 @@ Start with the lowest phase at the top. Choose a range to see its records in num
 | [1,052,093,594–1,152,093,593](visual_control/README.md) | Can two controls separate location from cue copying? · 100,000,000 simulated settings |
 | [1,152,093,594–1,785,194,878](duration/README.md) | Does a finer grid help at a fixed duration? · 633,101,285 simulated settings |
 | [1,785,194,879–2,041,194,878](observer_access/README.md) | Whose information determined the answer? · 256,000,000 simulated settings |
+| 2,041,194,879–2,609,739,518 | [Reserved identifiers outside this public release](../PROVENANCE_AND_GAPS.md#outside-observer-numbering) |
+| [2,609,739,519–2,609,739,619](outside_observer/README.md) | The outside observer · one central question and 100 follow-ups · [Findings](../results/outside_observer/README.md) |

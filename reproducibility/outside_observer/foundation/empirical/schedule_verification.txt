@@ -1,0 +1,2 @@
+Run 5 selected 32 of 349 including 24 forced singletons
+Run 35 selected 99 of 651 including 80 forced singletons

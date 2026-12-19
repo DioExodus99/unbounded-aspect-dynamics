@@ -1,0 +1,3 @@
+phase,cycles_fmol_s,Na_net_out_fmol_s,K_net_in_fmol_s,Na_leak_in_fmol_s,K_leak_out_fmol_s,pump_only_out_pA,net_out_pA,ATP_input_pW,gross_pump_transport_pW,pump_margin_pW,Na_leak_drop_pW,K_leak_drop_pW,total_leak_drop_pW,net_transport_pW,total_loss_pW
+9140,8,9,4,15,12,771.88265696,482.4266606,400,350.816686971,49.1833130292,197.428170258,26.1987109187,223.626881177,127.189805794,272.810194206
+9140,13,9,4,30,22,1254.30931756,482.4266606,650,570.077116327,79.9228836725,394.856340516,48.0309700176,442.887310533,127.189805794,522.810194206

@@ -9,3 +9,9 @@ The [research conversation archive](archive/README.md) includes the recovered Ph
 The packaged archive’s `studies/` directory consists of text/code/data extracted from the original packages for searchability; original files have not been rewritten to make claims stronger. Script compatibility across different study versions is not guaranteed; follow each original readme and check assumptions before running.
 
 Counts in Phases 40–41 are trial metadata only. The [Phase 48 development audit](notes/PHASE_48_WAVEFORM_FEASIBILITY.md) records the first raw-waveform feasibility run.
+
+## Outside observer numbering
+
+The previous public series ends at 2,041,194,878. The project ledger reserves identifiers 2,041,194,879 through 2,609,739,518 for earlier work outside this release. No record in that interval is added, replayed or validated here. The [outside observer series](phases/outside_observer/README.md) adds exactly 101 questions, numbered 2,609,739,519 through 2,609,739,619. An identifier is not a cumulative count of published experiments.
+
+The [provenance table](reproducibility/outside_observer/inputs/README.md) distinguishes existing inputs from the new analyses. The [pre-scoring protocol](reproducibility/outside_observer/PLAN.md) applies only to the supplementary synthetic comparison. The proofs and analyses which motivated it are exploratory.

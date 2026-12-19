@@ -1,0 +1,15 @@
+[
+  {
+    "n": 0,
+    "A": "The three observed bits are held internally until the cue.",
+    "B": "The system reads an external copy at the cue and retains no internal pattern.",
+    "x": "Correct answers out of 24 with all routes open",
+    "y": "Correct answers out of 24 after the outside record is replaced by zeros",
+    "a": [24,24],
+    "b": [24,12],
+    "scale": [3,3],
+    "basis": "Both implementations answer every cue correctly. Replacing the outside copy preserves the first implementation. A zero answer is correct on half the 24 balanced queries. Three answers are one hypothetical readout scale.",
+    "change": "An available route across the delay invalidates the internal memory bound. An independently justified link between physical capacities and experience would change what can be inferred about subjectivity.",
+    "where": "A memory task with three binary locations and a cue that arrives after encoding."
+  }
+]

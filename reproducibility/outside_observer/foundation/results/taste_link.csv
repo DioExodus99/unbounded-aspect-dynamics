@@ -1,0 +1,7 @@
+a,b,twin1,twin2,separation,worst_S_error_at_exact_W_if_M_error_1,twins_disjoint
+1,1,5,5,0,unidentified,0
+2,2,10,10,0,unidentified,0
+1,9/10,9/2,11/2,1,10,0
+1,4/5,4,6,2,5,0
+1,1/2,5/2,15/2,5,2,1
+1,0,0,10,10,1,1

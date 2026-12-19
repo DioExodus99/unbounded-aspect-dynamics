@@ -4,7 +4,9 @@
 
 > **Research status:** exploratory, primarily mathematical and computational, **not peer reviewed**. We have **not** discovered a validated consciousness detector, a novel law of physics, or a new fundamental branch of mathematics. No biological mechanism of phenomenal consciousness has been established. The reports and scripts include **successful tests, failed ideas, and counterexamples**.
 
-[Browse phases 1–2,041,194,878 from lowest to highest](phases/README.md)
+[Browse published phases through 2,609,739,619 in numerical order](phases/README.md)
+
+**Latest study** · [What can an outside observer infer about a point of view?](results/outside_observer/README.md) · [All 101 answers](phases/outside_observer/README.md)
 
 ## Research fields and discoverability
 
@@ -488,3 +490,11 @@ The two optimal decisions were unchanged by a hidden message in 1,141,760 of 2,5
 ### One release, four grids
 
 The update adds 1,905,189,674 verified simulated settings and 196,549,598,617,600 indexed paired cases. The two timing grids share a response model. Many settings generate identical laws. The numbers measure computational coverage, without increasing the biological sample. See the [release audit, controls and limits](results/sensory_review/README.md) and [four companion studies](reproducibility/viewpoint_lab/README.md).
+
+## Phases 2,609,739,519–2,609,739,619 · The outside observer
+
+[Answer and findings](results/outside_observer/README.md) · [101 questions in order](phases/outside_observer/README.md) · [52-page PDF](results/outside_observer/Questions.pdf) · [Methods and replay](reproducibility/outside_observer/README.md)
+
+Can an outside observer establish what an internal point of view requires? Perfect recall of three left or right observations requires eight distinguishable states across a delay when the question comes later and all alternative routes are closed. Allow an external record and the internal requirement changes. The result concerns access to information. The physical conditions required for subjective experience remain open.
+
+The main answer and 100 follow-ups include 404 checks. They reuse existing simulations and human summaries alongside proofs and constructed examples. A separate comparison tested 101 model pairs with 100,000 synthetic cases each. The ordinary and spherical rules agreed on all 60,600,000 paired decisions across six conditions, as predicted for these symmetric pairs. The [numbering gap](PROVENANCE_AND_GAPS.md#outside-observer-numbering) separates this set from the earlier public index.

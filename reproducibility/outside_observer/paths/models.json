@@ -1,0 +1,442 @@
+[
+  {
+    "n": 21,
+    "A": "Archived half-count correction on both oxygen types",
+    "B": "Unsmoothed water fraction on the same counts",
+    "x": "Total nearby oxygens, atoms",
+    "y": "Encoded water fraction, unitless",
+    "a": [
+      5,
+      0.08333333333333333
+    ],
+    "b": [
+      5,
+      0
+    ],
+    "scale": [
+      0.5,
+      0.025
+    ],
+    "basis": "The first row has zero water oxygens and five protein oxygens. The archive encodes 0.5/6. A synthetic unsmoothed encoder gives 0/5.",
+    "change": "A different smoothing convention would change the conversion between the angle and the raw counts.",
+    "where": "Rotary sodium motor, run 5 at 5 ns"
+  },
+  {
+    "n": 22,
+    "A": "One water and one protein oxygen",
+    "B": "Three water and three protein oxygens",
+    "x": "Local contact angle, degrees",
+    "y": "Total nearby oxygens, atoms",
+    "a": [
+      45,
+      2
+    ],
+    "b": [
+      45,
+      6
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both archived neighborhoods have equal counts and a 45 degree angle. The added count channel is a simulated measurement of the sum.",
+    "change": "A separately measured total would distinguish these two equal-mixture states.",
+    "where": "Rotary motor, run 5 at 197 ns and run 35 at 367 ns"
+  },
+  {
+    "n": 23,
+    "A": "Two water oxygens with no protein oxygen",
+    "B": "Seven water oxygens and one protein oxygen",
+    "x": "Smoothed water fraction, unitless",
+    "y": "Nearby protein oxygens, atoms",
+    "a": [
+      0.8333333333333334,
+      0
+    ],
+    "b": [
+      0.8333333333333334,
+      1
+    ],
+    "scale": [
+      0.02,
+      0.4
+    ],
+    "basis": "The recorded pair (2,0) gives 2.5/3. A synthetic rival (7,1) gives 7.5/9. Both favor water, but only the second has protein contact.",
+    "change": "An independently justified ceiling below eight total oxygens would exclude this rival.",
+    "where": "Rotary motor, run 5 at 368 ns and its hypothetical alternative"
+  },
+  {
+    "n": 24,
+    "A": "Smallest admissible pair under the six-contact cap",
+    "B": "Larger pair excluded by the cap",
+    "x": "Smoothed water fraction, unitless",
+    "y": "Direct total, atoms",
+    "a": [
+      0.16666666666666666,
+      2
+    ],
+    "b": [
+      0.16666666666666666,
+      8
+    ],
+    "scale": [
+      0.01,
+      1.5
+    ],
+    "basis": "The archived fraction for (0,2) is 0.5/3. A synthetic (1,7) gives 1.5/9. The latter would be silently rejected by the smaller cap.",
+    "change": "A larger physical inventory or one held-out total above six would invalidate the ceiling.",
+    "where": "Count menu at the rotary motor contact site"
+  },
+  {
+    "n": 25,
+    "A": "Nine protein oxygens and no water oxygens",
+    "B": "Ten protein oxygens and no water oxygens",
+    "x": "Water fraction rounded to hundredths, unitless",
+    "y": "Water fraction rounded to thousandths, unitless",
+    "a": [
+      0.05,
+      0.05
+    ],
+    "b": [
+      0.05,
+      0.045
+    ],
+    "scale": [
+      0.002,
+      0.0015
+    ],
+    "basis": "The synthetic fractions 1/20 and 1/22 round to the same hundredth. Their thousandth readings differ by 0.005.",
+    "change": "A higher total-count ceiling could introduce two distinct fractions inside one thousandth rounding bin.",
+    "where": "Two allowed neighborhoods on the 12-contact grid"
+  },
+  {
+    "n": 26,
+    "A": "One water and two protein oxygens",
+    "B": "Four water and seven protein oxygens",
+    "x": "Remainder of total divided by two, count units",
+    "y": "Remainder of total divided by seven, count units",
+    "a": [
+      1,
+      3
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "scale": [
+      0.3,
+      0.35
+    ],
+    "basis": "Both menu pairs give a water fraction of 3/8. Their totals 3 and 11 are odd but have different remainders modulo seven. The two readouts are hypothetical.",
+    "change": "If the fraction were imprecise, parity could separate some otherwise compatible totals.",
+    "where": "Auxiliary count encoding for sodium contacts"
+  },
+  {
+    "n": 27,
+    "A": "No water and two protein oxygens",
+    "B": "One water and ten protein oxygens",
+    "x": "Odd part of total plus one, integer label",
+    "y": "Smoothed water fraction, unitless",
+    "a": [
+      3,
+      0.16666666666666666
+    ],
+    "b": [
+      3,
+      0.125
+    ],
+    "scale": [
+      0.5,
+      0.015
+    ],
+    "basis": "The synthetic totals give 3 and 12 after adding one. Both reduce to label 3. Their fractions differ by 1/24, the minimum separation for this code.",
+    "change": "An erroneous label or a fraction displaced to the midpoint can invalidate the recovery guarantee.",
+    "where": "Closest shared-label pair on the 12-contact grid"
+  },
+  {
+    "n": 28,
+    "A": "Two total contacts and a positive one-count error",
+    "B": "Four total contacts and a negative one-count error",
+    "x": "First total reading, atoms",
+    "y": "Independent unbiased repeat, atoms",
+    "a": [
+      3,
+      2
+    ],
+    "b": [
+      3,
+      4
+    ],
+    "scale": [
+      0.5,
+      0.6
+    ],
+    "basis": "At an equal mixture these synthetic errors both produce three. An unbiased repeat is centered on two or four. Both states have the same fraction.",
+    "change": "A shared offset on both sensors would prevent the second reading from resolving the error.",
+    "where": "One-count displacement test for even contact totals"
+  },
+  {
+    "n": 29,
+    "A": "Archived transition from five total contacts to five",
+    "B": "Hypothetical transition from one total contact to five",
+    "x": "Smoothed water fraction at 97 ns, unitless",
+    "y": "Absolute change in total over the next ns, atoms",
+    "a": [
+      0.25,
+      0
+    ],
+    "b": [
+      0.25,
+      4
+    ],
+    "scale": [
+      0.02,
+      1
+    ],
+    "basis": "The pairs (1,4) and (0,1) both give one quarter. The next total is five. The rival jump of four exceeds the assumed rate of three.",
+    "change": "A rate allowance of four would retain both alternatives for this local comparison.",
+    "where": "Run 5 around the 97 ns checkpoint"
+  },
+  {
+    "n": 30,
+    "A": "Archived local total of five",
+    "B": "Alternative local total of one that fits the preceding count",
+    "x": "Absolute count change from 644 to 645 ns, atoms",
+    "y": "Absolute count change from 645 to 646 ns, atoms",
+    "a": [
+      1,
+      1
+    ],
+    "b": [
+      3,
+      5
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "The flanking totals are four and six. At 645 ns the archived (4,1) and a synthetic (1,0) both give 3/4. Their changes are (1,1) and (3,5).",
+    "change": "Without the later six-contact reading the earlier time constraint alone permits this smaller total.",
+    "where": "Run 35 at 644–646 ns"
+  },
+  {
+    "n": 31,
+    "A": "Immediate resolution after observing the present fraction",
+    "B": "Wait one retained angle before deciding whether to query",
+    "x": "Rows resolved, checkpoints",
+    "y": "Additional totals requested, readings",
+    "a": [
+      1000,
+      146
+    ],
+    "b": [
+      1000,
+      136
+    ],
+    "scale": [
+      2,
+      3
+    ],
+    "basis": "The two replay rules use the same archive. One additional angle removes ten queries while both resolve every pair. The proposed diagnostic noise is synthetic.",
+    "change": "A demand for an instantaneous response would rule out the waiting policy even if it saves measurements.",
+    "where": "Sequential decoding of both rotary motor runs"
+  },
+  {
+    "n": 32,
+    "A": "Independent local alternatives at every time",
+    "B": "Histories restricted by a three-contact change per ns",
+    "x": "Fixed-length index for run 5, bits",
+    "y": "Fixed-length index for run 35, bits",
+    "a": [
+      140,
+      314
+    ],
+    "b": [
+      39,
+      130
+    ],
+    "scale": [
+      30,
+      45
+    ],
+    "basis": "The first model multiplies the local set sizes. The second counts complete linked paths. The bit requirement is the ceiling of the base-two logarithm of each count. The noisy comparison is synthetic.",
+    "change": "Changing the temporal transition rule changes the admissible path counts and their storage costs.",
+    "where": "Conditional history index for runs 5 and 35"
+  },
+  {
+    "n": 33,
+    "A": "Archived five-contact state at the selected time",
+    "B": "One-contact alternative with every other selected total fixed",
+    "x": "Local water fraction, unitless",
+    "y": "Total measured at the selected time, atoms",
+    "a": [
+      0.75,
+      5
+    ],
+    "b": [
+      0.75,
+      1
+    ],
+    "scale": [
+      0.02,
+      1
+    ],
+    "basis": "At this selected position, (4,1) and (1,0) both give 3/4. Removing only this query leaves totals one and five feasible. The alternative path is synthetic.",
+    "change": "An independent protein contact flag at 172 ns would distinguish these two paths without a total count.",
+    "where": "Run 5 at 172 ns in the fixed schedule"
+  },
+  {
+    "n": 34,
+    "A": "Erase the selected reading at 281 ns in run 35",
+    "B": "Erase the selected reading at 122 ns in run 5",
+    "x": "Remaining scheduled totals, readings",
+    "y": "Unresolved count pairs across both runs, checkpoints",
+    "a": [
+      130,
+      0
+    ],
+    "b": [
+      130,
+      2
+    ],
+    "scale": [
+      1,
+      0.6
+    ],
+    "basis": "Both deletions are synthetic. Rescanning the remaining 130 actual totals and the recorded angles leaves zero or two ambiguous times, depending on which reading vanished.",
+    "change": "A different realized history could need the 281 ns measurement even when its omission happens to be harmless here.",
+    "where": "One-at-a-time omissions from the 131 fixed queries"
+  },
+  {
+    "n": 35,
+    "A": "Require all water and protein counts",
+    "B": "Require only protein presence at every retained checkpoint",
+    "x": "Resolved protein flags, checkpoints",
+    "y": "Minimum number of fixed total queries, readings",
+    "a": [
+      1000,
+      131
+    ],
+    "b": [
+      1000,
+      106
+    ],
+    "scale": [
+      2,
+      7
+    ],
+    "basis": "The archived angles allow 131 disjoint count disagreement intervals but only 106 disjoint protein flag disagreement intervals. Both schedules resolve all flags. The readout uncertainty is hypothetical.",
+    "change": "Requiring even one additional count or changing the admissible histories could alter the minimum.",
+    "where": "Question-specific fixed schedules for both simulated trajectories"
+  },
+  {
+    "n": 36,
+    "A": "Read the disagreement endpoints",
+    "B": "Space the same budget evenly at the best tested offset",
+    "x": "Total-count checks, readings",
+    "y": "Uniquely recovered pairs, checkpoints",
+    "a": [
+      131,
+      1000
+    ],
+    "b": [
+      131,
+      874
+    ],
+    "scale": [
+      1,
+      35
+    ],
+    "basis": "Both policies allocate 32 and 99 totals. The maximum across eight synthetic evenly spaced offsets is 874, versus 1,000 for the path-based schedule.",
+    "change": "A different archive or a different distribution of angular ambiguity could favor another allocation.",
+    "where": "Retrospective sampling by retained row in runs 5 and 35"
+  },
+  {
+    "n": 37,
+    "A": "True total of four with an undetected positive two-count error",
+    "B": "Compatible total of six measured without error",
+    "x": "Initial total report, atoms",
+    "y": "Independent unbiased total repeat, atoms",
+    "a": [
+      6,
+      4
+    ],
+    "b": [
+      6,
+      6
+    ],
+    "scale": [
+      0.5,
+      0.6
+    ],
+    "basis": "The archived total is four at a fraction of one half. Replacing it by six leaves a legal history. The substitute state, error and independent repeat are synthetic.",
+    "change": "A second channel with the same counting error could also report six and fail to expose the substitution.",
+    "where": "Run 5 at 139 ns under the other 130 selected readings"
+  },
+  {
+    "n": 38,
+    "A": "Use elapsed nanoseconds to bound total changes",
+    "B": "Treat every neighboring pair of retained rows as one ns apart",
+    "x": "Archived count pairs still feasible, checkpoints",
+    "y": "Count pairs uniquely resolved, checkpoints",
+    "a": [
+      1000,
+      809
+    ],
+    "b": [
+      1000,
+      834
+    ],
+    "scale": [
+      2,
+      8
+    ],
+    "basis": "Both replays admit every archived pair. The synthetic compressed clock drops 93 candidate totals across 68 rows and creates 25 extra unique answers.",
+    "change": "With uninterrupted one-nanosecond sampling the two clocks would agree on every step.",
+    "where": "The 998 within-run steps with 181 omitted interior timestamps"
+  },
+  {
+    "n": 39,
+    "A": "Observe at multiples of five ns",
+    "B": "Observe two ns after each multiple of five",
+    "x": "Completed interruptions intersected in run 5, episodes",
+    "y": "Completed interruptions intersected in run 35, episodes",
+    "a": [
+      2,
+      9
+    ],
+    "b": [
+      2,
+      12
+    ],
+    "scale": [
+      0.5,
+      1
+    ],
+    "basis": "Overlaying two synthetic sampling grids on the logged intervals captures both completed run 5 losses. Run 35 has nine versus twelve intersections.",
+    "change": "Changing the cadence or requiring an observed return as well as a hit would change the comparison.",
+    "where": "Fourteen completed intervals in the rotary motor interruption inventory"
+  },
+  {
+    "n": 40,
+    "A": "Keep every previous protein oxygen label",
+    "B": "Replace all five protein oxygen labels at the next checkpoint",
+    "x": "Protein oxygen count at 6 ns, atoms",
+    "y": "Shared protein oxygen identities between 5 and 6 ns, atoms",
+    "a": [
+      5,
+      5
+    ],
+    "b": [
+      5,
+      0
+    ],
+    "scale": [
+      1,
+      1.5
+    ],
+    "basis": "The archived protein count stays at five. Two synthetic label assignments with full overlap or no overlap reproduce both counts. No identity channel is present in these summary rows.",
+    "change": "Atom-resolved trajectories or geometric constraints could exclude a proposed label replacement.",
+    "where": "Run 5 at 5 and 6 ns"
+  }
+]

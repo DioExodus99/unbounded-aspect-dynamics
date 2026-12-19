@@ -1,0 +1,2 @@
+Verified 1,000 checkpoints, 91 feasible pairs at cap 12, 30 odd-part caps,
+4,374 exact small time masks and 34 masked event histories.

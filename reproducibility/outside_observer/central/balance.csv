@@ -1,0 +1,3 @@
+cycles,leak_Na,leak_K,net_Na,net_K,net_charge_equivalents,ATP_pW
+8,15,12,9,4,5,400
+13,30,22,9,4,5,650

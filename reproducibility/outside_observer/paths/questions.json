@@ -1,0 +1,242 @@
+[
+  {
+    "n": 21,
+    "question": "Can the recorded sphere coordinates recover the local oxygen fraction?",
+    "answer": "Yes. In both rotary pump simulations the recovered fraction agrees with the archived counts at all 1,000 checkpoints.",
+    "checks": [
+      "The largest error in squared sphere radius was 1.4e-12.",
+      "The recovered angle differed from the stored angle by at most 5e-12 radians.",
+      "Taking the squared sine matched every stored fraction to within one billionth.",
+      "Direct calculation from the two oxygen counts independently gave the same 1,000 fractions."
+    ],
+    "limit": "This verifies a conversion within the archive. The saved fraction was itself calculated from these counts."
+  },
+  {
+    "n": 22,
+    "question": "Can one contact angle describe different physical neighborhoods?",
+    "answer": "Yes. A 45° contact angle covered three different pairs of water and protein oxygen counts in these runs.",
+    "checks": [
+      "Run 5 had 9 equal-mixture readings and run 35 had 31.",
+      "The observed pairs (1,1), (2,2) and (3,3) appeared 12, 27 and 1 times.",
+      "Allowing totals from zero through 12 gives seven equal-mixture pairs.",
+      "Replacing each count x by 3x + 1 preserved the fraction for all 91 starting pairs when the ceiling was removed."
+    ],
+    "limit": "The ambiguity concerns the mixture fraction. A second, independently calibrated scale reading could resolve it."
+  },
+  {
+    "n": 23,
+    "question": "Does uncertainty about the number of contacts prevent a useful answer?",
+    "answer": "The observer can always tell which count is larger or whether they tie. Even the presence of a protein contact can remain uncertain.",
+    "checks": [
+      "Both counts are unique at 709 checkpoints with a ceiling of 12.",
+      "Protein presence or absence is settled at 786 checkpoints.",
+      "Water presence or absence is settled at 938 checkpoints.",
+      "Comparing each fraction with one half gave the correct count ordering including ties at every checkpoint."
+    ],
+    "limit": "The exact comparisons rely on equal smoothing of the two counts. Near a tie, rounding can change the conclusion."
+  },
+  {
+    "n": 24,
+    "question": "Would the largest total from a different run give a safe ceiling?",
+    "answer": "A ceiling of six covers both selected runs. It can silently force a wrong answer on a new neighborhood.",
+    "checks": [
+      "Both runs separately peaked at six. Applying that cap gave 806 unique pairs.",
+      "Dropping the ceiling to five excludes the recorded pair in 122 rows.",
+      "Allowing totals through 24 instead leaves 0 unique pairs from exact fractions alone.",
+      "Among pairs with totals seven through 12, 6 give one false fit under the cap of six. For example (1, 7) is read as (0, 2)."
+    ],
+    "limit": "The ceiling comes from the archive. A prediction about unseen runs needs an independent physical justification."
+  },
+  {
+    "n": 25,
+    "question": "How many decimal places preserve all distinct contact fractions under the chosen ceiling?",
+    "answer": "Three decimal places suffice for every allowed fraction, even though exact fractions can already hide the total.",
+    "checks": [
+      "The 91 allowed pairs produce 75 distinct fractions.",
+      "Rounding to tenths leaves 0 uniquely decoded archived pairs.",
+      "Rounding to hundredths loses 16 distinct fraction values across the full menu and resolves 648 archived pairs.",
+      "Thousandths preserve all 75 fractions and all 709 previously unique archive answers."
+    ],
+    "limit": "This assumes nearest rounding with ties to even. Measurement noise is a separate uncertainty."
+  },
+  {
+    "n": 26,
+    "question": "Would an extra bit telling us whether the total is odd or even help?",
+    "answer": "No. An exact fraction already gives the parity of the total. A different choice of side information matters.",
+    "checks": [
+      "All 33 pairs of distinct neighborhoods sharing a fraction had matching parity.",
+      "Adding the parity bit left all 1,000 candidate sets unchanged.",
+      "No remainder after division by two through six can separate the seven pairs at one half.",
+      "The smallest divisor whose remainder resolves every pair on the grid is 7."
+    ],
+    "limit": "This concerns exact fractions with the stated smoothing. An uncertain fraction can make parity useful."
+  },
+  {
+    "n": 27,
+    "question": "Can seven labels recover the missing scale even if the recorded fraction is imperfect?",
+    "answer": "Yes. Add one to the total and divide out every factor of two. The resulting odd label permits any absolute fraction error strictly below 1/48.",
+    "checks": [
+      "Grouping neighboring totals in pairs gives seven labels but a minimum fraction separation of only 1/264 within a label.",
+      "The odd labels give a minimum separation of 1/24 over all 91 allowed count pairs.",
+      "Seven equal mixtures need seven distinct labels. The pair (5,6) has fraction 11/24 and must share a label with one of them. This prevents a larger minimum separation.",
+      "Saving the full total increases the minimum separation to 1/13."
+    ],
+    "limit": "An exact extra label takes independent information. The 1/48 guarantee ends at the midpoint, where two readings may agree."
+  },
+  {
+    "n": 28,
+    "question": "Does a total-count sensor accurate to within one contact always suffice?",
+    "answer": "No. Centering an error band on the true total makes recovery look perfect, but an actual one-count displacement can create a tie.",
+    "checks": [
+      "Distinct totals sharing a fraction differ by at least two in the full menu.",
+      "A band of one centered on the archived total leaves every archived pair unique.",
+      "A reported total of three with one count of possible error and fraction one half fits (1,1) and (2,2).",
+      "Widening the centered band to two gives 960 unique archive pairs."
+    ],
+    "limit": "The distinction is between allowing uncertainty around an exact input and guaranteeing recovery for every possible displaced input."
+  },
+  {
+    "n": 29,
+    "question": "How does a later reading reveal what surrounded sodium at 97 nanoseconds in run 5?",
+    "answer": "The archived answer is one water oxygen and four protein oxygens. The fraction alone left three possibilities.",
+    "checks": [
+      "At 97 ns the fraction is one quarter. The compatible totals are 1, 5 and 9.",
+      "At 96 ns only total 4 fits. A limit of three contacts per nanosecond removes 9.",
+      "At 98 ns only total 5 fits. Reaching 5 from 1 would require a jump of four.",
+      "The remaining total 5 implies one water oxygen and four protein oxygens, matching the hidden row."
+    ],
+    "limit": "This is reconstruction after the fact. The 98 ns reading would be unavailable at 97 ns."
+  },
+  {
+    "n": 30,
+    "question": "How much does a reader gain from having both earlier and later observations?",
+    "answer": "The entire angle record identifies 809 pairs. Reading forward alone identifies 787.",
+    "checks": [
+      "The largest rounded-up rate of total change in each run was three contacts per ns. Each run used the other run’s limit.",
+      "Reading backward alone identifies 783 pairs.",
+      "At 3 checkpoints, combining the two directions gives a unique pair even though neither direction suffices on its own.",
+      "All 1,000 archived pairs remain possible under the combined rule."
+    ],
+    "limit": "The rule bounds the difference between sampled totals. It says nothing about how many exchanges occurred in between."
+  },
+  {
+    "n": 31,
+    "question": "Can waiting briefly reduce requests for an extra measurement?",
+    "answer": "An observer who must answer in order requests 146 totals immediately. Waiting for one more retained angle reduces the cost to 136.",
+    "checks": [
+      "Without waiting, run 5 requires 39 readings and run 35 requires 107.",
+      "Looking ahead two retained rows requires 134 extra readings.",
+      "Using the entire remaining angle record, the same rule requests 133 totals.",
+      "Across all seven waiting rules, every reconstructed pair matched the archive. More waiting never introduced a new query time."
+    ],
+    "limit": "Waiting is in retained records, which are unevenly spaced. This rule requests only the current total and must settle one row before the next."
+  },
+  {
+    "n": 32,
+    "question": "How much ambiguity remains across the whole history?",
+    "answer": "Even with all fractions known, distinguishing every remaining pair of histories would take 169 bits in an ideal fixed-length index.",
+    "checks": [
+      "Treating the checkpoints as unrelated allows enough histories to require 454 bits.",
+      "Counting only adjacent changes allowed by the model leaves 465,813,504,000 complete histories for run 5.",
+      "Run 35 alone requires 130 bits. Run 5 alone requires 39.",
+      "Eliminating the states already ruled out by the two directional scans preserved the exact path count."
+    ],
+    "limit": "An index assumes an encoder that already knows the history and a decoder that has the angles and timing rule. It is not a sensor count."
+  },
+  {
+    "n": 33,
+    "question": "Why do 131 fixed total readings suffice for these two angle sequences?",
+    "answer": "The 131 selected totals separate every allowed history. Fewer fixed readings cannot do this under the same assumptions.",
+    "checks": [
+      "The schedule uses 32 totals in run 5 and 99 in run 35.",
+      "A paired-history search found no two different legal paths that agree at every selected time.",
+      "For each of 131 disjoint intervals, revealing every total outside that interval still left a pair of possible paths. A fixed schedule must cover each interval.",
+      "Revealing the archived totals at exactly the chosen times left one full path per run."
+    ],
+    "limit": "Times were selected using the full angle record. The 131 total readings exclude the cost of training the change limit on the other run."
+  },
+  {
+    "n": 34,
+    "question": "Would losing one selected count always spoil the archived reconstruction?",
+    "answer": "Of 131 individual losses, 130 leave at least one unknown pair on these particular records.",
+    "checks": [
+      "Only the loss at 281 ns in run 35 leaves the archived path unique given the other readings.",
+      "101 losses make exactly one checkpoint ambiguous.",
+      "29 losses affect at least two checkpoints.",
+      "The largest effect was 5 unresolved checkpoints after one erased total."
+    ],
+    "limit": "Failure to distinguish every possible history is a stronger requirement than losing uniqueness on one realized record."
+  },
+  {
+    "n": 35,
+    "question": "How many extra totals are needed if we ask only whether protein contact is present?",
+    "answer": "The minimum falls from 131 to 106 fixed total readings for the complete yes or no record.",
+    "checks": [
+      "Before additional checks, 150 timestamps still allow both presence and absence after using the angle history.",
+      "The first possible disagreement endings select 23 times in run 5 and 83 in run 35.",
+      "Paired paths agree on all protein flags after these checks. Each of 106 disjoint intervals still permits a flag disagreement when every outside total is known.",
+      "All 1,000 stored flags are recovered even though 26 pairs remain ambiguous."
+    ],
+    "limit": "The target is proximity to any protein oxygen at each retained timestamp. Recovery does not establish the identity of that oxygen."
+  },
+  {
+    "n": 36,
+    "question": "Would 131 evenly spaced or locally uncertain checks perform as well?",
+    "answer": "No tested comparison matched the schedule that looks for disagreements across complete paths.",
+    "checks": [
+      "Eight offsets spaced by retained row index recovered between 853 and 874 pairs from the same 32 and 99 readings per run.",
+      "Checking the 131 largest local candidate lists resolved 936 pairs.",
+      "Checking the 131 largest lists after both time scans resolved 940 pairs.",
+      "Each comparison permits at least one pair of different complete histories with identical extra readings. The original schedule permits none."
+    ],
+    "limit": "The local rules break ties in file order and pool both runs. The eight offsets do not represent every possible evenly spaced design."
+  },
+  {
+    "n": 37,
+    "question": "Can a mistaken auxiliary reading pass every consistency check?",
+    "answer": "Yes. Of 419 single replacements matching their stored fraction, 201 fit the remaining record while changing its answer.",
+    "checks": [
+      "All 262 one-count errors across 131 selected positions violate the local fraction immediately.",
+      "Of 262 two-count errors, 182 conflict with the local fraction.",
+      "Neighbor and other total constraints reject a further 13 two-count errors.",
+      "The remaining 67 two-count errors leave at least one feasible history that excludes the true pair at that position."
+    ],
+    "limit": "These are exhaustive substitutions under one error at a time. They do not estimate any instrument’s error rate."
+  },
+  {
+    "n": 38,
+    "question": "Does counting rows instead of nanoseconds change what seems recoverable?",
+    "answer": "Yes. Ignoring 181 skipped internal timestamps raises apparent recovery from 809 to 834 pairs by imposing a tighter rule.",
+    "checks": [
+      "Among 998 within-run steps, 135 span more than one ns and the largest spans 4 ns.",
+      "The compressed clock still permits all archived jumps, so checking the true path alone would miss the error.",
+      "The compressed clock drops 93 valid candidate totals across 68 rows.",
+      "Ignoring all links across gaps keeps all true pairs and resolves 803, versus 809 with the elapsed-time rule."
+    ],
+    "limit": "This uses the actual retained timestamps. Gap interiors were not reconstructed."
+  },
+  {
+    "n": 39,
+    "question": "How many completed contact interruptions could a slower observer miss?",
+    "answer": "At a five-nanosecond cadence the observer would sample at least one flagged time in 11 to 14 of 14 completed interruptions, depending on offset.",
+    "checks": [
+      "The two runs have 2 and 12 completed interruptions. Two more remained open at the end.",
+      "Every recorded return time matches its onset plus its three to nine zero-contact samples.",
+      "Each of the three offsets at a three-nanosecond cadence intersects all 14 completed interruptions.",
+      "At a ten-nanosecond cadence the ten offsets intersect 6 to 8 completed interruptions."
+    ],
+    "limit": "A single hit need not reveal a run’s length or distinguish two nearby losses. These counts concern known intervals, not reconstructed onsets."
+  },
+  {
+    "n": 40,
+    "question": "If every count is known, can an outside observer tell whether the same oxygen atoms remained nearby?",
+    "answer": "No. Histories that keep as many labels as possible and histories that replace every label give exactly the same contact counts.",
+    "checks": [
+      "Both counts remain unchanged on 338 of the 998 consecutive pairs of retained checkpoints.",
+      "Across all steps, water oxygen labels present at the later endpoint but absent at the earlier one can total 247 to 1,956.",
+      "For protein oxygens the corresponding count spans 213 to 2,606.",
+      "Constructing nested sets and disjoint sets of labels for each species attains both endpoints while reproducing every count."
+    ],
+    "limit": "These are combinatorial limits under unrestricted identities. Geometry, a fixed atom inventory or individual trajectories may narrow them. Intermediate exits and returns remain uncounted."
+  }
+]

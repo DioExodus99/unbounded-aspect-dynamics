@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>The outside observer | Unbound Aspect Dynamics</title>
+<style>
+:root{--ink:#142f43;--paper:#faf8f1;--teal:#006b61;--mint:#dff0ea;--rust:#903e23;--rule:#cdd9d4;--muted:#4b6370;--white:#fffefb;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+h1,h2,h3,p,ul,ol{margin:0}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.19em}
+a:hover{text-decoration-thickness:2px}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button,input,select,.button{border:1px solid #829697;border-radius:.42rem;background:var(--white);padding:.57rem .7rem;min-height:2.75rem}
+button,.button{font-size:.9rem;font-weight:650}
+button:hover:not(:disabled),.button:hover{background:var(--mint);color:var(--teal);border-color:var(--teal)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #b94d21;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:78rem;padding-inline:clamp(1rem,4vw,3rem);margin:auto}
+.skip{position:fixed;top:-8rem;left:.6rem;background:white;padding:.7rem;z-index:5}
+.skip:focus{top:.6rem}
+.mast,.line,.steps,.actions,.find{display:flex;align-items:center;justify-content:space-between;gap:.7rem}
+header{background:var(--ink);color:white}
+.mast{padding-block:1.05rem;font-size:.75rem;letter-spacing:.11em;text-transform:uppercase;font-weight:740}
+.mast span:last-child{color:#9ee1d4;text-align:right}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:1.4rem;padding-block:1.7rem 1.6rem;border-bottom:1px solid var(--rule)}
+h1{font:700 clamp(2.25rem,4.6vw,3.65rem)/1.06 var(--serif);letter-spacing:-.043em}
+.intro p{max-width:43rem;margin-top:.7rem;color:var(--muted);font-size:.99rem}
+.stats{display:flex;gap:1.7rem;flex-shrink:0}
+.stats b{font:700 2rem/1.04 var(--serif);display:block;color:var(--teal);letter-spacing:-.03em}
+.stats span{font-size:.8rem;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(16rem,.8fr) minmax(0,1.9fr);gap:clamp(1.4rem,4.1vw,3.6rem);align-items:start;margin-top:1.7rem}
+.index{position:sticky;top:1rem;min-width:0}
+.line{margin-bottom:.5rem}
+.line h2{font-size:1.12rem;letter-spacing:-.018em}
+.line button{border:0;min-height:2.25rem;padding:.4rem .6rem;background:transparent;color:var(--teal);text-decoration:underline}
+input,select{width:100%;min-width:0;font-size:1rem;line-height:1.4}
+input::placeholder{color:#617580}
+.index label{display:block;font-size:.8rem;font-weight:700;margin-bottom:.2rem}
+.index select{margin-bottom:.7rem}
+#match{font-size:.82rem;font-weight:620;color:var(--muted);margin:.8rem 0 .6rem}
+#list{position:relative;list-style:none;padding:0;max-height:clamp(12rem,calc(100vh - 19rem),44rem);overflow-y:auto;scrollbar-gutter:stable;border-block:1px solid var(--rule)}
+#list a{display:block;color:var(--ink);text-decoration:none;font-size:.92rem;line-height:1.4;padding:.82rem .85rem .92rem;border-left:4px solid transparent}
+#list li+li{border-top:1px solid var(--rule)}
+#list a:hover{background:#ecf2ef}
+#list a:focus-visible{outline-offset:-3px}
+#list a[aria-current]{background:var(--mint);border-left-color:var(--teal);font-weight:640}
+#list small{font-size:.74rem;display:block;margin-bottom:.28rem;color:var(--teal);font-weight:680;letter-spacing:.02em}
+.steps{font-size:.83rem;color:var(--muted);margin-bottom:1.2rem}
+.steps span{text-align:center}
+.steps button{padding:.48rem .75rem}
+.tag{font-size:.76rem;line-height:1.5;text-transform:uppercase;letter-spacing:.085em;font-weight:780;color:var(--teal)}
+.ledger{display:flex;flex-wrap:wrap;align-items:baseline;gap:.28rem .85rem;margin-bottom:.68rem}
+#phase{color:var(--muted);font-size:.83rem;font-weight:670}
+#title{font:700 clamp(1.6rem,2.9vw,2.32rem)/1.16 var(--serif);letter-spacing:-.022em;scroll-margin:2.8rem}
+.answer{margin:1.15rem 0 1.7rem;padding:1.1rem 1.3rem 1.22rem;background:var(--mint);border-radius:.5rem}
+#answer{margin-top:.42rem;font-weight:520;font-size:1.08rem;line-height:1.56}
+#checks{list-style:none;padding:0;margin-top:.56rem;counter-reset:test}
+#checks li{display:grid;grid-template-columns:2.3rem 1fr;gap:.22rem;border-top:1px solid var(--rule);padding:.98rem 0;counter-increment:test}
+#checks li:before{content:counter(test,decimal-leading-zero);color:var(--teal);font-weight:740;font-size:.86rem;padding-top:.16rem}
+#checks p{min-width:0}
+#limits{padding:1.05rem 1.2rem;background:#f8ebe2;border-radius:.45rem;margin-top:.45rem}
+#limits h3{color:var(--rust)}
+#limit{margin-top:.35rem}
+.actions{flex-wrap:wrap;gap:.8rem;margin:1rem 0}
+.actions a{font-weight:650;font-size:.89rem;padding:.42rem 0}
+#empty{padding:1.5rem;border-top:3px solid var(--teal);background:var(--white)}
+#empty button{margin-top:1rem}
+footer{border-top:1px solid var(--rule);margin-top:2.2rem;padding:1.2rem 0 2rem;font-size:.88rem;color:var(--muted)}
+footer p{max-width:82ch}
+@media(max-width:800px){
+.intro{align-items:flex-start;flex-direction:column;gap:.9rem;padding-block:1.3rem}
+.stats b{font-size:1.5rem}.stats{gap:1.4rem}
+.layout{grid-template-columns:1fr;margin-top:1rem;gap:1.3rem}
+.index{position:static}
+#list{max-height:10rem}
+.index label{margin-top:.3rem}
+.index select{margin-bottom:0}
+#list a{padding:.52rem .6rem}
+}
+@media(max-width:430px){.mast{font-size:.65rem}.steps{gap:.36rem}.steps button{padding:.45rem .53rem}.answer,#limits{padding:.95rem}.stats{gap:1rem}.stats span{font-size:.76rem}#checks li{grid-template-columns:1.9rem 1fr}}
+@media print{
+header,.index,.steps,.actions,.stats,.skip,.intro p{display:none}
+body{background:white;font-size:10.5pt}
+.wrap{max-width:none;padding:0}
+.layout,.intro{display:block;margin:0}
+.intro{padding:.6rem 0;margin-bottom:1rem}
+h1{font-size:1.4rem}#title{font-size:1.6rem}
+.answer,#limits{border:1px solid var(--rule)}
+#checks li,.answer,#limits{break-inside:avoid}
+footer{margin-top:1rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#title">Skip to the question</a>
+<header><div class="wrap mast"><span>Unbound Aspect Dynamics</span><span>Research series</span></div></header>
+<div class="wrap">
+<div class="intro">
+<div><h1>The outside observer</h1><p>How much can we learn about a point of view from the outside? Follow the evidence from hidden ion flows to human reports and the limits of inference.</p></div>
+<div class="stats" aria-label="Series totals"><span><b>101</b>questions</span><span><b>404</b>checks</span><span><b>6</b>chapters</span></div>
+</div>
+<noscript><p>Enable JavaScript to read the embedded questions, or open the Markdown chapters in the repository.</p></noscript>
+<div class="layout">
+<nav class="index" id="index" aria-label="Question index">
+<div class="line"><h2>Browse questions</h2><button type="button" id="clear">Clear filters</button></div>
+<label for="chapter">Chapter</label>
+<select id="chapter"><option value="all">All chapters</option></select>
+<label for="search">Search all text or phase numbers</label>
+<input id="search" type="search" placeholder="Try “memory” or “pump”" autocomplete="off">
+<p id="match" role="status" aria-live="polite"></p>
+<ul id="list"></ul>
+</nav>
+<main id="main">
+<div id="empty" hidden><h2>No questions match</h2><p>Try fewer words or look in another chapter.</p><button id="reset" type="button">Show all questions</button></div>
+<article id="article" aria-labelledby="title">
+<div class="steps" aria-label="Move through results"><button type="button" id="prev">← Previous</button><span id="position"></span><button type="button" id="next">Next →</button></div>
+<div class="ledger"><span class="tag" id="topic"></span><a id="phase" title="Link to this phase"></a></div>
+<h2 id="title" tabindex="-1"></h2>
+<section class="answer"><h3 class="tag">Answer</h3><p id="answer"></p></section>
+<section><h3 class="tag">Four checks</h3><ol id="checks"></ol></section>
+<section id="limits"><h3 class="tag">Limits of the result</h3><p id="limit"></p></section>
+<details style="margin:18px 0"><summary style="cursor:pointer;color:#00665d;font-weight:700">Diagnostic comparison and eight perspectives</summary>
+<div id="diagnostic"></div></details>
+<div class="actions"><a id="source" target="_blank" rel="noopener noreferrer">View methods on GitHub ↗</a><a id="back" href="#index">Back to questions ↑</a><button type="button" id="forward">Next question →</button></div>
+</article>
+</main>
+</div>
+<footer><p>Exploratory research. The checks include model calculations, counterexamples and reanalysis of earlier data. Their number counts the work performed. The studies provide no validated test for subjective experience. This reader works offline. GitHub links require a connection.</p></footer>
+</div>
+<script type="application/json" id="data">__DATA_JSON__</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const records = JSON.parse(byId('data').textContent);
+const first = 2609739519;
+const chapters = [
+  ['Main question','central'],['Pump energy','pump'],['Contact histories','paths'],
+  ['Sensory reports','signals'],['Human data','people'],['Functional perspectives','causal']
+];
+const chapterOf = n => Math.ceil(n / 20);
+const phaseOf = row => first + row.n;
+const number = row => phaseOf(row).toLocaleString('en-US');
+const chapter = byId('chapter'), search = byId('search'), list = byId('list');
+const normalized = s => s.toLowerCase().replace(/(\d),(?=\d)/g, '$1');
+const allText = records.map(row => normalized([phaseOf(row),chapters[chapterOf(row.n)][0],row.question,row.answer,...row.checks,row.limit,row.diagnostic.prerequisite,row.diagnostic.model.A,row.diagnostic.model.B,row.diagnostic.model.basis,...Object.entries(row.diagnostic.questions).flat(),row.diagnostic.summary,row.diagnostic.model.change].join(' ')));
+let visible = [], current;
+chapters.forEach(([name],i) => {
+  const o = document.createElement('option');
+  o.value = String(i);
+  o.textContent = name;
+  chapter.append(o);
+});
+function fromHash(){
+  const id = Number(location.hash.slice(1));
+  return records.find(row => phaseOf(row)===id);
+}
+function updateAddress(){
+  const value = current ? '#'+phaseOf(current) : '';
+  if(location.hash!==value){
+    try {history.replaceState(null, '', location.pathname+location.search+value)}
+    catch (_) {if(value)location.hash=value}
+  }
+}
+function paint(row,focus=false){
+  current=row;
+  byId('empty').hidden=!!row;
+  byId('article').hidden=!row;
+  for(const a of list.querySelectorAll('a')){
+    if(row && Number(a.dataset.n)===row.n){
+      a.setAttribute('aria-current','page');
+      if(a.offsetTop<list.scrollTop || a.offsetTop+a.offsetHeight>list.scrollTop+list.clientHeight){
+        list.scrollTop=a.offsetTop;
+      }
+    }else a.removeAttribute('aria-current');
+  }
+  if(!row)return;
+  const i=visible.indexOf(row);
+  byId('position').textContent=(i+1)+' of '+visible.length;
+  byId('prev').disabled=i===0;
+  byId('next').disabled=byId('forward').disabled=i===visible.length-1;
+  const [name,folder]=chapters[chapterOf(row.n)];
+  byId('topic').textContent=name;
+  byId('phase').textContent='Phase '+number(row);
+  byId('phase').href='#'+phaseOf(row);
+  document.title='Phase '+number(row)+' | The outside observer';
+  for(const k of ['question','answer','limit'])byId(k==='question'?'title':k).textContent=row[k];
+  const checks=byId('checks');
+  checks.replaceChildren();
+  for(const s of row.checks){
+    const li=document.createElement('li'), p=document.createElement('p');
+    p.textContent=s;li.append(p);checks.append(li);
+  }
+  const diag=byId('diagnostic'),d=row.diagnostic;
+  diag.replaceChildren();diag.parentElement.open=false;
+  for(const [name,text] of [['Opening condition',d.prerequisite],['Account A',d.model.A],['Account B',d.model.B],['Predicted readings',d.model.basis],...Object.entries(d.questions),['Synthetic test',d.summary],['What could change the conclusion?',d.model.change]]){
+    const p=document.createElement('p'), strong=document.createElement('strong');
+    p.style.margin='10px 0';strong.textContent=name+'  ';p.append(strong,document.createTextNode(text));diag.append(p);
+  }
+  byId('source').href='https://github.com/DioExodus99/unbounded-aspect-dynamics/tree/main/reproducibility/outside_observer/'+folder;
+  if(focus){
+    byId('title').focus({preventScroll:true});
+    byId('article').scrollIntoView({block:'start'});
+  }
+}
+function filter(preferred,focus=false){
+  const tokens=normalized(search.value).trim().split(/\s+/).filter(Boolean);
+  visible=records.filter((row,i)=>
+    (chapter.value==='all'||chapterOf(row.n)===Number(chapter.value)) &&
+    tokens.every(token=>allText[i].includes(token)));
+  byId('match').textContent=visible.length+' of '+records.length+' questions';
+  list.replaceChildren();
+  for(const row of visible){
+    const li=document.createElement('li'),a=document.createElement('a');
+    const tag=document.createElement('small'),q=document.createElement('span');
+    tag.textContent=number(row)+'   ·   '+chapters[chapterOf(row.n)][0];
+    q.textContent=row.question;
+    a.href='#'+phaseOf(row);
+    a.dataset.n=String(row.n);
+    a.append(tag,q);li.append(a);list.append(li);
+  }
+  paint(visible.includes(preferred)?preferred:visible[0],focus);
+}
+function go(row){
+  if(!row)return;
+  const hash='#'+phaseOf(row);
+  if(location.hash!==hash)location.hash=hash;
+  paint(row,true);
+}
+function clearFilters(){
+  chapter.value='all';search.value='';
+  filter(current);updateAddress();search.focus();
+}
+function apply(){filter(current);updateAddress()}
+function advance(){go(visible[visible.indexOf(current)+1])}
+byId('prev').addEventListener('click',()=>go(visible[visible.indexOf(current)-1]));
+byId('next').addEventListener('click',advance);
+byId('forward').addEventListener('click',advance);
+byId('clear').addEventListener('click',clearFilters);
+byId('reset').addEventListener('click',clearFilters);
+chapter.addEventListener('change',apply);
+search.addEventListener('input',apply);
+search.addEventListener('keydown',e=>{if(e.key==='Enter'&&current)go(current)});
+list.addEventListener('click',e=>{
+  const a=e.target.closest('a');
+  if(!a||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+  e.preventDefault();go(records.find(row=>row.n===Number(a.dataset.n)));
+});
+for(const [id,target] of [['back','search'],['phase','title']]){
+  byId(id).addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+    e.preventDefault();updateAddress();
+    byId(target).focus();
+    if(id==='back')byId('index').scrollIntoView({block:'start'});
+  });
+}
+window.addEventListener('hashchange',()=>{
+  const row=fromHash();
+  if(!row||row===current)return;
+  if(!visible.includes(row)){search.value='';chapter.value='all';filter(row,true)}
+  else paint(row,true);
+});
+chapter.value='all';search.value='';
+filter(fromHash()||records[0]);
+</script>
+</body>
+</html>

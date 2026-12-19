@@ -1,0 +1,27 @@
+# The outside observer
+
+**Question.** Which physical properties stay the same in every hidden history that could have produced our readings? For the properties that vary, which extra reading separates the remaining possibilities?
+
+This study extends Unbound Aspect Dynamics. It applies observability, conservation laws, finite coding and uncertainty bounds to two different pump examples. The application and tests are proposals for this project. No claim of a new branch of mathematics, a new physical law or a measurement of subjective experience is made. There are no new participants or laboratory data and no additional numbered phase IDs.
+
+## Start with the example that fits your question
+
+- [Can we recover a missing physical count?](empirical/README.md) Two archived rotary sodium motor simulations supply 1,000 local readings. Hiding the contact counts gives 709 unique pairs using the exact fraction alone. An assumed change limit obtained from the other run raises this to 809. Querying 131 selected totals resolves the remainder retrospectively. The complete count trajectories were already available for evaluation.
+- [What can be known immediately?](analysis/README.md) The same records require 146 checks for a rule that must answer at once. Run 5 at 97 ns shows how a later reading removes an earlier ambiguity. The independent [timeline](results/timeline.csv) documents every decision. The [stress test](results/schedule_stress.csv) shows the effect of changing the assumed rate, count ceiling and measurement tolerance with the 131 query times held fixed.
+- [Can the energy be inferred?](energy/README.md) An audit reconstructs 768 archived thermodynamic settings of the sodium–potassium pump and adds a check on passive leak direction. In a separate synthetic example, two systems spend 400 and 650 pW of chemical power while giving identical net ion flows. The power difference follows from the chosen model rates.
+- [Which signal would resolve the ambiguity?](analysis/README.md) A linear criterion tests any proposed readout. A second calculation combines different driving forces, estimates the hidden cycle rate under a fixed leak law, then tests that law against adversarial alternatives. Compare the [sensitivity](results/bounds.csv) with [a deliberately altered record](results/one_wrong.csv).
+- [Can a changing signal be isolated?](switches/README.md) Four hypothetical drive settings in 24 time slots cancel unknown quadratic drift in a model. An alternative in which only leaks respond defeats this calculation.
+- [Can we use this for salt perception?](analysis/README.md#5-apply-the-same-test-to-perceived-location) We specify what calibration evidence a second measurement would need. No existing pump signal is assumed to have that property.
+
+## Reproduce
+
+Use Python 3.10 or later with assertions enabled and NumPy and SciPy installed. The tested versions are NumPy 2.3.5 and SciPy 1.17.0. No network calls are made. The compressed package already includes all results. From the extracted root, check integrity with `python3 replay.py --verify-only`. Run `python3 replay.py` for all computations in a temporary directory. All generated numeric tables are compared with the archive. The linear programming solver can select different optimizing witnesses across platforms, so a changed witness is reported. The endpoint values and constraints are checked independently of that choice.
+
+For a single exact query, run `python3 analysis/query.py --query 1 0 0` for pump activity or `python3 analysis/query.py --query 1 -1 1` for net outward monovalent flux. Both commands use only the standard library. See the [calculation notes](analysis/README.md) for notation and examples.
+
+## Prior work and provenance
+
+- [UAD phase 1353](https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/notes/PHASE_1353_SPHERICAL_DNE.md) maps a pair of readings to a unit sphere. [Phase 10056](https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/notes/PHASE_10056_ION_POINT_OF_VIEW.md) uses the ion as a local physical reference. [Phase 19172](https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/notes/DEFINITIVE_ANSWERS_19172.md) keeps all answers consistent with evidence.
+- [Sodium–potassium pump energetics, phases 8640–9407](https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/notes/ION_ROUTES_7056_10055.md). The [archived grid](inputs/energy.tsv) has Git blob 9a191a8a0928c186a48340d3142831969c23bb34. The [energy audit](energy/README.md) gives the sign conventions, units and references.
+- [Rotary pump records, phases 17168–18167](https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/notes/PUMP_STATE_17168_18167.md) derive from [Yasuda et al.](https://doi.org/10.1038/s42003-026-11442-y). The [reconstruction notes](empirical/README.md) give both Git blob IDs. The derived contact counts concern a different pump from the energy example.
+- [Alberts et al.](https://www.ncbi.nlm.nih.gov/sites/books/NBK26896/) describe ideal complete pump cycles. [Vedovato and Gadsby](https://doi.org/10.1085/jgp.201311148) illustrate extra proton movement in native pumps. [Villaverde and colleagues](https://doi.org/10.1098/rsif.2019.0043) discuss model observability. [Drift eliminating designs](https://doi.org/10.6028/jres.098.016) provide background on balancing calibration sequences. None of these papers supplies the invented rates, 131-check result or 24-slot calculation.

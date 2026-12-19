@@ -1,0 +1,8 @@
+5 residuals over all optimal schedules (10, 10)
+5 presence (23, 37, 10) optimal fixed schedules 1920 remaining ambiguous timestamps [121, 122, 139, 186, 187, 201, 202, 245, 251, 255]
+35 residuals over all optimal schedules (16, 16)
+35 presence (83, 113, 16) optimal fixed schedules 35831808 remaining ambiguous timestamps [271, 272, 281, 282, 285, 287, 292, 307, 317, 353, 355, 367, 381, 397, 401, 595]
+5 residuals over all optimal schedules (0, 0)
+5 all counts (32, 37, 0) optimal fixed schedules 3840 remaining ambiguous timestamps []
+35 residuals over all optimal schedules (0, 0)
+35 all counts (99, 113, 0) optimal fixed schedules 35831808 remaining ambiguous timestamps []

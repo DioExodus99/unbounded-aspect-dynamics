@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>The outside observer · Unbound Aspect Dynamics</title>
+<style>
+:root{--ink:#132f43;--gray:#49616c;--teal:#006d65;--mint:#dff1eb;--rust:#994223;--sand:#f7e6d9;--bg:#f8f6ee;--edge:#c8d6d4;--white:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.53 system-ui,sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+main{width:min(1096px,100%);margin:auto;padding:24px clamp(14px,4vw,42px) 36px}
+header,.flex,.number{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:14px;border-bottom:2px solid var(--ink)}
+a{color:var(--teal);text-underline-offset:.18em}
+.kicker,header,.eyebrow{color:var(--teal);font-size:.76rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+header span+span{text-align:right;color:var(--rust)}
+h1,h2,h3,p,figure,legend{margin:0}
+h1,h2{font-family:Georgia,serif;line-height:1.12;letter-spacing:-.032em}
+h1{font-size:clamp(2.55rem,5.9vw,4rem);margin:25px 0 12px}
+h2{font-size:clamp(1.7rem,3.7vw,2.36rem);margin:9px 0}
+h3,legend{font-size:1.06rem;font-weight:740;line-height:1.3}
+.lead{font-size:1.11rem;max-width:73ch}
+nav{display:flex;flex-wrap:wrap;gap:8px 25px;margin:19px 0;font-size:.93rem;font-weight:700}
+section{margin-top:30px;border-top:1px solid #a3b6b5;padding-top:22px;scroll-margin-top:16px}
+section>p{max-width:83ch}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);margin:21px 0 12px;background:var(--white);border:1px solid var(--edge);border-radius:15px;overflow:hidden}
+.panel,.dark,.note{padding:clamp(16px,2.35vw,25px)}
+.dark{background:var(--ink);color:white}
+.dark .eyebrow{color:#90e6d4}
+.dark .muted{color:#d2e1e6}
+.muted,p.small{font-size:.9rem;color:var(--gray)}
+.panel>.muted{margin:8px 0}
+.note{grid-column:1/-1;background:var(--mint);border-top:1px solid var(--edge);padding-block:17px}
+.note strong{color:#005951}
+.note p{margin-top:4px;font-size:.94rem}
+button,input,summary,select{font:inherit;cursor:pointer}
+button,select{background:var(--white);border:1px solid #8a9ba0;padding:7px 13px;border-radius:7px;color:var(--ink);font-weight:650;min-height:40px}
+button:hover{background:var(--mint)}
+:focus-visible{outline:3px solid #e4772d;outline-offset:4px}
+input{accent-color:var(--teal)}
+input[type=range]{width:100%;margin:4px 0 0;height:30px;display:block}
+output{font-size:1.35rem;font-weight:760;color:var(--teal)}
+.control{margin-top:18px;font-weight:700}
+.scale{font-size:.77rem;color:var(--gray);margin-bottom:14px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:.9rem}
+th,td{border-bottom:1px solid #dbe4df;padding:8px 4px;line-height:1.35}
+td{font-weight:650}
+th{text-align:right}
+th:first-child{text-align:left;padding-left:0}
+tbody th{font-weight:500}
+td:last-child,th:last-child{padding-right:0;color:var(--teal)}
+thead th{font-size:.8rem;color:var(--gray)}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.metrics>div{background:#24465a;padding:12px;border-radius:8px;font-size:.87rem}
+.metrics strong{display:block;font-size:1.63rem;line-height:1.35}
+.metrics small{font-size:.82rem;font-weight:500}
+.power{margin:14px 0 0}
+.bar{width:100%;background:#38576a;height:9px;border-radius:5px;overflow:hidden;margin:5px 0 10px}
+.bar span{display:block;height:100%;background:#b5cbd6}
+.bar .change{background:#6ed5c1}
+.power .flex{font-size:.91rem}
+.check{display:flex;align-items:start;gap:10px;font-weight:680;font-size:.94rem;margin-top:16px;cursor:pointer}
+.check input{width:21px;height:21px;flex-shrink:0;margin:2px 0}
+.check+p{margin:7px 0 0 31px}
+details{margin-top:14px;border-bottom:1px solid var(--edge);padding:0 0 13px}
+summary{color:var(--teal);font-weight:720}
+details p{margin:11px 0;max-width:92ch;font-size:.94rem}
+.formula{padding:12px 15px;background:#e5ebea;border-radius:6px;font-weight:650}
+.counts{display:flex;gap:14px;margin:14px 0}
+.counts label{display:block;font-size:.91rem;flex:1;font-weight:680}
+.counts select{display:block;width:100%;margin-top:4px}
+fieldset{padding:0;margin:18px 0 10px;border:0;min-width:0}
+legend{padding:0;font-size:.93rem}
+.options{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0}
+.options label{padding:6px 10px;border-radius:7px;border:1px solid var(--edge);background:#f3f6f3;display:flex;align-items:center;gap:5px;cursor:pointer;font-size:.94rem}
+.options input{margin:0;width:17px;height:17px}
+.number{margin:20px 0 12px;align-items:start}
+.number>div{flex:1}
+.number strong{font-size:1.63rem;display:block;line-height:1.25}
+.number small{font-size:.86rem;color:#d2e1e6}
+.pairs{display:flex;gap:7px;flex-wrap:wrap;min-height:44px;margin-top:8px}
+.pairs span{display:inline-block;background:#335469;border:1px solid #648497;border-radius:6px;padding:4px 10px;font-weight:700;align-self:flex-start;font-size:.91rem}
+.pairs .agree{background:#92e3cf;color:#132f43;border-color:#92e3cf}
+.sep{border-top:1px solid #5a7484;margin-top:16px;padding-top:14px}
+footer{margin-top:27px;font-size:.87rem;color:var(--gray)}
+footer a{display:inline-block;margin:5px 16px 0 0}
+@media(max-width:790px){.split{grid-template-columns:1fr}.panel,.dark{padding:20px}.lead{font-size:1.03rem}}
+@media(max-width:450px){header{font-size:.66rem}.panel,.dark,.note{padding:15px}.metrics>div{padding:9px}.metrics strong,.number strong{font-size:1.35rem}.metrics small{font-size:.76rem}table{font-size:.81rem}.options label{padding:6px}.check{font-size:.9rem}.counts label{font-size:.85rem}.panel .flex{flex-wrap:wrap}h3{font-size:1rem}.power .flex{font-size:.85rem}.dark .muted{font-size:.87rem}}
+@media print{body{background:white;font-size:10pt}main{padding:0}nav,button,input[type=range],.scale{display:none}*{print-color-adjust:exact}.split{break-inside:avoid}section{break-before:page}section:first-of-type{break-before:auto}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Unbound Aspect Dynamics</span><span>Interactive model</span></header>
+<h1>The outside observer</h1>
+<p class="lead">Suppose you could watch ions move across a boundary but could never see inside the pump. Which physical properties could you calculate? Try changing the hidden state while keeping the visible clues fixed.</p>
+<nav aria-label="Examples"><a href="#flow">01 &nbsp; Hidden pump activity</a><a href="#counts">02 &nbsp; Hidden contact counts</a></nav>
+<noscript>Enable JavaScript to use the two interactive examples.</noscript>
+<section id="flow">
+<div class="kicker">01 &nbsp; / &nbsp; Sodium–potassium pump</div>
+<h2>Can the same current cost more energy?</h2>
+<p>Move the slider to change how fast a population of pumps cycles. The model increases the opposing leaks just enough to leave the same net flow. Compare what happens inside with what the outside observer can measure.</p>
+<div class="split">
+<div class="panel">
+<div class="flex"><h3>Inside the model</h3><button id="resetFlow" type="button">Reset</button></div>
+<div class="flex control"><label for="rate">Cycle rate <i>p</i></label><output id="rateText" for="rate">13 fmol/s</output></div>
+<input type="range" id="rate" min="3" max="18" step="0.1" value="13" aria-describedby="units">
+<div class="flex scale"><span>3</span><span>18 &nbsp; display limit</span></div>
+<table aria-label="Comparison with fixed reference system">
+<thead><tr><th scope="col">Hidden quantity</th><th scope="col">Reference</th><th scope="col">Adjusted</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cycle rate</th><td>8</td><td id="cycles"></td></tr>
+<tr><th scope="row">Sodium leak inward</th><td>15</td><td id="na"></td></tr>
+<tr><th scope="row">Potassium leak outward</th><td>12</td><td id="k"></td></tr>
+<tr><th scope="row">Pump current alone</th><td>771.88 pA</td><td id="ip"></td></tr>
+</tbody>
+</table>
+<p class="muted" id="units">Rates are in femtomoles per second (fmol/s). Current is in picoamperes (pA).</p>
+<label class="check"><input type="checkbox" id="reveal"><span>Add a separate measurement of the inward sodium leak</span></label>
+<p class="small" id="leak"></p>
+</div>
+<div class="dark">
+<div class="eyebrow">The outside view</div>
+<div class="metrics">
+<div>Net Na⁺ outward<strong>9 <small>fmol/s</small></strong></div>
+<div>Net K⁺ inward<strong>4 <small>fmol/s</small></strong></div>
+</div>
+<h3>Net outward current &nbsp; 482.43 pA</h3>
+<p class="muted" style="margin-top:7px">These two ion flows determine the current here. Measuring it again adds no independent clue.</p>
+<div class="power sep">
+<h3>Hidden ATP power</h3>
+<p class="muted" style="margin:5px 0 14px">The chemical input, in picowatts (pW), changes even though the measured totals stay fixed.</p>
+<div class="flex"><span>Reference</span><b>400 pW</b></div>
+<div class="bar" aria-hidden="true"><span style="width:44.444444%"></span></div>
+<div class="flex"><span>Adjusted</span><b id="power"></b></div>
+<div class="bar" aria-hidden="true"><span class="change" id="bar"></span></div>
+<p id="difference"></p>
+</div>
+</div>
+<div class="note" role="status" aria-atomic="true"><strong id="range"></strong><p id="reason"></p></div>
+</div>
+<details>
+<summary>See the physical assumptions and calculation</summary>
+<p>Each ideal forward cycle exports three Na⁺, imports two K⁺ and consumes one ATP. Let <i>u</i> be inward sodium leak and <i>v</i> be outward potassium leak. Both are nonnegative. Adding one unit of pump activity and three and two units of the corresponding leaks leaves both measurements unchanged.</p>
+<p class="formula">Net Na⁺ = 3p − u = 9 &nbsp;&nbsp;·&nbsp;&nbsp; Net K⁺ = 2p − v = 4</p>
+<p>The two net readings imply p ≥ 3 and p ≥ 2, so the stronger bound is 3. No measurement here supplies an upper limit. The extra sensor would give p = (9 + u) / 3. Its simulated reading is centered on the true leak with a hard error allowance of ±0.3 fmol/s. The net readings are exact in this exercise.</p>
+<p>One fmol/s of a singly charged ion contributes about 96.4853 pA. Net outward current equals (9 − 4) × 96.4853 pA here. We assume that no other ion or charge movement contributes. A real membrane can have additional currents.</p>
+<p>UAD phase 9140 uses a chemical energy supply of 50 kJ per mole of ATP. With one ATP per cycle, power in pW equals 50 times p in fmol/s. At these fixed gradients the ideal transport cost is about 43.85 kJ per mole of cycles. The example is a synthetic balance at fixed conditions. It does not claim that a living pump can sustain arbitrarily large rates.</p>
+</details>
+</section>
+<section id="counts">
+<div class="kicker">02 &nbsp; / &nbsp; Rotary sodium pump</div>
+<h2>How many contacts hide in one angle?</h2>
+<p>This second example uses a different pump. In the archived simulation, an angle describes the mix of water and protein oxygen atoms near one sodium ion. In 40 archived checkpoints the fraction was exactly one half. The counts ranged from one of each to three of each. Try recovering the missing counts from one extra clue.</p>
+<div class="split">
+<div class="panel">
+<div class="flex"><h3>Choose a hidden pair</h3><button id="resetPair" type="button">Reset</button></div>
+<div class="counts">
+<label for="w">Water (W)<select id="w"></select></label>
+<label for="p">Protein (P)<select id="p"></select></label>
+</div>
+<p class="muted">Assume at most 12 contacts altogether. A larger water count limits the protein options.</p>
+<fieldset><legend>Allowed error in the fraction q</legend>
+<div class="options">
+<label><input type="radio" name="tolerance" id="exact" value="0" checked>Exact</label>
+<label><input type="radio" name="tolerance" value=".01">±0.01</label>
+<label><input type="radio" name="tolerance" value=".05">±0.05</label>
+</div>
+</fieldset>
+<p class="muted">The reading stays at its true value. A wider tolerance admits more possible explanations. No noise is added.</p>
+<p id="makeCode" class="formula" style="margin-top:18px"></p>
+<p class="muted">To form the extra label, add one to the total and divide by two until the number is odd. The observer needs a separate reading to obtain this label. There is no way to read it directly from an ambiguous fraction.</p>
+</div>
+<div class="dark">
+<div class="eyebrow">The outside view</div>
+<div class="number">
+<div><small>Fraction q</small><strong id="fraction"></strong></div>
+<div><small>Angle</small><strong id="angle"></strong></div>
+<div><small>Extra label</small><strong id="code"></strong></div>
+</div>
+<h3 id="title1"></h3>
+<div id="pairs1" class="pairs"></div>
+<div class="sep"><h3 id="title2"></h3><div id="pairs2" class="pairs"></div></div>
+<p class="muted" style="margin-top:15px">Each pair is (water, protein). Green pairs match both readings. Calculations use the full fraction before display rounding.</p>
+</div>
+<div class="note" role="status" aria-atomic="true"><strong id="verdict"></strong><p id="detail"></p></div>
+</div>
+<details>
+<summary>Why seven different labels are enough in the exact model</summary>
+<p class="formula">N = W + P &nbsp;&nbsp;·&nbsp;&nbsp; q = (W + ½) / (N + 1) &nbsp;&nbsp;·&nbsp;&nbsp; angle = arcsin(√q)</p>
+<p>With the chosen cap, the odd part of N + 1 is one of 1, 3, 5, 7, 9, 11 or 13. At q = ½, seven possible pairs run from (0, 0) to (6, 6). Each must have a different label for every pair to be recoverable.</p>
+<p>Write q as (2W + 1) / [2(N + 1)]. The numerator is odd. Reducing this fraction preserves every factor of two in the denominator. The exact fraction therefore supplies the power of two in N + 1. Combining it with the odd part gives N + 1, then W and P.</p>
+<p>Among the 91 possible pairs, the closest different fractions sharing a label are 1/24 apart. An exact label and an error in q strictly below 1/48 guarantee recovery even if the reading is displaced by that error. Larger errors can make the recovery ambiguous. The bound depends on N ≤ 12 and a correct label.</p>
+<p>The original spherical DNE map preserves its two input readings. Scale was discarded earlier when the contact counts were compressed into a single fraction. The label describes the additional information a sensor would need to supply. A practical instrument for this label has yet to be demonstrated.</p>
+</details>
+</section>
+<footer>
+<p>These calculations concern physical observability. Neither example measures subjective experience. Both run offline. The source links below require internet access.</p>
+<a href="https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/results/ion_routes/energy.tsv">Energy settings</a>
+<a href="https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/results/pump_state/phases.tsv">Contact records</a>
+<a href="https://github.com/DioExodus99/unbounded-aspect-dynamics/blob/main/notes/PHASE_1353_SPHERICAL_DNE.md">Spherical DNE</a>
+</footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), set=(id,s)=>{el(id).textContent=s};
+const num=v=>Number(v.toFixed(3)).toString();
+function flow(){
+ const p=Number(el('rate').value), u=3*p-9, v=2*p-4, power=50*p;
+ const extra=el('reveal').checked, lo=Math.max(3,p-.1),hi=p+.1;
+ set('rateText',num(p)+' fmol/s'); set('cycles',num(p));set('na',num(u));set('k',num(v));
+ set('ip',(96.48533212*p).toFixed(2)+' pA');set('power',num(power)+' pW');
+ el('bar').style.width=(100*p/18)+'%';
+ set('difference',p===8?'Both require the same input.':num(Math.abs(power-400))+' pW '+(p>8?'more':'less')+' than the reference.');
+ set('leak',extra?'Simulated reading of '+num(u)+' ± 0.3 fmol/s.':'Only the two net flows are available.');
+ set('range',extra?'Possible cycle rate from '+num(lo)+' to '+num(hi)+' fmol/s.':'Possible cycle rate of 3 fmol/s or more.');
+ set('reason',extra?'With that extra reading, ATP power lies between '+num(50*lo)+' and '+num(50*hi)+' pW. The observed sodium flow and the leak together tell us how much the pump moved.':'The observed flows set a minimum ATP input of 150 pW. Faster pumping can be hidden by larger leaks. The slider stops at 18 for display only.');
+}
+const odd=n=>{while(n%2===0)n/=2;return n};
+const fraction=(w,p)=>(w+.5)/(w+p+1);
+const all=[];
+for(let w=0;w<=12;w++)for(let p=0;p<=12-w;p++)all.push({w,p,q:fraction(w,p),label:odd(w+p+1)});
+function choices(id,max,value){
+ el(id).innerHTML=Array.from({length:max+1},(_,i)=>'<option value="'+i+'">'+i+'</option>').join('');
+ el(id).value=String(Math.min(max,value));
+}
+function matching(q,label,tol){
+ const near=all.filter(x=>Math.abs(x.q-q)<=tol+1e-12);
+ return [near,near.filter(x=>x.label===label)];
+}
+function counts(){
+ const w=Number(el('w').value),p=Number(el('p').value),q=fraction(w,p),n=w+p,label=odd(n+1);
+ const tolerance=Number(document.querySelector('input[name=tolerance]:checked').value);
+ const [a,b]=matching(q,label,tolerance);
+ const describe=x=>x.length+' pair'+(x.length===1?'':'s');
+ const row=x=>'<span'+(x.label===label?' class="agree"':'')+'>('+x.w+', '+x.p+')</span>';
+ let chain=[n+1];while(chain[chain.length-1]%2===0)chain.push(chain[chain.length-1]/2);
+ set('makeCode','Total '+n+'  →  '+chain.join('  →  ')+' (odd)');
+ set('fraction',q.toFixed(4));set('angle',(Math.asin(Math.sqrt(q))*180/Math.PI).toFixed(2)+'°');set('code',label);
+ set('title1','Fraction alone · '+describe(a));set('title2','Fraction and label · '+describe(b));
+ el('pairs1').innerHTML=a.map(row).join('');el('pairs2').innerHTML=b.map(row).join('');
+ set('verdict',a.length===1?'The fraction already identifies this pair.':b.length===1?'One extra label resolves the count.':'The remaining counts are still ambiguous.');
+ set('detail',describe(a)+(a.length===1?' fits':' fit')+' the fraction. With the extra label, '+describe(b)+(b.length===1?' remains.':' remain.')+(b.length===1?' The recovered counts are W = '+b[0].w+' and P = '+b[0].p+'.':' A more precise reading or another measurement would be needed.'));
+}
+function resetFlow(){el('rate').value='13';el('reveal').checked=false;flow()}
+function resetPair(){choices('w',12,2);choices('p',10,2);el('exact').checked=true;counts()}
+el('rate').addEventListener('input',flow);el('reveal').addEventListener('change',flow);
+el('w').addEventListener('change',()=>{choices('p',12-Number(el('w').value),Number(el('p').value));counts()});
+el('p').addEventListener('change',counts);
+document.querySelectorAll('input[name=tolerance]').forEach(x=>x.addEventListener('change',counts));
+el('resetFlow').addEventListener('click',resetFlow);el('resetPair').addEventListener('click',resetPair);
+resetFlow();resetPair();
+</script>
+</body>
+</html>

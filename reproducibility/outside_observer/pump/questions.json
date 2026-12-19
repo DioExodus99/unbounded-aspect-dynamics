@@ -1,0 +1,242 @@
+[
+  {
+    "n": 1,
+    "question": "Can two different pump rates produce exactly the same ion readings?",
+    "answer": "Yes. The model gives the same net sodium and potassium flows at 8 and 13 femtomoles of cycles per second.",
+    "checks": [
+      "At rate 8 the pump exports 24 fmol/s of sodium, with 15 fmol/s returning.",
+      "At rate 13 the pump exports 39 fmol/s of sodium, with 30 fmol/s returning.",
+      "The net potassium influx is 4 fmol/s in both cases.",
+      "Both net flow pairs give the same ratio of 9 sodium out to 4 potassium in."
+    ],
+    "limit": "This is a constructed pair using three sodium ions out and two potassium ions in per completed cycle. The leaks can differ."
+  },
+  {
+    "n": 2,
+    "question": "What is the strongest lower bound from those net flows alone?",
+    "answer": "The cycle rate is at least 3 fmol/s. The equations supply no finite upper bound.",
+    "checks": [
+      "Exporting 9 fmol/s of sodium requires at least 3 fmol/s of cycles.",
+      "Importing 4 fmol/s of potassium requires at least 2 fmol/s of cycles.",
+      "Rate 3 fits with zero sodium leak. Rate 2.99 would require a negative one.",
+      "Adding any positive multiple of one cycle and leaks of three and two preserves both observations."
+    ],
+    "limit": "The bound allows zero leak. A measured limit on pump number, fuel delivery or turnover could supply a ceiling."
+  },
+  {
+    "n": 3,
+    "question": "Does having enough ATP energy guarantee the proposed leaks can run downhill?",
+    "answer": "No. In 109 of the 507 energetically favorable pump settings, potassium would move uphill through the proposed outward leak.",
+    "checks": [
+      "Rebuilding the two ion energy changes reproduces all 768 archived cycle loads.",
+      "Available energy strictly exceeds the load in 507 rows.",
+      "Passive inward sodium movement has a favorable sign throughout this grid.",
+      "Only 398 rows allow forward pumping and both stipulated passive directions together."
+    ],
+    "limit": "The counts describe a designed grid. Average passive flow, coupling to another process and single molecular steps are different questions."
+  },
+  {
+    "n": 4,
+    "question": "Which voltage range permits both leaks and forward pumping in phase 9140?",
+    "answer": "Both leaks can run downhill with forward pumping in an open interval from approximately -92.63 to 66.41 mV.",
+    "checks": [
+      "The potassium driving force reaches zero at the lower boundary.",
+      "The sodium driving force reaches zero at the upper boundary.",
+      "The ATP balance changes sign at -133.72 mV, outside this interval.",
+      "A separate pass over 301 integer voltages agrees with the analytic interval."
+    ],
+    "limit": "This extrapolation holds the phase 9140 ratios and temperature fixed. It makes no recommendation about voltages for cells."
+  },
+  {
+    "n": 5,
+    "question": "Can the angle of the work budget tell us whether forward pumping is possible?",
+    "answer": "The same spherical coordinates occur on both sides of the energy threshold.",
+    "checks": [
+      "Four original rows share the exact stored three-coordinate direction.",
+      "Their squared coordinates sum to one to rounding precision.",
+      "All four require 43.852 kJ per mole of cycles.",
+      "The 50 and 60 kJ/mol supplies suffice. The 0 and 40 supplies fall short."
+    ],
+    "limit": "The missing variable is available ATP work. Reversibly encoding the three work shares cannot supply it."
+  },
+  {
+    "n": 6,
+    "question": "Where does the extra chemical power go when the observed flows stay fixed?",
+    "answer": "The pumping process loses an extra 30.74 pW of free energy and the leaks dissipate another 219.26 pW.",
+    "checks": [
+      "At 50 kJ/mol the two ATP inputs are 400 and 650 picowatts.",
+      "Both transport 127.19 pW net against the gradients.",
+      "For each case, adding both losses to net transport gives back the chemical input.",
+      "The increases are positive and sum to the full 250 pW difference."
+    ],
+    "limit": "This accounts for free energy at fixed gradients. It does not predict the reading of a heat sensor."
+  },
+  {
+    "n": 7,
+    "question": "Would a current meter distinguish the two rates?",
+    "answer": "A meter isolating the ideal pump current would. A meter measuring only net charge flow would give identical values.",
+    "checks": [
+      "The net outward current is 482.43 pA in both cases.",
+      "The separate pump currents would be 771.88 and 1,254.31 pA.",
+      "An unmeasured extra current of 482.43 pA could close that gap.",
+      "The 70 mV potential difference accounts for 33.77 pW of the net transport work."
+    ],
+    "limit": "The net-current calculation counts two singly charged species. Other charge carriers or incomplete cycles would change it."
+  },
+  {
+    "n": 8,
+    "question": "Would a total ATP power reading settle how much the pump spends?",
+    "answer": "A total of 700 pW permits either example if other processes share the supply.",
+    "checks": [
+      "The slower pump leaves 300 pW for the rest of the system.",
+      "The faster pump leaves 50 pW.",
+      "A nonnegative background and the measured flows give a feasible maximum of 14 fmol/s.",
+      "An independent background bound of 50 to 100 pW narrows the rate to 12–13 fmol/s."
+    ],
+    "limit": "The total must cover the same time interval, and the energy per cycle must be known."
+  },
+  {
+    "n": 9,
+    "question": "Can an entire series of inventory changes reveal a hidden burst?",
+    "answer": "Six one-second windows hide three extra bursts when the compensating flows change at the same instants.",
+    "checks": [
+      "The synthetic burst record reaches 13 fmol/s in the second, fourth and sixth windows.",
+      "Both cumulative ion records agree after every second.",
+      "Both records end with 54 fmol of net sodium export and 24 fmol of net potassium import.",
+      "The burst record consumes 750 extra picojoules of chemical energy."
+    ],
+    "limit": "The example assumes constant ATP work and sufficient reservoirs. A known delay in the leaks would constrain the construction."
+  },
+  {
+    "n": 10,
+    "question": "How can we screen a proposed meter before building it?",
+    "answer": "For a reading A times cycles plus B times sodium leak plus C times potassium leak, calculate A + 3B + 2C. A zero result makes this circulation invisible.",
+    "checks": [
+      "Of 729 integer coefficient triples from −4 through 4, 27 are blind including the zero triple.",
+      "Every reading difference for the two systems equals five times its sensitivity.",
+      "Each blind reading can already be calculated from the two net fluxes.",
+      "The other 702 meters recover the faster rate exactly in noiseless arithmetic."
+    ],
+    "limit": "The coefficients must be known and use compatible units. The fraction of blind triples depends on the chosen list."
+  },
+  {
+    "n": 11,
+    "question": "Is every meter that can distinguish the two systems equally useful?",
+    "answer": "No. A small response to hidden activity magnifies measurement errors even when exact inversion is possible.",
+    "checks": [
+      "An independent sodium leak reading changes by three units for each extra unit of pumping.",
+      "With exact net sodium, a leak reading of 15 ± 0.3 gives 7.9 to 8.1 fmol/s.",
+      "A meter reading 3.1 times the pump rate minus the sodium leak changes by only 0.5 across the pair.",
+      "The same ±0.3 reading error now gives a rate error of ±3, large enough for overlap."
+    ],
+    "limit": "These comparisons impose equal absolute precision. Rescaling an instrument normally rescales its errors too."
+  },
+  {
+    "n": 12,
+    "question": "Can two individually plausible leak readings contradict each other?",
+    "answer": "Yes. Empty overlap flags a problem in the records or the model, even when each meter alone permits a physical rate.",
+    "checks": [
+      "The sodium leak 15 ± 0.3 allows rates from 7.9 to 8.1 fmol/s.",
+      "A potassium leak of 12 ± 0.1 narrows this to 7.95–8.05.",
+      "A reading of 12.3 ± 0.1 leaves exactly one shared endpoint at 8.1.",
+      "At 12.4 ± 0.1 the intervals are separated by 0.05 fmol/s."
+    ],
+    "limit": "The test assumes exact net flows and treats both error limits as hard bounds. A contradiction does not identify the faulty channel."
+  },
+  {
+    "n": 13,
+    "question": "Could a reversal of potassium leakage rule out the original net readings?",
+    "answer": "Yes. If potassium can leak only inward while sodium also leaks inward, the two original net readings cannot coexist.",
+    "checks": [
+      "Grid phase 8643 favors both inward sodium and inward potassium along passive paths.",
+      "The net sodium export requires a rate of at least 3 while potassium import now limits it to at most 2.",
+      "Allowing zero leakage, the smallest potassium import compatible with sodium export of 9 is 6.",
+      "A signed potassium leak of −1 gives a consistent alternative with potassium import of 7."
+    ],
+    "limit": "The altered setting is a thought experiment. Its observed fluxes are unspecified in the grid. Additional active pathways would change the bound."
+  },
+  {
+    "n": 14,
+    "question": "Can changing the driving forces separate leaks from a changing pump?",
+    "answer": "Yes, if both leak rates are proportional to their driving forces with fixed coefficients across conditions.",
+    "checks": [
+      "Three times net potassium minus twice net sodium cancels the pump rate, even when it changes from 8 to 19.",
+      "Two readings at −70 mV give the same equation for the two leak coefficients.",
+      "Combining −70 with −50 mV recovers coefficients 1.1397 and 5.4965 in flux per unit driving energy.",
+      "Substitution recovers separate pump rates of 8 and 7 fmol/s."
+    ],
+    "limit": "The voltages come from the archive. The flows were generated from the assumed response law."
+  },
+  {
+    "n": 15,
+    "question": "Which two reference voltages best resist bounded reading errors?",
+    "answer": "Of the six reference pairs, −90 and −30 mV give the smallest worst error in the two recovered rates.",
+    "checks": [
+      "All four voltage settings support the proposed leak directions. They give six possible pairs.",
+      "The widest pair limits the maximum rate error to 0.0883 fmol/s at ±0.1 per net reading.",
+      "The −50 and −30 pair allows 0.2992 fmol/s.",
+      "For every pair the sum of absolute error contributions agrees with the largest of 16 corner errors."
+    ],
+    "limit": "This ranks six mathematical designs under one linear law with known inputs. A different law or error scale could change the ranking."
+  },
+  {
+    "n": 16,
+    "question": "What can the model predict if potassium is hidden at a third voltage?",
+    "answer": "With sodium observed, the fitted model predicts potassium will flow outward at 14.713 fmol/s in the third synthetic condition.",
+    "checks": [
+      "At −30 mV the net sodium reading supplied to the inverse is 17.1484 fmol/s.",
+      "That reading yields a rate of 9.25 fmol/s before revealing the potassium value.",
+      "The predicted negative inward potassium rate matches the hidden record.",
+      "An additional check at −90 mV correctly predicts the reversal to 19.607 fmol/s inward."
+    ],
+    "limit": "The same law generated the training and withheld records. The inverse calculation still needs testing on independent measurements."
+  },
+  {
+    "n": 17,
+    "question": "Can a curved sodium leak escape a two-setting check?",
+    "answer": "Yes. Adding curvature leaves two exact fits while producing a detectable error at the third voltage.",
+    "checks": [
+      "In the original model the potassium–sodium contrast has zero second difference at the three equally spaced voltages.",
+      "With the added quadratic leak term, both fitting observations still agree with positive fitted coefficients.",
+      "The third potassium prediction now misses by 0.1490 fmol/s.",
+      "At ±0.02 per reading the largest error in the second difference is 0.40, less than the observed discrepancy of 0.447."
+    ],
+    "limit": "The additional sodium leak is 0.03 times the squared change in its driving energy, in the units specified in the study. Other departures can create the same discrepancy."
+  },
+  {
+    "n": 18,
+    "question": "Could a nonlinear alternative survive every voltage comparison?",
+    "answer": "Yes. A hidden circulation proportional to the product of the two driving forces preserves both net fluxes even as voltage changes.",
+    "checks": [
+      "The alternative raises the reference pump rate from 8 to 13 fmol/s.",
+      "All 159 integer voltages from −92 to 66 mV keep the proposed forward and passive directions.",
+      "Each added leak vanishes when its own driving force reaches zero.",
+      "Every net reading matches. Each extra cycle is canceled by three extra sodium and two extra potassium leak units."
+    ],
+    "limit": "The rival allows each leak to depend on both driving forces and the pump to change with them. An independent leak observation can reject it."
+  },
+  {
+    "n": 19,
+    "question": "If the rate is measured only at the ends of six seconds, how much extra ATP use could be missed?",
+    "answer": "With the same measured rate of 8 at both ends and a slope limit of 1 fmol/s², a hidden burst can cost as much as 450 extra picojoules.",
+    "checks": [
+      "The steepest permitted rise and fall meet at 11 fmol/s after three seconds.",
+      "Compensating leaks keep both net readings fixed at all 61 sampled points.",
+      "The area between the triangular burst and the flat rate is 9 fmol of cycles.",
+      "Another exact rate of 8 at the midpoint halves the largest possible extra cost to 225 picojoules."
+    ],
+    "limit": "The slope limit is imposed, and the extra rate readings are independent of the net fluxes. Faster changes would weaken the guarantee."
+  },
+  {
+    "n": 20,
+    "question": "How often must the rate be checked to bound its six-second average?",
+    "answer": "For readings centered at 8, equal spacing minimizes the worst hidden average under the slope limit. A ±0.1 fmol/s target needs 16 exact readings including both ends.",
+    "checks": [
+      "Gaps of one and five seconds allow 6.5 fmol above baseline. Two equal gaps allow only 4.5.",
+      "Averaging two gap lengths cuts their combined bound by one eighth of their squared difference. All 81 integer examples agree.",
+      "Fifteen equal gaps just meet the target. Fourteen do not.",
+      "Allowing ±0.03 fmol/s of meter error raises the minimum to 22 gaps, or 23 readings."
+    ],
+    "limit": "This is a conditional design calculation for an assumed slope of at most 1 fmol/s². The guaranteed error includes persistent meter bias."
+  }
+]

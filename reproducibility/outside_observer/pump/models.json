@@ -1,0 +1,442 @@
+[
+  {
+    "n": 1,
+    "A": "8 fmol/s of cycles with leaks of 15 and 12",
+    "B": "13 fmol/s of cycles with leaks of 30 and 22",
+    "x": "Net sodium export in fmol/s",
+    "y": "Net potassium import in fmol/s",
+    "a": [
+      9,
+      4
+    ],
+    "b": [
+      9,
+      4
+    ],
+    "scale": [
+      0.2,
+      0.2
+    ],
+    "basis": "Both synthetic cases give 3p minus sodium leak equal to 9 and 2p minus potassium leak equal to 4. The tie is intentional.",
+    "change": "An independently measured leak would break the equality.",
+    "where": "Reference membrane at phase 9140"
+  },
+  {
+    "n": 2,
+    "A": "Minimum feasible cycle rate of 3 fmol/s",
+    "B": "An extra 0.2 fmol/s of hidden cycling",
+    "x": "Net sodium export in fmol/s",
+    "y": "Inward sodium leak in fmol/s",
+    "a": [
+      9,
+      0
+    ],
+    "b": [
+      9,
+      0.6
+    ],
+    "scale": [
+      0.1,
+      0.15
+    ],
+    "basis": "Fix net sodium and potassium at 9 and 4. Sodium leak equals three times the cycle rate minus 9.",
+    "change": "A positive lower bound on sodium leakage would raise the minimum cycle rate.",
+    "where": "Sodium balance at the lower limit of the feasible rates"
+  },
+  {
+    "n": 3,
+    "A": "Grid phase 8643 at −90 mV",
+    "B": "Grid phase 8667 at −50 mV",
+    "x": "ATP surplus over transport cost in kJ/mol",
+    "y": "Outward potassium energy drop in kJ/mol",
+    "a": [
+      11.0427239789,
+      -3.6152808583
+    ],
+    "b": [
+      14.9021372637,
+      0.2441324266
+    ],
+    "scale": [
+      2,
+      1
+    ],
+    "basis": "Both archived settings supply 40 kJ/mol. Subtract electrical work from half the potassium term to obtain the passive driving energy.",
+    "change": "Coupled active transport would invalidate a passive sign test.",
+    "where": "Archived grid at 293.15 K with sodium and potassium ratios of 4 and 8"
+  },
+  {
+    "n": 4,
+    "A": "Voltage just below the potassium reversal point",
+    "B": "Voltage just above the potassium reversal point",
+    "x": "Cycle energy surplus in kJ/mol",
+    "y": "Signed outward potassium leak in fmol/s",
+    "a": [
+      3.8322661578,
+      -0.132422061
+    ],
+    "b": [
+      4.1217221541,
+      0.1570339354
+    ],
+    "scale": [
+      0.3,
+      0.09
+    ],
+    "basis": "Extrapolate phase 9140 to −94 and −91 mV. Assume one fmol/s of passive potassium flux per kJ/mol of driving energy.",
+    "change": "Different concentration ratios would shift the zero of potassium flow.",
+    "where": "Voltage boundary for the reference potassium pathway"
+  },
+  {
+    "n": 5,
+    "A": "Phase 9137 with an ATP supply of 40 kJ/mol",
+    "B": "Phase 9140 with an ATP supply of 50 kJ/mol",
+    "x": "Angle from the electrical axis in degrees",
+    "y": "Available ATP work in kJ/mol",
+    "a": [
+      66.8929566615,
+      40
+    ],
+    "b": [
+      66.8929566615,
+      50
+    ],
+    "scale": [
+      0.4,
+      2
+    ],
+    "basis": "The two archived rows have identical normalized work shares. The common transport cost is 43.852 kJ/mol.",
+    "change": "An independently calibrated energy budget would determine which side of that cost the supply occupies.",
+    "where": "Reference energy sphere at −70 mV"
+  },
+  {
+    "n": 6,
+    "A": "Lower circulation at 8 fmol/s",
+    "B": "Higher circulation at 13 fmol/s",
+    "x": "Net transport power in pW",
+    "y": "Passive leak loss in pW",
+    "a": [
+      127.1898057943,
+      223.6268811765
+    ],
+    "b": [
+      127.1898057943,
+      442.8873105332
+    ],
+    "scale": [
+      3,
+      40
+    ],
+    "basis": "Net power uses net flows 9 and 4. Leak loss weights the respective backflows by the individual downhill free energies.",
+    "change": "An independently quantified energy sink would be needed if another transporter also consumed fuel.",
+    "where": "Separate transport and leak terms in the phase 9140 budget"
+  },
+  {
+    "n": 7,
+    "A": "8 fmol/s of pump cycles",
+    "B": "13 fmol/s of pump cycles",
+    "x": "Net outward current in pA",
+    "y": "Isolated pump current in pA",
+    "a": [
+      482.4266606,
+      771.88265696
+    ],
+    "b": [
+      482.4266606,
+      1254.30931756
+    ],
+    "scale": [
+      30,
+      120
+    ],
+    "basis": "The net outward monovalent flux is 5 in either case. The ideal isolated pump moves one net charge per completed cycle.",
+    "change": "Additional charge carriers in the isolated reading could conceal the difference.",
+    "where": "Whole current versus the pump contribution at −70 mV"
+  },
+  {
+    "n": 8,
+    "A": "400 pW used by pumping",
+    "B": "650 pW used by pumping",
+    "x": "Total ATP power in pW",
+    "y": "Background ATP power in pW",
+    "a": [
+      700,
+      300
+    ],
+    "b": [
+      700,
+      50
+    ],
+    "scale": [
+      40,
+      60
+    ],
+    "basis": "Subtract 50 times the cycle rate, either 8 or 13, from a synthetic budget of 700 pW.",
+    "change": "An independent upper bound below 300 pW on the background would exclude the slower case.",
+    "where": "Whole-system fuel account including other processes"
+  },
+  {
+    "n": 9,
+    "A": "Six seconds at 8 fmol/s",
+    "B": "Six alternating one-second windows at 8 and 13 fmol/s",
+    "x": "Cumulative net sodium export in fmol",
+    "y": "ATP energy consumed in pJ",
+    "a": [
+      54,
+      2400
+    ],
+    "b": [
+      54,
+      3150
+    ],
+    "scale": [
+      1,
+      150
+    ],
+    "basis": "Compensating leaks keep sodium export at 9 fmol/s. Multiply cumulative cycles of 48 or 63 fmol by 50 kJ/mol.",
+    "change": "A delay between pump and leak changes could reveal the bursts in the sodium record.",
+    "where": "Six-second records with fixed gradients"
+  },
+  {
+    "n": 10,
+    "A": "Reference circulation at 8 fmol/s",
+    "B": "Extra circulation raising the rate to 10 fmol/s",
+    "x": "Twice sodium leak minus three times potassium leak in fmol/s",
+    "y": "Sodium leak minus potassium leak in fmol/s",
+    "a": [
+      -6,
+      3
+    ],
+    "b": [
+      -6,
+      5
+    ],
+    "scale": [
+      0.4,
+      0.5
+    ],
+    "basis": "Construct leak pairs of 15 and 12 versus 21 and 16. The first combination has zero sensitivity to the hidden cycle, the second has unit sensitivity.",
+    "change": "Uncertain relative gains would change which combination cancels the pumps.",
+    "where": "Two synthetic linear combinations of the backflow readings"
+  },
+  {
+    "n": 11,
+    "A": "Pump rate of 8 fmol/s",
+    "B": "Pump rate of 13 fmol/s",
+    "x": "3.1 times cycle rate minus sodium leak in fmol/s",
+    "y": "Direct sodium leak in fmol/s",
+    "a": [
+      9.8,
+      15
+    ],
+    "b": [
+      10.3,
+      30
+    ],
+    "scale": [
+      0.3,
+      0.3
+    ],
+    "basis": "Both meters use the same nominal resolution. The first has a response of 0.1 per added cycle rate unit and the second responds by 3.",
+    "change": "Different instrumental precision could reverse the ranking of two calibrated meters.",
+    "where": "Low sensitivity and direct leak channels"
+  },
+  {
+    "n": 12,
+    "A": "Both meters calibrated at rate 8 fmol/s",
+    "B": "The potassium instrument reads 0.4 fmol/s high",
+    "x": "Sodium leak reading in fmol/s",
+    "y": "Potassium leak reading in fmol/s",
+    "a": [
+      15,
+      12
+    ],
+    "b": [
+      15,
+      12.4
+    ],
+    "scale": [
+      0.3,
+      0.1
+    ],
+    "basis": "The nominal pair is consistent with 9 outward sodium and 4 inward potassium. Synthetic offset affects only the potassium channel.",
+    "change": "Allowing an independently established calibration shift could restore overlap.",
+    "where": "Leak meter consistency at the reference membrane"
+  },
+  {
+    "n": 13,
+    "A": "Potassium leak absent",
+    "B": "Passive potassium leak directed inward at 1 fmol/s",
+    "x": "Net sodium export in fmol/s",
+    "y": "Net potassium import in fmol/s",
+    "a": [
+      9,
+      6
+    ],
+    "b": [
+      9,
+      7
+    ],
+    "scale": [
+      0.15,
+      0.25
+    ],
+    "basis": "At rate 3 with zero sodium leak, inward potassium equals 6 minus the signed outward leak of 0 or −1.",
+    "change": "An extra outward potassium pathway could reduce total influx below 6.",
+    "where": "Synthetic fluxes under the phase 8643 inward potassium drive"
+  },
+  {
+    "n": 14,
+    "A": "Second pump rate falls to 7 fmol/s",
+    "B": "Second pump rate rises to 10 fmol/s",
+    "x": "Three times net potassium minus twice net sodium in fmol/s",
+    "y": "Net sodium export in fmol/s",
+    "a": [
+      -42.2180289182,
+      8.1991998101
+    ],
+    "b": [
+      -42.2180289182,
+      17.1991998101
+    ],
+    "scale": [
+      0.6,
+      2
+    ],
+    "basis": "Keep coefficients fixed from phase 9140. The first contrast cancels the changed pump rate. Sodium export retains three times the change.",
+    "change": "Leak coefficients that vary across settings would undermine the two-condition inversion.",
+    "where": "The second reading at −50 mV after a −70 mV reference"
+  },
+  {
+    "n": 15,
+    "A": "Reference leak coefficients",
+    "B": "Different coefficients chosen to match the contrast at −30 mV",
+    "x": "Potassium–sodium contrast at −50 mV in fmol/s",
+    "y": "Potassium–sodium contrast at −90 mV in fmol/s",
+    "a": [
+      -42.2180289182,
+      30.2180289182
+    ],
+    "b": [
+      -41.164451567,
+      33.3787609717
+    ],
+    "scale": [
+      0.6,
+      0.6
+    ],
+    "basis": "Contrast equals three times net potassium minus twice net sodium. Increase the sodium and potassium coefficients by 1/dN and 2/(3dK) evaluated at −30 mV. The offset cancels there and grows with voltage separation.",
+    "change": "Larger errors at the more distant voltage could erase the benefit of wider spacing.",
+    "where": "Two voltage baselines sharing the −30 mV endpoint"
+  },
+  {
+    "n": 16,
+    "A": "Potassium leak follows its driving force",
+    "B": "Potassium leak stays at 12 fmol/s",
+    "x": "Net sodium export in fmol/s",
+    "y": "Net potassium import in fmol/s",
+    "a": [
+      17.1483996202,
+      -14.7130861986
+    ],
+    "b": [
+      17.1483996202,
+      6.5
+    ],
+    "scale": [
+      0.5,
+      4
+    ],
+    "basis": "Set the cycle rate to 9.25. Use the reference sodium coefficient in both cases and compare proportional potassium leakage with the reference value held constant.",
+    "change": "A separate potassium reading could test the predicted sign reversal.",
+    "where": "The synthetic third condition at −30 mV"
+  },
+  {
+    "n": 17,
+    "A": "Sodium leak linear in driving energy",
+    "B": "Sodium leak includes a positive quadratic term",
+    "x": "Potassium prediction residual at −50 mV in fmol/s",
+    "y": "Potassium prediction residual at −30 mV in fmol/s",
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      0,
+      0.148950709
+    ],
+    "scale": [
+      0.04,
+      0.04
+    ],
+    "basis": "Fit both channels at −70 and −50 mV. The quadratic coefficient is 0.03 on the squared change from the initial sodium drive. The next potassium residual is one third of the extra sodium leak at −30 mV.",
+    "change": "Uncertainty large enough to cover the curvature residual would weaken this test.",
+    "where": "Two fitting conditions and one withheld potassium reading"
+  },
+  {
+    "n": 18,
+    "A": "Pump remains at 8 fmol/s",
+    "B": "Extra cycles grow in proportion to the product of the two driving forces",
+    "x": "Net potassium import at −50 mV in fmol/s",
+    "y": "Chemical pump power at −50 mV in pW",
+    "a": [
+      -6.6065430993,
+      400
+    ],
+    "b": [
+      -6.6065430993,
+      801.9192238871
+    ],
+    "scale": [
+      0.4,
+      100
+    ],
+    "basis": "Scale the added rate to 5 at −70 mV, then multiply by the relative change in the product of driving forces. Add three and two leak units per extra cycle.",
+    "change": "A validated restriction on how each leak responds to the other ion could exclude this exact mimic.",
+    "where": "Voltage sweep with coupled passive coefficients"
+  },
+  {
+    "n": 19,
+    "A": "Steady pump at 8 fmol/s",
+    "B": "Triangular rate pulse from 8 up to 11 and back",
+    "x": "Cycle rate at six seconds in fmol/s",
+    "y": "ATP energy over six seconds in pJ",
+    "a": [
+      8,
+      2400
+    ],
+    "b": [
+      8,
+      2850
+    ],
+    "scale": [
+      0.15,
+      90
+    ],
+    "basis": "The two endpoint rates agree. The pulse adds a triangle of area 6 times 3 divided by 2, or 9 fmol of cycles.",
+    "change": "An independent rate reading midway would halve the worst missed energy if it still read 8.",
+    "where": "Six-second interval under the assumed unit slope bound"
+  },
+  {
+    "n": 20,
+    "A": "Flat rate between 16 equal-time readings",
+    "B": "Maximum triangular burst between each pair of readings",
+    "x": "Mean of the 16 sampled rates in fmol/s",
+    "y": "Continuous six-second mean rate in fmol/s",
+    "a": [
+      8,
+      8
+    ],
+    "b": [
+      8,
+      8.1
+    ],
+    "scale": [
+      0.02,
+      0.025
+    ],
+    "basis": "Each of 15 gaps lasts 0.4 seconds. With unit slope, each peak rises 0.2 above the baseline. Its average excess is 0.1.",
+    "change": "Meter bias or a larger rate-of-change bound would require additional readings to guarantee the same precision.",
+    "where": "Regular observations including both six-second endpoints"
+  }
+]

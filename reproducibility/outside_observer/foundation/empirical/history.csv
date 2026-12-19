@@ -1,0 +1,13 @@
+test_run,other_run,n,mode,other_max_rate,adjustment,used_rate,violated_edges,feasible,static_singletons,history_singletons,history_correct,actual_pair_in_set
+5,35,349,total,3,-1,2,6,0,254,0,0,0
+5,35,349,total,3,0,3,0,1,254,299,299,349
+5,35,349,total,3,1,4,0,1,254,282,282,349
+5,35,349,components,5,-1,4,2,0,254,0,0,0
+5,35,349,components,5,0,5,0,1,254,278,278,349
+5,35,349,components,5,1,6,0,1,254,274,274,349
+35,5,651,total,3,-1,2,10,0,455,0,0,0
+35,5,651,total,3,0,3,0,1,455,510,510,651
+35,5,651,total,3,1,4,0,1,455,495,495,651
+35,5,651,components,5,-1,4,3,1,455,507,504,648
+35,5,651,components,5,0,5,0,1,455,498,498,651
+35,5,651,components,5,1,6,0,1,455,487,487,651

@@ -1,0 +1,5 @@
+assumed_mean_cap,lower_constraint,upper_constraint,status
+5,0,-1,empty
+6,0,0,unique
+8,0,2,interval
+11,0,5,interval

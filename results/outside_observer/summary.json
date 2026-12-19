@@ -1,0 +1,38 @@
+{
+  "phase_count": 101,
+  "question_checks": 404,
+  "indexed_cases": 10100000,
+  "conditions_per_case": 6,
+  "decision_pairs": 60600000,
+  "first_case": 0,
+  "last_case": 10099999,
+  "gain_tie_loss_vs_first": {
+    "ordinary": [
+      95,
+      5,
+      1
+    ],
+    "shared": [
+      95,
+      6,
+      0
+    ],
+    "drop": [
+      95,
+      5,
+      1
+    ]
+  },
+  "indistinguishable_clean": [
+    1,
+    44,
+    98,
+    100
+  ],
+  "disagreements": 0,
+  "fallback_count": 12408327,
+  "nonzero_fallbacks": 0,
+  "null_total_correct": 4835546,
+  "null_total_wrong": 4835546,
+  "independent_count_triples": 606
+}

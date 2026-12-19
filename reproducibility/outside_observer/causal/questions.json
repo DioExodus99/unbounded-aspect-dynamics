@@ -1,0 +1,242 @@
+[
+  {
+    "n": 81,
+    "question": "Must a necessary component also be enough to produce an action?",
+    "answer": "No. In an alarm with one enable switch and two alternative triggers, the switch is necessary. Enabling it alone cannot sound the alarm.",
+    "checks": [
+      "Exactly 3 of the 8 switch settings sound the alarm.",
+      "Turning the enable switch off prevents all four trigger combinations from working.",
+      "Turning it on with both triggers off gives silence.",
+      "Either trigger can replace the other when the switch is on."
+    ],
+    "limit": "The conclusion concerns the alarm output across these eight settings. A single successful observation would miss the disabled cases."
+  },
+  {
+    "n": 82,
+    "question": "If a display always predicts the next action, does the action depend on the display?",
+    "answer": "It could. A controller that copies the display and one that reads the original source agree during ordinary operation. Forcing the display away from the source separates them.",
+    "checks": [
+      "Both rules give the same display and action for both source values.",
+      "Forcing the display to the value it already had also leaves both rules in agreement.",
+      "With source zero and display forced to one, only the copying controller acts.",
+      "With source one and display forced to zero, only the source reader acts."
+    ],
+    "limit": "The test assumes a change to the display leaves the source untouched."
+  },
+  {
+    "n": 83,
+    "question": "Can a joint intervention identify which of two routes matters?",
+    "answer": "Switching both routes together leaves four rules possible. Separate tests resolve whether the output follows the first input, the second, either or both.",
+    "checks": [
+      "With both off and both on, all four rules give the same two answers.",
+      "The first input alone activates two rules.",
+      "The second alone activates two rules, including a different single-input rule.",
+      "Together the two separate tests give four distinct answer pairs."
+    ],
+    "limit": "A device that changes its rule between trials could evade this classification."
+  },
+  {
+    "n": 84,
+    "question": "Does a silent output mean that a stored cue has disappeared?",
+    "answer": "A blocked display and an erased memory both give silence. A second action using the memory can reveal whether the cue survived.",
+    "checks": [
+      "With the second action idle, all four combinations look identical.",
+      "Requesting the stored zero cannot expose erasure to zero.",
+      "Requesting a stored one distinguishes erasure from a blocked display.",
+      "Over balanced cues the intact memory gives 2 correct actions and the erased memory gives 1."
+    ],
+    "limit": "A working second route must be established independently. Silence on two damaged routes would leave the memory unresolved."
+  },
+  {
+    "n": 85,
+    "question": "Can an outside observer infer an absolute location from a perfectly known local view?",
+    "answer": "A sensor on a five-site ring measures the clockwise distance to a beacon. Every local distance fits five absolute observer positions.",
+    "checks": [
+      "Five sensor positions and five beacon positions give 25 possibilities.",
+      "Each of the five readings fits five distinct positions of the sensor.",
+      "All 125 common translations preserve the reading.",
+      "Labeling the absolute beacon site recovers all 25 sensor positions."
+    ],
+    "limit": "Clockwise direction is shared. If direction is unknown, a second orientation cue may be needed."
+  },
+  {
+    "n": 86,
+    "question": "Does a changing local view tell us who moved?",
+    "answer": "A sensor and beacon can each move one site either way or stay still. The change in their separation leaves the motion ambiguous in seven of nine cases.",
+    "checks": [
+      "No relative change fits standing still or moving together in either direction.",
+      "A one-site change in either direction leaves two explanations per direction.",
+      "Each two-site change requires opposite motions and fixes both signs.",
+      "A record of actual self-motion paired with relative change distinguishes all nine cases."
+    ],
+    "limit": "A motor command is a usable substitute for actual displacement only if the motion is known to have succeeded."
+  },
+  {
+    "n": 87,
+    "question": "Does an external observer always have better information than the controller?",
+    "answer": "The advantage depends on the question. One reader gets the external cue and the other gets a local direction reversed by a hidden switch.",
+    "checks": [
+      "The outside reader knows the external cue in all four cases.",
+      "From local direction alone the controller can recover the cue in at most two cases.",
+      "For local direction the advantage reverses, 2 versus 4 correct.",
+      "Combining the records identifies the reversing switch in all four cases."
+    ],
+    "limit": "The four input combinations have equal weight. The result concerns access to variables and says nothing about what either reader feels."
+  },
+  {
+    "n": 88,
+    "question": "Can choosing a second observation after seeing the first improve a local view?",
+    "answer": "Yes. A controller can locate one of four ordered sites using two adaptive threshold questions. Two fixed thresholds leave at least one pair of sites together.",
+    "checks": [
+      "One threshold gives at most two answers.",
+      "All nine ordered pairs of fixed thresholds give at most three distinct outcomes.",
+      "Splitting at 2 leaves two targets on each branch.",
+      "Then splitting the lower branch at 1 and the upper at 3 identifies all four targets."
+    ],
+    "limit": "The target must remain fixed while the controller changes its question. Other allowed questions could remove the advantage."
+  },
+  {
+    "n": 89,
+    "question": "Can two internal states look the same now but require different predictions?",
+    "answer": "Yes. A wheel with six positions lights a lamp only at zero. Five dark positions look alike now. Four subsequent turns distinguish every starting position.",
+    "checks": [
+      "Reading the current lamp gives two classes.",
+      "Starting positions 1 and 2 both stay dark through three turns.",
+      "On turn four, position 2 reaches zero while position 1 remains dark.",
+      "Counting all traces gives 2, 3, 4, 5 and then 6 distinguishable starts."
+    ],
+    "limit": "We assumed exact steps and a working lamp. The time requirement is specific to this wheel."
+  },
+  {
+    "n": 90,
+    "question": "Can persistent behavior prove that a signal circulates in a loop?",
+    "answer": "A finite chain can imitate a loop for its entire length. A known bound on chain length would turn waiting into a discriminating test.",
+    "checks": [
+      "Four active readings fit both a four-slot ring and a four-slot chain.",
+      "The fifth reading separates those two devices.",
+      "With no initial pulse even ten readings give no distinction.",
+      "Every tested horizon from 1 to 32 has a matching chain. For any length n the pulse visits n positions before falling off."
+    ],
+    "limit": "The meter detects a pulse anywhere. Locating the pulse or inspecting the wiring would be a different observation."
+  },
+  {
+    "n": 91,
+    "question": "Can correct delayed recall establish uninterrupted access to a cue?",
+    "answer": "A separate store can retain a cue during gaps in the route that uses it. Perfect endpoint recall leaves all 16 intervening access patterns possible.",
+    "checks": [
+      "All patterns begin and end with the same correct action.",
+      "Only one of the 16 schedules keeps the action route open throughout.",
+      "Four consecutive unavailable times still allow correct recall.",
+      "Successful checks at two fixed interior times leave four schedules possible."
+    ],
+    "limit": "These counts describe possible sampled access patterns. They are neither probabilities nor evidence of a gap in subjective experience."
+  },
+  {
+    "n": 92,
+    "question": "Does preserving a memory require preserving the original carrier?",
+    "answer": "A bit can stay in register A or move to B and still be recalled. Selective resets can reveal where it was stored at the time of the reset.",
+    "checks": [
+      "With no reset, both storage routes preserve both inputs.",
+      "Clearing A loses a stored one only on the route that stayed in A.",
+      "Clearing B reverses that pattern.",
+      "A zero cue hides all four reset effects. A positive control is needed."
+    ],
+    "limit": "A reset must act only on the chosen register. Preserving a stored bit does not decide personal identity."
+  },
+  {
+    "n": 93,
+    "question": "Does perfect synchrony imply that two parts influence each other?",
+    "answer": "Two lamps can follow one shared clock or each invert the other’s previous state. They blink together either way. A local disturbance exposes the difference.",
+    "checks": [
+      "Eight ordinary ticks give identical synchronized histories.",
+      "After flipping the left lamp only, the shared clock restores agreement at the next tick.",
+      "With cross-coupling the same disturbed pair remains split.",
+      "Flipping the right lamp instead reverses the persistent split only in the coupled device."
+    ],
+    "limit": "The external clock is fixed during each local disturbance. A clock affected by the disturbance would provide an indirect route."
+  },
+  {
+    "n": 94,
+    "question": "Can a joint decision be perfect when neither component can solve the task alone?",
+    "answer": "Yes. Each part sees one bit. The goal is to signal whether the bits differ. Each individual reading is uninformative under equal input frequencies.",
+    "checks": [
+      "The first bit alone allows at most 2 correct answers in 4.",
+      "The second bit alone gives the same ceiling.",
+      "The pair determines all four answers.",
+      "Flipping either bit alone reverses the required answer in every case."
+    ],
+    "limit": "Joint information in the input pair does not establish that one subject experiences both inputs."
+  },
+  {
+    "n": 95,
+    "question": "How much one-way communication is needed to compare two four-valued readings?",
+    "answer": "For error-free equality testing, the sender needs four possible messages, equivalent to two bits. The receiver already knows its own reading.",
+    "checks": [
+      "With one constant message the best receiver gets 12 of 16 input pairs right by always saying different.",
+      "The best of the 16 binary codes reaches 13 of 16 by separating one sender value from the other three.",
+      "With three messages the best code reaches 14 of 16. At least two sender values still collide.",
+      "Four distinct messages let the receiver test equality on every pair."
+    ],
+    "limit": "This is a deterministic one-way problem with equal weighting. A change of task, protocol or input distribution changes the comparison."
+  },
+  {
+    "n": 96,
+    "question": "Can one broadcast serve two different local viewpoints?",
+    "answer": "Yes. Two receivers each know their own bit and want the other one. Broadcasting whether the bits differ lets each reconstruct its missing bit.",
+    "checks": [
+      "Both receivers recover every missing bit by combining the broadcast with their own bit.",
+      "An outsider with only the same broadcast can recover the whole pair in at most 2 of 4 cases.",
+      "Sending the first bit directly helps only the second receiver.",
+      "Of all 16 binary broadcasts only the difference flag and its inverse solve both tasks."
+    ],
+    "limit": "The private bits supply the missing context. The ability to exchange information does not establish a shared first-person viewpoint."
+  },
+  {
+    "n": 97,
+    "question": "Could reading a memory change the very behavior we want to explain?",
+    "answer": "A destructive read can reveal a bit correctly and erase it immediately afterward. Comparing recall with and without the read reveals the effect.",
+    "checks": [
+      "Both readers report the correct original bit on every trial.",
+      "After a destructive read, only one of the two original bits is recalled correctly.",
+      "Skipping the destructive read preserves both values.",
+      "When the read leaves the store intact, inspecting and skipping give identical later actions."
+    ],
+    "limit": "A difference would demonstrate an effect of measurement on later behavior. Its mechanism would require a separate test."
+  },
+  {
+    "n": 98,
+    "question": "Can a complete set of input and output tests expose how a decision was computed?",
+    "answer": "It fixes a deterministic response table on the tested domain. A lookup device and a vote counter still implement the same table.",
+    "checks": [
+      "There are 256 binary rules on the eight three-switch inputs.",
+      "After six distinct tests, four rules fit and each assigns different answers to the last two inputs.",
+      "Testing all eight inputs selects one complete rule.",
+      "Reading the stored table and counting at least two active switches agree in all eight cases."
+    ],
+    "limit": "The table covers a fixed input domain without hidden memory. Distinguishing the implementations requires evidence about their internal operation."
+  },
+  {
+    "n": 99,
+    "question": "What is the shortest fixed test that can recover two hidden bits despite one wrong answer?",
+    "answer": "Five binary questions suffice when we may ask for either bit or whether they differ. Ask for each bit twice and ask once whether they differ.",
+    "checks": [
+      "Asking each question once gives answer strings separated by at least two positions. A single error can cause a tie.",
+      "None of the 120 nonempty schedules of at most four questions attains the three-position separation needed to correct one error.",
+      "The five-question schedule raises the minimum separation to three.",
+      "All 24 cases decode uniquely, covering each state with no error and with one error at every possible position."
+    ],
+    "limit": "The state must stay fixed and the questions must have known meanings. A systematic error affecting two answers escapes the guarantee."
+  },
+  {
+    "n": 100,
+    "question": "If we reconstruct every physical variable in a model, have we established when experience occurs?",
+    "answer": "The physical reconstruction alone cannot choose between two proposed links to experience if both predict every observable outcome equally well. The missing evidence is a reason to favor one link.",
+    "checks": [
+      "The observer is given all eight settings of a memory flag, an access gate and a motor gate, plus the accessible bit and the action.",
+      "Assigning a hypothetical experience flag to stored content or to accessible content changes none of those eight records.",
+      "The proposed flags disagree in two settings. Content is stored while access is closed, for either motor setting.",
+      "Both disputed cases are silent under both rules. An independently justified reading of the disputed flag would separate them."
+    ],
+    "limit": "The flag has no extra effect on recorded variables by construction. A theory that predicts a distinct observable effect faces a different test. This example cannot decide which systems have experience."
+  }
+]

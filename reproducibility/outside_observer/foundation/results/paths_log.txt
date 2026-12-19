@@ -1,0 +1,3 @@
+5 joint bits 39 static 254 history 299 offline 32 online 39
+35 joint bits 130 static 455 history 510 offline 99 online 107
+Fixed length combined index bits at (cap,rate)=(12,3) 169

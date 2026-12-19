@@ -1,0 +1,14 @@
+[
+  {
+    "n": 0,
+    "question": "Can an external mathematical observer reconstruct the physical conditions necessary for an internal point of view without directly accessing that point of view?",
+    "answer": "Partly. An observer can prove what a defined ability requires under explicit physical and information constraints. These records do not identify which physical properties are necessary or sufficient for subjective experience.",
+    "checks": [
+      "Physical balance. Two ideal pump models have the same net flows and ionic current. The energy supply is 400 pW in one and 650 pW in the other. Net flow alone cannot fix chemical power.",
+      "Delayed choice. A system sees three left or right locations before it learns which one to recall. Across all 255 possible sets of distinct response patterns, seven memory states achieve at most 23/24 correct. Eight can attain 24/24 when the only route across the delay is that memory.",
+      "Alternative routes. An accessible external copy gives the same 24 answers with one internal delay state. Giving the question early permits two. The behavior alone cannot locate the memory.",
+      "Subjective attribution. In 32 invented cases a physical marker matches every report. If one report may differ from experience, 33 possible assignments remain. Some violate necessity and others violate sufficiency. With two possible disagreements, 256 assignments violate both together."
+    ],
+    "limit": "The memory bound concerns exact, reliable access in a specified task. The hypothetical experience labels test what the premises entail. No observed trial supplies ground truth for those labels or establishes the presence or absence of a subject."
+  }
+]

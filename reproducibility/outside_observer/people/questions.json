@@ -1,0 +1,242 @@
+[
+  {
+    "n": 61,
+    "question": "Does a reported glimpse imply the same accuracy for two different judgments?",
+    "answer": "Among 20 people who reported a glimpse, accuracy for locating the masked word exceeded accuracy for identifying the uppercase interval by 28.2 percentage points on average.",
+    "checks": [
+      "Average location accuracy was 89.3%.",
+      "Average case accuracy was 61.0%.",
+      "Location won for 20 of 20 observers. The smallest margin was +5.99 points.",
+      "After dropping each person in turn, the average gap ranged from +26.94 to +29.42 points."
+    ],
+    "limit": "Task blocks and stimulus requirements differed. Equal report labels need not represent equal experiences."
+  },
+  {
+    "n": 62,
+    "question": "How much of the word comparison survives a requirement for common stimulus settings?",
+    "answer": "Matching contrast and mask delay leaves a mean location advantage of 33.1 percentage points. Matching increases the gap for 17 of 20 people.",
+    "checks": [
+      "There were 158 observer-specific settings with both tasks represented.",
+      "Those cells contain 684 location and 551 case observations.",
+      "Taking the smaller count per cell gives 383 weight units per task, with 6 to 30 per person.",
+      "Weighting people by those units instead of equally gives +32.47 points."
+    ],
+    "limit": "Sharing a setting does not pair individual trials or eliminate the difference between tasks."
+  },
+  {
+    "n": 63,
+    "question": "How much higher was case accuracy with reported detail than with a glimpse?",
+    "answer": "Across common settings, case accuracy averaged 84.7% with reported detail and 63.5% with a glimpse.",
+    "checks": [
+      "The within-person detail advantage was positive in 20 of 20 comparisons.",
+      "The median difference was +21.70 points.",
+      "3 differences fell below five points, while 8 exceeded 25 points.",
+      "Using the smaller cell counts as weights gives +21.59 points from 355 weight units."
+    ],
+    "limit": "People rated detail after making their choices. Conditioning on it does not establish a causal effect."
+  },
+  {
+    "n": 64,
+    "question": "Can two matched contrasts be subtracted as though their shared glimpse baseline were identical?",
+    "answer": "The shortcut changes the implied mean difference by +2.22 points. The two matches select different sets of shared conditions.",
+    "checks": [
+      "Matching the location task with the case task gives 61.3% for the case task given a glimpse.",
+      "Matching detail with glimpse trials gives 63.5% for the same label.",
+      "The largest absolute difference between a person's two baseline estimates is 19.30 points.",
+      "The shortcut and direct differences give opposite signs for 1 of 20 people. A further 2 direct ties become nonzero."
+    ],
+    "limit": "Neither subtraction supplies a three-way match. That requires returning to jointly shared trial settings."
+  },
+  {
+    "n": 65,
+    "question": "If the decision was correct, was a glimpse more likely to be reported?",
+    "answer": "Yes for locating the word in the pooled data. For letter case, correct decisions were less likely to accompany a glimpse.",
+    "checks": [
+      "In the location task, 31.4% of correct responses and 19.9% of incorrect responses accompanied a glimpse.",
+      "In the case task, the corresponding rates were 20.6% and 43.1%.",
+      "Across people, correct responses had higher glimpse rates for 17 location observers and 0 case observers.",
+      "Reconstructing all 40 tables recovers exactly 895 location and 783 case glimpses."
+    ],
+    "limit": "These are probabilities of reporting a glimpse given correctness. They cannot be substituted for the reverse conditional probabilities."
+  },
+  {
+    "n": 66,
+    "question": "Can one person's location score predict their own case score better than other people's case scores?",
+    "answer": "Using the person's location score unchanged gave 28.2 points of mean absolute error. Using the other 19 people's mean case score gave 7.9.",
+    "checks": [
+      "The other-person estimate was closer for 17 of 20 observers.",
+      "Its worst absolute error was 20.9 points.",
+      "Subtracting the other observers' mean task gap from the person's own location score gave 10.1 points of mean absolute error.",
+      "The adjusted estimate beat the other-person mean for 5 observers."
+    ],
+    "limit": "These leave-one-person-out comparisons reuse a previously analyzed dataset. The targets are observed rates with finite trial counts."
+  },
+  {
+    "n": 67,
+    "question": "Does knowing correctness help predict a held-out person's glimpse reports?",
+    "answer": "Yes on average. A forecast trained on the other 19 people had lower mean squared error when it used correctness as well as task identity.",
+    "checks": [
+      "Location error changed from 0.2086 to 0.2071 with equal weight per person.",
+      "Case error changed from 0.1917 to 0.1831 with the same weighting.",
+      "Correctness reduced error for 15 location and 15 case observers out of 20 each.",
+      "Pooling held-out trials, the relative error reductions were +0.74% for location and +4.48% for case."
+    ],
+    "limit": "Correctness may already carry information about stimulus strength. These are retrospective estimates of a report."
+  },
+  {
+    "n": 68,
+    "question": "How much could a missing observer contrast change the seen versus unseen accuracy gap?",
+    "answer": "Nineteen complete comparisons give +42.98 percentage points. Giving the remaining person any hypothetical seen accuracy from zero to one yields a 20-person gap from +35.83 to +40.83 points.",
+    "checks": [
+      "The complete comparisons cover 7,443 target-present trials.",
+      "The incomplete observer supplied two correct unseen answers and no seen answer.",
+      "Pooled unseen accuracy is 53.0460% for complete cases and 53.0710% with those two responses.",
+      "The average complete-case gap stays at or above +42.61 points across all single-person omissions."
+    ],
+    "limit": "The bound holds the two observed unseen choices fixed. The missing seen rate is a hypothetical quantity with no trials behind it."
+  },
+  {
+    "n": 69,
+    "question": "Does a correct tilt choice establish a report of seeing the grating?",
+    "answer": "No. Across 7,443 target-present trials in 19 complete observers, 1,994 of 5,544 correct choices were followed by unseen reports. Seen reports followed 134 of 1,899 incorrect choices.",
+    "checks": [
+      "Pooled accuracy among seen trials was 3,550 of 3,684 (96.4%).",
+      "Pooled accuracy among unseen trials was 1,994 of 3,759 (53.0%).",
+      "Among correct choices the seen fraction was 64.0%. Among errors it was 7.1%.",
+      "At least one correct unseen trial occurred in 19 observers and a seen error occurred in 19."
+    ],
+    "limit": "These counterexamples concern recorded answers. A correct tilt can arise by guessing and the subsequent visibility report can be fallible."
+  },
+  {
+    "n": 70,
+    "question": "Could the grating accuracy gap disappear when the compared trials share the same display settings?",
+    "answer": "All 19 complete observers retained a positive gap. The mean changed from +42.98 to +42.09 percentage points.",
+    "checks": [
+      "The shared cells supplied 2,266 units of matched weight on each side.",
+      "The smallest matched gap was +30.78 points.",
+      "Weighting people by the matched counts gave a gap of +42.14 points.",
+      "Matching enlarged 8 gaps and reduced 11. The largest absolute change was 5.35 points."
+    ],
+    "limit": "Matching uses session, block, contrast and physical tilt. It leaves attention, choice history and reporting thresholds uncontrolled."
+  },
+  {
+    "n": 71,
+    "question": "When someone reported seeing a grating, how often was it present?",
+    "answer": "In the archived mix of present and absent trials, 94.4% of seen reports came from target-present trials. This percentage depends on the target frequency.",
+    "checks": [
+      "The pooled hit rate was 49.5% across 7,443 present trials.",
+      "The false-alarm rate was 5.9% across 3,722 absent trials.",
+      "With equal frequencies and unchanged rates the predicted fraction of real targets among seen reports is 89.4%.",
+      "At a hypothetical 10% target frequency with the same rates it falls to 48.4%."
+    ],
+    "limit": "The changed frequencies are arithmetic scenarios. Participants may change their decision thresholds if target frequency changes."
+  },
+  {
+    "n": 72,
+    "question": "Could always choosing one side account for the observed unseen tilt accuracy?",
+    "answer": "Always choosing one side gives exactly 50% balanced accuracy. The observed equal-person, equal-direction mean was 53.0%.",
+    "checks": [
+      "Unseen trials contained 1,913 left and 1,846 right tilts. A fixed global majority choice scores 50.9% without balancing.",
+      "Even selecting each person's majority side after seeing the counts would score 52.7% on the unbalanced trials.",
+      "14 of 19 balanced scores exceeded 50%.",
+      "Leaving one observer out at a time gave means between 52.4% and 53.2%."
+    ],
+    "limit": "The 50% benchmark concerns a fixed strategy's expected balanced accuracy. Sampling variation, partial information and intermittent seeing remain possible."
+  },
+  {
+    "n": 73,
+    "question": "Could a few fully informed choices explain the average accuracy on unseen trials?",
+    "answer": "Yes. Giving perfectly informed choices 6.0% of the weight and guessing the rest reproduces the 53.0% balanced mean.",
+    "checks": [
+      "With 90% accuracy in the informed component its required weight is 7.5%.",
+      "At 75% accuracy the required weight is 12.0%.",
+      "Using the complete sample's mean seen accuracy of 96.0% gives 6.5%.",
+      "A homogeneous rule with success probability 53.0% on every weighted observation also reproduces the mean, with no intermittent component."
+    ],
+    "limit": "The latent components are constructed alternatives. Matching a balanced average alone cannot identify their biological origin or actual frequency."
+  },
+  {
+    "n": 74,
+    "question": "How well does tilt correctness predict a different person's visibility reports?",
+    "answer": "Using the other 18 observers to learn separate seen rates for correct and incorrect choices reduced pooled squared probability error by 24.7% relative to using one seen rate.",
+    "checks": [
+      "With equal person weights the baseline mean squared error was 0.2527.",
+      "With correctness available the mean squared error was 0.1902.",
+      "Error fell in 19 of 19 held-out cases.",
+      "Even an in-sample rule choosing the majority report separately for correct and wrong trials misses 2,128 of 7,443 reports."
+    ],
+    "limit": "The relationship is descriptive. The orientation decision preceded the seen report and may itself influence how that report is made."
+  },
+  {
+    "n": 75,
+    "question": "How many adversarial changes of visibility labels erase the tilt accuracy advantage?",
+    "answer": "For the pooled table the minimum is 806 exchanges, changing 1,612 reports while keeping seen and unseen totals fixed.",
+    "checks": [
+      "One fewer exchange still leaves a gap of +0.05 points.",
+      "At the minimum the gap is -0.0036 points.",
+      "Erasing every individual's advantage separately takes 736 exchanges in total.",
+      "After those individual exchanges, the pooled gap remains +3.76 points because the two groups weight people differently."
+    ],
+    "limit": "Each exchange swaps the report labels of one correct seen choice and one incorrect unseen choice. This is a worst-case sensitivity calculation, with no claim that anyone mislabeled a trial."
+  },
+  {
+    "n": 76,
+    "question": "How evenly do the five people contribute to the matched EEG comparison?",
+    "answer": "Screening left 50 of the original 100 matched pairs. The largest contribution was 19 pairs and the smallest was 1.",
+    "checks": [
+      "The two largest contributors supplied 66.0% of retained pairs.",
+      "The smallest contributor carries 2.0% of pair weight and 20.0% of equal-person weight.",
+      "Requiring at least ten pairs per person leaves 3 people with 44 pairs.",
+      "Across all 12 window and signal combinations the same 50 pairs are represented. Summing those repeated counts would give 600."
+    ],
+    "limit": "This EEG subset overlaps the grating data. The hypothetical ten-pair rule changes which people remain."
+  },
+  {
+    "n": 77,
+    "question": "Can we localize an early seen-report contrast to posterior electrodes alone?",
+    "answer": "At 100–250 ms the mean seen-minus-unseen voltage was +2.628 microvolts posteriorly and +2.685 frontally. The two means are close.",
+    "checks": [
+      "Posterior differences were positive in 4 people. Frontal differences were positive in 4.",
+      "The posterior-minus-frontal difference averaged -0.057 microvolts across people.",
+      "Weighting by retained pairs changes that regional difference to +1.814 microvolts.",
+      "Subtracting each person's regional contrast from −100 to 0 ms gives an early adjusted difference of +0.650 microvolts."
+    ],
+    "limit": "These scalp averages do not identify a neural source. Similar group means do not establish equivalence."
+  },
+  {
+    "n": 78,
+    "question": "Does correcting for pretarget activity preserve the sign of the early EEG correlation result?",
+    "answer": "No. The early posterior correlation difference averaged -0.059 before subtraction and +0.035 after subtracting the pretarget contrast.",
+    "checks": [
+      "The mean pretarget correlation difference was -0.094.",
+      "Before subtraction all 5 differences were negative. Afterward 3 remained negative.",
+      "Excluding the person with just one retained pair gives -0.050 after subtraction.",
+      "Leaving out one person in turn gives adjusted means between -0.050 and +0.077."
+    ],
+    "limit": "The 100–250 ms and pretarget comparisons use the same people. Correlation can reflect common sources, reference choices and noise."
+  },
+  {
+    "n": 79,
+    "question": "Does recognizing the order of two EEG averages allow an observer to label either average alone?",
+    "answer": "At 100–250 ms the sign learned from the other four people correctly ordered 5 of 5 seen/unseen correlation pairs. A midpoint threshold classified 5 of 10 separate averages correctly.",
+    "checks": [
+      "The early midpoint rule correctly assigned both labels for 0 of 5 people.",
+      "At −100 to 0 ms the ranking rule got 1 of 5 pairs right and the threshold got 4 of 10 labels right.",
+      "At 300–500 ms those scores were 4 of 5 pairs and 7 of 10 labels.",
+      "A rule assigning the same label to every average gets 5 of 10 right by construction."
+    ],
+    "limit": "These are averages already grouped by each person's report. These scores do not measure single-trial decoding or predict an unobserved experience."
+  },
+  {
+    "n": 80,
+    "question": "How many trial pairs must share the direction of the five early EEG correlation averages?",
+    "answer": "Each person's average correlation is lower for seen trials. Yet anywhere from 5 to 50 pairs could follow that direction given just those means and the correlation range.",
+    "checks": [
+      "With one difference limited to two correlation units, each person needs at least the total unseen-minus-seen difference divided by two, rounded up. The five minima sum to 5.",
+      "A construction concentrating each person's entire difference into the minimum number of pairs preserves all ten means and leaves 45 ties.",
+      "Giving every pair its person's two means also preserves all ten means and makes all 50 differences negative in the seen-minus-unseen convention.",
+      "Increasing the number of nonzero pairs one at a time yields 46 distinct possible counts."
+    ],
+    "limit": "The constructions are hypothetical arrays of bounded correlations. Raw paired recordings and other constraints may narrow this interval."
+  }
+]
