@@ -1,0 +1,2628 @@
+[
+  {
+    "phase": 2609739519,
+    "chapter": "central",
+    "parent": null,
+    "question": "Can an external mathematical observer reconstruct the physical conditions necessary for an internal point of view without directly accessing that point of view?",
+    "n": 0,
+    "A": "The three observed bits are held internally until the cue.",
+    "B": "The system reads an external copy at the cue and retains no internal pattern.",
+    "x": "Correct answers out of 24 with all routes open",
+    "y": "Correct answers out of 24 after the outside record is replaced by zeros",
+    "a": [
+      24,
+      24
+    ],
+    "b": [
+      24,
+      12
+    ],
+    "scale": [
+      3,
+      3
+    ],
+    "basis": "Both implementations answer every cue correctly. Replacing the outside copy preserves the first implementation. A zero answer is correct on half the 24 balanced queries. Three answers are one hypothetical readout scale.",
+    "change": "An available route across the delay invalidates the internal memory bound. An independently justified link between physical capacities and experience would change what can be inferred about subjectivity.",
+    "where": "A memory task with three binary locations and a cue that arrives after encoding."
+  },
+  {
+    "phase": 2609739520,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Can two different pump rates produce exactly the same ion readings?",
+    "n": 1,
+    "A": "8 fmol/s of cycles with leaks of 15 and 12",
+    "B": "13 fmol/s of cycles with leaks of 30 and 22",
+    "x": "Net sodium export in fmol/s",
+    "y": "Net potassium import in fmol/s",
+    "a": [
+      9,
+      4
+    ],
+    "b": [
+      9,
+      4
+    ],
+    "scale": [
+      0.2,
+      0.2
+    ],
+    "basis": "Both synthetic cases give 3p minus sodium leak equal to 9 and 2p minus potassium leak equal to 4. The tie is intentional.",
+    "change": "An independently measured leak would break the equality.",
+    "where": "Reference membrane at phase 9140"
+  },
+  {
+    "phase": 2609739521,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "What is the strongest lower bound from those net flows alone?",
+    "n": 2,
+    "A": "Minimum feasible cycle rate of 3 fmol/s",
+    "B": "An extra 0.2 fmol/s of hidden cycling",
+    "x": "Net sodium export in fmol/s",
+    "y": "Inward sodium leak in fmol/s",
+    "a": [
+      9,
+      0
+    ],
+    "b": [
+      9,
+      0.6
+    ],
+    "scale": [
+      0.1,
+      0.15
+    ],
+    "basis": "Fix net sodium and potassium at 9 and 4. Sodium leak equals three times the cycle rate minus 9.",
+    "change": "A positive lower bound on sodium leakage would raise the minimum cycle rate.",
+    "where": "Sodium balance at the lower limit of the feasible rates"
+  },
+  {
+    "phase": 2609739522,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Does having enough ATP energy guarantee the proposed leaks can run downhill?",
+    "n": 3,
+    "A": "Grid phase 8643 at −90 mV",
+    "B": "Grid phase 8667 at −50 mV",
+    "x": "ATP surplus over transport cost in kJ/mol",
+    "y": "Outward potassium energy drop in kJ/mol",
+    "a": [
+      11.0427239789,
+      -3.6152808583
+    ],
+    "b": [
+      14.9021372637,
+      0.2441324266
+    ],
+    "scale": [
+      2,
+      1
+    ],
+    "basis": "Both archived settings supply 40 kJ/mol. Subtract electrical work from half the potassium term to obtain the passive driving energy.",
+    "change": "Coupled active transport would invalidate a passive sign test.",
+    "where": "Archived grid at 293.15 K with sodium and potassium ratios of 4 and 8"
+  },
+  {
+    "phase": 2609739523,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Which voltage range permits both leaks and forward pumping in phase 9140?",
+    "n": 4,
+    "A": "Voltage just below the potassium reversal point",
+    "B": "Voltage just above the potassium reversal point",
+    "x": "Cycle energy surplus in kJ/mol",
+    "y": "Signed outward potassium leak in fmol/s",
+    "a": [
+      3.8322661578,
+      -0.132422061
+    ],
+    "b": [
+      4.1217221541,
+      0.1570339354
+    ],
+    "scale": [
+      0.3,
+      0.09
+    ],
+    "basis": "Extrapolate phase 9140 to −94 and −91 mV. Assume one fmol/s of passive potassium flux per kJ/mol of driving energy.",
+    "change": "Different concentration ratios would shift the zero of potassium flow.",
+    "where": "Voltage boundary for the reference potassium pathway"
+  },
+  {
+    "phase": 2609739524,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Can the angle of the work budget tell us whether forward pumping is possible?",
+    "n": 5,
+    "A": "Phase 9137 with an ATP supply of 40 kJ/mol",
+    "B": "Phase 9140 with an ATP supply of 50 kJ/mol",
+    "x": "Angle from the electrical axis in degrees",
+    "y": "Available ATP work in kJ/mol",
+    "a": [
+      66.8929566615,
+      40
+    ],
+    "b": [
+      66.8929566615,
+      50
+    ],
+    "scale": [
+      0.4,
+      2
+    ],
+    "basis": "The two archived rows have identical normalized work shares. The common transport cost is 43.852 kJ/mol.",
+    "change": "An independently calibrated energy budget would determine which side of that cost the supply occupies.",
+    "where": "Reference energy sphere at −70 mV"
+  },
+  {
+    "phase": 2609739525,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Where does the extra chemical power go when the observed flows stay fixed?",
+    "n": 6,
+    "A": "Lower circulation at 8 fmol/s",
+    "B": "Higher circulation at 13 fmol/s",
+    "x": "Net transport power in pW",
+    "y": "Passive leak loss in pW",
+    "a": [
+      127.1898057943,
+      223.6268811765
+    ],
+    "b": [
+      127.1898057943,
+      442.8873105332
+    ],
+    "scale": [
+      3,
+      40
+    ],
+    "basis": "Net power uses net flows 9 and 4. Leak loss weights the respective backflows by the individual downhill free energies.",
+    "change": "An independently quantified energy sink would be needed if another transporter also consumed fuel.",
+    "where": "Separate transport and leak terms in the phase 9140 budget"
+  },
+  {
+    "phase": 2609739526,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Would a current meter distinguish the two rates?",
+    "n": 7,
+    "A": "8 fmol/s of pump cycles",
+    "B": "13 fmol/s of pump cycles",
+    "x": "Net outward current in pA",
+    "y": "Isolated pump current in pA",
+    "a": [
+      482.4266606,
+      771.88265696
+    ],
+    "b": [
+      482.4266606,
+      1254.30931756
+    ],
+    "scale": [
+      30,
+      120
+    ],
+    "basis": "The net outward monovalent flux is 5 in either case. The ideal isolated pump moves one net charge per completed cycle.",
+    "change": "Additional charge carriers in the isolated reading could conceal the difference.",
+    "where": "Whole current versus the pump contribution at −70 mV"
+  },
+  {
+    "phase": 2609739527,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Would a total ATP power reading settle how much the pump spends?",
+    "n": 8,
+    "A": "400 pW used by pumping",
+    "B": "650 pW used by pumping",
+    "x": "Total ATP power in pW",
+    "y": "Background ATP power in pW",
+    "a": [
+      700,
+      300
+    ],
+    "b": [
+      700,
+      50
+    ],
+    "scale": [
+      40,
+      60
+    ],
+    "basis": "Subtract 50 times the cycle rate, either 8 or 13, from a synthetic budget of 700 pW.",
+    "change": "An independent upper bound below 300 pW on the background would exclude the slower case.",
+    "where": "Whole-system fuel account including other processes"
+  },
+  {
+    "phase": 2609739528,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Can an entire series of inventory changes reveal a hidden burst?",
+    "n": 9,
+    "A": "Six seconds at 8 fmol/s",
+    "B": "Six alternating one-second windows at 8 and 13 fmol/s",
+    "x": "Cumulative net sodium export in fmol",
+    "y": "ATP energy consumed in pJ",
+    "a": [
+      54,
+      2400
+    ],
+    "b": [
+      54,
+      3150
+    ],
+    "scale": [
+      1,
+      150
+    ],
+    "basis": "Compensating leaks keep sodium export at 9 fmol/s. Multiply cumulative cycles of 48 or 63 fmol by 50 kJ/mol.",
+    "change": "A delay between pump and leak changes could reveal the bursts in the sodium record.",
+    "where": "Six-second records with fixed gradients"
+  },
+  {
+    "phase": 2609739529,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "How can we screen a proposed meter before building it?",
+    "n": 10,
+    "A": "Reference circulation at 8 fmol/s",
+    "B": "Extra circulation raising the rate to 10 fmol/s",
+    "x": "Twice sodium leak minus three times potassium leak in fmol/s",
+    "y": "Sodium leak minus potassium leak in fmol/s",
+    "a": [
+      -6,
+      3
+    ],
+    "b": [
+      -6,
+      5
+    ],
+    "scale": [
+      0.4,
+      0.5
+    ],
+    "basis": "Construct leak pairs of 15 and 12 versus 21 and 16. The first combination has zero sensitivity to the hidden cycle, the second has unit sensitivity.",
+    "change": "Uncertain relative gains would change which combination cancels the pumps.",
+    "where": "Two synthetic linear combinations of the backflow readings"
+  },
+  {
+    "phase": 2609739530,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Is every meter that can distinguish the two systems equally useful?",
+    "n": 11,
+    "A": "Pump rate of 8 fmol/s",
+    "B": "Pump rate of 13 fmol/s",
+    "x": "3.1 times cycle rate minus sodium leak in fmol/s",
+    "y": "Direct sodium leak in fmol/s",
+    "a": [
+      9.8,
+      15
+    ],
+    "b": [
+      10.3,
+      30
+    ],
+    "scale": [
+      0.3,
+      0.3
+    ],
+    "basis": "Both meters use the same nominal resolution. The first has a response of 0.1 per added cycle rate unit and the second responds by 3.",
+    "change": "Different instrumental precision could reverse the ranking of two calibrated meters.",
+    "where": "Low sensitivity and direct leak channels"
+  },
+  {
+    "phase": 2609739531,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Can two individually plausible leak readings contradict each other?",
+    "n": 12,
+    "A": "Both meters calibrated at rate 8 fmol/s",
+    "B": "The potassium instrument reads 0.4 fmol/s high",
+    "x": "Sodium leak reading in fmol/s",
+    "y": "Potassium leak reading in fmol/s",
+    "a": [
+      15,
+      12
+    ],
+    "b": [
+      15,
+      12.4
+    ],
+    "scale": [
+      0.3,
+      0.1
+    ],
+    "basis": "The nominal pair is consistent with 9 outward sodium and 4 inward potassium. Synthetic offset affects only the potassium channel.",
+    "change": "Allowing an independently established calibration shift could restore overlap.",
+    "where": "Leak meter consistency at the reference membrane"
+  },
+  {
+    "phase": 2609739532,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Could a reversal of potassium leakage rule out the original net readings?",
+    "n": 13,
+    "A": "Potassium leak absent",
+    "B": "Passive potassium leak directed inward at 1 fmol/s",
+    "x": "Net sodium export in fmol/s",
+    "y": "Net potassium import in fmol/s",
+    "a": [
+      9,
+      6
+    ],
+    "b": [
+      9,
+      7
+    ],
+    "scale": [
+      0.15,
+      0.25
+    ],
+    "basis": "At rate 3 with zero sodium leak, inward potassium equals 6 minus the signed outward leak of 0 or −1.",
+    "change": "An extra outward potassium pathway could reduce total influx below 6.",
+    "where": "Synthetic fluxes under the phase 8643 inward potassium drive"
+  },
+  {
+    "phase": 2609739533,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Can changing the driving forces separate leaks from a changing pump?",
+    "n": 14,
+    "A": "Second pump rate falls to 7 fmol/s",
+    "B": "Second pump rate rises to 10 fmol/s",
+    "x": "Three times net potassium minus twice net sodium in fmol/s",
+    "y": "Net sodium export in fmol/s",
+    "a": [
+      -42.2180289182,
+      8.1991998101
+    ],
+    "b": [
+      -42.2180289182,
+      17.1991998101
+    ],
+    "scale": [
+      0.6,
+      2
+    ],
+    "basis": "Keep coefficients fixed from phase 9140. The first contrast cancels the changed pump rate. Sodium export retains three times the change.",
+    "change": "Leak coefficients that vary across settings would undermine the two-condition inversion.",
+    "where": "The second reading at −50 mV after a −70 mV reference"
+  },
+  {
+    "phase": 2609739534,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Which two reference voltages best resist bounded reading errors?",
+    "n": 15,
+    "A": "Reference leak coefficients",
+    "B": "Different coefficients chosen to match the contrast at −30 mV",
+    "x": "Potassium–sodium contrast at −50 mV in fmol/s",
+    "y": "Potassium–sodium contrast at −90 mV in fmol/s",
+    "a": [
+      -42.2180289182,
+      30.2180289182
+    ],
+    "b": [
+      -41.164451567,
+      33.3787609717
+    ],
+    "scale": [
+      0.6,
+      0.6
+    ],
+    "basis": "Contrast equals three times net potassium minus twice net sodium. Increase the sodium and potassium coefficients by 1/dN and 2/(3dK) evaluated at −30 mV. The offset cancels there and grows with voltage separation.",
+    "change": "Larger errors at the more distant voltage could erase the benefit of wider spacing.",
+    "where": "Two voltage baselines sharing the −30 mV endpoint"
+  },
+  {
+    "phase": 2609739535,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "What can the model predict if potassium is hidden at a third voltage?",
+    "n": 16,
+    "A": "Potassium leak follows its driving force",
+    "B": "Potassium leak stays at 12 fmol/s",
+    "x": "Net sodium export in fmol/s",
+    "y": "Net potassium import in fmol/s",
+    "a": [
+      17.1483996202,
+      -14.7130861986
+    ],
+    "b": [
+      17.1483996202,
+      6.5
+    ],
+    "scale": [
+      0.5,
+      4
+    ],
+    "basis": "Set the cycle rate to 9.25. Use the reference sodium coefficient in both cases and compare proportional potassium leakage with the reference value held constant.",
+    "change": "A separate potassium reading could test the predicted sign reversal.",
+    "where": "The synthetic third condition at −30 mV"
+  },
+  {
+    "phase": 2609739536,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Can a curved sodium leak escape a two-setting check?",
+    "n": 17,
+    "A": "Sodium leak linear in driving energy",
+    "B": "Sodium leak includes a positive quadratic term",
+    "x": "Potassium prediction residual at −50 mV in fmol/s",
+    "y": "Potassium prediction residual at −30 mV in fmol/s",
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      0,
+      0.148950709
+    ],
+    "scale": [
+      0.04,
+      0.04
+    ],
+    "basis": "Fit both channels at −70 and −50 mV. The quadratic coefficient is 0.03 on the squared change from the initial sodium drive. The next potassium residual is one third of the extra sodium leak at −30 mV.",
+    "change": "Uncertainty large enough to cover the curvature residual would weaken this test.",
+    "where": "Two fitting conditions and one withheld potassium reading"
+  },
+  {
+    "phase": 2609739537,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "Could a nonlinear alternative survive every voltage comparison?",
+    "n": 18,
+    "A": "Pump remains at 8 fmol/s",
+    "B": "Extra cycles grow in proportion to the product of the two driving forces",
+    "x": "Net potassium import at −50 mV in fmol/s",
+    "y": "Chemical pump power at −50 mV in pW",
+    "a": [
+      -6.6065430993,
+      400
+    ],
+    "b": [
+      -6.6065430993,
+      801.9192238871
+    ],
+    "scale": [
+      0.4,
+      100
+    ],
+    "basis": "Scale the added rate to 5 at −70 mV, then multiply by the relative change in the product of driving forces. Add three and two leak units per extra cycle.",
+    "change": "A validated restriction on how each leak responds to the other ion could exclude this exact mimic.",
+    "where": "Voltage sweep with coupled passive coefficients"
+  },
+  {
+    "phase": 2609739538,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "If the rate is measured only at the ends of six seconds, how much extra ATP use could be missed?",
+    "n": 19,
+    "A": "Steady pump at 8 fmol/s",
+    "B": "Triangular rate pulse from 8 up to 11 and back",
+    "x": "Cycle rate at six seconds in fmol/s",
+    "y": "ATP energy over six seconds in pJ",
+    "a": [
+      8,
+      2400
+    ],
+    "b": [
+      8,
+      2850
+    ],
+    "scale": [
+      0.15,
+      90
+    ],
+    "basis": "The two endpoint rates agree. The pulse adds a triangle of area 6 times 3 divided by 2, or 9 fmol of cycles.",
+    "change": "An independent rate reading midway would halve the worst missed energy if it still read 8.",
+    "where": "Six-second interval under the assumed unit slope bound"
+  },
+  {
+    "phase": 2609739539,
+    "chapter": "pump",
+    "parent": 2609739519,
+    "question": "How often must the rate be checked to bound its six-second average?",
+    "n": 20,
+    "A": "Flat rate between 16 equal-time readings",
+    "B": "Maximum triangular burst between each pair of readings",
+    "x": "Mean of the 16 sampled rates in fmol/s",
+    "y": "Continuous six-second mean rate in fmol/s",
+    "a": [
+      8,
+      8
+    ],
+    "b": [
+      8,
+      8.1
+    ],
+    "scale": [
+      0.02,
+      0.025
+    ],
+    "basis": "Each of 15 gaps lasts 0.4 seconds. With unit slope, each peak rises 0.2 above the baseline. Its average excess is 0.1.",
+    "change": "Meter bias or a larger rate-of-change bound would require additional readings to guarantee the same precision.",
+    "where": "Regular observations including both six-second endpoints"
+  },
+  {
+    "phase": 2609739540,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Can the recorded sphere coordinates recover the local oxygen fraction?",
+    "n": 21,
+    "A": "Archived half-count correction on both oxygen types",
+    "B": "Unsmoothed water fraction on the same counts",
+    "x": "Total nearby oxygens, atoms",
+    "y": "Encoded water fraction, unitless",
+    "a": [
+      5,
+      0.08333333333333333
+    ],
+    "b": [
+      5,
+      0
+    ],
+    "scale": [
+      0.5,
+      0.025
+    ],
+    "basis": "The first row has zero water oxygens and five protein oxygens. The archive encodes 0.5/6. A synthetic unsmoothed encoder gives 0/5.",
+    "change": "A different smoothing convention would change the conversion between the angle and the raw counts.",
+    "where": "Rotary sodium motor, run 5 at 5 ns"
+  },
+  {
+    "phase": 2609739541,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Can one contact angle describe different physical neighborhoods?",
+    "n": 22,
+    "A": "One water and one protein oxygen",
+    "B": "Three water and three protein oxygens",
+    "x": "Local contact angle, degrees",
+    "y": "Total nearby oxygens, atoms",
+    "a": [
+      45,
+      2
+    ],
+    "b": [
+      45,
+      6
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both archived neighborhoods have equal counts and a 45 degree angle. The added count channel is a simulated measurement of the sum.",
+    "change": "A separately measured total would distinguish these two equal-mixture states.",
+    "where": "Rotary motor, run 5 at 197 ns and run 35 at 367 ns"
+  },
+  {
+    "phase": 2609739542,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Does uncertainty about the number of contacts prevent a useful answer?",
+    "n": 23,
+    "A": "Two water oxygens with no protein oxygen",
+    "B": "Seven water oxygens and one protein oxygen",
+    "x": "Smoothed water fraction, unitless",
+    "y": "Nearby protein oxygens, atoms",
+    "a": [
+      0.8333333333333334,
+      0
+    ],
+    "b": [
+      0.8333333333333334,
+      1
+    ],
+    "scale": [
+      0.02,
+      0.4
+    ],
+    "basis": "The recorded pair (2,0) gives 2.5/3. A synthetic rival (7,1) gives 7.5/9. Both favor water, but only the second has protein contact.",
+    "change": "An independently justified ceiling below eight total oxygens would exclude this rival.",
+    "where": "Rotary motor, run 5 at 368 ns and its hypothetical alternative"
+  },
+  {
+    "phase": 2609739543,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Would the largest total from a different run give a safe ceiling?",
+    "n": 24,
+    "A": "Smallest admissible pair under the six-contact cap",
+    "B": "Larger pair excluded by the cap",
+    "x": "Smoothed water fraction, unitless",
+    "y": "Direct total, atoms",
+    "a": [
+      0.16666666666666666,
+      2
+    ],
+    "b": [
+      0.16666666666666666,
+      8
+    ],
+    "scale": [
+      0.01,
+      1.5
+    ],
+    "basis": "The archived fraction for (0,2) is 0.5/3. A synthetic (1,7) gives 1.5/9. The latter would be silently rejected by the smaller cap.",
+    "change": "A larger physical inventory or one held-out total above six would invalidate the ceiling.",
+    "where": "Count menu at the rotary motor contact site"
+  },
+  {
+    "phase": 2609739544,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "How many decimal places preserve all distinct contact fractions under the chosen ceiling?",
+    "n": 25,
+    "A": "Nine protein oxygens and no water oxygens",
+    "B": "Ten protein oxygens and no water oxygens",
+    "x": "Water fraction rounded to hundredths, unitless",
+    "y": "Water fraction rounded to thousandths, unitless",
+    "a": [
+      0.05,
+      0.05
+    ],
+    "b": [
+      0.05,
+      0.045
+    ],
+    "scale": [
+      0.002,
+      0.0015
+    ],
+    "basis": "The synthetic fractions 1/20 and 1/22 round to the same hundredth. Their thousandth readings differ by 0.005.",
+    "change": "A higher total-count ceiling could introduce two distinct fractions inside one thousandth rounding bin.",
+    "where": "Two allowed neighborhoods on the 12-contact grid"
+  },
+  {
+    "phase": 2609739545,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Would an extra bit telling us whether the total is odd or even help?",
+    "n": 26,
+    "A": "One water and two protein oxygens",
+    "B": "Four water and seven protein oxygens",
+    "x": "Remainder of total divided by two, count units",
+    "y": "Remainder of total divided by seven, count units",
+    "a": [
+      1,
+      3
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "scale": [
+      0.3,
+      0.35
+    ],
+    "basis": "Both menu pairs give a water fraction of 3/8. Their totals 3 and 11 are odd but have different remainders modulo seven. The two readouts are hypothetical.",
+    "change": "If the fraction were imprecise, parity could separate some otherwise compatible totals.",
+    "where": "Auxiliary count encoding for sodium contacts"
+  },
+  {
+    "phase": 2609739546,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Can seven labels recover the missing scale even if the recorded fraction is imperfect?",
+    "n": 27,
+    "A": "No water and two protein oxygens",
+    "B": "One water and ten protein oxygens",
+    "x": "Odd part of total plus one, integer label",
+    "y": "Smoothed water fraction, unitless",
+    "a": [
+      3,
+      0.16666666666666666
+    ],
+    "b": [
+      3,
+      0.125
+    ],
+    "scale": [
+      0.5,
+      0.015
+    ],
+    "basis": "The synthetic totals give 3 and 12 after adding one. Both reduce to label 3. Their fractions differ by 1/24, the minimum separation for this code.",
+    "change": "An erroneous label or a fraction displaced to the midpoint can invalidate the recovery guarantee.",
+    "where": "Closest shared-label pair on the 12-contact grid"
+  },
+  {
+    "phase": 2609739547,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Does a total-count sensor accurate to within one contact always suffice?",
+    "n": 28,
+    "A": "Two total contacts and a positive one-count error",
+    "B": "Four total contacts and a negative one-count error",
+    "x": "First total reading, atoms",
+    "y": "Independent unbiased repeat, atoms",
+    "a": [
+      3,
+      2
+    ],
+    "b": [
+      3,
+      4
+    ],
+    "scale": [
+      0.5,
+      0.6
+    ],
+    "basis": "At an equal mixture these synthetic errors both produce three. An unbiased repeat is centered on two or four. Both states have the same fraction.",
+    "change": "A shared offset on both sensors would prevent the second reading from resolving the error.",
+    "where": "One-count displacement test for even contact totals"
+  },
+  {
+    "phase": 2609739548,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "How does a later reading reveal what surrounded sodium at 97 nanoseconds in run 5?",
+    "n": 29,
+    "A": "Archived transition from five total contacts to five",
+    "B": "Hypothetical transition from one total contact to five",
+    "x": "Smoothed water fraction at 97 ns, unitless",
+    "y": "Absolute change in total over the next ns, atoms",
+    "a": [
+      0.25,
+      0
+    ],
+    "b": [
+      0.25,
+      4
+    ],
+    "scale": [
+      0.02,
+      1
+    ],
+    "basis": "The pairs (1,4) and (0,1) both give one quarter. The next total is five. The rival jump of four exceeds the assumed rate of three.",
+    "change": "A rate allowance of four would retain both alternatives for this local comparison.",
+    "where": "Run 5 around the 97 ns checkpoint"
+  },
+  {
+    "phase": 2609739549,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "How much does a reader gain from having both earlier and later observations?",
+    "n": 30,
+    "A": "Archived local total of five",
+    "B": "Alternative local total of one that fits the preceding count",
+    "x": "Absolute count change from 644 to 645 ns, atoms",
+    "y": "Absolute count change from 645 to 646 ns, atoms",
+    "a": [
+      1,
+      1
+    ],
+    "b": [
+      3,
+      5
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "The flanking totals are four and six. At 645 ns the archived (4,1) and a synthetic (1,0) both give 3/4. Their changes are (1,1) and (3,5).",
+    "change": "Without the later six-contact reading the earlier time constraint alone permits this smaller total.",
+    "where": "Run 35 at 644–646 ns"
+  },
+  {
+    "phase": 2609739550,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Can waiting briefly reduce requests for an extra measurement?",
+    "n": 31,
+    "A": "Immediate resolution after observing the present fraction",
+    "B": "Wait one retained angle before deciding whether to query",
+    "x": "Rows resolved, checkpoints",
+    "y": "Additional totals requested, readings",
+    "a": [
+      1000,
+      146
+    ],
+    "b": [
+      1000,
+      136
+    ],
+    "scale": [
+      2,
+      3
+    ],
+    "basis": "The two replay rules use the same archive. One additional angle removes ten queries while both resolve every pair. The proposed diagnostic noise is synthetic.",
+    "change": "A demand for an instantaneous response would rule out the waiting policy even if it saves measurements.",
+    "where": "Sequential decoding of both rotary motor runs"
+  },
+  {
+    "phase": 2609739551,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "How much ambiguity remains across the whole history?",
+    "n": 32,
+    "A": "Independent local alternatives at every time",
+    "B": "Histories restricted by a three-contact change per ns",
+    "x": "Fixed-length index for run 5, bits",
+    "y": "Fixed-length index for run 35, bits",
+    "a": [
+      140,
+      314
+    ],
+    "b": [
+      39,
+      130
+    ],
+    "scale": [
+      30,
+      45
+    ],
+    "basis": "The first model multiplies the local set sizes. The second counts complete linked paths. The bit requirement is the ceiling of the base-two logarithm of each count. The noisy comparison is synthetic.",
+    "change": "Changing the temporal transition rule changes the admissible path counts and their storage costs.",
+    "where": "Conditional history index for runs 5 and 35"
+  },
+  {
+    "phase": 2609739552,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Why do 131 fixed total readings suffice for these two angle sequences?",
+    "n": 33,
+    "A": "Archived five-contact state at the selected time",
+    "B": "One-contact alternative with every other selected total fixed",
+    "x": "Local water fraction, unitless",
+    "y": "Total measured at the selected time, atoms",
+    "a": [
+      0.75,
+      5
+    ],
+    "b": [
+      0.75,
+      1
+    ],
+    "scale": [
+      0.02,
+      1
+    ],
+    "basis": "At this selected position, (4,1) and (1,0) both give 3/4. Removing only this query leaves totals one and five feasible. The alternative path is synthetic.",
+    "change": "An independent protein contact flag at 172 ns would distinguish these two paths without a total count.",
+    "where": "Run 5 at 172 ns in the fixed schedule"
+  },
+  {
+    "phase": 2609739553,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Would losing one selected count always spoil the archived reconstruction?",
+    "n": 34,
+    "A": "Erase the selected reading at 281 ns in run 35",
+    "B": "Erase the selected reading at 122 ns in run 5",
+    "x": "Remaining scheduled totals, readings",
+    "y": "Unresolved count pairs across both runs, checkpoints",
+    "a": [
+      130,
+      0
+    ],
+    "b": [
+      130,
+      2
+    ],
+    "scale": [
+      1,
+      0.6
+    ],
+    "basis": "Both deletions are synthetic. Rescanning the remaining 130 actual totals and the recorded angles leaves zero or two ambiguous times, depending on which reading vanished.",
+    "change": "A different realized history could need the 281 ns measurement even when its omission happens to be harmless here.",
+    "where": "One-at-a-time omissions from the 131 fixed queries"
+  },
+  {
+    "phase": 2609739554,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "How many extra totals are needed if we ask only whether protein contact is present?",
+    "n": 35,
+    "A": "Require all water and protein counts",
+    "B": "Require only protein presence at every retained checkpoint",
+    "x": "Resolved protein flags, checkpoints",
+    "y": "Minimum number of fixed total queries, readings",
+    "a": [
+      1000,
+      131
+    ],
+    "b": [
+      1000,
+      106
+    ],
+    "scale": [
+      2,
+      7
+    ],
+    "basis": "The archived angles allow 131 disjoint count disagreement intervals but only 106 disjoint protein flag disagreement intervals. Both schedules resolve all flags. The readout uncertainty is hypothetical.",
+    "change": "Requiring even one additional count or changing the admissible histories could alter the minimum.",
+    "where": "Question-specific fixed schedules for both simulated trajectories"
+  },
+  {
+    "phase": 2609739555,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Would 131 evenly spaced or locally uncertain checks perform as well?",
+    "n": 36,
+    "A": "Read the disagreement endpoints",
+    "B": "Space the same budget evenly at the best tested offset",
+    "x": "Total-count checks, readings",
+    "y": "Uniquely recovered pairs, checkpoints",
+    "a": [
+      131,
+      1000
+    ],
+    "b": [
+      131,
+      874
+    ],
+    "scale": [
+      1,
+      35
+    ],
+    "basis": "Both policies allocate 32 and 99 totals. The maximum across eight synthetic evenly spaced offsets is 874, versus 1,000 for the path-based schedule.",
+    "change": "A different archive or a different distribution of angular ambiguity could favor another allocation.",
+    "where": "Retrospective sampling by retained row in runs 5 and 35"
+  },
+  {
+    "phase": 2609739556,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Can a mistaken auxiliary reading pass every consistency check?",
+    "n": 37,
+    "A": "True total of four with an undetected positive two-count error",
+    "B": "Compatible total of six measured without error",
+    "x": "Initial total report, atoms",
+    "y": "Independent unbiased total repeat, atoms",
+    "a": [
+      6,
+      4
+    ],
+    "b": [
+      6,
+      6
+    ],
+    "scale": [
+      0.5,
+      0.6
+    ],
+    "basis": "The archived total is four at a fraction of one half. Replacing it by six leaves a legal history. The substitute state, error and independent repeat are synthetic.",
+    "change": "A second channel with the same counting error could also report six and fail to expose the substitution.",
+    "where": "Run 5 at 139 ns under the other 130 selected readings"
+  },
+  {
+    "phase": 2609739557,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "Does counting rows instead of nanoseconds change what seems recoverable?",
+    "n": 38,
+    "A": "Use elapsed nanoseconds to bound total changes",
+    "B": "Treat every neighboring pair of retained rows as one ns apart",
+    "x": "Archived count pairs still feasible, checkpoints",
+    "y": "Count pairs uniquely resolved, checkpoints",
+    "a": [
+      1000,
+      809
+    ],
+    "b": [
+      1000,
+      834
+    ],
+    "scale": [
+      2,
+      8
+    ],
+    "basis": "Both replays admit every archived pair. The synthetic compressed clock drops 93 candidate totals across 68 rows and creates 25 extra unique answers.",
+    "change": "With uninterrupted one-nanosecond sampling the two clocks would agree on every step.",
+    "where": "The 998 within-run steps with 181 omitted interior timestamps"
+  },
+  {
+    "phase": 2609739558,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "How many completed contact interruptions could a slower observer miss?",
+    "n": 39,
+    "A": "Observe at multiples of five ns",
+    "B": "Observe two ns after each multiple of five",
+    "x": "Completed interruptions intersected in run 5, episodes",
+    "y": "Completed interruptions intersected in run 35, episodes",
+    "a": [
+      2,
+      9
+    ],
+    "b": [
+      2,
+      12
+    ],
+    "scale": [
+      0.5,
+      1
+    ],
+    "basis": "Overlaying two synthetic sampling grids on the logged intervals captures both completed run 5 losses. Run 35 has nine versus twelve intersections.",
+    "change": "Changing the cadence or requiring an observed return as well as a hit would change the comparison.",
+    "where": "Fourteen completed intervals in the rotary motor interruption inventory"
+  },
+  {
+    "phase": 2609739559,
+    "chapter": "paths",
+    "parent": 2609739519,
+    "question": "If every count is known, can an outside observer tell whether the same oxygen atoms remained nearby?",
+    "n": 40,
+    "A": "Keep every previous protein oxygen label",
+    "B": "Replace all five protein oxygen labels at the next checkpoint",
+    "x": "Protein oxygen count at 6 ns, atoms",
+    "y": "Shared protein oxygen identities between 5 and 6 ns, atoms",
+    "a": [
+      5,
+      5
+    ],
+    "b": [
+      5,
+      0
+    ],
+    "scale": [
+      1,
+      1.5
+    ],
+    "basis": "The archived protein count stays at five. Two synthetic label assignments with full overlap or no overlap reproduce both counts. No identity channel is present in these summary rows.",
+    "change": "Atom-resolved trajectories or geometric constraints could exclude a proposed label replacement.",
+    "where": "Run 5 at 5 and 6 ns"
+  },
+  {
+    "phase": 2609739560,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "What survives when we compare contact with approach across timing and salt conditions?",
+    "n": 41,
+    "A": "Only concurrent contact on salt trials raises the directional score by four points.",
+    "B": "Concurrent contact raises the score by four points on both salt and blank trials.",
+    "x": "Contact minus approach, during minus late, on salt in signed points",
+    "y": "The same interaction on blanks in signed points",
+    "a": [
+      4,
+      0
+    ],
+    "b": [
+      4,
+      4
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "The cue and timing interaction is four on salt in both worlds. Subtracting the blank interaction leaves four in A and zero in B.",
+    "change": "A blank response as large as the salt response removes evidence of a salt-specific interaction. A salt-specific reporting tendency would still mimic a sensory shift.",
+    "where": "Eight combinations of picture contact, timing and salt presence in a centered-target task."
+  },
+  {
+    "phase": 2609739561,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Could a higher directional score come entirely from people ceasing to choose the opposite side?",
+    "n": 42,
+    "A": "Twenty opposite-side replies move to the other category.",
+    "B": "Ten opposite-side replies move to the pictured side.",
+    "x": "Cue-side count minus opposite-side count per 100 valid reports",
+    "y": "Number choosing either side per 100 valid reports",
+    "a": [
+      20,
+      60
+    ],
+    "b": [
+      20,
+      80
+    ],
+    "scale": [
+      5,
+      5
+    ],
+    "basis": "Start with 40 cue, 40 opposite and 20 other. The new splits are 40,20,40 and 50,30,20. Subtract the first two side counts for the gap and add them for the side-choice total.",
+    "change": "A stable side-choice total together with an increase in cue choices excludes pure loss of opposing answers in these examples.",
+    "where": "Location responses immediately after the pictured contact."
+  },
+  {
+    "phase": 2609739562,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Does asking for confidence automatically separate a sensory change from a reporting change?",
+    "n": 43,
+    "A": "The reporting-only explanation has 80% high confidence within cue choices.",
+    "B": "The sensory-shift explanation has 60% high confidence within cue choices.",
+    "x": "Cue-side reports as a percentage of all valid responses",
+    "y": "High-confidence cue-side reports as a percentage of all valid responses",
+    "a": [
+      42.375,
+      33.9
+    ],
+    "b": [
+      42.375,
+      25.425
+    ],
+    "scale": [
+      2,
+      2
+    ],
+    "basis": "Both examples have 75% side choices and a signed directional score of 13. Multiply the resulting cue share of 42.375% by 0.8 or 0.6. These confidence rates are stipulated.",
+    "change": "Equal confidence distributions conditional on each choice erase this distinction. Any proposed confidence difference needs independent calibration.",
+    "where": "A confidence question asked after a salt location report."
+  },
+  {
+    "phase": 2609739563,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can a larger sample decide between the two explanations if every predicted response probability agrees?",
+    "n": 44,
+    "A": "The location contribution S is zero and reporting contribution U is five.",
+    "B": "S is ten and U is minus five.",
+    "x": "Expected cue-side count in eight reports",
+    "y": "Expected cue-side count in a separate block of 100 reports",
+    "a": [
+      3.39,
+      42.375
+    ],
+    "b": [
+      3.39,
+      42.375
+    ],
+    "scale": [
+      1,
+      5
+    ],
+    "basis": "Both models have S + U = 5. The three category probabilities are 339/800, 261/800 and 1/4. Multiplying the first share by either block size preserves the tie. These are intentional observational twins.",
+    "change": "A second task whose probability depends on S and U in different proportions could break the tie. More draws from the same law cannot.",
+    "where": "Two independent blocks of the same three-category salt location task."
+  },
+  {
+    "phase": 2609739564,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can two sessions reveal the change in S even if neither reveals its level?",
+    "n": 45,
+    "A": "S increases from five to eleven while U stays at zero.",
+    "B": "S stays at eight while U increases from minus three to three.",
+    "x": "Change in the combined score W across sessions in points",
+    "y": "Change in a reporting-only reference score in points",
+    "a": [
+      6,
+      0
+    ],
+    "b": [
+      6,
+      6
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both combined scores go from 5 to 11. The hypothetical reference follows the change in U with unit gain and no response to S.",
+    "change": "A validated drift limit below six points excludes the pure reporting explanation for this change. A reference sensitive to S would weaken that inference.",
+    "where": "A repeated location judgment and an independently calibrated reporting reference at both sessions."
+  },
+  {
+    "phase": 2609739565,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Which second reading can separate S from U?",
+    "n": 46,
+    "A": "The hidden contributions are S = 7 and U = −2.",
+    "B": "The hidden contributions are S = 3 and U = 2.",
+    "x": "Combined reading W in signed points",
+    "y": "Calibrated mixed reading M in channel points",
+    "a": [
+      5,
+      6
+    ],
+    "b": [
+      5,
+      4
+    ],
+    "scale": [
+      0.5,
+      0.5
+    ],
+    "basis": "The first reading is S + U and the second is S + U/2. Subtracting half the first from the second isolates S/2.",
+    "change": "If the second reading gives both causes the same gain, subtracting a multiple of W leaves no independent information.",
+    "where": "Two hypothetical calibrated readouts of the same salt-location condition."
+  },
+  {
+    "phase": 2609739566,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can a control that changes S and U together calibrate the second channel?",
+    "n": 47,
+    "A": "The calibration gains on S and U are 1 and ½.",
+    "B": "The calibration gains on S and U are ½ and 1.",
+    "x": "Output at a known joint input (2, 2) in channel points",
+    "y": "Output at a known sensory-only input (2, 0) in channel points",
+    "a": [
+      3,
+      2
+    ],
+    "b": [
+      3,
+      1
+    ],
+    "scale": [
+      0.25,
+      0.25
+    ],
+    "basis": "Multiply the known inputs by the two candidate gain pairs and sum. The joint input has identical coordinates, so swapping the gains is invisible there.",
+    "change": "An unknown reporting change during the supposedly sensory-only input removes the independent calibration.",
+    "where": "A simulated calibration panel with separate controls for the two input terms."
+  },
+  {
+    "phase": 2609739567,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "How much can uncertain calibration widen a seemingly exact result?",
+    "n": 48,
+    "A": "The true pair is (7, −2) and the gains are 1 and 0.5.",
+    "B": "The true pair is (10, −5) and the gains are 0.9 and 0.6.",
+    "x": "Mixed-channel reading at W = 5 in points",
+    "y": "Calibration reading on a known input (10, 0) in points",
+    "a": [
+      6,
+      10
+    ],
+    "b": [
+      6,
+      9
+    ],
+    "scale": [
+      0.25,
+      0.25
+    ],
+    "basis": "The two products sum to 7 − 1 and 9 − 3. On the calibration standard the reporting term vanishes, leaving ten times the sensory gain.",
+    "change": "A sufficiently precise sensory gain standard can exclude one endpoint. This requires the gain to transfer from the reference to the target.",
+    "where": "The target and a pure-input standard on the same uncertain-gain channel."
+  },
+  {
+    "phase": 2609739568,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can a sensor with different gains lose that advantage near its upper limit?",
+    "n": 49,
+    "A": "The true output just reaches the original ceiling with S = 3 and U = 2.",
+    "B": "The true output exceeds the original ceiling with S = 7 and U = −2.",
+    "x": "Reading with a ceiling of eight in channel points",
+    "y": "Reading with a ceiling of sixteen in channel points",
+    "a": [
+      8,
+      8
+    ],
+    "b": [
+      8,
+      12
+    ],
+    "scale": [
+      0.5,
+      0.5
+    ],
+    "basis": "For W = 5 the uncapped output 2S + U equals 5 + S. Taking the minimum with 8 or 16 gives the two readings.",
+    "change": "A verified unsaturated output above eight rules out the lower endpoint. Changing the gain along with the range would need recalibration.",
+    "where": "Two range settings on a simulated display of the mixed signal."
+  },
+  {
+    "phase": 2609739569,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "What can paired measurements recover when a sensor has an unknown zero?",
+    "n": 50,
+    "A": "S increases by six and U falls by four while the sensor offset is fixed.",
+    "B": "S increases by four and U falls by two while the offset rises by two.",
+    "x": "Session change in the mixed sensor output in points",
+    "y": "Session change on an unchanged reference in points",
+    "a": [
+      8,
+      0
+    ],
+    "b": [
+      8,
+      2
+    ],
+    "scale": [
+      0.5,
+      0.5
+    ],
+    "basis": "Both models give a two-point rise in W. Twice the sensory change plus the reporting change and offset drift gives eight. The reference isolates the offset drift.",
+    "change": "A change in the reference itself would make its drift ambiguous. A verified zero drift supports the six-point interpretation.",
+    "where": "Paired recordings with an unchanged calibration reference at the two session boundaries."
+  },
+  {
+    "phase": 2609739570,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can a calibration look perfect on separate inputs and fail as soon as they occur together?",
+    "n": 51,
+    "A": "The mixed sensor obeys the additive law 2S + U.",
+    "B": "The sensor adds an interaction SU/4 to the same law.",
+    "x": "Output at input (4, 0) in channel points",
+    "y": "Output at input (4, 2) in channel points",
+    "a": [
+      8,
+      10
+    ],
+    "b": [
+      8,
+      12
+    ],
+    "scale": [
+      0.5,
+      0.5
+    ],
+    "basis": "The interaction vanishes when U is zero. Turning U to two with S at four adds a further 4 × 2 / 4 = 2 in B.",
+    "change": "Failure of the additive prediction on a held-out mixed input calls for a new response law or an audit of the calibration inputs.",
+    "where": "A single-input calibration followed by a separate mixed-input test."
+  },
+  {
+    "phase": 2609739571,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "How strongly can one point of error in each reading distort the recovered value?",
+    "n": 52,
+    "A": "The channel weights S by 1 and U by 0.5.",
+    "B": "The channel weights S by 1 and U by 0.9.",
+    "x": "Sensor output for pure input (10, 0) in channel points",
+    "y": "Reconstruction error after opposed unit offsets in signed S points",
+    "a": [
+      10,
+      3
+    ],
+    "b": [
+      10,
+      19
+    ],
+    "scale": [
+      0.5,
+      2
+    ],
+    "basis": "On a known reference, add one point to M and subtract one from W. For reporting gain b, the untrimmed inverse changes by (1 + b)/(1 − b). The screen uses a known S to score this error.",
+    "change": "An error law excluding opposed signs would make this stress case unreachable. Smaller gain separation further magnifies the same offsets.",
+    "where": "Known-input verification of the two-reading decoder before clipping its output."
+  },
+  {
+    "phase": 2609739572,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Do repeated votes improve a fallible decision if the errors can be shared?",
+    "n": 53,
+    "A": "Five independent judgments each have a 75% chance of being correct.",
+    "B": "All five judgments copy a single decision that is correct 75% of the time.",
+    "x": "Accuracy of the first decision in percent",
+    "y": "Accuracy of a five-vote majority in percent",
+    "a": [
+      75,
+      89.6484375
+    ],
+    "b": [
+      75,
+      75
+    ],
+    "scale": [
+      3,
+      3
+    ],
+    "basis": "The independent majority probability sums the binomial masses for three, four and five correct votes to 459/512. Copies retain the first decision.",
+    "change": "Independent blinded blocks with known answers could reveal a weaker gain from averaging if responses share errors.",
+    "where": "Five judgments of the same labelled target per block."
+  },
+  {
+    "phase": 2609739573,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can sharing an error across two different measurements ever help?",
+    "n": 54,
+    "A": "The W and M instruments share the same random unit error.",
+    "B": "The W and M instruments have opposite random unit errors.",
+    "x": "Mean squared error of W on a standard in squared points",
+    "y": "Mean squared error of the recovered S in squared points",
+    "a": [
+      1,
+      0
+    ],
+    "b": [
+      1,
+      4
+    ],
+    "scale": [
+      0.25,
+      0.5
+    ],
+    "basis": "Both signs are equally likely. The error in S = M − W is the difference between the two errors, either zero or a signed two.",
+    "change": "A direct paired error audit on known inputs could reject both extremes and measure the covariance needed for subtraction.",
+    "where": "Simultaneous readouts of one reference with known W and S."
+  },
+  {
+    "phase": 2609739574,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Where should twenty independent readings go when one channel is noisier?",
+    "n": 55,
+    "A": "Single-reading variances for W and M are 1 and 16 squared points.",
+    "B": "Single-reading variances for W and M are 16 and 1 squared points.",
+    "x": "Variance of the estimated difference with ten readings per channel in squared points",
+    "y": "Variance with four W readings and sixteen M readings in squared points",
+    "a": [
+      1.7,
+      1.25
+    ],
+    "b": [
+      1.7,
+      4.0625
+    ],
+    "scale": [
+      0.25,
+      0.5
+    ],
+    "basis": "For independent errors, divide each single-reading variance by its number of readings and add. Equal counts hide which channel carries more noise.",
+    "change": "Different costs, shared errors or a reversal of the individual variances can move the optimal allocation.",
+    "where": "Equal-cost blocks of twenty observations on a stable calibration target."
+  },
+  {
+    "phase": 2609739575,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can yes-or-no readings resolve a magnitude without a continuous display?",
+    "n": 56,
+    "A": "The hidden integer is S = 6 with U = −1.",
+    "B": "The hidden integer is S = 8 with U = −3.",
+    "x": "Positive responses at threshold ten in percent",
+    "y": "Positive responses at threshold twelve in percent",
+    "a": [
+      100,
+      0
+    ],
+    "b": [
+      100,
+      100
+    ],
+    "scale": [
+      10,
+      10
+    ],
+    "basis": "The exact comparator returns yes when M = 5 + S reaches its threshold. Values 11 and 13 both reach ten, but only 13 reaches twelve. The predicted rates are deterministic.",
+    "change": "A comparator error or movement of S between questions can invalidate the exact decision tree.",
+    "where": "Two threshold settings of the simulated binary reader at W = 5."
+  },
+  {
+    "phase": 2609739576,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can missed answers reverse a comparison of cue-side reporting?",
+    "n": 57,
+    "A": "All missing first-group reports oppose a cue-side answer and all missing second-group reports favor it.",
+    "B": "All missing first-group reports favor a cue-side answer and all missing second-group reports oppose it.",
+    "x": "First minus second cue-choice rate among recorded responses in percentage points",
+    "y": "First minus second cue-choice rate after retrieval in percentage points",
+    "a": [
+      -1.6666666666666667,
+      -16
+    ],
+    "b": [
+      -1.6666666666666667,
+      14
+    ],
+    "scale": [
+      1,
+      4
+    ],
+    "basis": "Observed shares are 36/80 and 42/90. Retrieving the twenty and ten missing outcomes yields either 36 − 52 or 56 − 42 per hundred assigned trials.",
+    "change": "Recovering the missing answers or bounding their content can exclude one sign. Skipped exposures cannot be treated as retrievable answers.",
+    "where": "An audit of incomplete response records for two groups of one hundred trials."
+  },
+  {
+    "phase": 2609739577,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can the pooled cue-side rate fall even if it rises within each observer group?",
+    "n": 58,
+    "A": "Within two groups the rates change from 20% to 30% and from 80% to 90%.",
+    "B": "Inside both groups the rate falls from 74% to 36%.",
+    "x": "Pooled X minus Y cue-choice rate in percentage points",
+    "y": "Equal-weight X minus Y cue-choice rate in percentage points",
+    "a": [
+      -38,
+      10
+    ],
+    "b": [
+      -38,
+      -38
+    ],
+    "scale": [
+      4,
+      5
+    ],
+    "basis": "The first group supplies 90% of X but 10% of Y. Both stories give pooled rates 36% and 74%. Equal weighting exposes opposite directions.",
+    "change": "Stable within-group estimates and a specified population mix determine whether the reversal survives standardization.",
+    "where": "A comparison across two conditions X and Y with different observer-group proportions."
+  },
+  {
+    "phase": 2609739578,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "How much can choosing the strongest of four noisy signals exaggerate evidence?",
+    "n": 59,
+    "A": "Four null channels compete with independent fair errors of plus or minus one point.",
+    "B": "Each of four noiseless channels has the same persistent effect of 0.875 points.",
+    "x": "Mean winning estimate in the screen in points",
+    "y": "Mean estimate on a fresh test of the selected channel in points",
+    "a": [
+      0.875,
+      0
+    ],
+    "b": [
+      0.875,
+      0.875
+    ],
+    "scale": [
+      0.125,
+      0.125
+    ],
+    "basis": "A null winner is +1 except when all four errors are negative. Thus its expected score is 14/16. Independent retesting resets that mean to zero. B is a constructed stable reference with the same screen mean.",
+    "change": "Correlated errors between screening and retesting can preserve selection bias. A genuinely independent repeat is needed to interpret persistence.",
+    "where": "A four-channel search with the winner frozen before a second block."
+  },
+  {
+    "phase": 2609739579,
+    "chapter": "signals",
+    "parent": 2609739519,
+    "question": "Can several calibrated channels repair one arbitrary corrupted reading?",
+    "n": 60,
+    "A": "S = 4 and U = 1 with a two-point upward error at gain three.",
+    "B": "S = 5 and U = 0 with a one-point downward error at gain two.",
+    "x": "Sum of the first three reported channel values in points",
+    "y": "Fourth reported channel value in points",
+    "a": [
+      29,
+      17
+    ],
+    "b": [
+      29,
+      20
+    ],
+    "scale": [
+      1,
+      0.5
+    ],
+    "basis": "Each reading is its gain times S plus U before corruption. Both first triples read 5, 9 and 15. Gains one through four produce different fourth predictions. The scalar sum illustrates the tie, while the exact decoder uses all four individual readings.",
+    "change": "If a second position can be corrupted, two candidate lines may no longer share enough clean readings to force agreement.",
+    "where": "Four calibrated channels measuring the same fixed pair of contributions."
+  },
+  {
+    "phase": 2609739580,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Does a reported glimpse imply the same accuracy for two different judgments?",
+    "n": 61,
+    "A": "Task-specific performance given a glimpse",
+    "B": "A common performance level for both tasks",
+    "x": "Mean location accuracy given a glimpse (%)",
+    "y": "Mean case accuracy given a glimpse (%)",
+    "a": [
+      89.3,
+      61.0
+    ],
+    "b": [
+      75.15,
+      75.15
+    ],
+    "scale": [
+      4,
+      4
+    ],
+    "basis": "A uses the rounded equal-person rates. B assigns their midpoint to both tasks, preserving their average. Resolution is hypothetical.",
+    "change": "Comparable performance in a new cohort under the two instructions would weaken the assumption that the report label hides a task difference.",
+    "where": "Masked-word interval judgments in separate location and letter-case blocks"
+  },
+  {
+    "phase": 2609739581,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "How much of the word comparison survives a requirement for common stimulus settings?",
+    "n": 62,
+    "A": "Common settings strengthen the location advantage",
+    "B": "Common settings leave the average gap unchanged",
+    "x": "Location minus case accuracy over all glimpse trials (percentage points, equal-person mean)",
+    "y": "Same difference after matching contrast and mask delay (percentage points)",
+    "a": [
+      28.2,
+      33.1
+    ],
+    "b": [
+      28.2,
+      28.2
+    ],
+    "scale": [
+      2,
+      2
+    ],
+    "basis": "A uses the rounded mean differences before and after matching. B carries the first difference into the second comparison by assumption. Both resolutions are illustrative.",
+    "change": "An independent matched gap equal to or below its unmatched counterpart would challenge the direction of the matching effect.",
+    "where": "Within-observer word trials at shared contrast and target-to-mask delay"
+  },
+  {
+    "phase": 2609739582,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "How much higher was case accuracy with reported detail than with a glimpse?",
+    "n": 63,
+    "A": "A broadly distributed advantage for reported detail",
+    "B": "An equally large average advantage concentrated in a minority",
+    "x": "Mean detail minus glimpse case accuracy (percentage points)",
+    "y": "Median individual advantage (percentage points)",
+    "a": [
+      21.2,
+      21.7
+    ],
+    "b": [
+      21.2,
+      0
+    ],
+    "scale": [
+      4,
+      5
+    ],
+    "basis": "A uses the rounded case accuracy differences. In synthetic B, eight of twenty people gain 53 points each and twelve gain zero, retaining the same mean. The reading scales are assumed.",
+    "change": "A positive mean accompanied by a median near zero would favor a concentrated advantage.",
+    "where": "Letter-case task restricted to settings with both glimpse and detail reports"
+  },
+  {
+    "phase": 2609739583,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Can two matched contrasts be subtracted as though their shared glimpse baseline were identical?",
+    "n": 64,
+    "A": "The matched case baseline varies with its comparison partner",
+    "B": "Both matching rules give the same glimpse baseline",
+    "x": "Case accuracy on glimpses matched to the location task (%)",
+    "y": "Case accuracy on glimpses matched to detail reports (%)",
+    "a": [
+      61.3,
+      63.5
+    ],
+    "b": [
+      61.3,
+      61.3
+    ],
+    "scale": [
+      0.8,
+      0.8
+    ],
+    "basis": "A is the pair of rounded archived estimates. B assumes that the task-matched baseline also applies to the detail comparison. The hypothetical scales do not quantify actual trial uncertainty.",
+    "change": "A joint comparison retaining the same trials and weights for both baselines would remove this subtraction error.",
+    "where": "The overlap between two masked-word matching procedures"
+  },
+  {
+    "phase": 2609739584,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "If the decision was correct, was a glimpse more likely to be reported?",
+    "n": 65,
+    "A": "Correctness has opposite associations with glimpses across tasks",
+    "B": "The association in the location task also holds in the case task",
+    "x": "Pooled glimpse rate on correct minus incorrect location judgments (percentage points)",
+    "y": "Equivalent difference for case judgments (percentage points)",
+    "a": [
+      11.5,
+      -22.5
+    ],
+    "b": [
+      11.5,
+      11.5
+    ],
+    "scale": [
+      5,
+      5
+    ],
+    "basis": "A subtracts the displayed rounded rates, 31.4 minus 19.9 and 20.6 minus 43.1. B copies the first association to the other task. The scale is a synthetic tolerance.",
+    "change": "The same association direction in both tasks under equivalent stimuli would weaken the case for a reversal.",
+    "where": "Correct and incorrect responses pooled separately within each word task"
+  },
+  {
+    "phase": 2609739585,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Can one person's location score predict their own case score better than other people's case scores?",
+    "n": 66,
+    "A": "A person's own location score transfers poorly to case accuracy",
+    "B": "The two prediction rules have equal errors",
+    "x": "Mean absolute case error from the person's location score (percentage points)",
+    "y": "Mean absolute error from the other observers' case mean (percentage points)",
+    "a": [
+      28.2,
+      7.9
+    ],
+    "b": [
+      7.9,
+      7.9
+    ],
+    "scale": [
+      3,
+      3
+    ],
+    "basis": "A uses the rounded prediction errors. B supposes the within-person transfer can match the lower archived error without adjustment. The resolutions are hypothetical.",
+    "change": "On new participants, a location-based forecast beating the other-person average would reverse the reported ranking.",
+    "where": "One masked-word observer held out per fit, with nineteen others available"
+  },
+  {
+    "phase": 2609739586,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Does knowing correctness help predict a held-out person's glimpse reports?",
+    "n": 67,
+    "A": "Correctness modestly improves forecasts in both tasks",
+    "B": "Correctness adds no predictive value",
+    "x": "Reduction in mean squared probability error for location glimpses (Brier units)",
+    "y": "Reduction in mean squared probability error for case glimpses (Brier units)",
+    "a": [
+      0.0015,
+      0.0086
+    ],
+    "b": [
+      0,
+      0
+    ],
+    "scale": [
+      0.001,
+      0.002
+    ],
+    "basis": "A subtracts the rounded equal-person losses of the two rules within each task. B imposes zero gain for both. The hypothetical resolutions are distinct from the sampling errors.",
+    "change": "Persistent nonpositive gains on a fixed new test set would favor the simpler forecast.",
+    "where": "Glimpse probability forecasts trained without the observer being scored"
+  },
+  {
+    "phase": 2609739587,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "How much could a missing observer contrast change the seen versus unseen accuracy gap?",
+    "n": 68,
+    "A": "Worst possible seen accuracy in the missing comparison",
+    "B": "Best possible seen accuracy in the missing comparison",
+    "x": "Seen minus unseen accuracy across the nineteen complete observers (percentage points)",
+    "y": "Mean accuracy gap after including a hypothetical twentieth rate (percentage points)",
+    "a": [
+      42.98,
+      35.83
+    ],
+    "b": [
+      42.98,
+      40.83
+    ],
+    "scale": [
+      1.5,
+      1.5
+    ],
+    "basis": "Both centers retain the actual complete-case difference and two correct unseen answers. A imputes 0% and B 100% for the unavailable seen rate. Neither imputation is measured. Resolution is illustrative.",
+    "change": "Actual seen trials for the excluded case could narrow the interval. A change of sign would require changing more than that one unknown rate.",
+    "where": "One missing seen condition in the grating development subset"
+  },
+  {
+    "phase": 2609739588,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Does a correct tilt choice establish a report of seeing the grating?",
+    "n": 69,
+    "A": "Accurate and inaccurate choices can each precede either report",
+    "B": "Correct answers are always labeled seen and incorrect answers unseen",
+    "x": "Seen reports among correct tilt decisions (%)",
+    "y": "Seen reports among incorrect tilt decisions (%)",
+    "a": [
+      64.0,
+      7.1
+    ],
+    "b": [
+      100,
+      0
+    ],
+    "scale": [
+      4,
+      2
+    ],
+    "basis": "A rounds 3550 divided by 5544 and 134 divided by 1899 to percentages. B imposes perfect correspondence as a synthetic extreme. The resolution values are assumed.",
+    "change": "Perfect correspondence on a new set could support a narrowly scoped prediction rule. It would leave the archived mismatches intact.",
+    "where": "Target-present grating trials in the nineteen complete observers"
+  },
+  {
+    "phase": 2609739589,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Could the grating accuracy gap disappear when the compared trials share the same display settings?",
+    "n": 70,
+    "A": "An accuracy gap remains within matched display conditions",
+    "B": "Display composition explains the entire measured gap",
+    "x": "Unmatched seen minus unseen tilt accuracy (percentage points)",
+    "y": "Matched seen minus unseen tilt accuracy (percentage points)",
+    "a": [
+      42.98,
+      42.09
+    ],
+    "b": [
+      42.98,
+      0
+    ],
+    "scale": [
+      4,
+      6
+    ],
+    "basis": "A uses equal-person differences from the retained grating records. B keeps the unmatched gap but supposes that matching removes it entirely. Both scales are illustrative.",
+    "change": "A matched gap near zero in an independent sample with broad stimulus overlap would support the display-composition explanation.",
+    "where": "Trials matched within session, block, grating contrast and actual tilt"
+  },
+  {
+    "phase": 2609739590,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "When someone reported seeing a grating, how often was it present?",
+    "n": 71,
+    "A": "Rare physical targets with unchanged hit and false-alarm rates",
+    "B": "Equally frequent targets and blanks with the same rates",
+    "x": "Hit rate on target-present trials (%)",
+    "y": "Physical targets among seen reports (%)",
+    "a": [
+      49.5,
+      48.4
+    ],
+    "b": [
+      49.5,
+      89.4
+    ],
+    "scale": [
+      3,
+      5
+    ],
+    "basis": "Both scenarios use the archived hit and false-alarm rates. The second coordinate applies Bayes' rule at hypothetical target frequencies of 10% in A and 50% in B. The scales are also assumed.",
+    "change": "Shifts in hit and false-alarm rates when target frequency changes would invalidate this fixed-rate calculation.",
+    "where": "Grating detection with two proposed mixtures of targets and blanks"
+  },
+  {
+    "phase": 2609739591,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Could always choosing one side account for the observed unseen tilt accuracy?",
+    "n": 72,
+    "A": "Observed tilt performance after unseen reports are selected",
+    "B": "Choose each person's majority tilt every time",
+    "x": "Trial-pooled unseen tilt accuracy (%)",
+    "y": "Unseen accuracy with equal weight per direction and person (%)",
+    "a": [
+      53.046,
+      53.0
+    ],
+    "b": [
+      52.7,
+      50
+    ],
+    "scale": [
+      0.8,
+      1
+    ],
+    "basis": "A uses the pooled and balanced archived estimates. B applies an artificial constant choice per observer, selecting the majority side from the recorded counts. Resolution is hypothetical.",
+    "change": "If the balanced advantage vanished on new data, side imbalance would merit renewed attention.",
+    "where": "Unseen grating trials split by actual left and right tilt"
+  },
+  {
+    "phase": 2609739592,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Could a few fully informed choices explain the average accuracy on unseen trials?",
+    "n": 73,
+    "A": "Occasional perfect information shared across two decisions",
+    "B": "Weak independent information on each decision",
+    "x": "One balanced tilt decision correct (%)",
+    "y": "Both decisions correct in a hypothetical repeated pair (%)",
+    "a": [
+      53,
+      29.5
+    ],
+    "b": [
+      53,
+      28.09
+    ],
+    "scale": [
+      1,
+      0.5
+    ],
+    "basis": "Both synthetic models reproduce the rounded balanced mean. A keeps 6% of pairs fully informed and guesses twice independently otherwise, giving 6 plus 94 times one quarter. B uses 0.53 squared. The paired measure and resolutions are hypothetical.",
+    "change": "A repeat measurement could separate these models only if the state persists in A and responses remain independent in B. Shared guessing biases would undermine that inference.",
+    "where": "A proposed second decision on the same unseen grating under controlled dependence"
+  },
+  {
+    "phase": 2609739593,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "How well does tilt correctness predict a different person's visibility reports?",
+    "n": 74,
+    "A": "Visibility forecasts use the preceding tilt choice's correctness",
+    "B": "The conditional model adds nothing to the pooled seen rate",
+    "x": "Mean squared probability error of the baseline (Brier units)",
+    "y": "Mean squared probability error with correctness available (Brier units)",
+    "a": [
+      0.2527,
+      0.1902
+    ],
+    "b": [
+      0.2527,
+      0.2527
+    ],
+    "scale": [
+      0.02,
+      0.02
+    ],
+    "basis": "A uses the two equal-person forecast errors from the archived counts. B imposes identical loss for both forecasts. These resolutions are synthetic.",
+    "change": "A model using correctness that loses to the pooled forecast in an independent cohort would undermine the transfer claim.",
+    "where": "Leave-one-person-out predictions of subsequent grating visibility reports"
+  },
+  {
+    "phase": 2609739594,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "How many adversarial changes of visibility labels erase the tilt accuracy advantage?",
+    "n": 75,
+    "A": "Relabel trials enough to erase each individual advantage",
+    "B": "Relabel trials enough to erase the pooled advantage",
+    "x": "Report-label exchanges (count)",
+    "y": "Remaining pooled seen minus unseen accuracy (percentage points)",
+    "a": [
+      736,
+      3.76
+    ],
+    "b": [
+      806,
+      -0.0036
+    ],
+    "scale": [
+      20,
+      1
+    ],
+    "basis": "Both alternatives are adversarial calculations on archived counts. A minimizes exchanges per person. B pools first. No label errors were observed by this calculation. The resolution is illustrative.",
+    "change": "Equal seen and unseen weighting across people could remove the discrepancy between the two endpoints, apart from integer rounding.",
+    "where": "The pooled and individual two-by-two grating response tables"
+  },
+  {
+    "phase": 2609739595,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "How evenly do the five people contribute to the matched EEG comparison?",
+    "n": 76,
+    "A": "Uneven EEG pair retention",
+    "B": "Equal retained counts across people",
+    "x": "Retained share of the original 100 matched pairs (%)",
+    "y": "Share of retained pairs contributed by the two largest contributors (%)",
+    "a": [
+      50,
+      66
+    ],
+    "b": [
+      50,
+      40
+    ],
+    "scale": [
+      4,
+      4
+    ],
+    "basis": "A uses the actual retained counts of 19, 11, 14, 5 and 1. B hypothetically retains ten pairs per person, preserving fifty total. The scales are assumed.",
+    "change": "Balanced retention in a new sample would reduce the discrepancy between equal-person and equal-pair weighting.",
+    "where": "Five participants after the common EEG signal screen"
+  },
+  {
+    "phase": 2609739596,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Can we localize an early seen-report contrast to posterior electrodes alone?",
+    "n": 77,
+    "A": "Early scalp differences at both electrode groups",
+    "B": "An early difference restricted to posterior electrodes",
+    "x": "Posterior seen minus unseen mean voltage (microvolts)",
+    "y": "Frontal seen minus unseen mean voltage (microvolts)",
+    "a": [
+      2.628,
+      2.685
+    ],
+    "b": [
+      2.628,
+      0
+    ],
+    "scale": [
+      0.7,
+      0.7
+    ],
+    "basis": "A uses the archived equal-person voltage contrasts. B assumes the same posterior contrast with zero frontal contrast. The scales are illustrative and do not estimate biological variability.",
+    "change": "A repeatable regional contrast under multiple references and weighting rules would strengthen a claim about scalp distribution.",
+    "where": "Posterior and frontal EEG averages from 100 to 250 ms after the target marker"
+  },
+  {
+    "phase": 2609739597,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Does correcting for pretarget activity preserve the sign of the early EEG correlation result?",
+    "n": 78,
+    "A": "Pretarget differences exceed the early correlation shift",
+    "B": "No pretarget difference",
+    "x": "Early seen minus unseen posterior correlation (Pearson r difference)",
+    "y": "Early contrast minus pretarget contrast (Pearson r difference)",
+    "a": [
+      -0.059,
+      0.035
+    ],
+    "b": [
+      -0.059,
+      -0.059
+    ],
+    "scale": [
+      0.025,
+      0.025
+    ],
+    "basis": "A subtracts the archived pretarget contrast of −0.094 from the early contrast. B keeps that early contrast but assigns a hypothetical zero baseline difference. The scale values are illustrative.",
+    "change": "An adjusted contrast retaining a consistent negative sign across participants and references would weaken the baseline sensitivity finding.",
+    "where": "Posterior left–right EEG correlation in the pretarget and early windows"
+  },
+  {
+    "phase": 2609739598,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "Does recognizing the order of two EEG averages allow an observer to label either average alone?",
+    "n": 79,
+    "A": "Relative ordering succeeds while absolute labels remain difficult",
+    "B": "A common cutoff separates all ten condition means",
+    "x": "Correctly ranked pairs of condition means (%)",
+    "y": "Separately classified condition means correct (%)",
+    "a": [
+      100,
+      50
+    ],
+    "b": [
+      100,
+      100
+    ],
+    "scale": [
+      10,
+      10
+    ],
+    "basis": "A rounds five of five rankings and five of ten independent label decisions to percentages. B assumes perfect classification under a transferable midpoint. The scales are synthetic, and the two summaries per person are dependent.",
+    "change": "A threshold calibrated on other people that reliably classifies separate averages on new participants would support absolute transfer.",
+    "where": "Early posterior correlation summaries held out one participant at a time"
+  },
+  {
+    "phase": 2609739599,
+    "chapter": "people",
+    "parent": 2609739519,
+    "question": "How many trial pairs must share the direction of the five early EEG correlation averages?",
+    "n": 80,
+    "A": "Mean differences concentrated into the fewest trial pairs",
+    "B": "Mean differences spread uniformly through all trial pairs",
+    "x": "Equal-person mean seen minus unseen correlation (Pearson r difference)",
+    "y": "Trial pairs with lower correlation on seen trials (%)",
+    "a": [
+      -0.059,
+      10
+    ],
+    "b": [
+      -0.059,
+      100
+    ],
+    "scale": [
+      0.02,
+      10
+    ],
+    "basis": "Both artificial arrays preserve all ten condition means. A concentrates each person's difference into one pair, giving five of fifty. B repeats each person's means throughout. The actual sign count is unknown. The resolutions are assumed.",
+    "change": "A direct count from the original paired correlations would replace this broad interval with an observed sign frequency.",
+    "where": "The fifty retained paired EEG trials in the 100–250 ms window"
+  },
+  {
+    "phase": 2609739600,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Must a necessary component also be enough to produce an action?",
+    "n": 81,
+    "A": "The enable switch requires at least one active trigger.",
+    "B": "The enable switch alone sounds the alarm.",
+    "x": "Alarms with enable off across four trigger pairs, count",
+    "y": "Alarms with enable on across four trigger pairs, count",
+    "a": [
+      0,
+      3
+    ],
+    "b": [
+      0,
+      4
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both devices stay silent while disabled. With enable on, only the first device excludes the pair with both triggers off.",
+    "change": "An alarm while enabled with both triggers independently verified off would reject the trigger requirement for that device.",
+    "where": "Alarm output downstream of the enable switch and both triggers."
+  },
+  {
+    "phase": 2609739601,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "If a display always predicts the next action, does the action depend on the display?",
+    "n": 82,
+    "A": "The controller copies the display.",
+    "B": "The controller reads the source directly.",
+    "x": "Actions matching the ordinary display across both source values, count",
+    "y": "Actions matching the reversed display across both source values, count",
+    "a": [
+      2,
+      2
+    ],
+    "b": [
+      2,
+      0
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Ordinarily the display equals the source. Reversing only the display makes copying and source reading disagree on both trials.",
+    "change": "If the reversal also changes the source, display agreement cannot isolate the direct route.",
+    "where": "The connection from the display to the controller during a forced reversal."
+  },
+  {
+    "phase": 2609739602,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can a joint intervention identify which of two routes matters?",
+    "n": 83,
+    "A": "Either active route triggers the output.",
+    "B": "Both routes must be active together.",
+    "x": "Activations with equal input bits across the two equal pairs, count",
+    "y": "Activations with unequal input bits across the two unequal pairs, count",
+    "a": [
+      1,
+      2
+    ],
+    "b": [
+      1,
+      0
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Each rule activates for two ones and stays off for two zeros. Only the first activates for each of the two mixed pairs.",
+    "change": "A single mixed pair producing activity would exclude the requirement for two active routes. Testing both mixed pairs can expose a single-route rule.",
+    "where": "The junction combining two independently set input routes."
+  },
+  {
+    "phase": 2609739603,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Does a silent output mean that a stored cue has disappeared?",
+    "n": 84,
+    "A": "The display is blocked while the memory still contains the cue.",
+    "B": "The cue is erased to zero before either response.",
+    "x": "Visible one responses across the two cue values, count",
+    "y": "Correct actions requested through the second route across the two cues, count",
+    "a": [
+      0,
+      2
+    ],
+    "b": [
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both displays give only zeros. An intact route returns both cues correctly. An erased route gets only the zero cue right.",
+    "change": "A damaged action route could turn successful storage into a failed test. Verify that route with a separately supplied one.",
+    "where": "A second memory output that bypasses a silent display."
+  },
+  {
+    "phase": 2609739604,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can an outside observer infer an absolute location from a perfectly known local view?",
+    "n": 85,
+    "A": "The observer occupies site zero and the beacon occupies site two.",
+    "B": "The observer occupies site two and the beacon occupies site four.",
+    "x": "Clockwise distance from observer to beacon, sites",
+    "y": "Beacon position from a marked origin, clockwise sites",
+    "a": [
+      2,
+      2
+    ],
+    "b": [
+      2,
+      4
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "On a five-site ring, subtracting the observer site from the beacon site gives two in both layouts. The marked origin distinguishes the beacon positions.",
+    "change": "An independently surveyed beacon with a shared clockwise direction fixes the previously ambiguous position.",
+    "where": "The moving sensor and a fixed reference mark on a five-site ring."
+  },
+  {
+    "phase": 2609739605,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Does a changing local view tell us who moved?",
+    "n": 86,
+    "A": "The beacon moves one site clockwise and the observer stays still.",
+    "B": "The observer moves one site counterclockwise and the beacon stays still.",
+    "x": "Increase in clockwise separation after one step, sites",
+    "y": "Counterclockwise travel measured on the observer, sites",
+    "a": [
+      1,
+      0
+    ],
+    "b": [
+      1,
+      1
+    ],
+    "scale": [
+      0.5,
+      0.5
+    ],
+    "basis": "Start at separation two. Both motions raise it to three. An independent travel gauge registers movement only in the second case.",
+    "change": "If the gauge reports a command that can slip, the travel reading no longer resolves actual motion.",
+    "where": "A sensor platform and beacon on a ring during a single movement."
+  },
+  {
+    "phase": 2609739606,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Does an external observer always have better information than the controller?",
+    "n": 87,
+    "A": "A reader has the external cue alone.",
+    "B": "A reader has only the local direction after a hidden reversal switch.",
+    "x": "Best correct external cue predictions over four combinations, count",
+    "y": "Best correct local direction predictions over four combinations, count",
+    "a": [
+      4,
+      2
+    ],
+    "b": [
+      2,
+      4
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Cross both cue values with both switch values. Each reader sees its own target exactly. For the other target each reading has one instance of each answer.",
+    "change": "Giving either reader the reversal switch position allows it to infer both targets on all four inputs.",
+    "where": "Two limited readers at opposite sides of the same reversing switch."
+  },
+  {
+    "phase": 2609739607,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can choosing a second observation after seeing the first improve a local view?",
+    "n": 88,
+    "A": "The controller always asks whether the site is below two, then below one.",
+    "B": "The controller splits at two and then splits the surviving pair at one or three.",
+    "x": "Distinct answer patterns after the first question, count",
+    "y": "Distinct answer patterns after both questions, count",
+    "a": [
+      2,
+      3
+    ],
+    "b": [
+      2,
+      4
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Sites zero through three form two pairs at the first split. The fixed split leaves sites two and three together. The adaptive split separates both pairs.",
+    "change": "Allowing a fixed second question about even versus odd sites would let a fixed schedule reach four patterns too.",
+    "where": "A threshold reader locating a stationary target on four ordered sites."
+  },
+  {
+    "phase": 2609739608,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can two internal states look the same now but require different predictions?",
+    "n": 89,
+    "A": "The wheel starts at position one.",
+    "B": "The wheel starts at position two.",
+    "x": "Lamp flashes at the start and after the first three turns, total count",
+    "y": "Lamp flashes at the fourth turn alone, count",
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      0,
+      1
+    ],
+    "scale": [
+      0.5,
+      0.5
+    ],
+    "basis": "Add one position per turn modulo six. Neither start reaches zero through turn three. Only the second reaches zero at turn four.",
+    "change": "If the wheel can skip a step, a fourth-turn flash alone cannot certify its initial position.",
+    "where": "The zero-position lamp on a six-position wheel."
+  },
+  {
+    "phase": 2609739609,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can persistent behavior prove that a signal circulates in a loop?",
+    "n": 90,
+    "A": "One pulse circulates around a four-slot ring.",
+    "B": "One pulse advances along a four-slot open chain and exits.",
+    "x": "Active readings over the first four slots of time, count",
+    "y": "Active readings over the four subsequent slots of time, count",
+    "a": [
+      4,
+      4
+    ],
+    "b": [
+      4,
+      0
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both start at the first slot and advance at each tick. Returning to the first slot keeps the ring active. The open chain empties after four readings.",
+    "change": "An eight-slot chain would also stay active for this entire test. A verified limit on the number of slots would make the observation decisive.",
+    "where": "A whole-device pulse detector that cannot resolve the active slot."
+  },
+  {
+    "phase": 2609739610,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can correct delayed recall establish uninterrupted access to a cue?",
+    "n": 91,
+    "A": "The access route stays open throughout the six samples.",
+    "B": "The store persists but the access route closes for all four interior samples.",
+    "x": "Successful access checks at the first and final samples, count",
+    "y": "Successful access checks across four interior samples, count",
+    "a": [
+      2,
+      4
+    ],
+    "b": [
+      2,
+      0
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both routes deliver a stored one at the two endpoints. Asking at all interior samples distinguishes continuous sampled access from this four-sample interruption.",
+    "change": "Failures on interior checks would challenge continuous access if the checks themselves leave the route unchanged. Shorter gaps can still fall between samples.",
+    "where": "The route from a persistent one-bit store to a requested action."
+  },
+  {
+    "phase": 2609739611,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Does preserving a memory require preserving the original carrier?",
+    "n": 92,
+    "A": "The stored one remains exclusively in the original register.",
+    "B": "The stored one transfers exclusively to the replacement register.",
+    "x": "Recall after clearing the original register, output bit",
+    "y": "Recall after clearing the replacement register on a fresh trial, output bit",
+    "a": [
+      0,
+      1
+    ],
+    "b": [
+      1,
+      0
+    ],
+    "scale": [
+      0.5,
+      0.5
+    ],
+    "basis": "Recall reads whether either register holds a one. Each reset destroys the cue only when the cleared register held the sole copy.",
+    "change": "Surviving both selective resets would call for a redundant copy, a failed reset or another retrieval pathway.",
+    "where": "Two memory registers just before the delayed read."
+  },
+  {
+    "phase": 2609739612,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Does perfect synchrony imply that two parts influence each other?",
+    "n": 93,
+    "A": "Two lamps follow one unaffected external clock.",
+    "B": "Each lamp inverts the other lamp’s previous state.",
+    "x": "Ticks with matching lamps over eight undisturbed ticks, count",
+    "y": "Ticks with matching lamps over four updates after a left-only flip, count",
+    "a": [
+      8,
+      4
+    ],
+    "b": [
+      8,
+      0
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both start at zero and blink together for eight ticks. From a split state the shared clock immediately restores matching states while mutual inversion preserves the split.",
+    "change": "An intervention that changes the clock as well as a lamp could conceal the source of resynchronization.",
+    "where": "The left lamp and its relation to the right lamp under a localized disturbance."
+  },
+  {
+    "phase": 2609739613,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can a joint decision be perfect when neither component can solve the task alone?",
+    "n": 94,
+    "A": "A joint reader signals one exactly when the bits differ.",
+    "B": "A reader simply copies the first bit.",
+    "x": "One responses across all four input pairs, count",
+    "y": "Correct difference judgments across all four input pairs, count",
+    "a": [
+      2,
+      4
+    ],
+    "b": [
+      2,
+      2
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both output one twice. Only the joint reader changes its decision when the second bit changes. Copying the first succeeds exactly when the second is zero.",
+    "change": "A predictable second bit could raise the score of a single reader. Balance the four combinations to test joint use.",
+    "where": "The decision output of a two-input difference detector."
+  },
+  {
+    "phase": 2609739614,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "How much one-way communication is needed to compare two four-valued readings?",
+    "n": 95,
+    "A": "A three-message code merges sender values two and three and breaks ties by saying different.",
+    "B": "Four messages identify all four sender values individually.",
+    "x": "Correct judgments on the twelve unequal input pairs, count",
+    "y": "Correct judgments on the four equal input pairs, count",
+    "a": [
+      12,
+      2
+    ],
+    "b": [
+      12,
+      4
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "The merged message always prompts different. Both schemes handle every unequal pair. The merged code misses equality at two and three.",
+    "change": "If the two merged values never need to be distinguished on the allowed inputs, the four-message requirement can disappear.",
+    "where": "A one-way equality test with the receiver’s own value available locally."
+  },
+  {
+    "phase": 2609739615,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can one broadcast serve two different local viewpoints?",
+    "n": 96,
+    "A": "A sender broadcasts whether the two private bits differ.",
+    "B": "A sender broadcasts the first receiver’s private bit directly.",
+    "x": "Best correct first-bit recoveries by the second receiver across four inputs, count",
+    "y": "Best correct second-bit recoveries by the first receiver across four inputs, count",
+    "a": [
+      4,
+      4
+    ],
+    "b": [
+      4,
+      2
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "The second receiver recovers the first bit in either design. The direct message repeats what the first receiver already knows and leaves the other bit equally split.",
+    "change": "Removing both private bits destroys the advantage of a single difference broadcast for recovering the full pair.",
+    "where": "Two receivers with different private inputs sharing a one-bit transmission."
+  },
+  {
+    "phase": 2609739616,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Could reading a memory change the very behavior we want to explain?",
+    "n": 97,
+    "A": "Inspection leaves the original memory intact.",
+    "B": "Inspection reads the memory correctly and then clears it to zero.",
+    "x": "Correct inspection results across both original bit values, count",
+    "y": "Correct later recalls across the same two inspected inputs, count",
+    "a": [
+      2,
+      2
+    ],
+    "b": [
+      2,
+      1
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Each inspection returns both original values correctly. Clearing the store spares the zero cue but eliminates the one cue on later recall.",
+    "change": "A similar loss in otherwise matched trials without inspection would weaken an explanation based only on reading the memory.",
+    "where": "An initial inspection followed by an independent request for the original bit."
+  },
+  {
+    "phase": 2609739617,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "Can a complete set of input and output tests expose how a decision was computed?",
+    "n": 98,
+    "A": "A stored table maps each of eight input triples to its majority bit.",
+    "B": "A live counter checks whether at least two of three inputs are one.",
+    "x": "One responses across all eight triples, count",
+    "y": "Output reversals over all twelve distinct single-switch edges of the input cube, count",
+    "a": [
+      4,
+      6
+    ],
+    "b": [
+      4,
+      6
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Both rules accept the three triples with two ones and the triple with three. Only transitions between one and two active inputs reverse the decision, giving three times two edges.",
+    "change": "Selectively changing one lookup entry while preserving the input and counter circuitry could distinguish the mechanisms.",
+    "where": "External input and output terminals of a three-switch majority device."
+  },
+  {
+    "phase": 2609739618,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "What is the shortest fixed test that can recover two hidden bits despite one wrong answer?",
+    "n": 99,
+    "A": "A fixed schedule requests each bit twice.",
+    "B": "A fixed schedule requests each bit twice and asks once whether the bits differ.",
+    "x": "Hidden states decoded uniquely without errors, count out of four",
+    "y": "Hidden states uniquely recoverable for every single wrong answer, count out of four",
+    "a": [
+      4,
+      0
+    ],
+    "b": [
+      4,
+      4
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Two copies distinguish the clean states but a split pair of copies fits either bit after one error. The difference question raises the minimum distance to three and removes every one-error tie.",
+    "change": "If an error can distort two answers, the five-question schedule loses the guaranteed separation.",
+    "where": "The decoder of repeated questions about one fixed two-bit state."
+  },
+  {
+    "phase": 2609739619,
+    "chapter": "causal",
+    "parent": 2609739519,
+    "question": "If we reconstruct every physical variable in a model, have we established when experience occurs?",
+    "n": 100,
+    "A": "A hypothetical experience flag follows stored content.",
+    "B": "A hypothetical experience flag follows content available through the access gate.",
+    "x": "Recorded accessible ones across eight physical settings, count",
+    "y": "Recorded motor actions across the same eight settings, count",
+    "a": [
+      2,
+      1
+    ],
+    "b": [
+      2,
+      1
+    ],
+    "scale": [
+      1,
+      1
+    ],
+    "basis": "Storage and access must both be on for recorded access, with either motor setting. Only one of those settings permits action. Neither flag adds a separate recorded effect.",
+    "change": "A justified link to an independently measured consequence that differs during stored but inaccessible content would break the observational tie.",
+    "where": "A model with storage, access and motor gates, especially the two silent settings where storage persists but access is closed."
+  }
+]
